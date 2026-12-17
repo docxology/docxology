@@ -18,6 +18,60 @@ Implication: The notes propose linking papers not only by citation edges but by 
 Paper: https://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html
 ```
 
+## Platform drafts
+
+### Bluesky · 296 characters
+
+~~~text
+Modern Nostr Index Card-based Knowledge Engineering
+
+Some concepts explored related to Knowledge Engineering, Nostr, Large Language Models, Complexity, and more.
+
+https://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html
+
+#ActiveInference #Nostr #Complexity #LargeLanguageModel
+~~~
+
+### Mastodon · 303 characters
+
+~~~text
+Modern Nostr Index Card-based Knowledge Engineering
+
+Some concepts explored related to Knowledge Engineering, Nostr, Large Language Models, Complexity, and more.
+
+Paper: https://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html
+
+#ActiveInference #Nostr #Complexity #LargeLanguageModel
+~~~
+
+### LinkedIn · 453 characters
+
+~~~text
+Modern Nostr Index Card-based Knowledge Engineering
+
+Some concepts explored related to Knowledge Engineering, Nostr, Large Language Models, Complexity, and more.
+
+Implication: The notes propose linking papers not only by citation edges but by syntactic bridges (keyword cards) and semantic bridges (embeddings).
+
+Paper: https://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html
+
+#ActiveInference #Nostr #Complexity #LargeLanguageModel
+~~~
+
+### X · 239 characters
+
+~~~text
+Modern Nostr Index Card-based Knowledge Engineering
+
+Some concepts explored related to Knowledge Engineering, Nostr, Large Language Models, Complexity, and more.
+
+https://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Nostr #Complexity #LargeLanguageModel
+
 ## Alt text
 
 - `papers/2023_ModernNostrIndex/images/cover.webp` — Cover page of Modern Nostr Index Card-based Knowledge Engineering
@@ -26,9 +80,9 @@ Paper: https://danielarifriedman.com/works/Friedman2023ModernNostrIndexCard138.h
 
 ## Images
 
-- `papers/2023_ModernNostrIndex/images/cover.webp` — Cover page
-- `papers/2023_ModernNostrIndex/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2023_ModernNostrIndex/images/highlight-2.webp` — Page screenshot · page 3
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_ModernNostrIndex/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2023_ModernNostrIndex/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 3](https://github.com/docxology/docxology/blob/main/papers/2023_ModernNostrIndex/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

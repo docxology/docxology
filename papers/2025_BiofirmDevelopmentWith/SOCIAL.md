@@ -18,19 +18,63 @@ Implication: Presents Active Inference 'biofirm' homeostatic agents as an approa
 Paper: https://danielarifriedman.com/works/Friedman2025BiofirmDevelopmentFirstPrinciples128.html
 ```
 
+## Platform drafts
+
+### Bluesky · 281 characters
+
+~~~text
+Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024
+
+https://danielarifriedman.com/works/Friedman2025BiofirmDevelopmentFirstPrinciples128.html
+
+#ActiveInference #Biofirm #BioregionalFinance #ElinorOstrom
+~~~
+
+### Mastodon · 462 characters
+
+~~~text
+Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024
+
+Slide deck from the 4th Applied Active Inference Symposium (November 2024) outlining Active Inference 'biofirm' homeostatic agents for bioregional and regenerative finance.
+
+Paper: https://danielarifriedman.com/works/Friedman2025BiofirmDevelopmentFirstPrinciples128.html
+
+#ActiveInference #Biofirm #BioregionalFinance #ElinorOstrom
+~~~
+
+### LinkedIn · 835 characters
+
+~~~text
+Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024
+
+Slide deck from the 4th Applied Active Inference Symposium (November 2024) outlining Active Inference 'biofirm' homeostatic agents for bioregional and regenerative finance. The slides contrast extractive economic primitives against biomimetic firms aligned with Elinor Ostrom's commons governance design principles, social-ecological systems, and cooperative Free Energy Principle and Shapley Value incentive allocation.
+
+Implication: Presents Active Inference 'biofirm' homeostatic agents as an approach to bioregional and regenerative finance.
+
+Paper: https://danielarifriedman.com/works/Friedman2025BiofirmDevelopmentFirstPrinciples128.html
+
+#ActiveInference #Biofirm #BioregionalFinance #ElinorOstrom
+~~~
+
+### X · 220 characters
+
+~~~text
+Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024
+
+https://danielarifriedman.com/works/Friedman2025BiofirmDevelopmentFirstPrinciples128.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Biofirm #BioregionalFinance #ElinorOstrom
+
 ## Alt text
 
 - `papers/2025_BiofirmDevelopmentWith/images/cover.webp` — Cover page of Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024
-- `papers/2025_BiofirmDevelopmentWith/images/highlight-1.webp` — Figure from Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024
-- `papers/2025_BiofirmDevelopmentWith/images/highlight-2.webp` — Figure from Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024
-- `papers/2025_BiofirmDevelopmentWith/images/highlight-3.webp` — Figure from Biofirm Development with First Principles First and the Active Inference Institute at the Applied Active Inference Symposium 2024
 
 ## Images
 
-- `papers/2025_BiofirmDevelopmentWith/images/cover.webp` — Cover page
-- `papers/2025_BiofirmDevelopmentWith/images/highlight-1.webp` — Highlight figure
-- `papers/2025_BiofirmDevelopmentWith/images/highlight-2.webp` — Highlight figure
-- `papers/2025_BiofirmDevelopmentWith/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_BiofirmDevelopmentWith/images/cover.webp) — cover.webp
 
 ## Structured
 

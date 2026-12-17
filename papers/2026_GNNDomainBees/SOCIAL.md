@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html
 Code: https://github.com/ActiveInferenceInstitute/gnn-domain-bees
 ```
 
+## Platform drafts
+
+### Bluesky · 267 characters
+
+~~~text
+Social evidence in honeybee nest choice and adaptive foraging
+
+Simulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html
+~~~
+
+### Mastodon · 417 characters
+
+~~~text
+Social evidence in honeybee nest choice and adaptive foraging
+
+Simulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-bees
+
+#Entomology #GeneralizedNotationNotation #ActiveInference #Reproducibility
+~~~
+
+### LinkedIn · 579 characters
+
+~~~text
+Social evidence in honeybee nest choice and adaptive foraging
+
+Simulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.
+
+Implication: Under stress, counting distinct inspections increased the fraction of timely quorums at the better site by 0.02563 (paired standard error 0.00703).
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-bees
+
+#Entomology #GeneralizedNotationNotation #ActiveInference #Reproducibility
+~~~
+
+### X · 267 characters
+
+~~~text
+Social evidence in honeybee nest choice and adaptive foraging
+
+Simulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html
+~~~
+
+## Suggested hashtags
+
+#Entomology #GeneralizedNotationNotation #ActiveInference #Reproducibility
+
 ## Alt text
 
 - `papers/2026_GNNDomainBees/images/cover.webp` — Cover page of Social evidence in honeybee nest choice and adaptive foraging
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/gnn-domain-bees
 
 ## Images
 
-- `papers/2026_GNNDomainBees/images/cover.webp` — Cover page
-- `papers/2026_GNNDomainBees/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNDomainBees/images/highlight-2.webp` — Page screenshot · page 14
-- `papers/2026_GNNDomainBees/images/highlight-3.webp` — Page screenshot · page 27
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainBees/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainBees/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainBees/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainBees/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

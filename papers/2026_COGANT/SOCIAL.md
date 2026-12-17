@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodeba
 Code: https://github.com/ActiveInferenceInstitute/COGANT
 ```
 
+## Platform drafts
+
+### Bluesky · 256 characters
+
+~~~text
+COGANT: Deterministic Codebase-to-GNN Translation
+
+https://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodebaseGNN169.html
+
+https://github.com/ActiveInferenceInstitute/COGANT
+
+#Computational #ProgramAnalysis #GeneralizedNotationNotation #GNN
+~~~
+
+### Mastodon · 482 characters
+
+~~~text
+COGANT: Deterministic Codebase-to-GNN Translation
+
+COGANT (Codebase-to-GNN Translation) deterministically converts software repositories into structured Active Inference artifacts expressed in the Active Inference Institute's Generalized Notation Notation (GNN).
+
+Paper: https://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodebaseGNN169.html
+
+Code: https://github.com/ActiveInferenceInstitute/COGANT
+
+#Computational #ProgramAnalysis #GeneralizedNotationNotation #GNN
+~~~
+
+### LinkedIn · 1055 characters
+
+~~~text
+COGANT: Deterministic Codebase-to-GNN Translation
+
+COGANT (Codebase-to-GNN Translation) deterministically converts software repositories into structured Active Inference artifacts expressed in the Active Inference Institute's Generalized Notation Notation (GNN). It is an evidence compiler: it propagates reviewable program facts through a finite fixpoint rule pipeline and emits graph, matrix, provenance, visualization, and round-trip artifacts with confidence and provenance, rather than a single opaque embedding. A reverse synthesizer reconstructs a runnable Python package from an emitted GNN bundle, closing a forward-reverse-forward evaluation loop. This is the first public release (v0.6.0).
+
+Implication: On the v0.6.0 roundtrip ledger, all 25 targets are role-preserved, but only 1 of 25 meets strict structural isomorphism.
+
+Paper: https://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodebaseGNN169.html
+
+Code: https://github.com/ActiveInferenceInstitute/COGANT
+
+#Computational #ProgramAnalysis #GeneralizedNotationNotation #GNN
+~~~
+
+### X · 256 characters
+
+~~~text
+COGANT: Deterministic Codebase-to-GNN Translation
+
+https://danielarifriedman.com/works/Friedman2026COGANTDeterministicCodebaseGNN169.html
+
+https://github.com/ActiveInferenceInstitute/COGANT
+
+#Computational #ProgramAnalysis #GeneralizedNotationNotation #GNN
+~~~
+
+## Suggested hashtags
+
+#Computational #ProgramAnalysis #GeneralizedNotationNotation #GNN
+
 ## Alt text
 
 - `papers/2026_COGANT/images/cover.webp` — Cover page of COGANT: Deterministic Codebase-to-GNN Translation
@@ -30,11 +90,11 @@ Code: https://github.com/ActiveInferenceInstitute/COGANT
 
 ## Images
 
-- `papers/2026_COGANT/images/cover.webp` — Cover page
-- `papers/2026_COGANT/images/highlight-1.webp` — Highlight figure · page 8
-- `papers/2026_COGANT/images/highlight-2.webp` — Highlight figure · page 21
-- `papers/2026_COGANT/images/highlight-3.webp` — Highlight figure · page 25
-- `papers/2026_COGANT/images/highlight-4.webp` — Highlight figure · page 28
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_COGANT/images/cover.webp) — cover.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_COGANT/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 21](https://github.com/docxology/docxology/blob/main/papers/2026_COGANT/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 25](https://github.com/docxology/docxology/blob/main/papers/2026_COGANT/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 28](https://github.com/docxology/docxology/blob/main/papers/2026_COGANT/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

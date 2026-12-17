@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingC
 Code: https://github.com/docxology/template_methods_paper
 ```
 
+## Platform drafts
+
+### Bluesky · 294 characters
+
+~~~text
+A Domain Language for Specifying Controlled Methods
+
+This paper describes a small, tested domain language for specifying controlled methods — the methods-paper exemplar of the Research Project Template.
+
+https://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html
+~~~
+
+### Mastodon · 433 characters
+
+~~~text
+A Domain Language for Specifying Controlled Methods
+
+This paper describes a small, tested domain language for specifying controlled methods — the methods-paper exemplar of the Research Project Template.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html
+
+Code: https://github.com/docxology/template_methods_paper
+
+#Computational #MethodsPaper #DomainSpecificLanguage #ControlledMethods
+~~~
+
+### LinkedIn · 1525 characters
+
+~~~text
+A Domain Language for Specifying Controlled Methods
+
+This paper describes a small, tested domain language for specifying controlled methods — the methods-paper exemplar of the Research Project Template. Unlike a results paper, this manuscript's subject is the methodology itself: a controlled vocabulary, a unit system with dimensional safety, four staged validation gates, and a deterministic compiler, implemented in projects/templates/template_methods_paper/src/template_methods_paper/methods_dsl/ and described section by section in. The domain language's vocabulary is informed by BPL (Biology Programming Language ), an upstream reference that encodes laboratory protocols as programs with biology-native types, staged validation, and deterministic compilation; this exemplar generalizes BPL's intent vocabulary and pipeline shape from wet-lab protocols to any controlled procedure. A Method is a name, a set of typed parameters and resources, and an ordered, dependent set of steps — constructed directly as frozen Python dataclasses (src/template_methods_paper/methods_dsl/model.py) rather than parsed from new text syntax.
+
+Implication: Across the two worked examples, which were built to pass, the analysis script recorded 8 of 8 staged-gate evaluations passing (2 methods x 4 gates).
+
+Paper: https://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html
+
+Code: https://github.com/docxology/template_methods_paper
+
+#Computational #MethodsPaper #DomainSpecificLanguage #ControlledMethods
+~~~
+
+### X · 269 characters
+
+~~~text
+A Domain Language for Specifying Controlled Methods
+
+https://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html
+
+https://github.com/docxology/template_methods_paper
+
+#Computational #MethodsPaper #DomainSpecificLanguage #ControlledMethods
+~~~
+
+## Suggested hashtags
+
+#Computational #MethodsPaper #DomainSpecificLanguage #ControlledMethods
+
 ## Alt text
 
 - `papers/2026_DomainLanguageSpecifying/images/cover.webp` — Cover page of A Domain Language for Specifying Controlled Methods
@@ -30,11 +88,11 @@ Code: https://github.com/docxology/template_methods_paper
 
 ## Images
 
-- `papers/2026_DomainLanguageSpecifying/images/cover.webp` — Cover page
-- `papers/2026_DomainLanguageSpecifying/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2026_DomainLanguageSpecifying/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2026_DomainLanguageSpecifying/images/highlight-3.webp` — Page screenshot · page 8
-- `papers/2026_DomainLanguageSpecifying/images/highlight-4.webp` — Page screenshot · page 16
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_DomainLanguageSpecifying/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_DomainLanguageSpecifying/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_DomainLanguageSpecifying/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_DomainLanguageSpecifying/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_DomainLanguageSpecifying/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": "https://danielarifriedman.com/papers/2022_InteroceptionAsModeling/full_text.md",
@@ -58,18 +58,18 @@
     ],
     "implications": "Implication: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Interoception%20as%20modeling%2C%20allostasis%20as%20control%0A%0ATranscript%20of%20discussions%20of%20the%202022%20paper%20%E2%80%9CInteroception%20as%20modeling%2C%20allostasis%20as%20control%E2%80%9D%20by%20Eli%20Sennesh%2C%20Jordan%20Theriault%2C%20Dana%20Brooks%2C%20Jan-Willemvan%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022InteroceptionAsModelingAllostasis141.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Interoception%20as%20modeling%2C%20allostasis%20as%20control%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022InteroceptionAsModelingAllostasis141.html%0A%0A%23ActiveInference%20%23Interoception%20%23Allostasis%20%23StochasticOptimalControl",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022InteroceptionAsModelingAllostasis141.html",
-      "x": "https://twitter.com/intent/tweet?text=Interoception%20as%20modeling%2C%20allostasis%20as%20control%0A%0ATranscript%20of%20discussions%20of%20the%202022%20paper%20%E2%80%9CInteroception%20as%20modeling%2C%20allostasis%20as%20control%E2%80%9D%20by%20Eli%20Sennesh%2C%20Jordan%20Theriault%2C%20Dana%20Brooks%2C%20Jan-Willemvan%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022InteroceptionAsModelingAllostasis141.html"
+      "x": "https://twitter.com/intent/tweet?text=Interoception%20as%20modeling%2C%20allostasis%20as%20control%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022InteroceptionAsModelingAllostasis141.html%0A%0A%23ActiveInference%20%23Interoception%20%23Allostasis%20%23StochasticOptimalControl"
     },
     "platforms": {
-      "bluesky": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan…\n\nhttps://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
-      "linkedin": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain.\n\nImplication: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.\n\nPaper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
-      "mastodon": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain.\n\nPaper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
-      "x": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana…\n\nhttps://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html"
+      "bluesky": "Interoception as modeling, allostasis as control\n\nhttps://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html\n\n#ActiveInference #Interoception #Allostasis #StochasticOptimalControl",
+      "linkedin": "Interoception as modeling, allostasis as control\n\nImplication: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.\n\nPaper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html\n\n#ActiveInference #Interoception #Allostasis #StochasticOptimalControl",
+      "mastodon": "Interoception as modeling, allostasis as control\n\nhttps://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html\n\n#ActiveInference #Interoception #Allostasis #StochasticOptimalControl",
+      "x": "Interoception as modeling, allostasis as control\n\nhttps://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html\n\n#ActiveInference #Interoception #Allostasis #StochasticOptimalControl"
     },
-    "post": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain.\n\nImplication: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.\n\nPaper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
-    "short_post": "Interoception as modeling, allostasis as control\n\nTranscript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan…\n\nhttps://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
+    "post": "Interoception as modeling, allostasis as control\n\nImplication: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.\n\nPaper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html",
+    "short_post": "Interoception as modeling, allostasis as control\n\nhttps://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html\n\n#ActiveInference #Interoception #Allostasis #StochasticOptimalControl",
     "summary": "Transcript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain."
   },
   "structured": {

@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026StepByStepActiveInference
 Code: https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference
 ```
 
+## Platform drafts
+
+### Bluesky · 238 characters
+
+~~~text
+Step-by-Step Active Inference: A modular course in Generalized Notation Notation
+
+https://danielarifriedman.com/works/Friedman2026StepByStepActiveInference243.html
+
+https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference
+~~~
+
+### Mastodon · 428 characters
+
+~~~text
+Step-by-Step Active Inference: A modular course in Generalized Notation Notation
+
+Step-by-Step Active Inference is a runnable course that follows Smith, Friston, and Whyte's 2022 tutorial on active inference (Journal of Mathematical Psychology 107, 102632).
+
+Paper: https://danielarifriedman.com/works/Friedman2026StepByStepActiveInference243.html
+
+Code: https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference
+~~~
+
+### LinkedIn · 1318 characters
+
+~~~text
+Step-by-Step Active Inference: A modular course in Generalized Notation Notation
+
+Step-by-Step Active Inference is a runnable course that follows Smith, Friston, and Whyte's 2022 tutorial on active inference (Journal of Mathematical Psychology 107, 102632). It starts with two hidden causes and one observation, then works through explore–exploit decisions, learning, hierarchical auditory inference, and behavioral model fitting. Every model is written in Generalized Notation Notation (GNN), and the manuscript links each calculation to its model inputs and inference traces. The record holds the PDF edition and the complete course bundle: the HTML edition, GNN models, figures, tables, inference traces, summaries, and the reference outputs used to check the Python implementation against the pinned SPM12 solver in GNU Octave.
+
+Implication: On the reversal-learning demonstration history, freeing the learning-rate parameter improved mode log-likelihood (-13.65 vs -13.75) while lowering approximate log evidence (-17.34 vs -17.29).
+
+Paper: https://danielarifriedman.com/works/Friedman2026StepByStepActiveInference243.html
+
+Code: https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference
+
+#ActiveInference #FreeEnergyPrinciple #GeneralizedNotationNotation #PartiallyObservableMarkovDecisionProcess
+~~~
+
+### X · 238 characters
+
+~~~text
+Step-by-Step Active Inference: A modular course in Generalized Notation Notation
+
+https://danielarifriedman.com/works/Friedman2026StepByStepActiveInference243.html
+
+https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FreeEnergyPrinciple #GeneralizedNotationNotation #PartiallyObservableMarkovDecisionProcess
+
 ## Alt text
 
 - `papers/2026_StepByStepActiveInference/images/cover.webp` — Cover page of Step-by-Step Active Inference: A modular course in Generalized Notation Notation
@@ -28,9 +82,9 @@ Code: https://github.com/ActiveInferenceInstitute/Step_By_Step_Active_Inference
 
 ## Images
 
-- `papers/2026_StepByStepActiveInference/images/cover.webp` — Cover page
-- `papers/2026_StepByStepActiveInference/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2026_StepByStepActiveInference/images/highlight-2.webp` — Highlight figure · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_StepByStepActiveInference/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_StepByStepActiveInference/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_StepByStepActiveInference/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

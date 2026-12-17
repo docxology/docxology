@@ -11,26 +11,66 @@
 ```text
 Transcript of discussions on: "Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior"
 
-Transcript of discussions on: "Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior" is a Paper in the Active Inference domain. Discussion with an author of the 2021 paper “Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior” by Remi Tison & Pierre Poirier.
+Discussion with an author of the 2021 paper “Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior” by Remi Tison & Pierre Poirier.
 
 Implication: Tison explains that the paper aimed to give ecological and enactive approaches a view of communication that does not rely on content or representation, unlike the transmission view.
 
 Paper: https://danielarifriedman.com/works/Friedman2022TranscriptDiscussionsCommunicationAs144.html
 ```
 
+## Platform drafts
+
+### Bluesky · 227 characters
+
+~~~text
+Transcript of discussions on: "Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior"
+
+https://danielarifriedman.com/works/Friedman2022TranscriptDiscussionsCommunicationAs144.html
+~~~
+
+### Mastodon · 415 characters
+
+~~~text
+Transcript of discussions on: "Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior"
+
+Discussion with an author of the 2021 paper “Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior” by Remi Tison & Pierre Poirier.
+
+Paper: https://danielarifriedman.com/works/Friedman2022TranscriptDiscussionsCommunicationAs144.html
+~~~
+
+### LinkedIn · 699 characters
+
+~~~text
+Transcript of discussions on: "Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior"
+
+Discussion with an author of the 2021 paper “Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior” by Remi Tison & Pierre Poirier.
+
+Implication: Tison explains that the paper aimed to give ecological and enactive approaches a view of communication that does not rely on content or representation, unlike the transmission view.
+
+Paper: https://danielarifriedman.com/works/Friedman2022TranscriptDiscussionsCommunicationAs144.html
+
+#ActiveInference #Communication #SociallyExtendedActiveInference #EcologicalPsychology
+~~~
+
+### X · 227 characters
+
+~~~text
+Transcript of discussions on: "Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior"
+
+https://danielarifriedman.com/works/Friedman2022TranscriptDiscussionsCommunicationAs144.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Communication #SociallyExtendedActiveInference #EcologicalPsychology
+
 ## Alt text
 
 - `papers/2022_TranscriptDiscussions/images/cover.webp` — Cover page of Transcript of discussions on: "Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior"
-- `papers/2022_TranscriptDiscussions/images/highlight-1.webp` — Figure from Transcript of discussions on: "Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior"
-- `papers/2022_TranscriptDiscussions/images/highlight-2.webp` — Figure from Transcript of discussions on: "Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior"
-- `papers/2022_TranscriptDiscussions/images/highlight-3.webp` — Figure from Transcript of discussions on: "Communication as Socially Extended Active Inference: An Ecological Approach to Communicative Behavior"
 
 ## Images
 
-- `papers/2022_TranscriptDiscussions/images/cover.webp` — Cover page
-- `papers/2022_TranscriptDiscussions/images/highlight-1.webp` — Highlight figure
-- `papers/2022_TranscriptDiscussions/images/highlight-2.webp` — Highlight figure
-- `papers/2022_TranscriptDiscussions/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_TranscriptDiscussions/images/cover.webp) — cover.webp
 
 ## Structured
 

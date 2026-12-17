@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:57:26Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",
     "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainSupplyChains/full_text.md",
@@ -64,8 +64,8 @@
     },
     "platforms": {
       "bluesky": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html",
-      "linkedin": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nImplication: Both policy comparisons tied in all 512 stressed worlds per study, with identical recorded outputs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",
-      "mastodon": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",
+      "linkedin": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nImplication: Both policy comparisons tied in all 512 stressed worlds per study, with identical recorded outputs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains\n\n#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies",
+      "mastodon": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains\n\n#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies",
       "x": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html"
     },
     "post": "The value of demand reports and substitution in inventory control\n\nSimulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.\n\nImplication: Both policy comparisons tied in all 512 stressed worlds per study, with identical recorded outputs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",

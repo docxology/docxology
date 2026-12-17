@@ -18,19 +18,61 @@ Implication: Expert-meditator simulations show 49% lower free energy during brea
 Paper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html
 ```
 
+## Platform drafts
+
+### Bluesky · 294 characters
+
+~~~text
+Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences
+
+https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html
+
+#ActiveInference #FocusedAttentionMeditation #Thoughtseeds #FreeEnergyPrinciple
+~~~
+
+### Mastodon · 457 characters
+
+~~~text
+Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences
+
+Three-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html
+~~~
+
+### LinkedIn · 629 characters
+
+~~~text
+Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences
+
+Three-level hierarchical Active Inference framework for focused attention meditation: thoughtseed agents (Markov blankets) couple to DMN/VAN/DAN/FPN; simulations reproduce 49% lower free energy and DMN suppression in expert meditators.
+
+Implication: Expert-meditator simulations show 49% lower free energy during breath focus.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html
+
+#ActiveInference #FocusedAttentionMeditation #Thoughtseeds #FreeEnergyPrinciple
+~~~
+
+### X · 213 characters
+
+~~~text
+Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences
+
+https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FocusedAttentionMeditation #Thoughtseeds #FreeEnergyPrinciple
+
 ## Alt text
 
 - `papers/2026_FocusedAttentionMeditation/images/cover.webp` — Cover page of Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences
-- `papers/2026_FocusedAttentionMeditation/images/highlight-1.webp` — Figure from Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences
-- `papers/2026_FocusedAttentionMeditation/images/highlight-2.webp` — Figure from Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences
-- `papers/2026_FocusedAttentionMeditation/images/highlight-3.webp` — Figure from Dynamic Attentional Agents in Focused Attention Meditation: Hierarchical Computational Modeling of Expert-Novice Differences
 
 ## Images
 
-- `papers/2026_FocusedAttentionMeditation/images/cover.webp` — Cover page
-- `papers/2026_FocusedAttentionMeditation/images/highlight-1.webp` — Highlight figure
-- `papers/2026_FocusedAttentionMeditation/images/highlight-2.webp` — Highlight figure
-- `papers/2026_FocusedAttentionMeditation/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_FocusedAttentionMeditation/images/cover.webp) — cover.webp
 
 ## Structured
 

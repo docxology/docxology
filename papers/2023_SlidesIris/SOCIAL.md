@@ -18,21 +18,77 @@ Implication: The slides identify that in the GPT framing the latent semantic sta
 Paper: https://danielarifriedman.com/works/Friedman2023SlidesIris139.html
 ```
 
+## Platform drafts
+
+### Bluesky · 195 characters
+
+~~~text
+Slides for Iris
+
+Some initial slides from today.
+
+https://danielarifriedman.com/works/Friedman2023SlidesIris139.html
+
+#ActiveInference #GenerativeModels #LargeLanguageModels #RenormalizationGroup
+~~~
+
+### Mastodon · 202 characters
+
+~~~text
+Slides for Iris
+
+Some initial slides from today.
+
+Paper: https://danielarifriedman.com/works/Friedman2023SlidesIris139.html
+
+#ActiveInference #GenerativeModels #LargeLanguageModels #RenormalizationGroup
+~~~
+
+### LinkedIn · 393 characters
+
+~~~text
+Slides for Iris
+
+Some initial slides from today.
+
+Implication: The slides identify that in the GPT framing the latent semantic state is not separated by speaker, so speakers are admixed and cannot be weighted or attended to differentially.
+
+Paper: https://danielarifriedman.com/works/Friedman2023SlidesIris139.html
+
+#ActiveInference #GenerativeModels #LargeLanguageModels #RenormalizationGroup
+~~~
+
+### X · 195 characters
+
+~~~text
+Slides for Iris
+
+Some initial slides from today.
+
+https://danielarifriedman.com/works/Friedman2023SlidesIris139.html
+
+#ActiveInference #GenerativeModels #LargeLanguageModels #RenormalizationGroup
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GenerativeModels #LargeLanguageModels #RenormalizationGroup
+
 ## Alt text
 
 - `papers/2023_SlidesIris/images/cover.webp` — Cover page of Slides for Iris
-- `papers/2023_SlidesIris/images/highlight-1.webp` — Figure from Slides for Iris, page 3
-- `papers/2023_SlidesIris/images/highlight-2.webp` — Figure from Slides for Iris, page 3
-- `papers/2023_SlidesIris/images/highlight-3.webp` — Figure from Slides for Iris, page 4
-- `papers/2023_SlidesIris/images/highlight-4.webp` — Figure from Slides for Iris, page 4
+- `papers/2023_SlidesIris/images/highlight-1.webp` — Figure from Slides for Iris, page 3 (image 1 of 2)
+- `papers/2023_SlidesIris/images/highlight-2.webp` — Figure from Slides for Iris, page 3 (image 2 of 2)
+- `papers/2023_SlidesIris/images/highlight-3.webp` — Figure from Slides for Iris, page 4 (image 1 of 2)
+- `papers/2023_SlidesIris/images/highlight-4.webp` — Figure from Slides for Iris, page 4 (image 2 of 2)
 
 ## Images
 
-- `papers/2023_SlidesIris/images/cover.webp` — Cover page
-- `papers/2023_SlidesIris/images/highlight-1.webp` — Highlight figure · page 3
-- `papers/2023_SlidesIris/images/highlight-2.webp` — Highlight figure · page 3
-- `papers/2023_SlidesIris/images/highlight-3.webp` — Highlight figure · page 4
-- `papers/2023_SlidesIris/images/highlight-4.webp` — Highlight figure · page 4
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_SlidesIris/images/cover.webp) — cover.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2023_SlidesIris/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2023_SlidesIris/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2023_SlidesIris/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2023_SlidesIris/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

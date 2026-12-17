@@ -11,12 +11,58 @@
 ```text
 Beacons - pre emulation of social cortex
 
-primitive emulation of social cortex currently only about tagging object types and labeled objects in simulations and having them refer to a table of category and response, which might include a sim of their own sensitive to cues such as mood or transferable cues of when the object type is called; then "emulated" in the mind a pulse-to-response only version of the associated objects for this… Beacons - pre emulation of social cortex is a Paper in the Computational domain.
-
 Implication: Proposes classifying entities on a certainty spectrum, from predictable (walls, rocks) to highly dynamic social entities carrying their own prediction matrix.
 
 Paper: https://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial132.html
 ```
+
+## Platform drafts
+
+### Bluesky · 178 characters
+
+~~~text
+Beacons - pre emulation of social cortex
+
+https://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial132.html
+
+#Computational #SocialCortex #Beacons #ObjectLabeling
+~~~
+
+### Mastodon · 178 characters
+
+~~~text
+Beacons - pre emulation of social cortex
+
+https://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial132.html
+
+#Computational #SocialCortex #Beacons #ObjectLabeling
+~~~
+
+### LinkedIn · 358 characters
+
+~~~text
+Beacons - pre emulation of social cortex
+
+Implication: Proposes classifying entities on a certainty spectrum, from predictable (walls, rocks) to highly dynamic social entities carrying their own prediction matrix.
+
+Paper: https://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial132.html
+
+#Computational #SocialCortex #Beacons #ObjectLabeling
+~~~
+
+### X · 178 characters
+
+~~~text
+Beacons - pre emulation of social cortex
+
+https://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial132.html
+
+#Computational #SocialCortex #Beacons #ObjectLabeling
+~~~
+
+## Suggested hashtags
+
+#Computational #SocialCortex #Beacons #ObjectLabeling
 
 ## Alt text
 
@@ -27,10 +73,10 @@ Paper: https://danielarifriedman.com/works/Friedman2025BeaconsPreEmulationSocial
 
 ## Images
 
-- `papers/2025_BeaconsPreEmulation/images/cover.webp` — Cover page
-- `papers/2025_BeaconsPreEmulation/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2025_BeaconsPreEmulation/images/highlight-2.webp` — Page screenshot · page 4
-- `papers/2025_BeaconsPreEmulation/images/highlight-3.webp` — Page screenshot · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_BeaconsPreEmulation/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_BeaconsPreEmulation/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 4](https://github.com/docxology/docxology/blob/main/papers/2025_BeaconsPreEmulation/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 8](https://github.com/docxology/docxology/blob/main/papers/2025_BeaconsPreEmulation/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

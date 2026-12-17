@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSch
 Code: https://github.com/docxology/template_data_descriptor
 ```
 
+## Platform drafts
+
+### Bluesky · 262 characters
+
+~~~text
+Data Descriptor Template: Schema, Provenance, and Release Readiness
+
+https://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSchema192.html
+
+https://github.com/docxology/template_data_descriptor
+
+#Computational #DataDescriptor #FAIRData #Provenance
+~~~
+
+### Mastodon · 496 characters
+
+~~~text
+Data Descriptor Template: Schema, Provenance, and Release Readiness
+
+This exemplar demonstrates a data descriptor workflow in which the schema, file inventory, provenance chain, license boundary, and validation gate are treated as first-class research artifacts rather than afterthoughts.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSchema192.html
+
+Code: https://github.com/docxology/template_data_descriptor
+
+#Computational #DataDescriptor #FAIRData #Provenance
+~~~
+
+### LinkedIn · 1427 characters
+
+~~~text
+Data Descriptor Template: Schema, Provenance, and Release Readiness
+
+This exemplar demonstrates a data descriptor workflow in which the schema, file inventory, provenance chain, license boundary, and validation gate are treated as first-class research artifacts rather than afterthoughts. It ships a small, public, synthetic demonstration dataset (two CSV files under data/fixtures/) and a machine-readable descriptor (data/example_descriptor.json) that declares each file's media type, sha256 checksum, and row count alongside a six-field data dictionary with typed constraints. A tested validation library (src/data_descriptor/) checks the descriptor's shape, safety, and completeness; recomputes each declared checksum and row count against the bytes on disk; and emits a deterministic, metadata-only release manifest suitable for pre-publication review. Every figure and quantitative claim in this manuscript is produced by that library and regenerated on demand, so the prose describes structure and provenance rather than transcribing values that would drift.
+
+Implication: The clean fixture descriptor produces zero validation findings, while the deliberately perturbed demo produces several errors and warnings.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSchema192.html
+
+Code: https://github.com/docxology/template_data_descriptor
+
+#Computational #DataDescriptor #FAIRData #Provenance
+~~~
+
+### X · 262 characters
+
+~~~text
+Data Descriptor Template: Schema, Provenance, and Release Readiness
+
+https://danielarifriedman.com/works/Friedman2026DataDescriptorTemplateSchema192.html
+
+https://github.com/docxology/template_data_descriptor
+
+#Computational #DataDescriptor #FAIRData #Provenance
+~~~
+
+## Suggested hashtags
+
+#Computational #DataDescriptor #FAIRData #Provenance
+
 ## Alt text
 
 - `papers/2026_DataDescriptorTemplate/images/cover.webp` — Cover page of Data Descriptor Template: Schema, Provenance, and Release Readiness
@@ -30,11 +90,11 @@ Code: https://github.com/docxology/template_data_descriptor
 
 ## Images
 
-- `papers/2026_DataDescriptorTemplate/images/cover.webp` — Cover page
-- `papers/2026_DataDescriptorTemplate/images/highlight-1.webp` — Highlight figure · page 5
-- `papers/2026_DataDescriptorTemplate/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2026_DataDescriptorTemplate/images/highlight-3.webp` — Highlight figure · page 8
-- `papers/2026_DataDescriptorTemplate/images/highlight-4.webp` — Highlight figure · page 9
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_DataDescriptorTemplate/images/cover.webp) — cover.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_DataDescriptorTemplate/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_DataDescriptorTemplate/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_DataDescriptorTemplate/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_DataDescriptorTemplate/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

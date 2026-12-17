@@ -18,6 +18,58 @@ Implication: Jack Park describes his vision of a federation of servers acting as
 Paper: https://danielarifriedman.com/works/Friedman2024SensemakingFederationExploringFrontiers039.html
 ```
 
+## Platform drafts
+
+### Bluesky · 199 characters
+
+~~~text
+Transcript of: "Sensemaking Federation: Exploring the Frontiers of Digital Innovation"
+
+https://danielarifriedman.com/works/Friedman2024SensemakingFederationExploringFrontiers039.html
+
+#MediaTeaching
+~~~
+
+### Mastodon · 372 characters
+
+~~~text
+Transcript of: "Sensemaking Federation: Exploring the Frontiers of Digital Innovation"
+
+This transcript comes from an event “Sensemaking Federation: Exploring the Frontiers of Digital Innovation” on December 5, 2024:, hosted by the Sensemaking Scenius.
+
+Paper: https://danielarifriedman.com/works/Friedman2024SensemakingFederationExploringFrontiers039.html
+
+#MediaTeaching
+~~~
+
+### LinkedIn · 874 characters
+
+~~~text
+Transcript of: "Sensemaking Federation: Exploring the Frontiers of Digital Innovation"
+
+This transcript comes from an event “Sensemaking Federation: Exploring the Frontiers of Digital Innovation” on December 5, 2024:, hosted by the Sensemaking Scenius. The panel was facilitated by Kristen Pavle and featured Jack Park, Marc-Antoine Parent, Aaditya (Sonny) Bhatia, and Daniel Friedman, as well as other participants at the meeting. This version of the transcript has been lightly edited for readability. For verbatim quotations, please refer to the original recording.
+
+Implication: Jack Park describes his vision of a federation of servers acting as digital public libraries indexing knowledge artifacts created in epistemic communities he calls K-Hubs.
+
+Paper: https://danielarifriedman.com/works/Friedman2024SensemakingFederationExploringFrontiers039.html
+
+#MediaTeaching
+~~~
+
+### X · 199 characters
+
+~~~text
+Transcript of: "Sensemaking Federation: Exploring the Frontiers of Digital Innovation"
+
+https://danielarifriedman.com/works/Friedman2024SensemakingFederationExploringFrontiers039.html
+
+#MediaTeaching
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching
+
 ## Alt text
 
 - `papers/2024_SensemakingFederation/images/cover.webp` — Cover page of Transcript of: "Sensemaking Federation: Exploring the Frontiers of Digital Innovation"
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2024SensemakingFederationExpl
 
 ## Images
 
-- `papers/2024_SensemakingFederation/images/cover.webp` — Cover page
-- `papers/2024_SensemakingFederation/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2024_SensemakingFederation/images/highlight-2.webp` — Page screenshot · page 15
-- `papers/2024_SensemakingFederation/images/highlight-3.webp` — Page screenshot · page 29
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_SensemakingFederation/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2024_SensemakingFederation/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 15](https://github.com/docxology/docxology/blob/main/papers/2024_SensemakingFederation/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 29](https://github.com/docxology/docxology/blob/main/papers/2024_SensemakingFederation/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

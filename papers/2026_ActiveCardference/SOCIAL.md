@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.
 Code: https://github.com/ActiveInferenceInstitute/Active_Cardference
 ```
 
+## Platform drafts
+
+### Bluesky · 253 characters
+
+~~~text
+Active Inference at the Card Table
+
+A move in a card game can change what a player earns, learns, and reveals.
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html
+
+https://github.com/ActiveInferenceInstitute/Active_Cardference
+~~~
+
+### Mastodon · 473 characters
+
+~~~text
+Active Inference at the Card Table
+
+A move in a card game can change what a player earns, learns, and reveals. Cardference records replayable transitions and supplies the acting seat with the observations and actions permitted by the rules.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html
+
+Code: https://github.com/ActiveInferenceInstitute/Active_Cardference
+
+#ActiveInference #CardGames #GeneralizedNotationNotation #BayesianInference
+~~~
+
+### LinkedIn · 861 characters
+
+~~~text
+Active Inference at the Card Table
+
+A move in a card game can change what a player earns, learns, and reveals. Cardference records replayable transitions and supplies the acting seat with the observations and actions permitted by the rules. Executable models in Generalized Notation Notation connect those observations to belief updates and legal choices. A worked Kuhn poker hand distinguishes the shipped ordinal forecast from a Bayesian reference for interpreting an opponent's bet.
+
+Implication: Independent numerical verification reproduced beliefs and policy scores across 423 decisions in 15 game and seat configurations.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html
+
+Code: https://github.com/ActiveInferenceInstitute/Active_Cardference
+
+#ActiveInference #CardGames #GeneralizedNotationNotation #BayesianInference
+~~~
+
+### X · 253 characters
+
+~~~text
+Active Inference at the Card Table
+
+A move in a card game can change what a player earns, learns, and reveals.
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html
+
+https://github.com/ActiveInferenceInstitute/Active_Cardference
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #CardGames #GeneralizedNotationNotation #BayesianInference
+
 ## Alt text
 
 - `papers/2026_ActiveCardference/images/cover.webp` — Cover page of Active Inference at the Card Table
@@ -29,10 +89,10 @@ Code: https://github.com/ActiveInferenceInstitute/Active_Cardference
 
 ## Images
 
-- `papers/2026_ActiveCardference/images/cover.webp` — Cover page
-- `papers/2026_ActiveCardference/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ActiveCardference/images/highlight-2.webp` — Page screenshot · page 36
-- `papers/2026_ActiveCardference/images/highlight-3.webp` — Page screenshot · page 71
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveCardference/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveCardference/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 36](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveCardference/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 71](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveCardference/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

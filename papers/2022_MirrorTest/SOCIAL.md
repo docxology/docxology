@@ -18,6 +18,56 @@ Implication: The authors propose mirror self-recognition results from sensory at
 Paper: https://danielarifriedman.com/works/Friedman2022PredictiveProcessingInterpretationMirror070.html
 ```
 
+## Platform drafts
+
+### Bluesky · 291 characters
+
+~~~text
+Predictive Processing Interpretation of the Mirror Test and Implications of a Reflection Prediction for Human Cognition
+
+https://danielarifriedman.com/works/Friedman2022PredictiveProcessingInterpretationMirror070.html
+
+#ArtSynergetics #MirrorSelfRecognition #MirrorTest #SelfDirectedBehavior
+~~~
+
+### Mastodon · 408 characters
+
+~~~text
+Predictive Processing Interpretation of the Mirror Test and Implications of a Reflection Prediction for Human Cognition
+
+The "mirror test" has been used as a behavioral measure of mirror self-recognition for a variety of species.
+
+Paper: https://danielarifriedman.com/works/Friedman2022PredictiveProcessingInterpretationMirror070.html
+
+#ArtSynergetics #MirrorSelfRecognition #MirrorTest #SelfDirectedBehavior
+~~~
+
+### LinkedIn · 1427 characters
+
+~~~text
+Predictive Processing Interpretation of the Mirror Test and Implications of a Reflection Prediction for Human Cognition
+
+The "mirror test" has been used as a behavioral measure of mirror self-recognition for a variety of species. In this article we apply a predictive processing interpretation to the results of the mirror test in order to offer a novel perspective with which to understand mirror self-recognition and self-directed behavior. Furthermore, we hypothesize that a “reflection prediction”, upon which our predictive processing interpretation of the mirror test is built, may also offer a novel perspective to understand how humans locate themselves relative to a mirror, imitate others, and are self-aware from a social perspective. As we show that a reflection prediction may help to explain how these traits may emerge in human cognition, we also point out that atypical reflection predictions or atypical use of a reflection prediction may help to explain instances where these traits are atypical in certain individuals.
+
+Implication: The authors propose mirror self-recognition results from sensory attenuation when a reflection is predicted, and mark-directed behavior is active inference to correct reflection prediction errors.
+
+Paper: https://danielarifriedman.com/works/Friedman2022PredictiveProcessingInterpretationMirror070.html
+
+#ArtSynergetics #MirrorSelfRecognition #MirrorTest #SelfDirectedBehavior
+~~~
+
+### X · 217 characters
+
+~~~text
+Predictive Processing Interpretation of the Mirror Test and Implications of a Reflection Prediction for Human Cognition
+
+https://danielarifriedman.com/works/Friedman2022PredictiveProcessingInterpretationMirror070.html
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics #MirrorSelfRecognition #MirrorTest #SelfDirectedBehavior
+
 ## Alt text
 
 - `papers/2022_MirrorTest/images/cover.webp` — Cover page of Predictive Processing Interpretation of the Mirror Test and Implications of a Reflection Prediction for Human Cognition
@@ -27,10 +77,10 @@ Paper: https://danielarifriedman.com/works/Friedman2022PredictiveProcessingInter
 
 ## Images
 
-- `papers/2022_MirrorTest/images/cover.webp` — Cover page
-- `papers/2022_MirrorTest/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2022_MirrorTest/images/highlight-2.webp` — Page screenshot · page 11
-- `papers/2022_MirrorTest/images/highlight-3.webp` — Page screenshot · page 21
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_MirrorTest/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2022_MirrorTest/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2022_MirrorTest/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 21](https://github.com/docxology/docxology/blob/main/papers/2022_MirrorTest/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

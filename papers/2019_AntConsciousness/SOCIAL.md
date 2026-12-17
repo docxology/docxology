@@ -18,6 +18,60 @@ Implication: Neuroanatomical theories exclude colony consciousness a priori, so 
 Paper: https://danielarifriedman.com/works/Friedman2019AntColonyAsTest094.html
 ```
 
+## Platform drafts
+
+### Bluesky · 294 characters
+
+~~~text
+The ant colony as a test for scientific theories of consciousness
+
+Here we address the scientific study of consciousness by proposing the ant colony as a model system.
+
+https://danielarifriedman.com/works/Friedman2019AntColonyAsTest094.html
+
+#Entomology #Consciousness #AntColony #AntColonyTest
+~~~
+
+### Mastodon · 301 characters
+
+~~~text
+The ant colony as a test for scientific theories of consciousness
+
+Here we address the scientific study of consciousness by proposing the ant colony as a model system.
+
+Paper: https://danielarifriedman.com/works/Friedman2019AntColonyAsTest094.html
+
+#Entomology #Consciousness #AntColony #AntColonyTest
+~~~
+
+### LinkedIn · 462 characters
+
+~~~text
+The ant colony as a test for scientific theories of consciousness
+
+Here we address the scientific study of consciousness by proposing the ant colony as a model system.
+
+Implication: Neuroanatomical theories exclude colony consciousness a priori, so the ACT suggests they have limited carryover to other species or architectures.
+
+Paper: https://danielarifriedman.com/works/Friedman2019AntColonyAsTest094.html
+
+#Entomology #Consciousness #AntColony #AntColonyTest
+~~~
+
+### X · 240 characters
+
+~~~text
+The ant colony as a test for scientific theories of consciousness
+
+Here we address the scientific study of consciousness by proposing the ant colony as a model system.
+
+https://danielarifriedman.com/works/Friedman2019AntColonyAsTest094.html
+~~~
+
+## Suggested hashtags
+
+#Entomology #Consciousness #AntColony #AntColonyTest
+
 ## Alt text
 
 - `papers/2019_AntConsciousness/images/cover.webp` — Cover page of The ant colony as a test for scientific theories of consciousness
@@ -28,11 +82,11 @@ Paper: https://danielarifriedman.com/works/Friedman2019AntColonyAsTest094.html
 
 ## Images
 
-- `papers/2019_AntConsciousness/images/cover.webp` — Cover page
-- `papers/2019_AntConsciousness/images/highlight-1.webp` — Highlight figure · page 5
-- `papers/2019_AntConsciousness/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2019_AntConsciousness/images/highlight-3.webp` — Page screenshot · page 12
-- `papers/2019_AntConsciousness/images/highlight-4.webp` — Page screenshot · page 24
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2019_AntConsciousness/images/cover.webp) — cover.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2019_AntConsciousness/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2019_AntConsciousness/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 12](https://github.com/docxology/docxology/blob/main/papers/2019_AntConsciousness/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 24](https://github.com/docxology/docxology/blob/main/papers/2019_AntConsciousness/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

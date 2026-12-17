@@ -18,21 +18,73 @@ Implication: Friston recommends toy simulations as the best way to demystify Act
 Paper: https://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html
 ```
 
+## Platform drafts
+
+### Bluesky · 247 characters
+
+~~~text
+Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021
+
+https://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html
+
+#ActiveInference #FreeEnergyPrinciple #Symposium #ActInfLab
+~~~
+
+### Mastodon · 408 characters
+
+~~~text
+Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021
+
+On June 21st, 2021, Active Inference Lab ( activeinference.org/ ) hosted its first Applied Active Inference Symposium, featuring Professor Karl Friston.
+
+Paper: https://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html
+
+#ActiveInference #FreeEnergyPrinciple #Symposium #ActInfLab
+~~~
+
+### LinkedIn · 793 characters
+
+~~~text
+Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021
+
+On June 21st, 2021, Active Inference Lab ( activeinference.org/ ) hosted its first Applied Active Inference Symposium, featuring Professor Karl Friston. The Symposium was structured in three sections, corresponding to the Organizational Units of the Active Inference Lab: Education, Communication, and Tools. This publication reflects an edited and enriched transcript of the proceedings of the Symposium.
+
+Implication: Friston recommends toy simulations as the best way to demystify Active Inference for learners in an academic setting.
+
+Paper: https://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html
+
+#ActiveInference #FreeEnergyPrinciple #Symposium #ActInfLab
+~~~
+
+### X · 247 characters
+
+~~~text
+Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021
+
+https://danielarifriedman.com/works/Friedman2021TranscriptKarlFriston1st146.html
+
+#ActiveInference #FreeEnergyPrinciple #Symposium #ActInfLab
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FreeEnergyPrinciple #Symposium #ActInfLab
+
 ## Alt text
 
 - `papers/2021_Transcript/images/cover.webp` — Cover page of Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021
 - `papers/2021_Transcript/images/highlight-1.webp` — Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 1
-- `papers/2021_Transcript/images/highlight-2.webp` — Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 2
-- `papers/2021_Transcript/images/highlight-3.webp` — Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 2
+- `papers/2021_Transcript/images/highlight-2.webp` — Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 2 (image 1 of 2)
+- `papers/2021_Transcript/images/highlight-3.webp` — Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 2 (image 2 of 2)
 - `papers/2021_Transcript/images/highlight-4.webp` — Figure from Transcript of: Karl Friston, 1st Applied Active Inference Symposium, Active Inference Lab, June 21, 2021, page 3
 
 ## Images
 
-- `papers/2021_Transcript/images/cover.webp` — Cover page
-- `papers/2021_Transcript/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2021_Transcript/images/highlight-2.webp` — Highlight figure · page 2
-- `papers/2021_Transcript/images/highlight-3.webp` — Highlight figure · page 2
-- `papers/2021_Transcript/images/highlight-4.webp` — Highlight figure · page 3
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2021_Transcript/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2021_Transcript/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2021_Transcript/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2021_Transcript/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2021_Transcript/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

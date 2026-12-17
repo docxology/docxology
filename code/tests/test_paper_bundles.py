@@ -536,6 +536,8 @@ def test_targeted_folder_run_skips_the_aggregate(repo: Path):
         f"{_FOLDER}/SOCIAL.md",
         f"{_FOLDER}/social/post.txt",
         f"{_FOLDER}/social/{_SHARED_KEY}.json",
+        f"{_FOLDER}/social/{_SHARED_KEY}.md",
+        f"{_FOLDER}/social/{_SHARED_KEY}.txt",
     }
     assert outputs.bundle_count == 2
 
@@ -550,6 +552,11 @@ def test_shared_folder_secondary_bundle_does_not_replace_social_view(repo: Path)
     secondary = json.loads(secondary_path.read_text(encoding="utf-8"))
     assert secondary["work"]["citation_key"] == _SHARED_KEY
     assert secondary["work"]["title"] == "Second Shared Work"
+    assert "# Second Shared Work" in secondary_path.with_suffix(".md").read_text()
+    assert secondary_path.with_suffix(".txt").read_text().strip() == secondary["social"]["post"]
+    index = (repo / "social/README.md").read_text()
+    assert f"../{_FOLDER}/social/{_SHARED_KEY}.md" in index
+    assert f"../{_FOLDER}/social/{_SHARED_KEY}.json" in index
     assert not (repo / _FOLDER / "social" / f"{_PRIMARY_KEY}.json").exists()
 
     social_md = (repo / _FOLDER / "SOCIAL.md").read_text(encoding="utf-8")
@@ -655,3 +662,50 @@ def test_paper_media_manifest_supplies_cover_and_highlights(repo: Path):
     assert secondary["media"]["highlights"][0]["path"] == (
         f"assets/work-figures/{_PRIMARY_KEY}-1.webp"
     )
+
+
+def test_folder_fallback_loads_versions_without_aggregate(repo: Path, monkeypatch):
+    import post_social
+
+    apply_bundles(repo)
+    monkeypatch.setattr(post_social, "DEFAULT_BUNDLES", repo / "missing.json")
+    monkeypatch.setattr(post_social, "PAPERS_DIR", repo / "papers")
+    assert set(post_social.load_bundles()) == {_PRIMARY_KEY, _SHARED_KEY}
+
+
+def test_catalog_kits_have_complete_drafts_media_and_matching_intents():
+    from urllib.parse import parse_qs, urlsplit
+
+    import post_social
+    from docxology_tools.paper_bundles import bundle_paths
+
+    root = Path(__file__).resolve().parents[2]
+    works = _bundle(root, "data/works.json")["works"]
+    bundles = _bundle(root, "data/social-bundles.json")["bundles"]
+    paths = bundle_paths(works)
+    assert set(paths) == set(bundles) == {w["citation_key"] for w in works}
+    assert len({file for files in paths.values() for file in files}) == 3 * len(works)
+    for key, (document, guide, post) in paths.items():
+        kit = bundles[key]
+        assert _bundle(root, str(document)) == kit
+        assert kit["work"]["citation_key"] == key
+        social = kit["social"]
+        markdown = (root / guide).read_text()
+        assert (root / post).read_text().strip() == social["post"]
+        url = kit["links"]["work_page"]
+        assert url.endswith(f"/works/{key}.html")
+        bundle = post_social.make_bundle(key, kit, root / document)
+        for platform, limit in post_social.LIMITS.items():
+            name = post_social.BUNDLE_PLATFORM_KEYS[platform][0]
+            text = social["platforms"][name]
+            assert url in text and len(text) <= limit
+            assert text in markdown and post_social.compose_text(bundle, platform) == text
+            if name in {"bluesky", "x"}:
+                assert parse_qs(urlsplit(social["intents"][name]).query)["text"] == [text]
+        paths_for_images = kit["media"]["attachments"]
+        assert kit["media"]["cover"]["path"] == paths_for_images[0]
+        assert set(paths_for_images) == set(social["alt_text"])
+        assert len(set(social["alt_text"].values())) == len(paths_for_images)
+        for image in paths_for_images:
+            assert (root / image).is_file() and social["alt_text"][image].strip()
+            assert re.fullmatch(r"(papers|assets)/[\w./-]+\.webp", image, re.ASCII)

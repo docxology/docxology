@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html
 Code: https://github.com/docxology/prior_cognitive_art
 ```
 
+## Platform drafts
+
+### Bluesky · 272 characters
+
+~~~text
+Prior Cognitive Art
+
+A prior is not explained by stacking more priors; it is located by mechanism, function, history, and fixed-point organization.
+
+https://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html
+
+https://github.com/docxology/prior_cognitive_art
+~~~
+
+### Mastodon · 467 characters
+
+~~~text
+Prior Cognitive Art
+
+A prior is not explained by stacking more priors; it is located by mechanism, function, history, and fixed-point organization. The paper's precise thesis is procedural: before asking why a prior exists, identify which explanatory kind is being requested and name the rule that will terminate the explanation.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html
+
+Code: https://github.com/docxology/prior_cognitive_art
+~~~
+
+### LinkedIn · 886 characters
+
+~~~text
+Prior Cognitive Art
+
+A prior is not explained by stacking more priors; it is located by mechanism, function, history, and fixed-point organization. The paper's precise thesis is procedural: before asking why a prior exists, identify which explanatory kind is being requested and name the rule that will terminate the explanation. This working paper argues that Tinbergen's four questions are not stacked levels in one causal chain. They are crossed axes: proximate versus ultimate, and static versus developmental.
+
+Implication: The author argues the regress is not forced by Tinbergen's framework but arises when an ontogenetic answer is asked to do the work of every quadrant.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html
+
+Code: https://github.com/docxology/prior_cognitive_art
+
+#ActiveInference #Priors #TinbergenSFourQuestions #HierarchicalBayes
+~~~
+
+### X · 272 characters
+
+~~~text
+Prior Cognitive Art
+
+A prior is not explained by stacking more priors; it is located by mechanism, function, history, and fixed-point organization.
+
+https://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html
+
+https://github.com/docxology/prior_cognitive_art
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Priors #TinbergenSFourQuestions #HierarchicalBayes
+
 ## Alt text
 
 - `papers/2026_PriorCognitiveArt/images/cover.webp` — Cover page of Prior Cognitive Art
@@ -30,11 +88,11 @@ Code: https://github.com/docxology/prior_cognitive_art
 
 ## Images
 
-- `papers/2026_PriorCognitiveArt/images/cover.webp` — Cover page
-- `papers/2026_PriorCognitiveArt/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_PriorCognitiveArt/images/highlight-2.webp` — Highlight figure · page 10
-- `papers/2026_PriorCognitiveArt/images/highlight-3.webp` — Highlight figure · page 11
-- `papers/2026_PriorCognitiveArt/images/highlight-4.webp` — Highlight figure · page 12
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_PriorCognitiveArt/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_PriorCognitiveArt/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2026_PriorCognitiveArt/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_PriorCognitiveArt/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_PriorCognitiveArt/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNResearch266.html
 Code: https://github.com/ActiveInferenceInstitute/gnn-research
 ```
 
+## Platform drafts
+
+### Bluesky · 281 characters
+
+~~~text
+What a reproducible experiment can establish about independent evidence
+
+Twenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared source.
+
+https://danielarifriedman.com/works/Friedman2026GNNResearch266.html
+~~~
+
+### Mastodon · 435 characters
+
+~~~text
+What a reproducible experiment can establish about independent evidence
+
+Twenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared source.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNResearch266.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-research
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### LinkedIn · 592 characters
+
+~~~text
+What a reproducible experiment can establish about independent evidence
+
+Twenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared source.
+
+Implication: Tracing dependencies corrected 17 decisions compared with checking final records. A hidden dependency was involved in all 65 remaining errors.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNResearch266.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-research
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### X · 198 characters
+
+~~~text
+What a reproducible experiment can establish about independent evidence
+
+https://danielarifriedman.com/works/Friedman2026GNNResearch266.html
+
+https://github.com/ActiveInferenceInstitute/gnn-research
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+
 ## Alt text
 
 - `papers/2026_GNNResearch/images/cover.webp` — Cover page of What a reproducible experiment can establish about independent evidence
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/gnn-research
 
 ## Images
 
-- `papers/2026_GNNResearch/images/cover.webp` — Cover page
-- `papers/2026_GNNResearch/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNResearch/images/highlight-2.webp` — Page screenshot · page 11
-- `papers/2026_GNNResearch/images/highlight-3.webp` — Page screenshot · page 21
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNResearch/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNResearch/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_GNNResearch/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 21](https://github.com/docxology/docxology/blob/main/papers/2026_GNNResearch/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

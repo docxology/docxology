@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSyner
 Code: https://github.com/docxology/Cascadian_Synergetics
 ```
 
+## Platform drafts
+
+### Bluesky · 299 characters
+
+~~~text
+Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games
+
+https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html
+
+https://github.com/docxology/Cascadian_Synergetics
+
+#Computational #Synergetics #BuckminsterFuller #QuadrayCoordinates
+~~~
+
+### Mastodon · 459 characters
+
+~~~text
+Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games
+
+Buckminster Fuller's synergetics measures space in tetrahedra, and its geometry usually reaches a reader as text, diagrams and tables of volumes.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html
+
+Code: https://github.com/docxology/Cascadian_Synergetics
+
+#Computational #Synergetics #BuckminsterFuller #QuadrayCoordinates
+~~~
+
+### LinkedIn · 1159 characters
+
+~~~text
+Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games
+
+Buckminster Fuller's synergetics measures space in tetrahedra, and its geometry usually reaches a reader as text, diagrams and tables of volumes. Cascadian Synergetics puts that geometry into two browser games set in a fog-bound Cascadian redwood grove, a first-person field station built on three.js and an illustrated storybook patrol drawn on a flat canvas, and holds what a player sees to the code that draws it. Neither game explains anything. Both run QuadCraft's quadray coordinates byte for byte and a JavaScript port of QuadMath's exact tetravolume, held to QuadMath's own answers on 245 tetrahedra.
+
+Implication: Any four nodes of the isotropic vector matrix span an integer tetravolume (verified across 245 tetrahedra against QuadMath), whereas 73 of 120 tetrahedra with arbitrary integer quadray coordinates yield fractional volumes.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html
+
+Code: https://github.com/docxology/Cascadian_Synergetics
+
+#Computational #Synergetics #BuckminsterFuller #QuadrayCoordinates
+~~~
+
+### X · 231 characters
+
+~~~text
+Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games
+
+https://danielarifriedman.com/works/Friedman2026CascadianSynergeticsSynergeticGeometry241.html
+
+https://github.com/docxology/Cascadian_Synergetics
+~~~
+
+## Suggested hashtags
+
+#Computational #Synergetics #BuckminsterFuller #QuadrayCoordinates
+
 ## Alt text
 
 - `papers/2026_CascadianSynergetics/images/cover.webp` — Cover page of Cascadian Synergetics: Synergetic Geometry, Shown and Checked, in Two Browser Games
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/Cascadian_Synergetics
 
 ## Images
 
-- `papers/2026_CascadianSynergetics/images/cover.webp` — Cover page
-- `papers/2026_CascadianSynergetics/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_CascadianSynergetics/images/highlight-2.webp` — Page screenshot · page 13
-- `papers/2026_CascadianSynergetics/images/highlight-3.webp` — Page screenshot · page 25
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_CascadianSynergetics/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_CascadianSynergetics/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 13](https://github.com/docxology/docxology/blob/main/papers/2026_CascadianSynergetics/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 25](https://github.com/docxology/docxology/blob/main/papers/2026_CascadianSynergetics/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

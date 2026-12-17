@@ -18,6 +18,58 @@ Implication: Across the analyses reviewed, the authors identify superior informa
 Paper: https://danielarifriedman.com/works/Friedman2020EmergentTeamsComplexThreats085.html
 ```
 
+## Platform drafts
+
+### Bluesky · 176 characters
+
+~~~text
+Emergent Teams for Complex Threats
+
+https://danielarifriedman.com/works/Friedman2020EmergentTeamsComplexThreats085.html
+
+#CognitiveSecurity #GrayZoneWarfare #OSINT #RemoteTeams
+~~~
+
+### Mastodon · 372 characters
+
+~~~text
+Emergent Teams for Complex Threats
+
+While the underlying, fundamental principles of warfare have long remained unchanged, recent social and technological developments have necessitated new approaches to conflict management.
+
+Paper: https://danielarifriedman.com/works/Friedman2020EmergentTeamsComplexThreats085.html
+
+#CognitiveSecurity #GrayZoneWarfare #OSINT #RemoteTeams
+~~~
+
+### LinkedIn · 1065 characters
+
+~~~text
+Emergent Teams for Complex Threats
+
+While the underlying, fundamental principles of warfare have long remained unchanged, recent social and technological developments have necessitated new approaches to conflict management. Specifically, the introduction of nuclear weapons and the maintenance of large military budgets during peacetime in the latter half of the 20th century have changed the risk calculus of conflict among state and non-state actors. Consequently, the operating environment has changed. Extant, centralized actors have experienced new adversities such as ideological warfare and sustained low intensity and gray zone conflict while new, decentralized participants have emerged and evolved.
+
+Implication: Across the analyses reviewed, the authors identify superior information and OSINT exploitation for rapid planning and reorganization as the common explanation for the Mumbai attackers' success.
+
+Paper: https://danielarifriedman.com/works/Friedman2020EmergentTeamsComplexThreats085.html
+
+#CognitiveSecurity #GrayZoneWarfare #OSINT #RemoteTeams
+~~~
+
+### X · 176 characters
+
+~~~text
+Emergent Teams for Complex Threats
+
+https://danielarifriedman.com/works/Friedman2020EmergentTeamsComplexThreats085.html
+
+#CognitiveSecurity #GrayZoneWarfare #OSINT #RemoteTeams
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #GrayZoneWarfare #OSINT #RemoteTeams
+
 ## Alt text
 
 - `papers/2020_EmergentTeams/images/cover.webp` — Cover page of Emergent Teams for Complex Threats
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2020EmergentTeamsComplexThrea
 
 ## Images
 
-- `papers/2020_EmergentTeams/images/cover.webp` — Cover page
-- `papers/2020_EmergentTeams/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2020_EmergentTeams/images/highlight-2.webp` — Page screenshot · page 9
-- `papers/2020_EmergentTeams/images/highlight-3.webp` — Page screenshot · page 18
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_EmergentTeams/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2020_EmergentTeams/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 9](https://github.com/docxology/docxology/blob/main/papers/2020_EmergentTeams/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 18](https://github.com/docxology/docxology/blob/main/papers/2020_EmergentTeams/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUs
 Code: https://github.com/docxology/copper_line
 ```
 
+## Platform drafts
+
+### Bluesky · 281 characters
+
+~~~text
+Reading Declared Resource Use and Commitments with Copper Line
+
+Copper Line helps maintainers and reviewers read one dated declaration of finite resources.
+
+https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html
+
+https://github.com/docxology/copper_line
+~~~
+
+### Mastodon · 462 characters
+
+~~~text
+Reading Declared Resource Use and Commitments with Copper Line
+
+Copper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html
+
+Code: https://github.com/docxology/copper_line
+~~~
+
+### LinkedIn · 1007 characters
+
+~~~text
+Reading Declared Resource Use and Commitments with Copper Line
+
+Copper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns. A deterministic Python evaluator matches entries to their exact pools, sums nonnegative integer bounds and computes signed headroom wherever total exposure is complete. It returns per-pool capacity findings, intake diagnostics and entry-level burden records with attribution, withholding and contestation.
+
+Implication: Against eight person-hours, two hours used plus five hours remaining give exposure [7, 7] and headroom [1, 1], reported as COPPER_WITHIN_DECLARED_LIMIT.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html
+
+Code: https://github.com/docxology/copper_line
+
+#Computational #FiniteResources #IntervalArithmetic #BurdenAttribution
+~~~
+
+### X · 239 characters
+
+~~~text
+Reading Declared Resource Use and Commitments with Copper Line
+
+Copper Line helps maintainers and reviewers read one dated declaration of finite resources.
+
+https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html
+~~~
+
+## Suggested hashtags
+
+#Computational #FiniteResources #IntervalArithmetic #BurdenAttribution
+
 ## Alt text
 
 - `papers/2026_ReadingDeclaredResource/images/cover.webp` — Cover page of Reading Declared Resource Use and Commitments with Copper Line
@@ -28,9 +84,9 @@ Code: https://github.com/docxology/copper_line
 
 ## Images
 
-- `papers/2026_ReadingDeclaredResource/images/cover.webp` — Cover page
-- `papers/2026_ReadingDeclaredResource/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_ReadingDeclaredResource/images/highlight-2.webp` — Highlight figure · page 9
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ReadingDeclaredResource/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_ReadingDeclaredResource/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_ReadingDeclaredResource/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

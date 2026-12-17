@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageMo
 Code: https://github.com/ActiveInferenceInstitute/active_inference_language_model
 ```
 
+## Platform drafts
+
+### Bluesky · 261 characters
+
+~~~text
+Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html
+
+https://github.com/ActiveInferenceInstitute/active_inference_language_model
+~~~
+
+### Mastodon · 476 characters
+
+~~~text
+Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method
+
+Language offers a testbed for cognitive models that connect uncertain perception structured representations and goal-directed action.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html
+
+Code: https://github.com/ActiveInferenceInstitute/active_inference_language_model
+
+#Computational #ActiveInference #GeneralizedNotationNotation #GNN
+~~~
+
+### LinkedIn · 1072 characters
+
+~~~text
+Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method
+
+Language offers a testbed for cognitive models that connect uncertain perception structured representations and goal-directed action. AILM (Active Inference Language Model) explores this connection through explicit discrete generative models implemented in pymdp. Its six linguistic levels represent letters, phonemes, words, case roles, sentence types and document position. Conditional probabilities, preferences, habits and policy precision have declared meanings and inspectable parameter sources.
+
+Implication: On the frozen 22-document UD English-GUM evaluation subset, the connected runtime shows lower integrated loss than disabling the named inter-level channels while holding the train-fitted observation encoder fixed.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html
+
+Code: https://github.com/ActiveInferenceInstitute/active_inference_language_model
+
+#Computational #ActiveInference #GeneralizedNotationNotation #GNN
+~~~
+
+### X · 261 characters
+
+~~~text
+Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceLanguageModel231.html
+
+https://github.com/ActiveInferenceInstitute/active_inference_language_model
+~~~
+
+## Suggested hashtags
+
+#Computational #ActiveInference #GeneralizedNotationNotation #GNN
+
 ## Alt text
 
 - `papers/2026_ActiveInferenceLanguage/images/cover.webp` — Cover page of Active Inference Language Model: A Fully Explicit Discrete Language System and a Gate-Audit Method
@@ -30,11 +86,11 @@ Code: https://github.com/ActiveInferenceInstitute/active_inference_language_mode
 
 ## Images
 
-- `papers/2026_ActiveInferenceLanguage/images/cover.webp` — Cover page
-- `papers/2026_ActiveInferenceLanguage/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_ActiveInferenceLanguage/images/highlight-2.webp` — Highlight figure · page 16
-- `papers/2026_ActiveInferenceLanguage/images/highlight-3.webp` — Highlight figure · page 19
-- `papers/2026_ActiveInferenceLanguage/images/highlight-4.webp` — Highlight figure · page 20
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceLanguage/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceLanguage/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceLanguage/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 19](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceLanguage/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 20](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceLanguage/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

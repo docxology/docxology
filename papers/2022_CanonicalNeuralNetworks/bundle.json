@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": "https://danielarifriedman.com/papers/2022_CanonicalNeuralNetworks/full_text.md",
@@ -24,13 +24,13 @@
     },
     "highlights": [
       {
-        "alt": "Figure from Canonical neural networks perform active inference, page 3",
+        "alt": "Figure from Canonical neural networks perform active inference, page 3 (image 1 of 2)",
         "caption": "Highlight figure · page 3",
         "path": "papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp",
         "source_page": 3
       },
       {
-        "alt": "Figure from Canonical neural networks perform active inference, page 3",
+        "alt": "Figure from Canonical neural networks perform active inference, page 3 (image 2 of 2)",
         "caption": "Highlight figure · page 3",
         "path": "papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp",
         "source_page": 3
@@ -53,8 +53,8 @@
   "social": {
     "alt_text": {
       "papers/2022_CanonicalNeuralNetworks/images/cover.webp": "Cover page of Canonical neural networks perform active inference",
-      "papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp": "Figure from Canonical neural networks perform active inference, page 3",
-      "papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp": "Figure from Canonical neural networks perform active inference, page 3",
+      "papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp": "Figure from Canonical neural networks perform active inference, page 3 (image 1 of 2)",
+      "papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp": "Figure from Canonical neural networks perform active inference, page 3 (image 2 of 2)",
       "papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp": "Figure from Canonical neural networks perform active inference, page 4",
       "papers/2022_CanonicalNeuralNetworks/images/highlight-4.webp": "Figure from Canonical neural networks perform active inference, page 8"
     },
@@ -66,18 +66,18 @@
     ],
     "implications": "Implication: A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Canonical%20neural%20networks%20perform%20active%20inference%0A%0ACanonical%20neural%20networks%20perform%20active%20inference%20is%20a%20Paper%20in%20the%20Active%20Inference%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022CanonicalNeuralNetworksPerform140.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Canonical%20neural%20networks%20perform%20active%20inference%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022CanonicalNeuralNetworksPerform140.html%0A%0A%23ActiveInference%20%23CanonicalNeuralNetworks%20%23VariationalBayesianInference%20%23CompleteClassTheorem",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022CanonicalNeuralNetworksPerform140.html",
-      "x": "https://twitter.com/intent/tweet?text=Canonical%20neural%20networks%20perform%20active%20inference%0A%0ACanonical%20neural%20networks%20perform%20active%20inference%20is%20a%20Paper%20in%20the%20Active%20Inference%20domain.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022CanonicalNeuralNetworksPerform140.html"
+      "x": "https://twitter.com/intent/tweet?text=Canonical%20neural%20networks%20perform%20active%20inference%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2022CanonicalNeuralNetworksPerform140.html%0A%0A%23ActiveInference%20%23CanonicalNeuralNetworks%20%23VariationalBayesianInference%20%23CompleteClassTheorem"
     },
     "platforms": {
-      "bluesky": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain.\n\nhttps://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
-      "linkedin": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.\n\nImplication: A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.\n\nPaper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
-      "mastodon": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.\n\nPaper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
-      "x": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain.\n\nhttps://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html"
+      "bluesky": "Canonical neural networks perform active inference\n\nhttps://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html\n\n#ActiveInference #CanonicalNeuralNetworks #VariationalBayesianInference #CompleteClassTheorem",
+      "linkedin": "Canonical neural networks perform active inference\n\nTranscript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.\n\nImplication: A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.\n\nPaper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html\n\n#ActiveInference #CanonicalNeuralNetworks #VariationalBayesianInference #CompleteClassTheorem",
+      "mastodon": "Canonical neural networks perform active inference\n\nTranscript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.\n\nPaper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html\n\n#ActiveInference #CanonicalNeuralNetworks #VariationalBayesianInference #CompleteClassTheorem",
+      "x": "Canonical neural networks perform active inference\n\nhttps://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html\n\n#ActiveInference #CanonicalNeuralNetworks #VariationalBayesianInference #CompleteClassTheorem"
     },
-    "post": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.\n\nImplication: A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.\n\nPaper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
-    "short_post": "Canonical neural networks perform active inference\n\nCanonical neural networks perform active inference is a Paper in the Active Inference domain.\n\nhttps://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
+    "post": "Canonical neural networks perform active inference\n\nTranscript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.\n\nImplication: A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.\n\nPaper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html",
+    "short_post": "Canonical neural networks perform active inference\n\nhttps://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html\n\n#ActiveInference #CanonicalNeuralNetworks #VariationalBayesianInference #CompleteClassTheorem",
     "summary": "Canonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper \"Canonical neural networks perform active inference\" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston."
   },
   "structured": {

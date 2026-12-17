@@ -20,21 +20,79 @@ Paper: https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful
 Code: https://github.com/docxology/grateful_data
 ```
 
+## Platform drafts
+
+### Bluesky · 278 characters
+
+~~~text
+The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation
+
+https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html
+
+https://github.com/docxology/grateful_data
+
+#Computational #GratefulDead #SetlistData #CategoryTheory
+~~~
+
+### Mastodon · 470 characters
+
+~~~text
+The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation
+
+We present a modular, citation-bound data compendium for the Grateful Dead universe — shows, songs, performances, personnel timelines, venues, recordings, and reception — and a category-theoretic interpretation of the performance graph.
+
+Paper: https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html
+
+Code: https://github.com/docxology/grateful_data
+~~~
+
+### LinkedIn · 1289 characters
+
+~~~text
+The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation
+
+We present a modular, citation-bound data compendium for the Grateful Dead universe — shows, songs, performances, personnel timelines, venues, recordings, and reception — and a category-theoretic interpretation of the performance graph. The work is grounded in the archival reality that Grateful Dead history is both institutional and participatory: UCSC's Grateful Dead Archive and the Internet Archive collection preserve formal and community records, while taping and trading scholarship shows why setlists and recording metadata are cultural evidence, not merely fan trivia. The surrounding source dossier also binds the non-quantitative historical frame -- formation and Acid Test context, Wall of Sound engineering, live recording/liveness scholarship, Deadhead sociology, studio-era reception, and public recognition -- to checked sources rather than to folklore alone.
+
+Implication: The committed compendium contains 3341 ingested shows, 645 songs, 912 venues, and 40757 performance rows.
+
+Paper: https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html
+
+Code: https://github.com/docxology/grateful_data
+
+#Computational #GratefulDead #SetlistData #CategoryTheory
+~~~
+
+### X · 278 characters
+
+~~~text
+The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation
+
+https://danielarifriedman.com/works/Friedman2026MusicNeverStoppedGrateful150.html
+
+https://github.com/docxology/grateful_data
+
+#Computational #GratefulDead #SetlistData #CategoryTheory
+~~~
+
+## Suggested hashtags
+
+#Computational #GratefulDead #SetlistData #CategoryTheory
+
 ## Alt text
 
 - `papers/2026_MusicNeverStopped/images/cover.webp` — Cover page of The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation
 - `papers/2026_MusicNeverStopped/images/highlight-1.webp` — Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 14
-- `papers/2026_MusicNeverStopped/images/highlight-2.webp` — Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 15
-- `papers/2026_MusicNeverStopped/images/highlight-3.webp` — Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 15
+- `papers/2026_MusicNeverStopped/images/highlight-2.webp` — Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 15 (image 1 of 2)
+- `papers/2026_MusicNeverStopped/images/highlight-3.webp` — Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 15 (image 2 of 2)
 - `papers/2026_MusicNeverStopped/images/highlight-4.webp` — Figure from The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation, page 16
 
 ## Images
 
-- `papers/2026_MusicNeverStopped/images/cover.webp` — Cover page
-- `papers/2026_MusicNeverStopped/images/highlight-1.webp` — Highlight figure · page 14
-- `papers/2026_MusicNeverStopped/images/highlight-2.webp` — Highlight figure · page 15
-- `papers/2026_MusicNeverStopped/images/highlight-3.webp` — Highlight figure · page 15
-- `papers/2026_MusicNeverStopped/images/highlight-4.webp` — Highlight figure · page 16
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_MusicNeverStopped/images/cover.webp) — cover.webp
+- [Highlight figure · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_MusicNeverStopped/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_MusicNeverStopped/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_MusicNeverStopped/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_MusicNeverStopped/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

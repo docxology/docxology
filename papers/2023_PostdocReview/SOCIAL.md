@@ -11,28 +11,80 @@
 ```text
 Postdoc review (2020-2023) ~ September 25, 2023
 
-Postdoc review (2020-2023) ~ September 25, 2023 is a Presentation in the Media & Teaching domain. A comprehensive review of Daniel Friedman's 2020-2023 postdoctoral research structured around six working areas: (a) Biology, (b) Entomology, (c) Active Inference, (d) Cognitive Security, (e) Meta-Science, and (f) Philosophy & Arts.
+A comprehensive review of Daniel Friedman's 2020-2023 postdoctoral research structured around six working areas: (a) Biology, (b) Entomology, (c) Active Inference, (d) Cognitive Security, (e) Meta-Science, and (f) Philosophy & Arts.
 
 Implication: The review frames the period as an NSF Postdoctoral Research Fellowship in Biology (award 2010290), October 2020 to October 2023.
 
 Paper: https://danielarifriedman.com/works/Friedman2023PostdocReview20202023060.html
 ```
 
+## Platform drafts
+
+### Bluesky · 187 characters
+
+~~~text
+Postdoc review (2020-2023) ~ September 25, 2023
+
+https://danielarifriedman.com/works/Friedman2023PostdocReview20202023060.html
+
+#MediaTeaching #ActiveInference #CognitiveSecurity #Biology
+~~~
+
+### Mastodon · 428 characters
+
+~~~text
+Postdoc review (2020-2023) ~ September 25, 2023
+
+A comprehensive review of Daniel Friedman's 2020-2023 postdoctoral research structured around six working areas: (a) Biology, (b) Entomology, (c) Active Inference, (d) Cognitive Security, (e) Meta-Science, and (f) Philosophy & Arts.
+
+Paper: https://danielarifriedman.com/works/Friedman2023PostdocReview20202023060.html
+
+#MediaTeaching #ActiveInference #CognitiveSecurity #Biology
+~~~
+
+### LinkedIn · 572 characters
+
+~~~text
+Postdoc review (2020-2023) ~ September 25, 2023
+
+A comprehensive review of Daniel Friedman's 2020-2023 postdoctoral research structured around six working areas: (a) Biology, (b) Entomology, (c) Active Inference, (d) Cognitive Security, (e) Meta-Science, and (f) Philosophy & Arts.
+
+Implication: The review frames the period as an NSF Postdoctoral Research Fellowship in Biology (award 2010290), October 2020 to October 2023.
+
+Paper: https://danielarifriedman.com/works/Friedman2023PostdocReview20202023060.html
+
+#MediaTeaching #ActiveInference #CognitiveSecurity #Biology
+~~~
+
+### X · 187 characters
+
+~~~text
+Postdoc review (2020-2023) ~ September 25, 2023
+
+https://danielarifriedman.com/works/Friedman2023PostdocReview20202023060.html
+
+#MediaTeaching #ActiveInference #CognitiveSecurity #Biology
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching #ActiveInference #CognitiveSecurity #Biology
+
 ## Alt text
 
 - `papers/2023_PostdocReview/images/cover.webp` — Cover page of Postdoc review (2020-2023) ~ September 25, 2023
-- `papers/2023_PostdocReview/images/highlight-1.webp` — Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1
-- `papers/2023_PostdocReview/images/highlight-2.webp` — Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1
-- `papers/2023_PostdocReview/images/highlight-3.webp` — Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1
-- `papers/2023_PostdocReview/images/highlight-4.webp` — Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1
+- `papers/2023_PostdocReview/images/highlight-1.webp` — Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1 (image 1 of 4)
+- `papers/2023_PostdocReview/images/highlight-2.webp` — Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1 (image 2 of 4)
+- `papers/2023_PostdocReview/images/highlight-3.webp` — Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1 (image 3 of 4)
+- `papers/2023_PostdocReview/images/highlight-4.webp` — Figure from Postdoc review (2020-2023) ~ September 25, 2023, page 1 (image 4 of 4)
 
 ## Images
 
-- `papers/2023_PostdocReview/images/cover.webp` — Cover page
-- `papers/2023_PostdocReview/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2023_PostdocReview/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2023_PostdocReview/images/highlight-3.webp` — Highlight figure · page 1
-- `papers/2023_PostdocReview/images/highlight-4.webp` — Highlight figure · page 1
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_PostdocReview/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_PostdocReview/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_PostdocReview/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_PostdocReview/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_PostdocReview/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

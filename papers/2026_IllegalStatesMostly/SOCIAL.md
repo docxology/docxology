@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026IllegalStatesMostlyUnrepr
 Code: https://github.com/docxology/template_formal
 ```
 
+## Platform drafts
+
+### Bluesky · 293 characters
+
+~~~text
+Illegal States, Mostly Unrepresentable
+
+This paper presents a strongly-typed, decentralized multiagent simulation — an ant-robot colony — as the computational exemplar of the Research Project Template.
+
+https://danielarifriedman.com/works/Friedman2026IllegalStatesMostlyUnrepresentable191.html
+~~~
+
+### Mastodon · 425 characters
+
+~~~text
+Illegal States, Mostly Unrepresentable
+
+This paper presents a strongly-typed, decentralized multiagent simulation — an ant-robot colony — as the computational exemplar of the Research Project Template.
+
+Paper: https://danielarifriedman.com/works/Friedman2026IllegalStatesMostlyUnrepresentable191.html
+
+Code: https://github.com/docxology/template_formal
+
+#Entomology #StronglyTypedProgramming #SessionTypes #AlgebraicDataTypes
+~~~
+
+### LinkedIn · 1185 characters
+
+~~~text
+Illegal States, Mostly Unrepresentable
+
+This paper presents a strongly-typed, decentralized multiagent simulation — an ant-robot colony — as the computational exemplar of the Research Project Template. Each colony member is an Agent that owns exactly one real, on-disk SQLite database and one in-process, fault-injectable protocol endpoint; no agent ever touches another agent's storage or network state. The implementation lives under projects/templates/template_formal/src/template_formal/; the demo pipeline is orchestrated by scripts/02_run_analysis.py. The paper's central claim is methodological, not a typing-features showcase: static typing's honest value in Python is edit-time/CI-time error prevention on structurally representable invariants, and nothing more.
+
+Implication: In the tested calibrated configuration, the stigmergic mechanism beat a random-choice null model: its Wilson lower bound (0.8816) clears the null model's upper bound (0.0368).
+
+Paper: https://danielarifriedman.com/works/Friedman2026IllegalStatesMostlyUnrepresentable191.html
+
+Code: https://github.com/docxology/template_formal
+
+#Entomology #StronglyTypedProgramming #SessionTypes #AlgebraicDataTypes
+~~~
+
+### X · 249 characters
+
+~~~text
+Illegal States, Mostly Unrepresentable
+
+https://danielarifriedman.com/works/Friedman2026IllegalStatesMostlyUnrepresentable191.html
+
+https://github.com/docxology/template_formal
+
+#Entomology #StronglyTypedProgramming #SessionTypes #AlgebraicDataTypes
+~~~
+
+## Suggested hashtags
+
+#Entomology #StronglyTypedProgramming #SessionTypes #AlgebraicDataTypes
+
 ## Alt text
 
 - `papers/2026_IllegalStatesMostly/images/cover.webp` — Cover page of Illegal States, Mostly Unrepresentable
@@ -30,11 +88,11 @@ Code: https://github.com/docxology/template_formal
 
 ## Images
 
-- `papers/2026_IllegalStatesMostly/images/cover.webp` — Cover page
-- `papers/2026_IllegalStatesMostly/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_IllegalStatesMostly/images/highlight-2.webp` — Highlight figure · page 5
-- `papers/2026_IllegalStatesMostly/images/highlight-3.webp` — Highlight figure · page 6
-- `papers/2026_IllegalStatesMostly/images/highlight-4.webp` — Highlight figure · page 11
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_IllegalStatesMostly/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_IllegalStatesMostly/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_IllegalStatesMostly/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_IllegalStatesMostly/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_IllegalStatesMostly/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

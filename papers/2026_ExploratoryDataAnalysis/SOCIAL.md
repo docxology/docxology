@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisRe
 Code: https://github.com/docxology/template_eda_notebook
 ```
 
+## Platform drafts
+
+### Bluesky · 290 characters
+
+~~~text
+Exploratory Data Analysis: A Reproducible Notebook Template
+
+https://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html
+
+https://github.com/docxology/template_eda_notebook
+
+#Computational #ExploratoryDataAnalysis #ComputationalNotebook #ReproducibleResearch
+~~~
+
+### Mastodon · 471 characters
+
+~~~text
+Exploratory Data Analysis: A Reproducible Notebook Template
+
+Exploratory data analysis (EDA) is the most common entry point in applied research, yet it is also where reproducibility most often breaks down: logic accumulates in notebook cells that are never tested and quietly drift from the prose describing them.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html
+
+Code: https://github.com/docxology/template_eda_notebook
+~~~
+
+### LinkedIn · 1496 characters
+
+~~~text
+Exploratory Data Analysis: A Reproducible Notebook Template
+
+Exploratory data analysis (EDA) is the most common entry point in applied research, yet it is also where reproducibility most often breaks down: logic accumulates in notebook cells that are never tested and quietly drift from the prose describing them. This paper presents the computational-notebook exemplar of the Research Project Template an interactive walkthrough notebook (projects/templates/template_eda_notebook/notebooks/eda_walkthrough.ipynb) that imports a small, fully-tested EDA library rather than carrying logic in its We ship a deterministic dataset (data/measurements.csv) with a designed correlation structure and a handful of missing values, then load, clean summarize, correlate, and visualize it entirely through tested functions in src/eda/. The library is side-effect-free — no plotting and no file I/O — and standalone (numpy and pandas only), so it is covered above the 90% project gate and reused identically from the notebook, the thin analysis script (scripts/eda_analysis.py), and this manuscript. Contributions are methodological and architectural.
+
+Implication: With the shipped data, four rows with missing values are removed, leaving a complete-case dataset.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html
+
+Code: https://github.com/docxology/template_eda_notebook
+
+#Computational #ExploratoryDataAnalysis #ComputationalNotebook #ReproducibleResearch
+~~~
+
+### X · 204 characters
+
+~~~text
+Exploratory Data Analysis: A Reproducible Notebook Template
+
+https://danielarifriedman.com/works/Friedman2026ExploratoryDataAnalysisReproducible181.html
+
+https://github.com/docxology/template_eda_notebook
+~~~
+
+## Suggested hashtags
+
+#Computational #ExploratoryDataAnalysis #ComputationalNotebook #ReproducibleResearch
+
 ## Alt text
 
 - `papers/2026_ExploratoryDataAnalysis/images/cover.webp` — Cover page of Exploratory Data Analysis: A Reproducible Notebook Template
@@ -29,10 +85,10 @@ Code: https://github.com/docxology/template_eda_notebook
 
 ## Images
 
-- `papers/2026_ExploratoryDataAnalysis/images/cover.webp` — Cover page
-- `papers/2026_ExploratoryDataAnalysis/images/highlight-1.webp` — Highlight figure · page 6
-- `papers/2026_ExploratoryDataAnalysis/images/highlight-2.webp` — Highlight figure · page 7
-- `papers/2026_ExploratoryDataAnalysis/images/highlight-3.webp` — Highlight figure · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ExploratoryDataAnalysis/images/cover.webp) — cover.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_ExploratoryDataAnalysis/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_ExploratoryDataAnalysis/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_ExploratoryDataAnalysis/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

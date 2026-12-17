@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFedera
 Code: https://github.com/docxology/Blakean_Federalism
 ```
 
+## Platform drafts
+
+### Bluesky · 294 characters
+
+~~~text
+States Change: Blakean Federalism and composition without capture
+
+How can a federation sustain several nations without claiming the whole persons it governs?
+
+https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html
+
+https://github.com/docxology/Blakean_Federalism
+~~~
+
+### Mastodon · 369 characters
+
+~~~text
+States Change: Blakean Federalism and composition without capture
+
+How can a federation sustain several nations without claiming the whole persons it governs?
+
+Paper: https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html
+
+Code: https://github.com/docxology/Blakean_Federalism
+
+#ArtSynergetics #WilliamBlake #DigitalHumanities #Federalism
+~~~
+
+### LinkedIn · 1041 characters
+
+~~~text
+States Change: Blakean Federalism and composition without capture
+
+How can a federation sustain several nations without claiming the whole persons it governs? This article develops *composition without capture* through Blake's distinction between enduring persons and changing states, his accounts of national life, and the coercion that can accompany creative system-making. Close readings of *Milton*, *Jerusalem* and the Last Judgment prose ask who can create, interpret, contest and revise a common form. The institutional construction distinguishes affiliation, poetic interpretation and competence: shared histories and state readings do not themselves authorize an institution to impose a particular decision.
+
+Implication: Ten alternatives are examined against fifteen stipulated safeguards in five hypothetical conflicts.
+
+Paper: https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html
+
+Code: https://github.com/docxology/Blakean_Federalism
+
+#ArtSynergetics #WilliamBlake #DigitalHumanities #Federalism
+~~~
+
+### X · 245 characters
+
+~~~text
+States Change: Blakean Federalism and composition without capture
+
+How can a federation sustain several nations without claiming the whole persons it governs?
+
+https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics #WilliamBlake #DigitalHumanities #Federalism
+
 ## Alt text
 
 - `papers/2026_StatesChange/images/cover.webp` — Cover page of States Change: Blakean Federalism and composition without capture
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/Blakean_Federalism
 
 ## Images
 
-- `papers/2026_StatesChange/images/cover.webp` — Cover page
-- `papers/2026_StatesChange/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_StatesChange/images/highlight-2.webp` — Page screenshot · page 38
-- `papers/2026_StatesChange/images/highlight-3.webp` — Page screenshot · page 76
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_StatesChange/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_StatesChange/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 38](https://github.com/docxology/docxology/blob/main/papers/2026_StatesChange/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 76](https://github.com/docxology/docxology/blob/main/papers/2026_StatesChange/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

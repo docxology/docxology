@@ -20,6 +20,54 @@ Paper: https://danielarifriedman.com/works/Friedman2023P3IFPropertiesProcessesPe
 Code: https://github.com/docxology/p3if
 ```
 
+## Platform drafts
+
+### Bluesky · 272 characters
+
+~~~text
+The Properties, Processes, and Perspectives Inter-Framework (P3IF): Multiplexing interdisciplinary requirements frameworks to manage information risk and foster cognitive security
+
+https://danielarifriedman.com/works/Friedman2023P3IFPropertiesProcessesPerspectives062.html
+~~~
+
+### Mastodon · 477 characters
+
+~~~text
+The Properties, Processes, and Perspectives Inter-Framework (P3IF): Multiplexing interdisciplinary requirements frameworks to manage information risk and foster cognitive security
+
+Requirements engineering frameworks have historically been developed in the context of cybersecurity and have tended to focus almost exclusively on the technical and operational aspects of data security.
+
+https://danielarifriedman.com/works/Friedman2023P3IFPropertiesProcessesPerspectives062.html
+~~~
+
+### LinkedIn · 1536 characters
+
+~~~text
+The Properties, Processes, and Perspectives Inter-Framework (P3IF): Multiplexing interdisciplinary requirements frameworks to manage information risk and foster cognitive security
+
+Requirements engineering frameworks have historically been developed in the context of cybersecurity and have tended to focus almost exclusively on the technical and operational aspects of data security. Now, however, frameworks are being stretched to support interdisciplinary and multiorganizational information systems, requirements, and risks, securing downstream processes such as data analytics and balancing cross-domain priorities and perspectives. In this paper, we (i) explore the purpose of frameworks and their function in facilitating requirements engineering in information systems, (ii) perform an analysis of the relationships and lineages of common frameworks in professional use today, and (iii) propose the Properties, Processes, and Perspectives Inter-Framework (P3IF). P3IF enables flexible requirements engineering for complex information systems by providing a modular abstraction layer between existing frameworks, extending their value without replacing them.
+
+Implication: All dimensions and attributes of the examined frameworks fit into one of three emergent categories: Properties, Processes, or Perspectives.
+
+Paper: https://danielarifriedman.com/works/Friedman2023P3IFPropertiesProcessesPerspectives062.html
+
+Code: https://github.com/docxology/p3if
+
+#CognitiveSecurity #RequirementsEngineering #Cybersecurity #HealthSecurity
+~~~
+
+### X · 272 characters
+
+~~~text
+The Properties, Processes, and Perspectives Inter-Framework (P3IF): Multiplexing interdisciplinary requirements frameworks to manage information risk and foster cognitive security
+
+https://danielarifriedman.com/works/Friedman2023P3IFPropertiesProcessesPerspectives062.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #RequirementsEngineering #Cybersecurity #HealthSecurity
+
 ## Alt text
 
 - `papers/2023_P3IF/images/cover.webp` — Cover page of The Properties, Processes, and Perspectives Inter-Framework (P3IF): Multiplexing interdisciplinary requirements frameworks to manage information risk and foster cognitive security
@@ -30,11 +78,11 @@ Code: https://github.com/docxology/p3if
 
 ## Images
 
-- `papers/2023_P3IF/images/cover.webp` — Cover page
-- `papers/2023_P3IF/images/highlight-1.webp` — Highlight figure · page 8
-- `papers/2023_P3IF/images/highlight-2.webp` — Highlight figure · page 9
-- `papers/2023_P3IF/images/highlight-3.webp` — Highlight figure · page 12
-- `papers/2023_P3IF/images/highlight-4.webp` — Highlight figure · page 16
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_P3IF/images/cover.webp) — cover.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2023_P3IF/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2023_P3IF/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2023_P3IF/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2023_P3IF/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

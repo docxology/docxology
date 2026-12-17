@@ -1,6 +1,6 @@
 Abstract book for: 5th Applied Active Inference Symposium
 
-Abstract book for: 5th Applied Active Inference Symposium is a Presentation in the Media & Teaching domain. This is the abstract for the Abstract Book for the 5th Applied Active Inference Symposium (Nov 12-14, 2025).
+This is the abstract for the Abstract Book for the 5th Applied Active Inference Symposium (Nov 12-14, 2025).
 
 Implication: Sabine's CRR abstract reports that coherence appears to increase as the variational free energy bound decreases, proposing coherence as a proxy for uncertainty reduction.
 

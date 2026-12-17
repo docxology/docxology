@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSympos
 Code: https://github.com/ActiveInferenceInstitute/Symposium
 ```
 
+## Platform drafts
+
+### Bluesky · 298 characters
+
+~~~text
+2026 Active Inference Symposium — Presenter Program
+
+Presenter program and book of abstracts for the 6th Applied Active Inference Symposium, November 12–13, 2026 (UTC), prepared by the Active Inference Institute.
+
+https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html
+~~~
+
+### Mastodon · 500 characters
+
+~~~text
+2026 Active Inference Symposium — Presenter Program
+
+Presenter program and book of abstracts for the 6th Applied Active Inference Symposium, November 12–13, 2026 (UTC), prepared by the Active Inference Institute. The approved November 1, 2026 public program contains 57 contributions, 54 supplied abstracts and three explicitly pending abstracts.
+
+Paper: https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html
+
+Code: https://github.com/ActiveInferenceInstitute/Symposium
+~~~
+
+### LinkedIn · 1052 characters
+
+~~~text
+2026 Active Inference Symposium — Presenter Program
+
+Presenter program and book of abstracts for the 6th Applied Active Inference Symposium, November 12–13, 2026 (UTC), prepared by the Active Inference Institute. The approved November 1, 2026 public program contains 57 contributions, 54 supplied abstracts and three explicitly pending abstracts. Presenter affiliations, ORCIDs and backgrounds are included only where supplied in the approved 2026 public sources; missing values and composite presenter credits are preserved without inferred identities. Participant information is limited to the designated public 2026 view, rechecked on November 5, 2026.
+
+Implication: The November 1, 2026 approved public working program compiles 57 numbered contributions for the 6th Applied Active Inference Symposium held November 12-13, 2026 (UTC).
+
+Paper: https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html
+
+Code: https://github.com/ActiveInferenceInstitute/Symposium
+
+#MediaTeaching #ActiveInference #Symposium #BookOfAbstracts
+~~~
+
+### X · 253 characters
+
+~~~text
+2026 Active Inference Symposium — Presenter Program
+
+https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html
+
+https://github.com/ActiveInferenceInstitute/Symposium
+
+#MediaTeaching #ActiveInference #Symposium #BookOfAbstracts
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching #ActiveInference #Symposium #BookOfAbstracts
+
 ## Alt text
 
 - `papers/2026_SymposiumPresenterProgram/images/cover.webp` — Cover page of 2026 Active Inference Symposium — Presenter Program
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/Symposium
 
 ## Images
 
-- `papers/2026_SymposiumPresenterProgram/images/cover.webp` — Cover page
-- `papers/2026_SymposiumPresenterProgram/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_SymposiumPresenterProgram/images/highlight-2.webp` — Page screenshot · page 31
-- `papers/2026_SymposiumPresenterProgram/images/highlight-3.webp` — Page screenshot · page 62
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_SymposiumPresenterProgram/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_SymposiumPresenterProgram/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 31](https://github.com/docxology/docxology/blob/main/papers/2026_SymposiumPresenterProgram/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 62](https://github.com/docxology/docxology/blob/main/papers/2026_SymposiumPresenterProgram/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

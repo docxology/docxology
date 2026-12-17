@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.h
 Code: https://github.com/docxology/blake
 ```
 
+## Platform drafts
+
+### Bluesky · 241 characters
+
+~~~text
+Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls
+
+https://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html
+
+https://github.com/docxology/blake
+~~~
+
+### Mastodon · 498 characters
+
+~~~text
+Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls
+
+William Blake's works survive across editions, copy records, image archives, museum catalogues, transcriptions, and finding aids. Computational coverage is difficult to assess without explicit units, source authority, and evidence boundaries.
+
+Paper: https://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html
+
+Code: https://github.com/docxology/blake
+~~~
+
+### LinkedIn · 1017 characters
+
+~~~text
+Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls
+
+William Blake's works survive across editions, copy records, image archives, museum catalogues, transcriptions, and finding aids. Computational coverage is difficult to assess without explicit units, source authority, and evidence boundaries. We present *blake*, a 7-phase pipeline that connects a 104-entry work-level target ledger with retained source records, local analysis, provenance, recoverability checks, and generated publication artifacts. The saved offline run analyzes 727 local source/copy records.
+
+Implication: The saved run contains 727 local source/copy records and represents 69 of 104 work-level targets (66.3%); 45 targets (43.3%) fully meet the declared evidence profile.
+
+Paper: https://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html
+
+Code: https://github.com/docxology/blake
+
+#Computational #WilliamBlake #DigitalHumanities #CorpusAcquisition
+~~~
+
+### X · 241 characters
+
+~~~text
+Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls
+
+https://danielarifriedman.com/works/Friedman2026MappingWilliamBlakeS179.html
+
+https://github.com/docxology/blake
+~~~
+
+## Suggested hashtags
+
+#Computational #WilliamBlake #DigitalHumanities #CorpusAcquisition
+
 ## Alt text
 
 - `papers/2026_MappingWilliamBlake/images/cover.webp` — Cover page of Mapping William Blake's Works: Evidence ledgers, source provenance, text-image diagnostics, and rights-bounded release controls
@@ -30,11 +84,11 @@ Code: https://github.com/docxology/blake
 
 ## Images
 
-- `papers/2026_MappingWilliamBlake/images/cover.webp` — Cover page
-- `papers/2026_MappingWilliamBlake/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_MappingWilliamBlake/images/highlight-2.webp` — Highlight figure · page 5
-- `papers/2026_MappingWilliamBlake/images/highlight-3.webp` — Highlight figure · page 6
-- `papers/2026_MappingWilliamBlake/images/highlight-4.webp` — Highlight figure · page 9
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_MappingWilliamBlake/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_MappingWilliamBlake/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_MappingWilliamBlake/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_MappingWilliamBlake/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_MappingWilliamBlake/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

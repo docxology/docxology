@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAm
 Code: https://github.com/docxology/ento_linguistics
 ```
 
+## Platform drafts
+
+### Bluesky · 256 characters
+
+~~~text
+Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology
+
+Ento-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition.
+
+https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html
+~~~
+
+### Mastodon · 389 characters
+
+~~~text
+Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology
+
+Ento-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition.
+
+Paper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html
+
+Code: https://github.com/docxology/ento_linguistics
+
+#Entomology #ScientificTerminology #LanguageAnalysis #DiscourseAnalysis
+~~~
+
+### LinkedIn · 1280 characters
+
+~~~text
+Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology
+
+Ento-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition. A second exact-text PubMed reconciliation links 59 more archived abstracts to their source records (7,599 of 7,609 now identified; the 10 unreconciled strings stay excluded from headline results), and PMC records titled as corrections, errata, retraction notices or retracted items are excluded from full-text analysis (6,997 of 7,073 stored records analyzed). All analysis layers, both fixed-margin protocols and the vocabulary/threshold diagnostic were regenerated; the paper reports every value from those exports. Six overlapping terminology domains and four source layers retain their descriptive scope; fixed-margin comparisons and heuristic entropy/CACE measures remain distinct from biological interactions, validated meaning or causal reader effects.
+
+Implication: The main corpus yielded 11,700 candidate terms from 998,645 processed tokens. Rules assigned 1,330 terms to domains.
+
+Paper: https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html
+
+Code: https://github.com/docxology/ento_linguistics
+
+#Entomology #ScientificTerminology #LanguageAnalysis #DiscourseAnalysis
+~~~
+
+### X · 256 characters
+
+~~~text
+Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology
+
+Ento-Linguistics v1.3.1 is a corpus-custody patch to the v1.3.0 complexity edition.
+
+https://danielarifriedman.com/works/Friedman2026EntoLinguisticsLanguageAmbiguity109.html
+~~~
+
+## Suggested hashtags
+
+#Entomology #ScientificTerminology #LanguageAnalysis #DiscourseAnalysis
+
 ## Alt text
 
 - `papers/2026_EntoLinguistics/images/cover.webp` — Cover page of Ento-Linguistics: Language, Ambiguity, and Scientific Communication in Entomology
@@ -30,11 +86,11 @@ Code: https://github.com/docxology/ento_linguistics
 
 ## Images
 
-- `papers/2026_EntoLinguistics/images/cover.webp` — Cover page
-- `papers/2026_EntoLinguistics/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2026_EntoLinguistics/images/highlight-2.webp` — Highlight figure · page 14
-- `papers/2026_EntoLinguistics/images/highlight-3.webp` — Highlight figure · page 15
-- `papers/2026_EntoLinguistics/images/highlight-4.webp` — Highlight figure · page 52
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_EntoLinguistics/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_EntoLinguistics/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_EntoLinguistics/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_EntoLinguistics/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 52](https://github.com/docxology/docxology/blob/main/papers/2026_EntoLinguistics/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

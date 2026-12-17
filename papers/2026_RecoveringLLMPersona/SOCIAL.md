@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccur
 Code: https://github.com/docxology/ntqr_llm
 ```
 
+## Platform drafts
+
+### Bluesky · 285 characters
+
+~~~text
+Recovering LLM-Persona Accuracies from Unlabeled Votes
+
+Algebraic (NTQR) evaluation infers how accurate a group of noisy classifiers was on a finite test using only their responses — no answer key.
+
+https://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccuracies152.html
+~~~
+
+### Mastodon · 459 characters
+
+~~~text
+Recovering LLM-Persona Accuracies from Unlabeled Votes
+
+Algebraic (NTQR) evaluation infers how accurate a group of noisy classifiers was on a finite test using only their responses — no answer key. We test this end to end on real large language models.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccuracies152.html
+
+Code: https://github.com/docxology/ntqr_llm
+
+#Computational #AlgebraicEvaluation #NTQR #UnsupervisedEvaluation
+~~~
+
+### LinkedIn · 1057 characters
+
+~~~text
+Recovering LLM-Persona Accuracies from Unlabeled Votes
+
+Algebraic (NTQR) evaluation infers how accurate a group of noisy classifiers was on a finite test using only their responses — no answer key. We test this end to end on real large language models. Three trader "personas" (optimistic, neutral, pessimistic), instantiated as system prompts, each make a binary bullish/bearish call on the same 64 market scenarios; we run the identical trio through six locally-hosted models via Ollama. For each model we recover per-persona, per-label accuracy with ErrorIndependentEvaluation (unsupervised) and score it against the authored ground truth (supervised), which is used only as a check.
+
+Implication: For mistral:latest, unsupervised recovery matched authored-truth accuracies to a mean absolute error of 0.012, within the 0.102 sampling-noise floor.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccuracies152.html
+
+Code: https://github.com/docxology/ntqr_llm
+
+#Computational #AlgebraicEvaluation #NTQR #UnsupervisedEvaluation
+~~~
+
+### X · 248 characters
+
+~~~text
+Recovering LLM-Persona Accuracies from Unlabeled Votes
+
+https://danielarifriedman.com/works/Friedman2026RecoveringLLMPersonaAccuracies152.html
+
+https://github.com/docxology/ntqr_llm
+
+#Computational #AlgebraicEvaluation #NTQR #UnsupervisedEvaluation
+~~~
+
+## Suggested hashtags
+
+#Computational #AlgebraicEvaluation #NTQR #UnsupervisedEvaluation
+
 ## Alt text
 
 - `papers/2026_RecoveringLLMPersona/images/cover.webp` — Cover page of Recovering LLM-Persona Accuracies from Unlabeled Votes
@@ -30,11 +88,11 @@ Code: https://github.com/docxology/ntqr_llm
 
 ## Images
 
-- `papers/2026_RecoveringLLMPersona/images/cover.webp` — Cover page
-- `papers/2026_RecoveringLLMPersona/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2026_RecoveringLLMPersona/images/highlight-2.webp` — Highlight figure · page 12
-- `papers/2026_RecoveringLLMPersona/images/highlight-3.webp` — Highlight figure · page 13
-- `papers/2026_RecoveringLLMPersona/images/highlight-4.webp` — Highlight figure · page 14
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_RecoveringLLMPersona/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_RecoveringLLMPersona/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_RecoveringLLMPersona/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2026_RecoveringLLMPersona/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_RecoveringLLMPersona/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

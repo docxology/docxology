@@ -14,7 +14,7 @@ Every cataloged work has a paper folder under `papers/` and a generated posting 
 | `social/images/manifest.json` | `build_paper_media.py` | `PaperMedia.v1` manifest binding every generated image to source, hash, dimensions, alt text, and page |
 | `bundle.json` | `build_paper_bundles.py` | `PaperBundle.v1` structured identity, links, media, and social copy |
 | `SOCIAL.md`, `social/post.txt` | `build_paper_bundles.py` | Human-ready posting view and plain-text post |
-| `social/<citation_key>.json` | `build_paper_bundles.py` | Secondary bundle when two cataloged works share one folder |
+| `social/<citation_key>.json`, `.md`, `.txt` | `build_paper_bundles.py` | Separate bundle, posting guide and plain text for each additional record in a shared folder |
 
 The aggregate `data/social-bundles.json` contains every cataloged work, including the rare rows without a folder; totals live in [`reports/current_counts.md`](../../reports/current_counts.md), backed by [`data/current-counts.json`](../../data/current-counts.json). `social/README.md` is the cross-work index. Generated image names are reserved; extraction and media writers never overwrite `pageN_imgM.*` files.
 
@@ -70,7 +70,9 @@ uv run --no-sync python3 code/orchestrators/post_social.py --work CITATION_KEY -
 
 ## Coverage expectations
 
-- Every work row has a `docs_path` except a documented shared-folder version pair.
+- Every work has a `docs_path`. Registered versions can share a folder and media while retaining their own DOI, work page and social copy.
+- Open [Publications by year](https://danielarifriedman.com/works/years/) and choose **Social media kit** beside a record. Work pages link back to that entry by first publication year. If the citation year differs, that year links to the first publication too.
+- The preview loads a single bundle on demand. Copy a draft and the alt text for the images you choose. The posting guide, text and JSON links also work without JavaScript. Opening a kit never sends a post.
 - Every folder has a generated cover; highlights come from extracted figures or honest page screenshots.
 - A `null` codebase means no public repository is recorded in metadata, the software catalog, or the publishing-status index.
 - A `no_source` edition means no local PDF and no reviewed remote primary; it is reported, not fabricated.

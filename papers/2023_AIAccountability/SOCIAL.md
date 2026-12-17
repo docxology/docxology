@@ -18,19 +18,69 @@ Implication: The authors argue blanket regulation and ethical frameworks for AI 
 Paper: https://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html
 ```
 
+## Platform drafts
+
+### Bluesky · 277 characters
+
+~~~text
+Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC
+
+https://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html
+
+#CognitiveSecurity #ArtificialIntelligence #Cyberinsurance #Professionalization
+~~~
+
+### Mastodon · 277 characters
+
+~~~text
+Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC
+
+https://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html
+
+#CognitiveSecurity #ArtificialIntelligence #Cyberinsurance #Professionalization
+~~~
+
+### LinkedIn · 845 characters
+
+~~~text
+Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC
+
+Comments Submitted by University of Washington APL Information Risk and Synthetic Intelligence Research Initiative (IRSIRI), Active Inference Institute (AII), Pivot for Humanity (PFH), and Cognitive Security and Education Forum (COGSEC) to the National Telecommunications and Information Administration’s Request for Comment on AI Accountability Policy. Docket No NTIA-2023-0005-0001.
+
+Implication: The authors argue blanket regulation and ethical frameworks for AI as a whole are inappropriate and likely to generate negative externalities and new conflicts.
+
+Paper: https://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html
+
+#CognitiveSecurity #ArtificialIntelligence #Cyberinsurance #Professionalization
+~~~
+
+### X · 277 characters
+
+~~~text
+Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC
+
+https://danielarifriedman.com/works/Friedman2023CommentsAIAccountabilityPolicy052.html
+
+#CognitiveSecurity #ArtificialIntelligence #Cyberinsurance #Professionalization
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #ArtificialIntelligence #Cyberinsurance #Professionalization
+
 ## Alt text
 
 - `papers/2023_AIAccountability/images/cover.webp` — Cover page of Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC
-- `papers/2023_AIAccountability/images/highlight-1.webp` — Figure from Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC, page 1
-- `papers/2023_AIAccountability/images/highlight-2.webp` — Figure from Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC, page 1
-- `papers/2023_AIAccountability/images/highlight-3.webp` — Figure from Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC, page 1
+- `papers/2023_AIAccountability/images/highlight-1.webp` — Figure from Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC, page 1 (image 1 of 3)
+- `papers/2023_AIAccountability/images/highlight-2.webp` — Figure from Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC, page 1 (image 2 of 3)
+- `papers/2023_AIAccountability/images/highlight-3.webp` — Figure from Comments on AI Accountability Policy Submitted to NTIA Docket 2023-0005-0001 by IRSIRI, AII, PFH, and COGSEC, page 1 (image 3 of 3)
 
 ## Images
 
-- `papers/2023_AIAccountability/images/cover.webp` — Cover page
-- `papers/2023_AIAccountability/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2023_AIAccountability/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2023_AIAccountability/images/highlight-3.webp` — Highlight figure · page 1
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_AIAccountability/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_AIAccountability/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_AIAccountability/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_AIAccountability/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

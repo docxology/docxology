@@ -18,6 +18,52 @@ Implication: The cross-domain analysis identifies three universal Goal Hijacking
 Paper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkPractical214.html
 ```
 
+## Platform drafts
+
+### Bluesky · 242 characters
+
+~~~text
+Cognitive Integrity Framework: Practical Applications and Deployment Guide (Part 3: Practitioner Guidance and Cross-Domain CIF-AD-OODA Applications)
+
+https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkPractical214.html
+~~~
+
+### Mastodon · 482 characters
+
+~~~text
+Cognitive Integrity Framework: Practical Applications and Deployment Guide (Part 3: Practitioner Guidance and Cross-Domain CIF-AD-OODA Applications)
+
+This unified paper (originally Parts 3 and 4 of the Cognitive Security for Multiagent Operators series) combines the practitioner deployment guide with a rigorous cross-domain application of the Cognitive Integrity Framework (CIF).
+
+Paper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkPractical214.html
+~~~
+
+### LinkedIn · 1364 characters
+
+~~~text
+Cognitive Integrity Framework: Practical Applications and Deployment Guide (Part 3: Practitioner Guidance and Cross-Domain CIF-AD-OODA Applications)
+
+This unified paper (originally Parts 3 and 4 of the Cognitive Security for Multiagent Operators series) combines the practitioner deployment guide with a rigorous cross-domain application of the Cognitive Integrity Framework (CIF). **Practitioner Guidance (§1–§8).** Translates the formal results of Parts 1 and 2 into accessible engineering guidance: operator posture assessment, human oversight checklists, agent security invariants, deployment configuration, risk assessment, attack scenarios, subagent hardening, incident-response playbooks, monitoring strategies, cost–benefit analysis, common pitfalls, case studies, and operator risk frameworks. **Cross-Domain Applications (§9–§10).** The CIF-AD-OODA integration model is applied to analyze Goal Hijacking across ten critical domains. Cross-domain synthesis reveals three universal attack patterns and four novel defense extensions.
+
+Implication: The cross-domain analysis identifies three universal Goal Hijacking patterns, with FR Polarity Inversion the most prevalent (5 of 10 domains).
+
+Paper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkPractical214.html
+
+#CognitiveSecurity #MultiagentSystems #AISafety #PromptInjection
+~~~
+
+### X · 242 characters
+
+~~~text
+Cognitive Integrity Framework: Practical Applications and Deployment Guide (Part 3: Practitioner Guidance and Cross-Domain CIF-AD-OODA Applications)
+
+https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkPractical214.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #MultiagentSystems #AISafety #PromptInjection
+
 ## Alt text
 
 - `papers/2026_CognitiveIntegrityFramework2/images/cover.webp` — Cover page of Cognitive Integrity Framework: Practical Applications and Deployment Guide (Part 3: Practitioner Guidance and Cross-Domain CIF-AD-OODA Applications)
@@ -28,11 +74,11 @@ Paper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFramewo
 
 ## Images
 
-- `papers/2026_CognitiveIntegrityFramework2/images/cover.webp` — Cover page
-- `papers/2026_CognitiveIntegrityFramework2/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_CognitiveIntegrityFramework2/images/highlight-2.webp` — Highlight figure · page 16
-- `papers/2026_CognitiveIntegrityFramework2/images/highlight-3.webp` — Highlight figure · page 20
-- `papers/2026_CognitiveIntegrityFramework2/images/highlight-4.webp` — Highlight figure · page 27
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrityFramework2/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrityFramework2/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrityFramework2/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 20](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrityFramework2/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrityFramework2/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

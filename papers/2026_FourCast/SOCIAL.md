@@ -20,6 +20,68 @@ Paper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUnc
 Code: https://github.com/docxology/fourcast
 ```
 
+## Platform drafts
+
+### Bluesky · 290 characters
+
+~~~text
+FourCast — What a cut can tell us about a live stream
+
+FourCast connects a browser rundown to OBS Studio.
+
+https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html
+
+https://github.com/docxology/fourcast
+
+#Computational #OBSStudio #LiveProduction #MediaStudies
+~~~
+
+### Mastodon · 409 characters
+
+~~~text
+FourCast — What a cut can tell us about a live stream
+
+FourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?
+
+Paper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html
+
+Code: https://github.com/docxology/fourcast
+
+#Computational #OBSStudio #LiveProduction #MediaStudies
+~~~
+
+### LinkedIn · 526 characters
+
+~~~text
+FourCast — What a cut can tell us about a live stream
+
+FourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?
+
+Implication: The same error occurred before and after a cut. Retrying without checking reversed one successful cut.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html
+
+Code: https://github.com/docxology/fourcast
+
+#Computational #OBSStudio #LiveProduction #MediaStudies
+~~~
+
+### X · 233 characters
+
+~~~text
+FourCast — What a cut can tell us about a live stream
+
+FourCast connects a browser rundown to OBS Studio.
+
+https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html
+
+https://github.com/docxology/fourcast
+~~~
+
+## Suggested hashtags
+
+#Computational #OBSStudio #LiveProduction #MediaStudies
+
 ## Alt text
 
 - `papers/2026_FourCast/images/cover.webp` — Cover page of FourCast — What a cut can tell us about a live stream
@@ -29,10 +91,10 @@ Code: https://github.com/docxology/fourcast
 
 ## Images
 
-- `papers/2026_FourCast/images/cover.webp` — Cover page
-- `papers/2026_FourCast/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_FourCast/images/highlight-2.webp` — Page screenshot · page 23
-- `papers/2026_FourCast/images/highlight-3.webp` — Page screenshot · page 45
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_FourCast/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_FourCast/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 23](https://github.com/docxology/docxology/blob/main/papers/2026_FourCast/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 45](https://github.com/docxology/docxology/blob/main/papers/2026_FourCast/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

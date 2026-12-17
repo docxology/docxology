@@ -2,8 +2,6 @@ An Agentic Energy and Information Ledger
 
 A methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself.
 
-The paper's stated implications are documented in the linked work.
-
 Paper: https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html
 
 Code: https://github.com/docxology/agentic-energy-ledger

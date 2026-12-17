@@ -18,6 +18,58 @@ Implication: The reference compiles California's public-records ecosystem into a
 Paper: https://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html
 ```
 
+## Platform drafts
+
+### Bluesky · 236 characters
+
+~~~text
+California Public Records: A Technical and Legal Reference for the Post-AB 473 Era
+
+https://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html
+
+#CognitiveSecurity #CaliforniaPublicRecordsAct #OpenData #CKAN
+~~~
+
+### Mastodon · 466 characters
+
+~~~text
+California Public Records: A Technical and Legal Reference for the Post-AB 473 Era
+
+A technical and legal reference to California's public-records ecosystem, anchored by the California Public Records Act (CPRA), recodified by Assembly Bill 473 effective January 2023 to Government Code §§ 7920.000 et seq.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html
+
+#CognitiveSecurity #CaliforniaPublicRecordsAct #OpenData #CKAN
+~~~
+
+### LinkedIn · 880 characters
+
+~~~text
+California Public Records: A Technical and Legal Reference for the Post-AB 473 Era
+
+A technical and legal reference to California's public-records ecosystem, anchored by the California Public Records Act (CPRA), recodified by Assembly Bill 473 effective January 2023 to Government Code §§ 7920.000 et seq. and extended in practice through state and local open-data portals, request platforms, API frameworks (CKAN, Socrata, ArcGIS), metadata schemas, intergovernmental data-sharing surfaces, and exemption rules.
+
+Implication: The reference compiles California's public-records ecosystem into a machine-readable artifact: 22 CPRA statute sections, 17 portals, 7 exemption clusters and an 8-dataset OpenJustice taxonomy.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html
+
+#CognitiveSecurity #CaliforniaPublicRecordsAct #OpenData #CKAN
+~~~
+
+### X · 236 characters
+
+~~~text
+California Public Records: A Technical and Legal Reference for the Post-AB 473 Era
+
+https://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html
+
+#CognitiveSecurity #CaliforniaPublicRecordsAct #OpenData #CKAN
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #CaliforniaPublicRecordsAct #OpenData #CKAN
+
 ## Alt text
 
 - `papers/2026_CaliforniaPublicRecords/images/cover.webp` — Cover page of California Public Records: A Technical and Legal Reference for the Post-AB 473 Era
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTe
 
 ## Images
 
-- `papers/2026_CaliforniaPublicRecords/images/cover.webp` — Cover page
-- `papers/2026_CaliforniaPublicRecords/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_CaliforniaPublicRecords/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2026_CaliforniaPublicRecords/images/highlight-3.webp` — Highlight figure · page 7
-- `papers/2026_CaliforniaPublicRecords/images/highlight-4.webp` — Highlight figure · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_CaliforniaPublicRecords/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_CaliforniaPublicRecords/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_CaliforniaPublicRecords/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_CaliforniaPublicRecords/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_CaliforniaPublicRecords/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -18,6 +18,58 @@ Implication: The paper presents AEOS as a composable, versionable system for mod
 Paper: https://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html
 ```
 
+## Platform drafts
+
+### Bluesky · 256 characters
+
+~~~text
+An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons
+
+https://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html
+
+#ActiveInference #DecentralizedScience #DeSci #Science
+~~~
+
+### Mastodon · 399 characters
+
+~~~text
+An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons
+
+In this work, we examine science from the vantage points of blockchain technology and its connection to decentralized science (DeSci).
+
+Paper: https://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html
+
+#ActiveInference #DecentralizedScience #DeSci #Science
+~~~
+
+### LinkedIn · 1158 characters
+
+~~~text
+An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons
+
+In this work, we examine science from the vantage points of blockchain technology and its connection to decentralized science (DeSci). We consider science as a collective process using Active Inference, an integrative framework that models the cognitive processes of perception, planning, and action selection in terms of Bayesian probabilities and updating. We present the Active Entity Ontology for Science ( AEOS, available at coda.io/@active-inference-institute/active-entity-ontology-for-science-aeos ) as a composable and versionable system for modeling various science systems, using the Active Inference entity partitioning. Such DeSci systems are considered from the perspective of BOLTS (Business, Operations, Legal, Technical, Social).
+
+Implication: The paper presents AEOS as a composable, versionable system for modeling science systems using Active Inference entity partitioning.
+
+Paper: https://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html
+
+#ActiveInference #DecentralizedScience #DeSci #Science
+~~~
+
+### X · 256 characters
+
+~~~text
+An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons
+
+https://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDecentralized066.html
+
+#ActiveInference #DecentralizedScience #DeSci #Science
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #DecentralizedScience #DeSci #Science
+
 ## Alt text
 
 - `papers/2022_ActiveInferenceOntology/images/cover.webp` — Cover page of An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2022ActiveInferenceOntologyDe
 
 ## Images
 
-- `papers/2022_ActiveInferenceOntology/images/cover.webp` — Cover page
-- `papers/2022_ActiveInferenceOntology/images/highlight-1.webp` — Highlight figure · page 23
-- `papers/2022_ActiveInferenceOntology/images/highlight-2.webp` — Highlight figure · page 30
-- `papers/2022_ActiveInferenceOntology/images/highlight-3.webp` — Highlight figure · page 34
-- `papers/2022_ActiveInferenceOntology/images/highlight-4.webp` — Highlight figure · page 36
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_ActiveInferenceOntology/images/cover.webp) — cover.webp
+- [Highlight figure · page 23](https://github.com/docxology/docxology/blob/main/papers/2022_ActiveInferenceOntology/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 30](https://github.com/docxology/docxology/blob/main/papers/2022_ActiveInferenceOntology/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 34](https://github.com/docxology/docxology/blob/main/papers/2022_ActiveInferenceOntology/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 36](https://github.com/docxology/docxology/blob/main/papers/2022_ActiveInferenceOntology/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

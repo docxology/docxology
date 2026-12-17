@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026WhiteLineTypedLedger202.h
 Code: https://github.com/docxology/white_line
 ```
 
+## Platform drafts
+
+### Bluesky · 269 characters
+
+~~~text
+White Line: A Typed Ledger for the Edge of the Claim
+
+A typed ledger for absence: epistemic gaps, ethical restraint, and contemplative negative space.
+
+https://danielarifriedman.com/works/Friedman2026WhiteLineTypedLedger202.html
+
+https://github.com/docxology/white_line
+~~~
+
+### Mastodon · 457 characters
+
+~~~text
+White Line: A Typed Ledger for the Edge of the Claim
+
+A typed ledger for absence: epistemic gaps, ethical restraint, and contemplative negative space. It records what is missing, withheld, or unresolved under a total caution order, decays stale namings past their review horizons, and refuses to infer why anything is absent.
+
+Paper: https://danielarifriedman.com/works/Friedman2026WhiteLineTypedLedger202.html
+
+Code: https://github.com/docxology/white_line
+~~~
+
+### LinkedIn · 904 characters
+
+~~~text
+White Line: A Typed Ledger for the Edge of the Claim
+
+A typed ledger for absence: epistemic gaps, ethical restraint, and contemplative negative space. It records what is missing, withheld, or unresolved under a total caution order, decays stale namings past their review horizons, and refuses to infer why anything is absent. Withholding is recorded as a boundary, never mined as missing evidence. Subtitle: Keeping missing evidence, ethical boundaries, and open questions from becoming unsupported claims Code is MIT licensed; prose and figures are CC BY 4.0.
+
+Implication: Under the stated contract, no input can make an absence appear more settled than its most cautious observer reported (caution monotonicity).
+
+Paper: https://danielarifriedman.com/works/Friedman2026WhiteLineTypedLedger202.html
+
+Code: https://github.com/docxology/white_line
+
+#Computational #Absence #EpistemicGaps #MissingEvidence
+~~~
+
+### X · 269 characters
+
+~~~text
+White Line: A Typed Ledger for the Edge of the Claim
+
+A typed ledger for absence: epistemic gaps, ethical restraint, and contemplative negative space.
+
+https://danielarifriedman.com/works/Friedman2026WhiteLineTypedLedger202.html
+
+https://github.com/docxology/white_line
+~~~
+
+## Suggested hashtags
+
+#Computational #Absence #EpistemicGaps #MissingEvidence
+
 ## Alt text
 
 - `papers/2026_WhiteLine/images/cover.webp` — Cover page of White Line: A Typed Ledger for the Edge of the Claim
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/white_line
 
 ## Images
 
-- `papers/2026_WhiteLine/images/cover.webp` — Cover page
-- `papers/2026_WhiteLine/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_WhiteLine/images/highlight-2.webp` — Page screenshot · page 21
-- `papers/2026_WhiteLine/images/highlight-3.webp` — Page screenshot · page 41
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_WhiteLine/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_WhiteLine/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 21](https://github.com/docxology/docxology/blob/main/papers/2026_WhiteLine/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 41](https://github.com/docxology/docxology/blob/main/papers/2026_WhiteLine/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

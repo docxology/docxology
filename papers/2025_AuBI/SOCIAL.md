@@ -18,6 +18,58 @@ Implication: The authors argue that overlaying AI, decentralized infrastructure,
 Paper: https://danielarifriedman.com/works/Friedman2025AdaptiveBasicIncomeAuBI009.html
 ```
 
+## Platform drafts
+
+### Bluesky · 279 characters
+
+~~~text
+Adaptive Basic Income (AuBI): Integrating AI, Decentralized Infrastructure, and Active Inference for Next-Generation Economic Systems
+
+https://danielarifriedman.com/works/Friedman2025AdaptiveBasicIncomeAuBI009.html
+
+#Computational #AuBI #AdaptiveBasicIncome #UniversalBasicIncome
+~~~
+
+### Mastodon · 475 characters
+
+~~~text
+Adaptive Basic Income (AuBI): Integrating AI, Decentralized Infrastructure, and Active Inference for Next-Generation Economic Systems
+
+Universal Basic Income (UBI) is defined as a transformative economic policy designed to provide all citizens with a regular, unconditional sum of money, regardless of their circumstances.
+
+Paper: https://danielarifriedman.com/works/Friedman2025AdaptiveBasicIncomeAuBI009.html
+
+#Computational #AuBI #AdaptiveBasicIncome #UniversalBasicIncome
+~~~
+
+### LinkedIn · 1184 characters
+
+~~~text
+Adaptive Basic Income (AuBI): Integrating AI, Decentralized Infrastructure, and Active Inference for Next-Generation Economic Systems
+
+Universal Basic Income (UBI) is defined as a transformative economic policy designed to provide all citizens with a regular, unconditional sum of money, regardless of their circumstances. Here we argue that the overlay of several modern technologies on UBI can help enhance its relevance, effectiveness, and impact. We review applications of artificial intelligence (AI) and decentralized infrastructure in UBI application, and describe prospects for a cognitive ecosystems approach towards modeling. Here we describe a version 0.1 specification for an Adaptive (Universal) Basic Income system called AuBI, describing a systems engineering-grade toolkit/sandbox/design suite for specifying, modeling, and designing economic systems.
+
+Implication: The authors argue that overlaying AI, decentralized infrastructure, and Active Inference on UBI can enhance its relevance, effectiveness, and impact.
+
+Paper: https://danielarifriedman.com/works/Friedman2025AdaptiveBasicIncomeAuBI009.html
+
+#Computational #AuBI #AdaptiveBasicIncome #UniversalBasicIncome
+~~~
+
+### X · 279 characters
+
+~~~text
+Adaptive Basic Income (AuBI): Integrating AI, Decentralized Infrastructure, and Active Inference for Next-Generation Economic Systems
+
+https://danielarifriedman.com/works/Friedman2025AdaptiveBasicIncomeAuBI009.html
+
+#Computational #AuBI #AdaptiveBasicIncome #UniversalBasicIncome
+~~~
+
+## Suggested hashtags
+
+#Computational #AuBI #AdaptiveBasicIncome #UniversalBasicIncome
+
 ## Alt text
 
 - `papers/2025_AuBI/images/cover.webp` — Cover page of Adaptive Basic Income (AuBI): Integrating AI, Decentralized Infrastructure, and Active Inference for Next-Generation Economic Systems
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2025AdaptiveBasicIncomeAuBI00
 
 ## Images
 
-- `papers/2025_AuBI/images/cover.webp` — Cover page
-- `papers/2025_AuBI/images/highlight-1.webp` — Highlight figure · page 11
-- `papers/2025_AuBI/images/highlight-2.webp` — Highlight figure · page 12
-- `papers/2025_AuBI/images/highlight-3.webp` — Highlight figure · page 13
-- `papers/2025_AuBI/images/highlight-4.webp` — Highlight figure · page 14
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_AuBI/images/cover.webp) — cover.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2025_AuBI/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2025_AuBI/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2025_AuBI/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 14](https://github.com/docxology/docxology/blob/main/papers/2025_AuBI/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

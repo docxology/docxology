@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/docxology/template_gold_refinement",
     "full_text": "https://danielarifriedman.com/papers/2026_RefinementGold/full_text.md",
@@ -36,13 +36,13 @@
         "source_page": 8
       },
       {
-        "alt": "Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 9",
+        "alt": "Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 9 (image 1 of 2)",
         "caption": "Highlight figure · page 9",
         "path": "papers/2026_RefinementGold/images/highlight-3.webp",
         "source_page": 9
       },
       {
-        "alt": "Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 9",
+        "alt": "Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 9 (image 2 of 2)",
         "caption": "Highlight figure · page 9",
         "path": "papers/2026_RefinementGold/images/highlight-4.webp",
         "source_page": 9
@@ -55,8 +55,8 @@
       "papers/2026_RefinementGold/images/cover.webp": "Cover page of Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition",
       "papers/2026_RefinementGold/images/highlight-1.webp": "Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 7",
       "papers/2026_RefinementGold/images/highlight-2.webp": "Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 8",
-      "papers/2026_RefinementGold/images/highlight-3.webp": "Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 9",
-      "papers/2026_RefinementGold/images/highlight-4.webp": "Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 9"
+      "papers/2026_RefinementGold/images/highlight-3.webp": "Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 9 (image 1 of 2)",
+      "papers/2026_RefinementGold/images/highlight-4.webp": "Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 9 (image 2 of 2)"
     },
     "hashtags": [
       "#Computational",
@@ -66,18 +66,18 @@
     ],
     "implications": "Implication: The reported purity value is a local descriptive validation state, not an externally validated quality measurement.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Refinement%20of%20Gold%3A%20A%20Metallurgical%20Analogy%20for%20Scientific%20Manuscript%20Composition%0A%0AThis%20template%20exemplar%20maps%20gold-refining%20stages%20onto%20a%20scientific%20manuscript%20pipeline%20and%20describes%20deterministic%20token%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RefinementGoldMetallurgicalAnalogy177.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Refinement%20of%20Gold%3A%20A%20Metallurgical%20Analogy%20for%20Scientific%20Manuscript%20Composition%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RefinementGoldMetallurgicalAnalogy177.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ftemplate_gold_refinement%0A%0A%23Computational%20%23GoldRefining%20%23ManuscriptComposition%20%23MegaMadlib",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RefinementGoldMetallurgicalAnalogy177.html",
-      "x": "https://twitter.com/intent/tweet?text=Refinement%20of%20Gold%3A%20A%20Metallurgical%20Analogy%20for%20Scientific%20Manuscript%20Composition%0A%0AThis%20template%20exemplar%20maps%20gold-refining%20stages%20onto%20a%20scientific%20manuscript%20pipeline%20and%20describes%20deterministic%20token%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RefinementGoldMetallurgicalAnalogy177.html"
+      "x": "https://twitter.com/intent/tweet?text=Refinement%20of%20Gold%3A%20A%20Metallurgical%20Analogy%20for%20Scientific%20Manuscript%20Composition%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RefinementGoldMetallurgicalAnalogy177.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ftemplate_gold_refinement"
     },
     "platforms": {
-      "bluesky": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition\n\nThis template exemplar maps gold-refining stages onto a scientific manuscript pipeline and describes deterministic token…\n\nhttps://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html",
-      "linkedin": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition\n\nThis template exemplar maps gold-refining stages onto a scientific manuscript pipeline and describes deterministic token selection, equation-backed formalisms and a project-local claim assay. Its purity and karat vocabulary summarizes configured local validation states rather than external manuscript quality. The deposited edition reports its own contribution checks; external empirical validation of manuscript-quality metrics remains future work, and this catalog review does not rerun the pipeline.\n\nImplication: The reported purity value is a local descriptive validation state, not an externally validated quality measurement.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html\n\nCode: https://github.com/docxology/template_gold_refinement",
-      "mastodon": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition\n\nThis template exemplar maps gold-refining stages onto a scientific manuscript pipeline and describes deterministic token selection, equation-backed formalisms and a project-local claim assay.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html\n\nCode: https://github.com/docxology/template_gold_refinement",
-      "x": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition\n\nThis template exemplar maps gold-refining stages onto a scientific manuscript pipeline and describes…\n\nhttps://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html"
+      "bluesky": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition\n\nhttps://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html\n\nhttps://github.com/docxology/template_gold_refinement\n\n#Computational #GoldRefining #ManuscriptComposition #MegaMadlib",
+      "linkedin": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition\n\nThis template exemplar maps gold-refining stages onto a scientific manuscript pipeline and describes deterministic token selection, equation-backed formalisms and a project-local claim assay. Its purity and karat vocabulary summarizes configured local validation states rather than external manuscript quality. The deposited edition reports its own contribution checks; external empirical validation of manuscript-quality metrics remains future work, and this catalog review does not rerun the pipeline.\n\nImplication: The reported purity value is a local descriptive validation state, not an externally validated quality measurement.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html\n\nCode: https://github.com/docxology/template_gold_refinement\n\n#Computational #GoldRefining #ManuscriptComposition #MegaMadlib",
+      "mastodon": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition\n\nThis template exemplar maps gold-refining stages onto a scientific manuscript pipeline and describes deterministic token selection, equation-backed formalisms and a project-local claim assay.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html\n\nCode: https://github.com/docxology/template_gold_refinement\n\n#Computational #GoldRefining #ManuscriptComposition #MegaMadlib",
+      "x": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition\n\nhttps://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html\n\nhttps://github.com/docxology/template_gold_refinement"
     },
     "post": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition\n\nThis template exemplar maps gold-refining stages onto a scientific manuscript pipeline and describes deterministic token selection, equation-backed formalisms and a project-local claim assay. Its purity and karat vocabulary summarizes configured local validation states rather than external manuscript quality. The deposited edition reports its own contribution checks; external empirical validation of manuscript-quality metrics remains future work, and this catalog review does not rerun the pipeline.\n\nImplication: The reported purity value is a local descriptive validation state, not an externally validated quality measurement.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html\n\nCode: https://github.com/docxology/template_gold_refinement",
-    "short_post": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition\n\nThis template exemplar maps gold-refining stages onto a scientific manuscript pipeline and describes deterministic token…\n\nhttps://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html",
+    "short_post": "Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition\n\nhttps://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html\n\nhttps://github.com/docxology/template_gold_refinement\n\n#Computational #GoldRefining #ManuscriptComposition #MegaMadlib",
     "summary": "This template exemplar maps gold-refining stages onto a scientific manuscript pipeline and describes deterministic token selection, equation-backed formalisms and a project-local claim assay. Its purity and karat vocabulary summarizes configured local validation states rather than external manuscript quality. The deposited edition reports its own contribution checks; external empirical validation of manuscript-quality metrics remains future work, and this catalog review does not rerun the pipeline."
   },
   "structured": {

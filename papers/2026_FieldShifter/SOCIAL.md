@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResea
 Code: https://github.com/ActiveInferenceInstitute/FieldShifter
 ```
 
+## Platform drafts
+
+### Bluesky · 296 characters
+
+~~~text
+FieldShifter: Directed research transfer across 31 fields
+
+Can a research method from one field be formulated as a testable proposal in another?
+
+https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html
+
+https://github.com/ActiveInferenceInstitute/FieldShifter
+~~~
+
+### Mastodon · 435 characters
+
+~~~text
+FieldShifter: Directed research transfer across 31 fields
+
+Can a research method from one field be formulated as a testable proposal in another? FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html
+
+Code: https://github.com/ActiveInferenceInstitute/FieldShifter
+~~~
+
+### LinkedIn · 925 characters
+
+~~~text
+FieldShifter: Directed research transfer across 31 fields
+
+Can a research method from one field be formulated as a testable proposal in another? FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs. The OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant proposal draft for each pair. It verifies artifacts against recorded content digests, word counts and stage prerequisites.
+
+Implication: The paper specifies a prospective blinded comparison with a target-only baseline to assess whether supplying a source field improves proposal testability.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html
+
+Code: https://github.com/ActiveInferenceInstitute/FieldShifter
+
+#Computational #DomainShifting #ResearchSoftware #ResearchIdeation
+~~~
+
+### X · 238 characters
+
+~~~text
+FieldShifter: Directed research transfer across 31 fields
+
+Can a research method from one field be formulated as a testable proposal in another?
+
+https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html
+~~~
+
+## Suggested hashtags
+
+#Computational #DomainShifting #ResearchSoftware #ResearchIdeation
+
 ## Alt text
 
 - `papers/2026_FieldShifter/images/cover.webp` — Cover page of FieldShifter: Directed research transfer across 31 fields
@@ -30,11 +86,11 @@ Code: https://github.com/ActiveInferenceInstitute/FieldShifter
 
 ## Images
 
-- `papers/2026_FieldShifter/images/cover.webp` — Cover page
-- `papers/2026_FieldShifter/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_FieldShifter/images/highlight-2.webp` — Highlight figure · page 2
-- `papers/2026_FieldShifter/images/highlight-3.webp` — Highlight figure · page 3
-- `papers/2026_FieldShifter/images/highlight-4.webp` — Highlight figure · page 4
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_FieldShifter/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_FieldShifter/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_FieldShifter/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2026_FieldShifter/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2026_FieldShifter/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

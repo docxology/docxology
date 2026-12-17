@@ -18,13 +18,65 @@ Implication: The authors argue that workers in dependent-lineage systems are not
 Paper: https://danielarifriedman.com/works/Friedman2017TwoLineagesThatNeed102.html
 ```
 
+## Platform drafts
+
+### Bluesky · 254 characters
+
+~~~text
+Two lineages that need each other
+
+Dependent-lineage ant species challenge conventional assumptions about colony genetic structure and its relationship to colony-level behavior.
+
+https://danielarifriedman.com/works/Friedman2017TwoLineagesThatNeed102.html
+~~~
+
+### Mastodon · 321 characters
+
+~~~text
+Two lineages that need each other
+
+Dependent-lineage ant species challenge conventional assumptions about colony genetic structure and its relationship to colony-level behavior.
+
+Paper: https://danielarifriedman.com/works/Friedman2017TwoLineagesThatNeed102.html
+
+#Entomology #DependentLineage #MatingSystems #Pogonomyrmex
+~~~
+
+### LinkedIn · 530 characters
+
+~~~text
+Two lineages that need each other
+
+Dependent-lineage ant species challenge conventional assumptions about colony genetic structure and its relationship to colony-level behavior.
+
+Implication: The authors argue that workers in dependent-lineage systems are not hybrids in the usual sense, because both lineages contribute to colonies of a single species that cannot persist without both.
+
+Paper: https://danielarifriedman.com/works/Friedman2017TwoLineagesThatNeed102.html
+
+#Entomology #DependentLineage #MatingSystems #Pogonomyrmex
+~~~
+
+### X · 254 characters
+
+~~~text
+Two lineages that need each other
+
+Dependent-lineage ant species challenge conventional assumptions about colony genetic structure and its relationship to colony-level behavior.
+
+https://danielarifriedman.com/works/Friedman2017TwoLineagesThatNeed102.html
+~~~
+
+## Suggested hashtags
+
+#Entomology #DependentLineage #MatingSystems #Pogonomyrmex
+
 ## Alt text
 
 - `papers/2017_TwoLineages/images/cover.webp` — Cover page of Two lineages that need each other
 
 ## Images
 
-- `papers/2017_TwoLineages/images/cover.webp` — Cover page
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2017_TwoLineages/images/cover.webp) — cover.webp
 
 ## Structured
 

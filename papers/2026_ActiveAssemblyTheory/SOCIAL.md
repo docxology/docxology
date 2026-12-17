@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveAssemblyTheoryPract
 Code: https://github.com/docxology/active_assembly_theory_and_practice
 ```
 
+## Platform drafts
+
+### Bluesky · 235 characters
+
+~~~text
+Active Assembly Theory and Practice
+
+Assembly traces can support explicit probabilistic inference without being treated as recovered program meaning.
+
+https://danielarifriedman.com/works/Friedman2026ActiveAssemblyTheoryPractice228.html
+~~~
+
+### Mastodon · 383 characters
+
+~~~text
+Active Assembly Theory and Practice
+
+Assembly traces can support explicit probabilistic inference without being treated as recovered program meaning.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveAssemblyTheoryPractice228.html
+
+Code: https://github.com/docxology/active_assembly_theory_and_practice
+
+#Computational #ActiveInference #AssemblyAnalysis #GenerativeModels
+~~~
+
+### LinkedIn · 1162 characters
+
+~~~text
+Active Assembly Theory and Practice
+
+Assembly traces can support explicit probabilistic inference without being treated as recovered program meaning. Active Assembly Theory and Practice makes that distinction executable: transparent x86-64 fixtures are decoded with Capstone, traced under bounded Unicorn emulation, and mapped to typed observations that distinguish missing, unseen, and unsupported evidence. Two Generalized Notation Notation (GNN) specifications define passive-phase and prospective sensor models whose tensors drive real pymdp execution. A native categorical Julia/RxInfer companion consumes the passive model's same parameters (Friedman 2026; Heins et al 2022; Bagaev et al 2023).
+
+Implication: In prospective sensing, the deterministic agent selects the dynamic sensor (p=0.476 vs static=0.261, idle=0.263) before fixture evidence is acquired, separating accumulator and bitwise hypotheses upon observation.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveAssemblyTheoryPractice228.html
+
+Code: https://github.com/docxology/active_assembly_theory_and_practice
+
+#Computational #ActiveInference #AssemblyAnalysis #GenerativeModels
+~~~
+
+### X · 235 characters
+
+~~~text
+Active Assembly Theory and Practice
+
+Assembly traces can support explicit probabilistic inference without being treated as recovered program meaning.
+
+https://danielarifriedman.com/works/Friedman2026ActiveAssemblyTheoryPractice228.html
+~~~
+
+## Suggested hashtags
+
+#Computational #ActiveInference #AssemblyAnalysis #GenerativeModels
+
 ## Alt text
 
 - `papers/2026_ActiveAssemblyTheory/images/cover.webp` — Cover page of Active Assembly Theory and Practice
@@ -29,10 +85,10 @@ Code: https://github.com/docxology/active_assembly_theory_and_practice
 
 ## Images
 
-- `papers/2026_ActiveAssemblyTheory/images/cover.webp` — Cover page
-- `papers/2026_ActiveAssemblyTheory/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ActiveAssemblyTheory/images/highlight-2.webp` — Page screenshot · page 45
-- `papers/2026_ActiveAssemblyTheory/images/highlight-3.webp` — Page screenshot · page 90
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveAssemblyTheory/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveAssemblyTheory/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 45](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveAssemblyTheory/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 90](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveAssemblyTheory/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -18,21 +18,73 @@ Implication: A total of 134 CHC compounds were identified across the representat
 Paper: https://danielarifriedman.com/works/Friedman2024ChemicalTranscriptomicDiversityDo032.html
 ```
 
+## Platform drafts
+
+### Bluesky · 272 characters
+
+~~~text
+Chemical and transcriptomic diversity do not correlate with ascending levels of social complexity in the insect order Blattodea
+
+https://danielarifriedman.com/works/Friedman2024ChemicalTranscriptomicDiversityDo032.html
+
+#Entomology #Blattodea #CockroachDiversity #Termites
+~~~
+
+### Mastodon · 479 characters
+
+~~~text
+Chemical and transcriptomic diversity do not correlate with ascending levels of social complexity in the insect order Blattodea
+
+This paper examines cockroach (Blattodea) diversity, ecology, and evolutionary biology. Blattodea encompass cockroaches and termites, representing a major insect order with diverse ecological roles.
+
+Paper: https://danielarifriedman.com/works/Friedman2024ChemicalTranscriptomicDiversityDo032.html
+
+#Entomology #Blattodea #CockroachDiversity #Termites
+~~~
+
+### LinkedIn · 595 characters
+
+~~~text
+Chemical and transcriptomic diversity do not correlate with ascending levels of social complexity in the insect order Blattodea
+
+This paper examines cockroach (Blattodea) diversity, ecology, and evolutionary biology. Blattodea encompass cockroaches and termites, representing a major insect order with diverse ecological roles.
+
+Implication: A total of 134 CHC compounds were identified across the representative termite and cockroach species.
+
+Paper: https://danielarifriedman.com/works/Friedman2024ChemicalTranscriptomicDiversityDo032.html
+
+#Entomology #Blattodea #CockroachDiversity #Termites
+~~~
+
+### X · 272 characters
+
+~~~text
+Chemical and transcriptomic diversity do not correlate with ascending levels of social complexity in the insect order Blattodea
+
+https://danielarifriedman.com/works/Friedman2024ChemicalTranscriptomicDiversityDo032.html
+
+#Entomology #Blattodea #CockroachDiversity #Termites
+~~~
+
+## Suggested hashtags
+
+#Entomology #Blattodea #CockroachDiversity #Termites
+
 ## Alt text
 
 - `papers/2024_BlattodeaDiversity/images/cover.webp` — Cover page of Chemical and transcriptomic diversity do not correlate with ascending levels of social complexity in the insect order Blattodea
 - `papers/2024_BlattodeaDiversity/images/highlight-1.webp` — Figure from Chemical and transcriptomic diversity do not correlate with ascending levels of social complexity in the insect order Blattodea, page 3
 - `papers/2024_BlattodeaDiversity/images/highlight-2.webp` — Figure from Chemical and transcriptomic diversity do not correlate with ascending levels of social complexity in the insect order Blattodea, page 6
-- `papers/2024_BlattodeaDiversity/images/highlight-3.webp` — Figure from Chemical and transcriptomic diversity do not correlate with ascending levels of social complexity in the insect order Blattodea, page 7
-- `papers/2024_BlattodeaDiversity/images/highlight-4.webp` — Figure from Chemical and transcriptomic diversity do not correlate with ascending levels of social complexity in the insect order Blattodea, page 7
+- `papers/2024_BlattodeaDiversity/images/highlight-3.webp` — Figure from Chemical and transcriptomic diversity do not correlate with ascending levels of social complexity in the insect order Blattodea, page 7 (image 1 of 2)
+- `papers/2024_BlattodeaDiversity/images/highlight-4.webp` — Figure from Chemical and transcriptomic diversity do not correlate with ascending levels of social complexity in the insect order Blattodea, page 7 (image 2 of 2)
 
 ## Images
 
-- `papers/2024_BlattodeaDiversity/images/cover.webp` — Cover page
-- `papers/2024_BlattodeaDiversity/images/highlight-1.webp` — Highlight figure · page 3
-- `papers/2024_BlattodeaDiversity/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2024_BlattodeaDiversity/images/highlight-3.webp` — Highlight figure · page 7
-- `papers/2024_BlattodeaDiversity/images/highlight-4.webp` — Highlight figure · page 7
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_BlattodeaDiversity/images/cover.webp) — cover.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2024_BlattodeaDiversity/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2024_BlattodeaDiversity/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2024_BlattodeaDiversity/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2024_BlattodeaDiversity/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/docxology/enactive_inference_model",
     "full_text": "https://danielarifriedman.com/papers/2025_Thoughtseeds/full_text.md",
@@ -24,19 +24,19 @@
     },
     "highlights": [
       {
-        "alt": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4",
+        "alt": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4 (image 1 of 3)",
         "caption": "Highlight figure · page 4",
         "path": "papers/2025_Thoughtseeds/images/highlight-1.webp",
         "source_page": 4
       },
       {
-        "alt": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4",
+        "alt": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4 (image 2 of 3)",
         "caption": "Highlight figure · page 4",
         "path": "papers/2025_Thoughtseeds/images/highlight-2.webp",
         "source_page": 4
       },
       {
-        "alt": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4",
+        "alt": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4 (image 3 of 3)",
         "caption": "Highlight figure · page 4",
         "path": "papers/2025_Thoughtseeds/images/highlight-3.webp",
         "source_page": 4
@@ -53,9 +53,9 @@
   "social": {
     "alt_text": {
       "papers/2025_Thoughtseeds/images/cover.webp": "Cover page of Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States",
-      "papers/2025_Thoughtseeds/images/highlight-1.webp": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4",
-      "papers/2025_Thoughtseeds/images/highlight-2.webp": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4",
-      "papers/2025_Thoughtseeds/images/highlight-3.webp": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4",
+      "papers/2025_Thoughtseeds/images/highlight-1.webp": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4 (image 1 of 3)",
+      "papers/2025_Thoughtseeds/images/highlight-2.webp": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4 (image 2 of 3)",
+      "papers/2025_Thoughtseeds/images/highlight-3.webp": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4 (image 3 of 3)",
       "papers/2025_Thoughtseeds/images/highlight-4.webp": "Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 6"
     },
     "hashtags": [
@@ -66,18 +66,18 @@
     ],
     "implications": "Implication: Four meditation states (breath_control, mind_wandering, meta_awareness, redirect_breath) emerge from thoughtseed interactions rather than being hard-coded.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Thoughtseeds%3A%20A%20Hierarchical%20and%20Agentic%20Framework%20for%20Investigating%20Thought%20Dynamics%20in%20Meditative%20States%0A%0AThoughtseeds%20presents%20a%20hierarchical%20and%20agentic%20framework%20for%20investigating%20thought%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ThoughtseedsHierarchicalAgenticFramework027.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Thoughtseeds%3A%20A%20Hierarchical%20and%20Agentic%20Framework%20for%20Investigating%20Thought%20Dynamics%20in%20Meditative%20States%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ThoughtseedsHierarchicalAgenticFramework027.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fenactive_inference_model",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ThoughtseedsHierarchicalAgenticFramework027.html",
-      "x": "https://twitter.com/intent/tweet?text=Thoughtseeds%3A%20A%20Hierarchical%20and%20Agentic%20Framework%20for%20Investigating%20Thought%20Dynamics%20in%20Meditative%20States%0A%0AThoughtseeds%20presents%20a%20hierarchical%20and%20agentic%20framework%20for%20investigating%20thought%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ThoughtseedsHierarchicalAgenticFramework027.html"
+      "x": "https://twitter.com/intent/tweet?text=Thoughtseeds%3A%20A%20Hierarchical%20and%20Agentic%20Framework%20for%20Investigating%20Thought%20Dynamics%20in%20Meditative%20States%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ThoughtseedsHierarchicalAgenticFramework027.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fenactive_inference_model"
     },
     "platforms": {
-      "bluesky": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States\n\nThoughtseeds presents a hierarchical and agentic framework for investigating thought…\n\nhttps://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html",
-      "linkedin": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States\n\nThoughtseeds presents a hierarchical and agentic framework for investigating thought dynamics in meditative states.\n\nImplication: Four meditation states (breath_control, mind_wandering, meta_awareness, redirect_breath) emerge from thoughtseed interactions rather than being hard-coded.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html\n\nCode: https://github.com/docxology/enactive_inference_model",
-      "mastodon": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States\n\nThoughtseeds presents a hierarchical and agentic framework for investigating thought dynamics in meditative states.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html\n\nCode: https://github.com/docxology/enactive_inference_model",
-      "x": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States\n\nThoughtseeds presents a hierarchical and agentic framework for…\n\nhttps://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html"
+      "bluesky": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States\n\nhttps://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html\n\nhttps://github.com/docxology/enactive_inference_model",
+      "linkedin": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States\n\nThoughtseeds presents a hierarchical and agentic framework for investigating thought dynamics in meditative states.\n\nImplication: Four meditation states (breath_control, mind_wandering, meta_awareness, redirect_breath) emerge from thoughtseed interactions rather than being hard-coded.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html\n\nCode: https://github.com/docxology/enactive_inference_model\n\n#ActiveInference #Thoughtseeds #Meditation #ThoughtDynamics",
+      "mastodon": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States\n\nThoughtseeds presents a hierarchical and agentic framework for investigating thought dynamics in meditative states.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html\n\nCode: https://github.com/docxology/enactive_inference_model\n\n#ActiveInference #Thoughtseeds #Meditation #ThoughtDynamics",
+      "x": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States\n\nhttps://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html\n\nhttps://github.com/docxology/enactive_inference_model"
     },
     "post": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States\n\nThoughtseeds presents a hierarchical and agentic framework for investigating thought dynamics in meditative states.\n\nImplication: Four meditation states (breath_control, mind_wandering, meta_awareness, redirect_breath) emerge from thoughtseed interactions rather than being hard-coded.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html\n\nCode: https://github.com/docxology/enactive_inference_model",
-    "short_post": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States\n\nThoughtseeds presents a hierarchical and agentic framework for investigating thought…\n\nhttps://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html",
+    "short_post": "Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States\n\nhttps://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html\n\nhttps://github.com/docxology/enactive_inference_model",
     "summary": "Thoughtseeds presents a hierarchical and agentic framework for investigating thought dynamics in meditative states."
   },
   "structured": {

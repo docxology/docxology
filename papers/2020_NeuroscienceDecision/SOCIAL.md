@@ -18,6 +18,56 @@ Implication: Hanks argues free will is better approached as "To what extent do w
 Paper: https://danielarifriedman.com/works/Friedman2020NeuroscienceDecisionMakingInterview091.html
 ```
 
+## Platform drafts
+
+### Bluesky · 286 characters
+
+~~~text
+The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.
+
+https://danielarifriedman.com/works/Friedman2020NeuroscienceDecisionMakingInterview091.html
+
+#GeneticsBiomedical #DecisionMaking #ComputationalNeuroscience #BayesianBrain
+~~~
+
+### Mastodon · 429 characters
+
+~~~text
+The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.
+
+In this interview, Professor Tim Hanks discusses topics related to neuroscience, decision making, philosophy, and science as a career.
+
+Paper: https://danielarifriedman.com/works/Friedman2020NeuroscienceDecisionMakingInterview091.html
+
+#GeneticsBiomedical #DecisionMaking #ComputationalNeuroscience #BayesianBrain
+~~~
+
+### LinkedIn · 599 characters
+
+~~~text
+The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.
+
+In this interview, Professor Tim Hanks discusses topics related to neuroscience, decision making, philosophy, and science as a career.
+
+Implication: Hanks argues free will is better approached as "To what extent do we have free will?", answerable by describing the neural mechanisms underlying decisions.
+
+Paper: https://danielarifriedman.com/works/Friedman2020NeuroscienceDecisionMakingInterview091.html
+
+#GeneticsBiomedical #DecisionMaking #ComputationalNeuroscience #BayesianBrain
+~~~
+
+### X · 207 characters
+
+~~~text
+The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.
+
+https://danielarifriedman.com/works/Friedman2020NeuroscienceDecisionMakingInterview091.html
+~~~
+
+## Suggested hashtags
+
+#GeneticsBiomedical #DecisionMaking #ComputationalNeuroscience #BayesianBrain
+
 ## Alt text
 
 - `papers/2020_NeuroscienceDecision/images/cover.webp` — Cover page of The Neuroscience of Decision Making. An interview of Timothy Hanks by Alexandra Mikhailova and Daniel A. Friedman.
@@ -27,10 +77,10 @@ Paper: https://danielarifriedman.com/works/Friedman2020NeuroscienceDecisionMakin
 
 ## Images
 
-- `papers/2020_NeuroscienceDecision/images/cover.webp` — Cover page
-- `papers/2020_NeuroscienceDecision/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2020_NeuroscienceDecision/images/highlight-2.webp` — Page screenshot · page 7
-- `papers/2020_NeuroscienceDecision/images/highlight-3.webp` — Page screenshot · page 13
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_NeuroscienceDecision/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2020_NeuroscienceDecision/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 7](https://github.com/docxology/docxology/blob/main/papers/2020_NeuroscienceDecision/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 13](https://github.com/docxology/docxology/blob/main/papers/2020_NeuroscienceDecision/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -18,17 +18,69 @@ Implication: The authors argue that the typology of particular kinds in the targ
 Paper: https://danielarifriedman.com/works/Friedman2023GuidedTourThroughSpaces045.html
 ```
 
+## Platform drafts
+
+### Bluesky · 265 characters
+
+~~~text
+A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”
+
+https://danielarifriedman.com/works/Friedman2023GuidedTourThroughSpaces045.html
+
+#ActiveInference #PathIntegrals #ParticularKinds #Mindspace
+~~~
+
+### Mastodon · 458 characters
+
+~~~text
+A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”
+
+This comment on Friston et al.'s 'Path integrals, particular kinds, and strange things' connects the typology of particular kinds to Aaron Sloman's 1984 project of mapping 'mindspace'.
+
+Paper: https://danielarifriedman.com/works/Friedman2023GuidedTourThroughSpaces045.html
+
+#ActiveInference #PathIntegrals #ParticularKinds #Mindspace
+~~~
+
+### LinkedIn · 627 characters
+
+~~~text
+A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”
+
+This comment on Friston et al.'s 'Path integrals, particular kinds, and strange things' connects the typology of particular kinds to Aaron Sloman's 1984 project of mapping 'mindspace'.
+
+Implication: The authors argue that the typology of particular kinds in the target paper can be seen as a possible contribution to mapping the space of possible minds.
+
+Paper: https://danielarifriedman.com/works/Friedman2023GuidedTourThroughSpaces045.html
+
+#ActiveInference #PathIntegrals #ParticularKinds #Mindspace
+~~~
+
+### X · 265 characters
+
+~~~text
+A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”
+
+https://danielarifriedman.com/works/Friedman2023GuidedTourThroughSpaces045.html
+
+#ActiveInference #PathIntegrals #ParticularKinds #Mindspace
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #PathIntegrals #ParticularKinds #Mindspace
+
 ## Alt text
 
 - `papers/2023_GuidedTourMinds/images/cover.webp` — Cover page of A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”
-- `papers/2023_GuidedTourMinds/images/highlight-1.webp` — Figure from A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”, page 1
-- `papers/2023_GuidedTourMinds/images/highlight-2.webp` — Figure from A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”, page 1
+- `papers/2023_GuidedTourMinds/images/highlight-1.webp` — Figure from A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”, page 1 (image 1 of 2)
+- `papers/2023_GuidedTourMinds/images/highlight-2.webp` — Figure from A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”, page 1 (image 2 of 2)
 
 ## Images
 
-- `papers/2023_GuidedTourMinds/images/cover.webp` — Cover page
-- `papers/2023_GuidedTourMinds/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2023_GuidedTourMinds/images/highlight-2.webp` — Highlight figure · page 1
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_GuidedTourMinds/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_GuidedTourMinds/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_GuidedTourMinds/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

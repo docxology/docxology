@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026BeforePragmatismHadName00
 Code: https://github.com/docxology/pragmatism_blake
 ```
 
+## Platform drafts
+
+### Bluesky · 264 characters
+
+~~~text
+Before Pragmatism Had a Name: Blake's "America A Prophecy" Anticipates American Anticipatory Epistemology
+
+https://danielarifriedman.com/works/Friedman2026BeforePragmatismHadName003.html
+
+https://github.com/docxology/pragmatism_blake
+
+#ArtSynergetics #WilliamBlake
+~~~
+
+### Mastodon · 404 characters
+
+~~~text
+Before Pragmatism Had a Name: Blake's "America A Prophecy" Anticipates American Anticipatory Epistemology
+
+Before Pragmatism Had a Name examines how William Blake's America: A Prophecy anticipates American anticipatory epistemology.
+
+Paper: https://danielarifriedman.com/works/Friedman2026BeforePragmatismHadName003.html
+
+Code: https://github.com/docxology/pragmatism_blake
+
+#ArtSynergetics #WilliamBlake
+~~~
+
+### LinkedIn · 859 characters
+
+~~~text
+Before Pragmatism Had a Name: Blake's "America A Prophecy" Anticipates American Anticipatory Epistemology
+
+Before Pragmatism Had a Name examines how William Blake's America: A Prophecy anticipates American anticipatory epistemology. The paper identifies six structural convergences between Blake's prophetic vision and pragmatist philosophy, arguing that Blake's visionary epistemology prefigures key concepts in American pragmatism (Peirce, Dewey, James) before the formal emergence of the pragmatist tradition.
+
+Implication: The paper maps Orc's revolutionary fire to Peirce's irritation of doubt, and the Thirteen Angels' collective transformation to Mead's socially constituted self.
+
+Paper: https://danielarifriedman.com/works/Friedman2026BeforePragmatismHadName003.html
+
+Code: https://github.com/docxology/pragmatism_blake
+
+#ArtSynergetics #WilliamBlake
+~~~
+
+### X · 264 characters
+
+~~~text
+Before Pragmatism Had a Name: Blake's "America A Prophecy" Anticipates American Anticipatory Epistemology
+
+https://danielarifriedman.com/works/Friedman2026BeforePragmatismHadName003.html
+
+https://github.com/docxology/pragmatism_blake
+
+#ArtSynergetics #WilliamBlake
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics #WilliamBlake
+
 ## Alt text
 
 - `papers/2026_BeforePragmatism/images/cover.webp` — Cover page of Before Pragmatism Had a Name: Blake's "America A Prophecy" Anticipates American Anticipatory Epistemology
@@ -30,11 +90,11 @@ Code: https://github.com/docxology/pragmatism_blake
 
 ## Images
 
-- `papers/2026_BeforePragmatism/images/cover.webp` — Cover page
-- `papers/2026_BeforePragmatism/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_BeforePragmatism/images/highlight-2.webp` — Highlight figure · page 8
-- `papers/2026_BeforePragmatism/images/highlight-3.webp` — Highlight figure · page 9
-- `papers/2026_BeforePragmatism/images/highlight-4.webp` — Highlight figure · page 10
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_BeforePragmatism/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_BeforePragmatism/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_BeforePragmatism/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_BeforePragmatism/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2026_BeforePragmatism/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

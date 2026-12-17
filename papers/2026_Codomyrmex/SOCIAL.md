@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcolo
 Code: https://github.com/docxology/codomyrmex
 ```
 
+## Platform drafts
+
+### Bluesky · 299 characters
+
+~~~text
+Codomyrmex: An Artificial Ecology for Agentic Software Development
+
+Agentic software can preserve task state while still forgetting the consequences of prior actions.
+
+https://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcologyAgentic206.html
+
+https://github.com/docxology/codomyrmex
+~~~
+
+### Mastodon · 365 characters
+
+~~~text
+Codomyrmex: An Artificial Ecology for Agentic Software Development
+
+Agentic software can preserve task state while still forgetting the consequences of prior actions.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcologyAgentic206.html
+
+Code: https://github.com/docxology/codomyrmex
+
+#Computational #AiAgents #ModelContextProtocol #Mcp
+~~~
+
+### LinkedIn · 1025 characters
+
+~~~text
+Codomyrmex: An Artificial Ecology for Agentic Software Development
+
+Agentic software can preserve task state while still forgetting the consequences of prior actions. Codomyrmex studies a narrow control-plane question: after a caller reports a failed action at one software location, can the system deterministically increase friction for a materially similar proposal at that location without changing an unrelated target? Its Colony Control Plane records consequence reports and couples them to target-indexed signal pressure, agent trust, role labels, resource accounting, adversarial checks, and an explicit EXECUTE/HOLD/REFUSE gate. The implementation comprises 8 cooperating subsystems.
+
+Implication: The scoped Colony Kernel surface has 819 passing tests with 76.6% branch coverage, 0 Ruff errors, and 0 ty diagnostics.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcologyAgentic206.html
+
+Code: https://github.com/docxology/codomyrmex
+
+#Computational #AiAgents #ModelContextProtocol #Mcp
+~~~
+
+### X · 258 characters
+
+~~~text
+Codomyrmex: An Artificial Ecology for Agentic Software Development
+
+Agentic software can preserve task state while still forgetting the consequences of prior actions.
+
+https://danielarifriedman.com/works/Friedman2026CodomyrmexArtificialEcologyAgentic206.html
+~~~
+
+## Suggested hashtags
+
+#Computational #AiAgents #ModelContextProtocol #Mcp
+
 ## Alt text
 
 - `papers/2026_Codomyrmex/images/cover.webp` — Cover page of Codomyrmex: An Artificial Ecology for Agentic Software Development
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/codomyrmex
 
 ## Images
 
-- `papers/2026_Codomyrmex/images/cover.webp` — Cover page
-- `papers/2026_Codomyrmex/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_Codomyrmex/images/highlight-2.webp` — Page screenshot · page 39
-- `papers/2026_Codomyrmex/images/highlight-3.webp` — Page screenshot · page 78
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_Codomyrmex/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_Codomyrmex/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 39](https://github.com/docxology/docxology/blob/main/papers/2026_Codomyrmex/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 78](https://github.com/docxology/docxology/blob/main/papers/2026_Codomyrmex/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

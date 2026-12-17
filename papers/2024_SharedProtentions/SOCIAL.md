@@ -18,6 +18,58 @@ Implication: Replacing the trivial interface with a hom over all agents' blanket
 Paper: https://danielarifriedman.com/works/Friedman2024SharedProtentionsMultiAgent040.html
 ```
 
+## Platform drafts
+
+### Bluesky · 241 characters
+
+~~~text
+Shared Protentions in Multi-Agent Active Inference
+
+We develop the concept of shared protentions—shared anticipatory states—in multi-agent Active Inference.
+
+https://danielarifriedman.com/works/Friedman2024SharedProtentionsMultiAgent040.html
+~~~
+
+### Mastodon · 311 characters
+
+~~~text
+Shared Protentions in Multi-Agent Active Inference
+
+We develop the concept of shared protentions—shared anticipatory states—in multi-agent Active Inference.
+
+Paper: https://danielarifriedman.com/works/Friedman2024SharedProtentionsMultiAgent040.html
+
+#ActiveInference #SharedProtentions #MultiAgent #Anticipation
+~~~
+
+### LinkedIn · 532 characters
+
+~~~text
+Shared Protentions in Multi-Agent Active Inference
+
+We develop the concept of shared protentions—shared anticipatory states—in multi-agent Active Inference.
+
+Implication: Replacing the trivial interface with a hom over all agents' blankets yields agents that predict their own and companions' actions plus the environment's response, a starting point for formal theory of mind.
+
+Paper: https://danielarifriedman.com/works/Friedman2024SharedProtentionsMultiAgent040.html
+
+#ActiveInference #SharedProtentions #MultiAgent #Anticipation
+~~~
+
+### X · 241 characters
+
+~~~text
+Shared Protentions in Multi-Agent Active Inference
+
+We develop the concept of shared protentions—shared anticipatory states—in multi-agent Active Inference.
+
+https://danielarifriedman.com/works/Friedman2024SharedProtentionsMultiAgent040.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #SharedProtentions #MultiAgent #Anticipation
+
 ## Alt text
 
 - `papers/2024_SharedProtentions/images/cover.webp` — Cover page of Shared Protentions in Multi-Agent Active Inference
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2024SharedProtentionsMultiAge
 
 ## Images
 
-- `papers/2024_SharedProtentions/images/cover.webp` — Cover page
-- `papers/2024_SharedProtentions/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2024_SharedProtentions/images/highlight-2.webp` — Page screenshot · page 9
-- `papers/2024_SharedProtentions/images/highlight-3.webp` — Page screenshot · page 17
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_SharedProtentions/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2024_SharedProtentions/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 9](https://github.com/docxology/docxology/blob/main/papers/2024_SharedProtentions/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 17](https://github.com/docxology/docxology/blob/main/papers/2024_SharedProtentions/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

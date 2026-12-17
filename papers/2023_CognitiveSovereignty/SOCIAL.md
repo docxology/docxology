@@ -18,6 +18,58 @@ Implication: Asserts that realized epistemic agency is grounded in the enacted p
 Paper: https://danielarifriedman.com/works/Friedman2023CognitiveSovereigntyActiveInference051.html
 ```
 
+## Platform drafts
+
+### Bluesky · 267 characters
+
+~~~text
+Cognitive Sovereignty & Active Inference in the State of Exception
+
+This paper provides an analysis of Giorgio Agamben's book Homo Sacer in the tradition of Active Inference.
+
+https://danielarifriedman.com/works/Friedman2023CognitiveSovereigntyActiveInference051.html
+~~~
+
+### Mastodon · 454 characters
+
+~~~text
+Cognitive Sovereignty & Active Inference in the State of Exception
+
+This paper provides an analysis of Giorgio Agamben's book Homo Sacer in the tradition of Active Inference. Homo Sacer articulates the relationship between bare life and political existence in Western politics and metaphysics.
+
+Paper: https://danielarifriedman.com/works/Friedman2023CognitiveSovereigntyActiveInference051.html
+
+#CognitiveSecurity #ActiveInference #HomoSacer #Biopolitics
+~~~
+
+### LinkedIn · 962 characters
+
+~~~text
+Cognitive Sovereignty & Active Inference in the State of Exception
+
+This paper provides an analysis of Giorgio Agamben's book Homo Sacer in the tradition of Active Inference. Homo Sacer articulates the relationship between bare life and political existence in Western politics and metaphysics. Agamben argues that politics is founded on the inclusive exclusion of bare life, where natural biological life – the physiology and cognition of the body – is politicized only through its exclusion as an exception. Drawing on Aristotle's definition of man as a political animal, Agamben traces the historical development of this structure and its continuation in modern biopolitics.
+
+Implication: Asserts that realized epistemic agency is grounded in the enacted policy selection of the cognitive sovereign.
+
+Paper: https://danielarifriedman.com/works/Friedman2023CognitiveSovereigntyActiveInference051.html
+
+#CognitiveSecurity #ActiveInference #HomoSacer #Biopolitics
+~~~
+
+### X · 267 characters
+
+~~~text
+Cognitive Sovereignty & Active Inference in the State of Exception
+
+This paper provides an analysis of Giorgio Agamben's book Homo Sacer in the tradition of Active Inference.
+
+https://danielarifriedman.com/works/Friedman2023CognitiveSovereigntyActiveInference051.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #ActiveInference #HomoSacer #Biopolitics
+
 ## Alt text
 
 - `papers/2023_CognitiveSovereignty/images/cover.webp` — Cover page of Cognitive Sovereignty & Active Inference in the State of Exception
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2023CognitiveSovereigntyActiv
 
 ## Images
 
-- `papers/2023_CognitiveSovereignty/images/cover.webp` — Cover page
-- `papers/2023_CognitiveSovereignty/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2023_CognitiveSovereignty/images/highlight-2.webp` — Page screenshot · page 10
-- `papers/2023_CognitiveSovereignty/images/highlight-3.webp` — Page screenshot · page 19
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_CognitiveSovereignty/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2023_CognitiveSovereignty/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 10](https://github.com/docxology/docxology/blob/main/papers/2023_CognitiveSovereignty/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 19](https://github.com/docxology/docxology/blob/main/papers/2023_CognitiveSovereignty/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

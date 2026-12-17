@@ -18,17 +18,63 @@ Implication: Hypothesizes that leukemia, multiple myeloma, myelodysplastic and a
 Paper: https://danielarifriedman.com/works/Friedman2015CouldEhrlichialInfectionCause107.html
 ```
 
+## Platform drafts
+
+### Bluesky · 256 characters
+
+~~~text
+Could ehrlichial infection cause some of the changes associated with leukemia, myelodysplastic diseases and autoimmune disorders, and offer antibiotic treatment options?
+
+https://danielarifriedman.com/works/Friedman2015CouldEhrlichialInfectionCause107.html
+~~~
+
+### Mastodon · 309 characters
+
+~~~text
+Could ehrlichial infection cause some of the changes associated with leukemia, myelodysplastic diseases and autoimmune disorders, and offer antibiotic treatment options?
+
+https://danielarifriedman.com/works/Friedman2015CouldEhrlichialInfectionCause107.html
+
+#GeneticsBiomedical #Ehrlichia #Anaplasma #Leukemia
+~~~
+
+### LinkedIn · 1167 characters
+
+~~~text
+Could ehrlichial infection cause some of the changes associated with leukemia, myelodysplastic diseases and autoimmune disorders, and offer antibiotic treatment options?
+
+We hypothesize that a large group of medical conditions of unknown etiology including leukemia, multiple myeloma, myelodysplastic and autoimmune disorders, may be associated with or caused by an obscure group of intracellular obligate parasitic bacteria named Ehrlichia/Anaplasma (EA). Ensconced in the stem cells of the bone marrow, EA may disrupt the normal development and function of many of the cells of immunity, manifesting itself as different syndromes. Recent studies of the activity of EA suggest direct effects on the immune system consistent with the manifestations of leukemia. We reference here three leukemia patients with direct or indirect evidence of EA infection.
+
+Implication: Hypothesizes that leukemia, multiple myeloma, myelodysplastic and autoimmune disorders may be associated with or caused by Ehrlichia/Anaplasma bacteria.
+
+Paper: https://danielarifriedman.com/works/Friedman2015CouldEhrlichialInfectionCause107.html
+
+#GeneticsBiomedical #Ehrlichia #Anaplasma #Leukemia
+~~~
+
+### X · 256 characters
+
+~~~text
+Could ehrlichial infection cause some of the changes associated with leukemia, myelodysplastic diseases and autoimmune disorders, and offer antibiotic treatment options?
+
+https://danielarifriedman.com/works/Friedman2015CouldEhrlichialInfectionCause107.html
+~~~
+
+## Suggested hashtags
+
+#GeneticsBiomedical #Ehrlichia #Anaplasma #Leukemia
+
 ## Alt text
 
 - `papers/2015_EhrlichialInfection/images/cover.webp` — Cover page of Could ehrlichial infection cause some of the changes associated with leukemia, myelodysplastic diseases and autoimmune disorders, and offer antibiotic treatment options?
-- `papers/2015_EhrlichialInfection/images/highlight-1.webp` — Figure from Could ehrlichial infection cause some of the changes associated with leukemia, myelodysplastic diseases and autoimmune disorders, and offer antibiotic treatment options?, page 1
-- `papers/2015_EhrlichialInfection/images/highlight-2.webp` — Figure from Could ehrlichial infection cause some of the changes associated with leukemia, myelodysplastic diseases and autoimmune disorders, and offer antibiotic treatment options?, page 1
+- `papers/2015_EhrlichialInfection/images/highlight-1.webp` — Figure from Could ehrlichial infection cause some of the changes associated with leukemia, myelodysplastic diseases and autoimmune disorders, and offer antibiotic treatment options?, page 1 (image 1 of 2)
+- `papers/2015_EhrlichialInfection/images/highlight-2.webp` — Figure from Could ehrlichial infection cause some of the changes associated with leukemia, myelodysplastic diseases and autoimmune disorders, and offer antibiotic treatment options?, page 1 (image 2 of 2)
 
 ## Images
 
-- `papers/2015_EhrlichialInfection/images/cover.webp` — Cover page
-- `papers/2015_EhrlichialInfection/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2015_EhrlichialInfection/images/highlight-2.webp` — Highlight figure · page 1
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2015_EhrlichialInfection/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2015_EhrlichialInfection/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2015_EhrlichialInfection/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

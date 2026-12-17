@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLit
 Code: https://github.com/docxology/template_advanced_literature_review
 ```
 
+## Platform drafts
+
+### Bluesky · 291 characters
+
+~~~text
+A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
+
+The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus.
+
+https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html
+~~~
+
+### Mastodon · 465 characters
+
+~~~text
+A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
+
+The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html
+
+Code: https://github.com/docxology/template_advanced_literature_review
+~~~
+
+### LinkedIn · 718 characters
+
+~~~text
+A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
+
+The methods manuscript presents a configurable literature-review pipeline using a synthetic exoplanet-atmosphere corpus. It describes source-aware retrieval, multi-phase review, and optional language-model analysis.
+
+Implication: The de-duplicated corpus contains 46 records spanning 2000–2023, with a 6.76% compound annual growth rate, a 2.1-year doubling time, and a 2023 peak of 9 records.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html
+
+Code: https://github.com/docxology/template_advanced_literature_review
+
+#Computational #LiteratureReview #EvidenceProvenance #ExoplanetAtmospheres
+~~~
+
+### X · 235 characters
+
+~~~text
+A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
+
+https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html
+
+https://github.com/docxology/template_advanced_literature_review
+~~~
+
+## Suggested hashtags
+
+#Computational #LiteratureReview #EvidenceProvenance #ExoplanetAtmospheres
+
 ## Alt text
 
 - `papers/2026_ExoplanetReviewPipeline/images/cover.webp` — Cover page of A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres
@@ -30,11 +84,11 @@ Code: https://github.com/docxology/template_advanced_literature_review
 
 ## Images
 
-- `papers/2026_ExoplanetReviewPipeline/images/cover.webp` — Cover page
-- `papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp` — Highlight figure · page 16
-- `papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp` — Highlight figure · page 17
-- `papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp` — Highlight figure · page 18
-- `papers/2026_ExoplanetReviewPipeline/images/highlight-4.webp` — Highlight figure · page 19
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ExoplanetReviewPipeline/images/cover.webp) — cover.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_ExoplanetReviewPipeline/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 17](https://github.com/docxology/docxology/blob/main/papers/2026_ExoplanetReviewPipeline/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 18](https://github.com/docxology/docxology/blob/main/papers/2026_ExoplanetReviewPipeline/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 19](https://github.com/docxology/docxology/blob/main/papers/2026_ExoplanetReviewPipeline/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

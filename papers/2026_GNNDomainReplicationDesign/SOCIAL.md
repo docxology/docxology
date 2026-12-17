@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainReplicationDesig
 Code: https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design
 ```
 
+## Platform drafts
+
+### Bluesky · 297 characters
+
+~~~text
+Replication design under cohort overlap and selective disclosure
+
+Two simulations test the value of learning about shared cohorts before funding a replication and accounting for registered sites that never report.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainReplicationDesign275.html
+~~~
+
+### Mastodon · 468 characters
+
+~~~text
+Replication design under cohort overlap and selective disclosure
+
+Two simulations test the value of learning about shared cohorts before funding a replication and accounting for registered sites that never report.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainReplicationDesign275.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### LinkedIn · 570 characters
+
+~~~text
+Replication design under cohort overlap and selective disclosure
+
+Two simulations test the value of learning about shared cohorts before funding a replication and accounting for registered sites that never report.
+
+Implication: All 512 funding comparisons tied under stress, including when the audit arrived sooner.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainReplicationDesign275.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### X · 223 characters
+
+~~~text
+Replication design under cohort overlap and selective disclosure
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainReplicationDesign275.html
+
+https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+
 ## Alt text
 
 - `papers/2026_GNNDomainReplicationDesign/images/cover.webp` — Cover page of Replication design under cohort overlap and selective disclosure
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design
 
 ## Images
 
-- `papers/2026_GNNDomainReplicationDesign/images/cover.webp` — Cover page
-- `papers/2026_GNNDomainReplicationDesign/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNDomainReplicationDesign/images/highlight-2.webp` — Page screenshot · page 14
-- `papers/2026_GNNDomainReplicationDesign/images/highlight-3.webp` — Page screenshot · page 27
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainReplicationDesign/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainReplicationDesign/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainReplicationDesign/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainReplicationDesign/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

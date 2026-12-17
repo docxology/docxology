@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2025MarkdownDecisionProcessFr
 Code: https://github.com/docxology/markdown_decision_process
 ```
 
+## Platform drafts
+
+### Bluesky · 253 characters
+
+~~~text
+Markdown Decision Process: A Framework for Probabilistic Document Analysis and Optimization
+
+https://danielarifriedman.com/works/Friedman2025MarkdownDecisionProcessFramework015.html
+
+https://github.com/docxology/markdown_decision_process
+
+#Computational
+~~~
+
+### Mastodon · 465 characters
+
+~~~text
+Markdown Decision Process: A Framework for Probabilistic Document Analysis and Optimization
+
+The Markdown Decision Process (MDP) framework treats Markdown documents as stochastic decision processes, enabling intelligent analysis, generation, and optimization through probabilistic modeling.
+
+Paper: https://danielarifriedman.com/works/Friedman2025MarkdownDecisionProcessFramework015.html
+
+Code: https://github.com/docxology/markdown_decision_process
+
+#Computational
+~~~
+
+### LinkedIn · 790 characters
+
+~~~text
+Markdown Decision Process: A Framework for Probabilistic Document Analysis and Optimization
+
+The Markdown Decision Process (MDP) framework treats Markdown documents as stochastic decision processes, enabling intelligent analysis, generation, and optimization through probabilistic modeling. Drawing from Markov Decision Process and POMDP theory, the framework operates at Marr's three levels: computational, algorithmic, and implementational.
+
+Implication: The paper reports higher structural similarity for MarkChain than baselines, with higher-order chains performing better at the cost of longer generation time.
+
+Paper: https://danielarifriedman.com/works/Friedman2025MarkdownDecisionProcessFramework015.html
+
+Code: https://github.com/docxology/markdown_decision_process
+
+#Computational
+~~~
+
+### X · 253 characters
+
+~~~text
+Markdown Decision Process: A Framework for Probabilistic Document Analysis and Optimization
+
+https://danielarifriedman.com/works/Friedman2025MarkdownDecisionProcessFramework015.html
+
+https://github.com/docxology/markdown_decision_process
+
+#Computational
+~~~
+
+## Suggested hashtags
+
+#Computational
+
 ## Alt text
 
 - `papers/2025_MarkdownDecisionProcess/images/cover.webp` — Cover page of Markdown Decision Process: A Framework for Probabilistic Document Analysis and Optimization
@@ -29,10 +89,10 @@ Code: https://github.com/docxology/markdown_decision_process
 
 ## Images
 
-- `papers/2025_MarkdownDecisionProcess/images/cover.webp` — Cover page
-- `papers/2025_MarkdownDecisionProcess/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2025_MarkdownDecisionProcess/images/highlight-2.webp` — Page screenshot · page 44
-- `papers/2025_MarkdownDecisionProcess/images/highlight-3.webp` — Page screenshot · page 88
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_MarkdownDecisionProcess/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_MarkdownDecisionProcess/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 44](https://github.com/docxology/docxology/blob/main/papers/2025_MarkdownDecisionProcess/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 88](https://github.com/docxology/docxology/blob/main/papers/2025_MarkdownDecisionProcess/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

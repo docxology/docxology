@@ -838,6 +838,17 @@ def render(generated_at: str | None = None) -> str:
                 "content": " ".join([title, summary, *tags]),
             }
         )
+    from build_work_years import year_archive_paths
+
+    for path in year_archive_paths(works)[1:]:
+        year = Path(path).stem
+        title = f"Publications from {year}"
+        summary = f"Browse papers first published in {year}, with citations and social media kits."
+        items.append({
+            "id": f"page:work-year-{year}", "type": "page", "title": title,
+            "url": "/" + path, "summary": summary, "tags": [year, "year archives"],
+            "content": f"{title} {summary}",
+        })
     items.extend(work_item(work, enrichments) for work in works)
     items.extend(software_item(repo) for repo in software)
     items.extend(

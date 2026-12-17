@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/docxology/template_autopoiesis",
     "full_text": "https://danielarifriedman.com/papers/2026_AutopoieticProjectGeneration/full_text.md",
@@ -30,13 +30,13 @@
         "source_page": 1
       },
       {
-        "alt": "Figure from Autopoietic Project Generation, page 9",
+        "alt": "Figure from Autopoietic Project Generation, page 9 (image 1 of 2)",
         "caption": "Highlight figure · page 9",
         "path": "papers/2026_AutopoieticProjectGeneration/images/highlight-2.webp",
         "source_page": 9
       },
       {
-        "alt": "Figure from Autopoietic Project Generation, page 9",
+        "alt": "Figure from Autopoietic Project Generation, page 9 (image 2 of 2)",
         "caption": "Highlight figure · page 9",
         "path": "papers/2026_AutopoieticProjectGeneration/images/highlight-3.webp",
         "source_page": 9
@@ -54,8 +54,8 @@
     "alt_text": {
       "papers/2026_AutopoieticProjectGeneration/images/cover.webp": "Cover page of Autopoietic Project Generation",
       "papers/2026_AutopoieticProjectGeneration/images/highlight-1.webp": "Figure from Autopoietic Project Generation, page 1",
-      "papers/2026_AutopoieticProjectGeneration/images/highlight-2.webp": "Figure from Autopoietic Project Generation, page 9",
-      "papers/2026_AutopoieticProjectGeneration/images/highlight-3.webp": "Figure from Autopoietic Project Generation, page 9",
+      "papers/2026_AutopoieticProjectGeneration/images/highlight-2.webp": "Figure from Autopoietic Project Generation, page 9 (image 1 of 2)",
+      "papers/2026_AutopoieticProjectGeneration/images/highlight-3.webp": "Figure from Autopoietic Project Generation, page 9 (image 2 of 2)",
       "papers/2026_AutopoieticProjectGeneration/images/highlight-4.webp": "Figure from Autopoietic Project Generation, page 10"
     },
     "hashtags": [
@@ -66,18 +66,18 @@
     ],
     "implications": "Implication: The grammar's nominal product space is 360 cells but only 45 are effective once the 3 presentation/sealing reserved slots are excluded; both are reported.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Autopoietic%20Project%20Generation%0A%0Atemplate_autopoiesis%20is%20a%20combinatoric%20grammar%20that%20deterministically%20generates%20whole%20runnable%20projects%20%E2%80%94%20not%20files%20or%20snippets%2C%20but%20complete%2C%20independently%20testable%20child%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AutopoieticProjectGeneration185.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Autopoietic%20Project%20Generation%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AutopoieticProjectGeneration185.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ftemplate_autopoiesis%0A%0A%23Computational%20%23Autopoiesis%20%23CombinatoricGrammar%20%23DeterministicGeneration",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AutopoieticProjectGeneration185.html",
-      "x": "https://twitter.com/intent/tweet?text=Autopoietic%20Project%20Generation%0A%0Atemplate_autopoiesis%20is%20a%20combinatoric%20grammar%20that%20deterministically%20generates%20whole%20runnable%20projects%20%E2%80%94%20not%20files%20or%20snippets%2C%20but%20complete%2C%20independently%20testable%20child%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AutopoieticProjectGeneration185.html"
+      "x": "https://twitter.com/intent/tweet?text=Autopoietic%20Project%20Generation%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AutopoieticProjectGeneration185.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ftemplate_autopoiesis%0A%0A%23Computational%20%23Autopoiesis%20%23CombinatoricGrammar%20%23DeterministicGeneration"
     },
     "platforms": {
-      "bluesky": "Autopoietic Project Generation\n\ntemplate_autopoiesis is a combinatoric grammar that deterministically generates whole runnable projects — not files or snippets, but complete, independently testable child…\n\nhttps://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html",
-      "linkedin": "Autopoietic Project Generation\n\ntemplate_autopoiesis is a combinatoric grammar that deterministically generates whole runnable projects — not files or snippets, but complete, independently testable child repositories with their own kernel source, tests, analysis entry point, and manuscript. A single integer seed plus a grammar of orthogonal slots (primitive domain, analytical track, section set, and three presentation/provenance slots) selects one child from a combinatoric product space of 360 nominal (45 content-distinct) configurations, via a SHA-256 digest of the seed and slot identity — with no random-number generator anywhere in the expansion path. Project generators routinely claim completeness, determinism, and traceability without making any of the three independently checkable.\n\nImplication: The grammar's nominal product space is 360 cells but only 45 are effective once the 3 presentation/sealing reserved slots are excluded; both are reported.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html\n\nCode: https://github.com/docxology/template_autopoiesis",
+      "bluesky": "Autopoietic Project Generation\n\nhttps://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html\n\nhttps://github.com/docxology/template_autopoiesis\n\n#Computational #Autopoiesis #CombinatoricGrammar #DeterministicGeneration",
+      "linkedin": "Autopoietic Project Generation\n\ntemplate_autopoiesis is a combinatoric grammar that deterministically generates whole runnable projects — not files or snippets, but complete, independently testable child repositories with their own kernel source, tests, analysis entry point, and manuscript. A single integer seed plus a grammar of orthogonal slots (primitive domain, analytical track, section set, and three presentation/provenance slots) selects one child from a combinatoric product space of 360 nominal (45 content-distinct) configurations, via a SHA-256 digest of the seed and slot identity — with no random-number generator anywhere in the expansion path. Project generators routinely claim completeness, determinism, and traceability without making any of the three independently checkable.\n\nImplication: The grammar's nominal product space is 360 cells but only 45 are effective once the 3 presentation/sealing reserved slots are excluded; both are reported.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html\n\nCode: https://github.com/docxology/template_autopoiesis\n\n#Computational #Autopoiesis #CombinatoricGrammar #DeterministicGeneration",
       "mastodon": "Autopoietic Project Generation\n\ntemplate_autopoiesis is a combinatoric grammar that deterministically generates whole runnable projects — not files or snippets, but complete, independently testable child repositories with their own kernel source, tests, analysis entry point, and manuscript.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html\n\nCode: https://github.com/docxology/template_autopoiesis",
-      "x": "Autopoietic Project Generation\n\ntemplate_autopoiesis is a combinatoric grammar that deterministically generates whole runnable projects — not files or snippets, but complete, independently…\n\nhttps://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html"
+      "x": "Autopoietic Project Generation\n\nhttps://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html\n\nhttps://github.com/docxology/template_autopoiesis\n\n#Computational #Autopoiesis #CombinatoricGrammar #DeterministicGeneration"
     },
     "post": "Autopoietic Project Generation\n\ntemplate_autopoiesis is a combinatoric grammar that deterministically generates whole runnable projects — not files or snippets, but complete, independently testable child repositories with their own kernel source, tests, analysis entry point, and manuscript. A single integer seed plus a grammar of orthogonal slots (primitive domain, analytical track, section set, and three presentation/provenance slots) selects one child from a combinatoric product space of 360 nominal (45 content-distinct) configurations, via a SHA-256 digest of the seed and slot identity — with no random-number generator anywhere in the expansion path. Project generators routinely claim completeness, determinism, and traceability without making any of the three independently checkable.\n\nImplication: The grammar's nominal product space is 360 cells but only 45 are effective once the 3 presentation/sealing reserved slots are excluded; both are reported.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html\n\nCode: https://github.com/docxology/template_autopoiesis",
-    "short_post": "Autopoietic Project Generation\n\ntemplate_autopoiesis is a combinatoric grammar that deterministically generates whole runnable projects — not files or snippets, but complete, independently testable child…\n\nhttps://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html",
+    "short_post": "Autopoietic Project Generation\n\nhttps://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html\n\nhttps://github.com/docxology/template_autopoiesis\n\n#Computational #Autopoiesis #CombinatoricGrammar #DeterministicGeneration",
     "summary": "template_autopoiesis is a combinatoric grammar that deterministically generates whole runnable projects — not files or snippets, but complete, independently testable child repositories with their own kernel source, tests, analysis entry point, and manuscript. A single integer seed plus a grammar of orthogonal slots (primitive domain, analytical track, section set, and three presentation/provenance slots) selects one child from a combinatoric product space of 360 nominal (45 content-distinct) configurations, via a SHA-256 digest of the seed and slot identity — with no random-number generator anywhere in the expansion path. Project generators routinely claim completeness, determinism, and traceability without making any of the three independently checkable."
   },
   "structured": {

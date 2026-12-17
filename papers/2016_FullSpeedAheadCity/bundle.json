@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -11,44 +11,19 @@
   },
   "media": {
     "attachments": [
-      "papers/2016_FullSpeedAheadCity/images/cover.webp",
-      "papers/2016_FullSpeedAheadCity/images/highlight-1.webp",
-      "papers/2016_FullSpeedAheadCity/images/highlight-2.webp",
-      "papers/2016_FullSpeedAheadCity/images/highlight-3.webp"
+      "papers/2016_FullSpeedAheadCity/images/cover.webp"
     ],
     "cover": {
       "alt": "Cover page of Full speed ahead to the City on the Hill",
       "caption": "Cover page",
       "path": "papers/2016_FullSpeedAheadCity/images/cover.webp"
     },
-    "highlights": [
-      {
-        "alt": "Figure from Full speed ahead to the City on the Hill",
-        "caption": "Highlight figure",
-        "path": "papers/2016_FullSpeedAheadCity/images/highlight-1.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from Full speed ahead to the City on the Hill",
-        "caption": "Highlight figure",
-        "path": "papers/2016_FullSpeedAheadCity/images/highlight-2.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from Full speed ahead to the City on the Hill",
-        "caption": "Highlight figure",
-        "path": "papers/2016_FullSpeedAheadCity/images/highlight-3.webp",
-        "source_page": null
-      }
-    ]
+    "highlights": []
   },
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2016_FullSpeedAheadCity/images/cover.webp": "Cover page of Full speed ahead to the City on the Hill",
-      "papers/2016_FullSpeedAheadCity/images/highlight-1.webp": "Figure from Full speed ahead to the City on the Hill",
-      "papers/2016_FullSpeedAheadCity/images/highlight-2.webp": "Figure from Full speed ahead to the City on the Hill",
-      "papers/2016_FullSpeedAheadCity/images/highlight-3.webp": "Figure from Full speed ahead to the City on the Hill"
+      "papers/2016_FullSpeedAheadCity/images/cover.webp": "Cover page of Full speed ahead to the City on the Hill"
     },
     "hashtags": [
       "#AIIEcosystem",
@@ -58,18 +33,18 @@
     ],
     "implications": "Implication: The publisher classifies the item as a Letter in the Ingenuity: NextGen's Vision collection.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Full%20speed%20ahead%20to%20the%20City%20on%20the%20Hill%0A%0AA%20four-page%20Science%20Letter%20in%20the%20Ingenuity%3A%20NextGen%27s%20Vision%20collection%2C%20edited%20by%20Jennifer%20Sills%2C%20that%20combines%20short%20responses%20on%20how%20science%20can%20prepare%20for%20a%20mostly%20urban%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016FullSpeedAheadCity156.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Full%20speed%20ahead%20to%20the%20City%20on%20the%20Hill%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016FullSpeedAheadCity156.html%0A%0A%23AIIEcosystem%20%23UrbanFutures%20%23NextGenVoices%20%23SciencePolicy",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016FullSpeedAheadCity156.html",
-      "x": "https://twitter.com/intent/tweet?text=Full%20speed%20ahead%20to%20the%20City%20on%20the%20Hill%0A%0AA%20four-page%20Science%20Letter%20in%20the%20Ingenuity%3A%20NextGen%27s%20Vision%20collection%2C%20edited%20by%20Jennifer%20Sills%2C%20that%20combines%20short%20responses%20on%20how%20science%20can%20prepare%20for%20a%20mostly%20urban%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016FullSpeedAheadCity156.html"
+      "x": "https://twitter.com/intent/tweet?text=Full%20speed%20ahead%20to%20the%20City%20on%20the%20Hill%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2016FullSpeedAheadCity156.html%0A%0A%23AIIEcosystem%20%23UrbanFutures%20%23NextGenVoices%20%23SciencePolicy"
     },
     "platforms": {
-      "bluesky": "Full speed ahead to the City on the Hill\n\nA four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare for a mostly urban…\n\nhttps://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html",
-      "linkedin": "Full speed ahead to the City on the Hill\n\nA four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare for a mostly urban future.\n\nImplication: The publisher classifies the item as a Letter in the Ingenuity: NextGen's Vision collection.\n\nPaper: https://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html",
-      "mastodon": "Full speed ahead to the City on the Hill\n\nA four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare for a mostly urban future.\n\nPaper: https://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html",
-      "x": "Full speed ahead to the City on the Hill\n\nA four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare…\n\nhttps://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html"
+      "bluesky": "Full speed ahead to the City on the Hill\n\nhttps://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html\n\n#AIIEcosystem #UrbanFutures #NextGenVoices #SciencePolicy",
+      "linkedin": "Full speed ahead to the City on the Hill\n\nA four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare for a mostly urban future.\n\nImplication: The publisher classifies the item as a Letter in the Ingenuity: NextGen's Vision collection.\n\nPaper: https://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html\n\n#AIIEcosystem #UrbanFutures #NextGenVoices #SciencePolicy",
+      "mastodon": "Full speed ahead to the City on the Hill\n\nA four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare for a mostly urban future.\n\nPaper: https://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html\n\n#AIIEcosystem #UrbanFutures #NextGenVoices #SciencePolicy",
+      "x": "Full speed ahead to the City on the Hill\n\nhttps://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html\n\n#AIIEcosystem #UrbanFutures #NextGenVoices #SciencePolicy"
     },
     "post": "Full speed ahead to the City on the Hill\n\nA four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare for a mostly urban future.\n\nImplication: The publisher classifies the item as a Letter in the Ingenuity: NextGen's Vision collection.\n\nPaper: https://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html",
-    "short_post": "Full speed ahead to the City on the Hill\n\nA four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare for a mostly urban…\n\nhttps://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html",
+    "short_post": "Full speed ahead to the City on the Hill\n\nhttps://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html\n\n#AIIEcosystem #UrbanFutures #NextGenVoices #SciencePolicy",
     "summary": "A four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare for a mostly urban future."
   },
   "structured": {

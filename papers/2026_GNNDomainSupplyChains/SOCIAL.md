@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.
 Code: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains
 ```
 
+## Platform drafts
+
+### Bluesky · 263 characters
+
+~~~text
+The value of demand reports and substitution in inventory control
+
+Simulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html
+~~~
+
+### Mastodon · 429 characters
+
+~~~text
+The value of demand reports and substitution in inventory control
+
+Simulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### LinkedIn · 543 characters
+
+~~~text
+The value of demand reports and substitution in inventory control
+
+Simulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.
+
+Implication: Both policy comparisons tied in all 512 stressed worlds per study, with identical recorded outputs.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### X · 263 characters
+
+~~~text
+The value of demand reports and substitution in inventory control
+
+Simulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+
 ## Alt text
 
 - `papers/2026_GNNDomainSupplyChains/images/cover.webp` — Cover page of The value of demand reports and substitution in inventory control
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains
 
 ## Images
 
-- `papers/2026_GNNDomainSupplyChains/images/cover.webp` — Cover page
-- `papers/2026_GNNDomainSupplyChains/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNDomainSupplyChains/images/highlight-2.webp` — Page screenshot · page 11
-- `papers/2026_GNNDomainSupplyChains/images/highlight-3.webp` — Page screenshot · page 22
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainSupplyChains/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainSupplyChains/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainSupplyChains/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainSupplyChains/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

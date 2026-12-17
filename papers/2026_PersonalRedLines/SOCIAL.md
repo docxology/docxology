@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026PersonalRedLinesDevelopme
 Code: https://github.com/docxology/red_line
 ```
 
+## Platform drafts
+
+### Bluesky · 270 characters
+
+~~~text
+Personal Red Lines for Development
+
+A versioned, evidence-gated personal security boundary and explicit No document for dual-use development work.
+
+https://danielarifriedman.com/works/Friedman2026PersonalRedLinesDevelopment203.html
+
+https://github.com/docxology/red_line
+~~~
+
+### Mastodon · 482 characters
+
+~~~text
+Personal Red Lines for Development
+
+A versioned, evidence-gated personal security boundary and explicit No document for dual-use development work. It requires a complete, reviewable action intake before returning compliance, distinguishes outside-scope work from compliance, and records uncertainty as a blocking result rather than a permission.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PersonalRedLinesDevelopment203.html
+
+Code: https://github.com/docxology/red_line
+~~~
+
+### LinkedIn · 986 characters
+
+~~~text
+Personal Red Lines for Development
+
+A versioned, evidence-gated personal security boundary and explicit No document for dual-use development work. It requires a complete, reviewable action intake before returning compliance, distinguishes outside-scope work from compliance, and records uncertainty as a blocking result rather than a permission. It is a personal auditability aid, not enforcement, legal compliance, semantic safety classification, or external certification. Subtitle: An Evidence-Gated Personal Security Boundary and Explicit No Document for Dual-Use Development Code is MIT licensed; prose and figures are CC BY 4.0.
+
+Implication: Every intake is classified into one of five categories; missing, self-asserted, unverified, stale or contradicted context cannot produce COMPLIANT.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PersonalRedLinesDevelopment203.html
+
+Code: https://github.com/docxology/red_line
+
+#CognitiveSecurity #RedLines #AIGovernance #DualUse
+~~~
+
+### X · 270 characters
+
+~~~text
+Personal Red Lines for Development
+
+A versioned, evidence-gated personal security boundary and explicit No document for dual-use development work.
+
+https://danielarifriedman.com/works/Friedman2026PersonalRedLinesDevelopment203.html
+
+https://github.com/docxology/red_line
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #RedLines #AIGovernance #DualUse
+
 ## Alt text
 
 - `papers/2026_PersonalRedLines/images/cover.webp` — Cover page of Personal Red Lines for Development
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/red_line
 
 ## Images
 
-- `papers/2026_PersonalRedLines/images/cover.webp` — Cover page
-- `papers/2026_PersonalRedLines/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_PersonalRedLines/images/highlight-2.webp` — Page screenshot · page 26
-- `papers/2026_PersonalRedLines/images/highlight-3.webp` — Page screenshot · page 52
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_PersonalRedLines/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_PersonalRedLines/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 26](https://github.com/docxology/docxology/blob/main/papers/2026_PersonalRedLines/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 52](https://github.com/docxology/docxology/blob/main/papers/2026_PersonalRedLines/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

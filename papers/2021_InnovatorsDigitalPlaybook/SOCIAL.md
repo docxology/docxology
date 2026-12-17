@@ -18,6 +18,58 @@ Implication: Collaboration, whether online or in person, is built on trust, acco
 Paper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html
 ```
 
+## Platform drafts
+
+### Bluesky · 255 characters
+
+~~~text
+Innovator's Digital Playbook
+
+A public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.
+
+https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html
+~~~
+
+### Mastodon · 319 characters
+
+~~~text
+Innovator's Digital Playbook
+
+A public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.
+
+Paper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html
+
+#MediaTeaching #RemoteTeams #OnlineCollaboration #Trust
+~~~
+
+### LinkedIn · 437 characters
+
+~~~text
+Innovator's Digital Playbook
+
+A public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.
+
+Implication: Collaboration, whether online or in person, is built on trust, accountability and psychological safety.
+
+Paper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html
+
+#MediaTeaching #RemoteTeams #OnlineCollaboration #Trust
+~~~
+
+### X · 255 characters
+
+~~~text
+Innovator's Digital Playbook
+
+A public web playbook for modern online teams, covering trust, roles, and the integration of synchronous meetings with asynchronous workflows.
+
+https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook078.html
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching #RemoteTeams #OnlineCollaboration #Trust
+
 ## Alt text
 
 - `papers/2021_InnovatorsDigitalPlaybook/images/cover.webp` — Cover page of Innovator's Digital Playbook
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2021InnovatorSDigitalPlaybook
 
 ## Images
 
-- `papers/2021_InnovatorsDigitalPlaybook/images/cover.webp` — Cover page
-- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-2.webp` — Highlight figure · page 5
-- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-3.webp` — Highlight figure · page 6
-- `papers/2021_InnovatorsDigitalPlaybook/images/highlight-4.webp` — Highlight figure · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2021_InnovatorsDigitalPlaybook/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2021_InnovatorsDigitalPlaybook/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2021_InnovatorsDigitalPlaybook/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2021_InnovatorsDigitalPlaybook/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2021_InnovatorsDigitalPlaybook/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -1,6 +1,6 @@
 A Worked Example of the Bayesian Mechanics of Classical Objects
 
-A Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain. Transcripts of discussions of the 2022 preprint "A Worked Example of the Bayesian Mechanics of Classical Objects" by Dalton A R Sakthivadivel.
+Transcripts of discussions of the 2022 preprint "A Worked Example of the Bayesian Mechanics of Classical Objects" by Dalton A R Sakthivadivel.
 
 Implication: The paper presents new results deriving classical physics from constrained maximum entropy and reintroducing supersymmetry as an explanation for classical chaos.
 

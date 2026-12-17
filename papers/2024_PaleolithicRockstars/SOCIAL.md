@@ -11,26 +11,62 @@
 ```text
 Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
 
-Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago is a Paper in the Genetics & Biomedical domain.
-
 Implication: The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.
 
 Paper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html
 ```
 
+## Platform drafts
+
+### Bluesky · 261 characters
+
+~~~text
+Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
+
+https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html
+~~~
+
+### Mastodon · 344 characters
+
+~~~text
+Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
+
+https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html
+
+#GeneticsBiomedical #Paleoanthropology #PaleolithicArchaeology #CognitiveSurprise
+~~~
+
+### LinkedIn · 484 characters
+
+~~~text
+Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
+
+Implication: The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.
+
+Paper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html
+
+#GeneticsBiomedical #Paleoanthropology #PaleolithicArchaeology #CognitiveSurprise
+~~~
+
+### X · 261 characters
+
+~~~text
+Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
+
+https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html
+~~~
+
+## Suggested hashtags
+
+#GeneticsBiomedical #Paleoanthropology #PaleolithicArchaeology #CognitiveSurprise
+
 ## Alt text
 
 - `papers/2024_PaleolithicRockstars/images/cover.webp` — Cover page of Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
-- `papers/2024_PaleolithicRockstars/images/highlight-1.webp` — Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
-- `papers/2024_PaleolithicRockstars/images/highlight-2.webp` — Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
-- `papers/2024_PaleolithicRockstars/images/highlight-3.webp` — Figure from Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago
 
 ## Images
 
-- `papers/2024_PaleolithicRockstars/images/cover.webp` — Cover page
-- `papers/2024_PaleolithicRockstars/images/highlight-1.webp` — Highlight figure
-- `papers/2024_PaleolithicRockstars/images/highlight-2.webp` — Highlight figure
-- `papers/2024_PaleolithicRockstars/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_PaleolithicRockstars/images/cover.webp) — cover.webp
 
 ## Structured
 

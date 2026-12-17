@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceab
 Code: https://github.com/docxology/FOLIO
 ```
 
+## Platform drafts
+
+### Bluesky · 230 characters
+
+~~~text
+FOLIO for Exact Citation and Traceable Review
+
+https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html
+
+https://github.com/docxology/FOLIO
+
+#Computational #ExactCitation #Provenance #ScholarlyAnnotation
+~~~
+
+### Mastodon · 434 characters
+
+~~~text
+FOLIO for Exact Citation and Traceable Review
+
+The preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html
+
+Code: https://github.com/docxology/FOLIO
+
+#Computational #ExactCitation #Provenance #ScholarlyAnnotation
+~~~
+
+### LinkedIn · 698 characters
+
+~~~text
+FOLIO for Exact Citation and Traceable Review
+
+The preprint introduces the Frame-Oriented Library of Inquiry Objects, a local-first library for binding quotations to versioned documents and tracing evidence and judgments through review. It presents replay checks for exact quotations and absent records, with synthetic workload benchmarks and reproducibility supplements.
+
+Implication: FOLIO binds quotations to versioned documents and traces the evidence and judgments that used them through review.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html
+
+Code: https://github.com/docxology/FOLIO
+
+#Computational #ExactCitation #Provenance #ScholarlyAnnotation
+~~~
+
+### X · 230 characters
+
+~~~text
+FOLIO for Exact Citation and Traceable Review
+
+https://danielarifriedman.com/works/Friedman2026FOLIOExactCitationTraceable247.html
+
+https://github.com/docxology/FOLIO
+
+#Computational #ExactCitation #Provenance #ScholarlyAnnotation
+~~~
+
+## Suggested hashtags
+
+#Computational #ExactCitation #Provenance #ScholarlyAnnotation
+
 ## Alt text
 
 - `papers/2026_FOLIO/images/cover.webp` — Cover page of FOLIO for Exact Citation and Traceable Review
@@ -29,10 +89,10 @@ Code: https://github.com/docxology/FOLIO
 
 ## Images
 
-- `papers/2026_FOLIO/images/cover.webp` — Cover page
-- `papers/2026_FOLIO/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_FOLIO/images/highlight-2.webp` — Page screenshot · page 48
-- `papers/2026_FOLIO/images/highlight-3.webp` — Page screenshot · page 96
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_FOLIO/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_FOLIO/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 48](https://github.com/docxology/docxology/blob/main/papers/2026_FOLIO/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 96](https://github.com/docxology/docxology/blob/main/papers/2026_FOLIO/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlak
 Code: https://github.com/docxology/blake_fourfold_synergetics
 ```
 
+## Platform drafts
+
+### Bluesky · 298 characters
+
+~~~text
+Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing
+
+https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html
+
+https://github.com/docxology/blake_fourfold_synergetics
+
+#ArtSynergetics #WilliamBlake #FourfoldVision #BuckminsterFuller
+~~~
+
+### Mastodon · 496 characters
+
+~~~text
+Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing
+
+Published by Synergetics University on 14 July 2026, The Fuller Conjecture asks whether "there exists a line of reasoning that presents Fuller's synergetic vision as a philosophical system." This paper tests one qualified route through that problem.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html
+
+Code: https://github.com/docxology/blake_fourfold_synergetics
+~~~
+
+### LinkedIn · 1321 characters
+
+~~~text
+Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing
+
+Published by Synergetics University on 14 July 2026, The Fuller Conjecture asks whether "there exists a line of reasoning that presents Fuller's synergetic vision as a philosophical system." This paper tests one qualified route through that problem. It places William Blake's fourfold vision beside Buckminster Fuller's Synergetics without claiming shared vocabulary, historical influence, or Blakean anticipation of Quadray: Blake supplies a historically situated problem of plural seeing, while Quadray and tetrahedral geometry supply a reproducible model of relational aspects, partial views, and reconstruction. The formal result is exact: for any non-degenerate convex tetrahedron observed by a strictly exterior camera, one frame exposes 1, 2, or 3 faces, never 4; an atlas can preserve all 4 across successive views.
+
+Implication: For any non-degenerate convex tetrahedron viewed from a strictly exterior camera, one frame exposes 1, 2, or 3 faces, never 4, while an atlas of views can preserve all 4.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html
+
+Code: https://github.com/docxology/blake_fourfold_synergetics
+
+#ArtSynergetics #WilliamBlake #FourfoldVision #BuckminsterFuller
+~~~
+
+### X · 232 characters
+
+~~~text
+Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing
+
+https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html
+
+https://github.com/docxology/blake_fourfold_synergetics
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics #WilliamBlake #FourfoldVision #BuckminsterFuller
+
 ## Alt text
 
 - `papers/2026_FourfoldVision/images/cover.webp` — Cover page of Fourfold Vision: William Blake, Buckminster Fuller, and the Geometry of Omnirational Seeing
@@ -29,10 +85,10 @@ Code: https://github.com/docxology/blake_fourfold_synergetics
 
 ## Images
 
-- `papers/2026_FourfoldVision/images/cover.webp` — Cover page
-- `papers/2026_FourfoldVision/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_FourfoldVision/images/highlight-2.webp` — Page screenshot · page 23
-- `papers/2026_FourfoldVision/images/highlight-3.webp` — Page screenshot · page 45
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_FourfoldVision/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_FourfoldVision/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 23](https://github.com/docxology/docxology/blob/main/papers/2026_FourfoldVision/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 45](https://github.com/docxology/docxology/blob/main/papers/2026_FourfoldVision/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

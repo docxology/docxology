@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/docxology/h3-dymaxion",
     "full_text": "https://danielarifriedman.com/papers/2026_H3Dymaxion/full_text.md",
@@ -64,7 +64,7 @@
     },
     "platforms": {
       "bluesky": "Rendering H3 Cells on Mercator and Dymaxion Maps\n\nThe preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net.\n\nhttps://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html\n\nhttps://github.com/docxology/h3-dymaxion",
-      "linkedin": "Rendering H3 Cells on Mercator and Dymaxion Maps\n\nThe preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net. It documents the coordinate and seam rules, checks point round trips and rendered edges, and distinguishes distortion from the completeness of a bounded viewport sampler.\n\nImplication: Deduplicated sampling across resolutions 0–15 sends at most 16 × 121 = 1,936 H3 IDs to the renderer; the Airocean grid maximum round-trip residual occurred at -30° latitude, 102.5° longitude.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html\n\nCode: https://github.com/docxology/h3-dymaxion",
+      "linkedin": "Rendering H3 Cells on Mercator and Dymaxion Maps\n\nThe preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net. It documents the coordinate and seam rules, checks point round trips and rendered edges, and distinguishes distortion from the completeness of a bounded viewport sampler.\n\nImplication: Deduplicated sampling across resolutions 0–15 sends at most 16 × 121 = 1,936 H3 IDs to the renderer; the Airocean grid maximum round-trip residual occurred at -30° latitude, 102.5° longitude.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html\n\nCode: https://github.com/docxology/h3-dymaxion\n\n#Computational #H3 #Cartography #Mercator",
       "mastodon": "Rendering H3 Cells on Mercator and Dymaxion Maps\n\nThe preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net. It documents the coordinate and seam rules, checks point round trips and rendered edges, and distinguishes distortion from the completeness of a bounded viewport sampler.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html\n\nCode: https://github.com/docxology/h3-dymaxion",
       "x": "Rendering H3 Cells on Mercator and Dymaxion Maps\n\nThe preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net.\n\nhttps://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html\n\nhttps://github.com/docxology/h3-dymaxion"
     },

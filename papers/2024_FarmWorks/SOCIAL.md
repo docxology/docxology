@@ -18,6 +18,58 @@ Implication: Proposes FarmWorks, an open-source decentralized platform for human
 Paper: https://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIAgents035.html
 ```
 
+## Platform drafts
+
+### Bluesky · 169 characters
+
+~~~text
+FarmWorks: Decentralized AI Agents for Personalized Solutions
+
+https://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIAgents035.html
+
+#CognitiveSecurity
+~~~
+
+### Mastodon · 416 characters
+
+~~~text
+FarmWorks: Decentralized AI Agents for Personalized Solutions
+
+Project description submitted as part of application to Future of Life Institute - How to mitigate AI-driven power concentration Climate change intensifies agricultural challenges, requiring more and more advanced technological solutions.
+
+Paper: https://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIAgents035.html
+
+#CognitiveSecurity
+~~~
+
+### LinkedIn · 1175 characters
+
+~~~text
+FarmWorks: Decentralized AI Agents for Personalized Solutions
+
+Project description submitted as part of application to Future of Life Institute - How to mitigate AI-driven power concentration Climate change intensifies agricultural challenges, requiring more and more advanced technological solutions. Small farmers increasingly rely on technical assistance, which is becoming centralized, dominated by large agricultural corporations and governments imposing sophisticated pre-designated solutions. As AI proliferates within these centralized solutions, diseases mitigation methods, climate credits, government subsidies, and regulations risk monopolizing farmers' activities. This tendency, amplified by AI development, threatens to undermine farmers' autonomy and limit their ability to make independent decisions, converting them into consumers of centralized technological solutions.
+
+Implication: Proposes FarmWorks, an open-source decentralized platform for human-AI interaction in agriculture intended to resist power concentration from centralized AI.
+
+Paper: https://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIAgents035.html
+
+#CognitiveSecurity
+~~~
+
+### X · 169 characters
+
+~~~text
+FarmWorks: Decentralized AI Agents for Personalized Solutions
+
+https://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIAgents035.html
+
+#CognitiveSecurity
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity
+
 ## Alt text
 
 - `papers/2024_FarmWorks/images/cover.webp` — Cover page of FarmWorks: Decentralized AI Agents for Personalized Solutions
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2024FarmWorksDecentralizedAIA
 
 ## Images
 
-- `papers/2024_FarmWorks/images/cover.webp` — Cover page
-- `papers/2024_FarmWorks/images/highlight-1.webp` — Highlight figure · page 2
-- `papers/2024_FarmWorks/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2024_FarmWorks/images/highlight-3.webp` — Page screenshot · page 4
-- `papers/2024_FarmWorks/images/highlight-4.webp` — Page screenshot · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_FarmWorks/images/cover.webp) — cover.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2024_FarmWorks/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2024_FarmWorks/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 4](https://github.com/docxology/docxology/blob/main/papers/2024_FarmWorks/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 8](https://github.com/docxology/docxology/blob/main/papers/2024_FarmWorks/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

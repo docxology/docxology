@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026DemoCreateDeclarativeAudi
 Code: https://github.com/docxology/democreate
 ```
 
+## Platform drafts
+
+### Bluesky · 254 characters
+
+~~~text
+DemoCreate: Declarative Audio-Visual Demo Generation for Software
+
+https://danielarifriedman.com/works/Friedman2026DemoCreateDeclarativeAudioVisual166.html
+
+https://github.com/docxology/democreate
+
+#Computational #DemoGeneration #Screencast #TextToSpeech
+~~~
+
+### Mastodon · 433 characters
+
+~~~text
+DemoCreate: Declarative Audio-Visual Demo Generation for Software
+
+DemoCreate generates audio-visual demos of software — codebase tours, website walkthroughs, and terminal/CLI demos — from a single declarative, deterministic spine.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DemoCreateDeclarativeAudioVisual166.html
+
+Code: https://github.com/docxology/democreate
+
+#Computational #DemoGeneration #Screencast #TextToSpeech
+~~~
+
+### LinkedIn · 1259 characters
+
+~~~text
+DemoCreate: Declarative Audio-Visual Demo Generation for Software
+
+DemoCreate generates audio-visual demos of software — codebase tours, website walkthroughs, and terminal/CLI demos — from a single declarative, deterministic spine. A Demo is an ordered action stream plus narration chunks, merging CodeVideo's event-sourced virtual-IDE model with VSpeak's chunk/trigger model. Every heavy backend (TTS via Kokoro/Chatterbox, transcription via Whisper, capture via mss/Playwright, animation via Manim, assembly via MoviePy/ffmpeg) sits behind an abstract interface with a pure-Python deterministic default, so the package produces a real demo with only light dependencies and upgrades when extras are installed. On-screen actions are anchored to spoken trigger words via TTS→STT synchronization: narration audio is generated, transcribed back to word-level timestamps, and used to align the action stream with the narration.
+
+Implication: Across 51 source modules in 7 subsystems, 625 tests pass (3 skipped) under a ≥90% coverage gate, achieving roughly 95%.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DemoCreateDeclarativeAudioVisual166.html
+
+Code: https://github.com/docxology/democreate
+
+#Computational #DemoGeneration #Screencast #TextToSpeech
+~~~
+
+### X · 254 characters
+
+~~~text
+DemoCreate: Declarative Audio-Visual Demo Generation for Software
+
+https://danielarifriedman.com/works/Friedman2026DemoCreateDeclarativeAudioVisual166.html
+
+https://github.com/docxology/democreate
+
+#Computational #DemoGeneration #Screencast #TextToSpeech
+~~~
+
+## Suggested hashtags
+
+#Computational #DemoGeneration #Screencast #TextToSpeech
+
 ## Alt text
 
 - `papers/2026_DemoCreate/images/cover.webp` — Cover page of DemoCreate: Declarative Audio-Visual Demo Generation for Software
@@ -30,11 +90,11 @@ Code: https://github.com/docxology/democreate
 
 ## Images
 
-- `papers/2026_DemoCreate/images/cover.webp` — Cover page
-- `papers/2026_DemoCreate/images/highlight-1.webp` — Highlight figure · page 3
-- `papers/2026_DemoCreate/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2026_DemoCreate/images/highlight-3.webp` — Highlight figure · page 12
-- `papers/2026_DemoCreate/images/highlight-4.webp` — Highlight figure · page 13
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_DemoCreate/images/cover.webp) — cover.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2026_DemoCreate/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_DemoCreate/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_DemoCreate/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2026_DemoCreate/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

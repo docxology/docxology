@@ -20,21 +20,77 @@ Paper: https://danielarifriedman.com/works/Friedman2025SymergeticsSymbolicSynerg
 Code: https://github.com/docxology/symergetics
 ```
 
+## Platform drafts
+
+### Bluesky · 282 characters
+
+~~~text
+Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting
+
+https://danielarifriedman.com/works/Friedman2025SymergeticsSymbolicSynergeticsRational020.html
+
+https://github.com/docxology/symergetics
+
+#ArtSynergetics #Synergetics
+~~~
+
+### Mastodon · 487 characters
+
+~~~text
+Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting
+
+Floating-point arithmetic introduces systematic approximation errors that obscure fundamental mathematical relationships in geometric calculations, producing results like 2.999999999999999 instead of the exact integer 3.
+
+Paper: https://danielarifriedman.com/works/Friedman2025SymergeticsSymbolicSynergeticsRational020.html
+
+Code: https://github.com/docxology/symergetics
+~~~
+
+### LinkedIn · 1430 characters
+
+~~~text
+Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting
+
+Floating-point arithmetic introduces systematic approximation errors that obscure fundamental mathematical relationships in geometric calculations, producing results like 2.999999999999999 instead of the exact integer 3. These compounding and confounding precision losses stymie a full-featured implementation of Buckminster Fuller's Synergetics framework, which requires symbolic operations on all-integer accounting based upon ratios geometrically based upon high-frequency shapes. Here we present Symergetics (Symbolic Synergetics), an open source Python package which provides exact rational arithmetic methods framed within the vectorial geometry of the Synergetics framework. The package implements a Quadray coordinate system for tetrahedral geometry within the Isotropic Vector Matrix (IVM) lattice, exact volume calculations for Platonic solids using IVM units (tetrahedron = 1, octahedron = 4, cube = 3, cuboctahedron = 20), and pattern analysis algorithms for Scheherazade numbers (1001^n) and primorial sequences using exact arithmetic.
+
+Implication: The package reports 100% precision preservation across 953 test cases.
+
+Paper: https://danielarifriedman.com/works/Friedman2025SymergeticsSymbolicSynergeticsRational020.html
+
+Code: https://github.com/docxology/symergetics
+
+#ArtSynergetics #Synergetics
+~~~
+
+### X · 252 characters
+
+~~~text
+Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting
+
+https://danielarifriedman.com/works/Friedman2025SymergeticsSymbolicSynergeticsRational020.html
+
+https://github.com/docxology/symergetics
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics #Synergetics
+
 ## Alt text
 
 - `papers/2025_Symergetics/images/cover.webp` — Cover page of Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting
-- `papers/2025_Symergetics/images/highlight-1.webp` — Figure from Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting, page 10
-- `papers/2025_Symergetics/images/highlight-2.webp` — Figure from Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting, page 10
-- `papers/2025_Symergetics/images/highlight-3.webp` — Figure from Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting, page 20
-- `papers/2025_Symergetics/images/highlight-4.webp` — Figure from Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting, page 20
+- `papers/2025_Symergetics/images/highlight-1.webp` — Figure from Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting, page 10 (image 1 of 2)
+- `papers/2025_Symergetics/images/highlight-2.webp` — Figure from Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting, page 10 (image 2 of 2)
+- `papers/2025_Symergetics/images/highlight-3.webp` — Figure from Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting, page 20 (image 1 of 2)
+- `papers/2025_Symergetics/images/highlight-4.webp` — Figure from Symergetics: Symbolic Synergetics for Rational Arithmetic, Geometric Pattern Discovery, and All-Integer Accounting, page 20 (image 2 of 2)
 
 ## Images
 
-- `papers/2025_Symergetics/images/cover.webp` — Cover page
-- `papers/2025_Symergetics/images/highlight-1.webp` — Highlight figure · page 10
-- `papers/2025_Symergetics/images/highlight-2.webp` — Highlight figure · page 10
-- `papers/2025_Symergetics/images/highlight-3.webp` — Highlight figure · page 20
-- `papers/2025_Symergetics/images/highlight-4.webp` — Highlight figure · page 20
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_Symergetics/images/cover.webp) — cover.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2025_Symergetics/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2025_Symergetics/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 20](https://github.com/docxology/docxology/blob/main/papers/2025_Symergetics/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 20](https://github.com/docxology/docxology/blob/main/papers/2025_Symergetics/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

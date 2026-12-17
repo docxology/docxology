@@ -18,21 +18,73 @@ Implication: The talk claims EcoEvoDevo is stuck in a locally-optimizing regime 
 Paper: https://danielarifriedman.com/works/Friedman2018MVEEFrameworkEvolutionaryStudies097.html
 ```
 
+## Platform drafts
+
+### Bluesky · 289 characters
+
+~~~text
+MVEE: A Framework for Evolutionary Studies
+
+MVEE reflects where I was at in January 2018 ( solo presentation ) in thinking about Biology, Evolution, Active Inference, Free Energy Principle, and more.
+
+https://danielarifriedman.com/works/Friedman2018MVEEFrameworkEvolutionaryStudies097.html
+~~~
+
+### Mastodon · 340 characters
+
+~~~text
+MVEE: A Framework for Evolutionary Studies
+
+MVEE reflects where I was at in January 2018 ( solo presentation ) in thinking about Biology, Evolution, Active Inference, Free Energy Principle, and more. Uploaded to Zenodo in 2024.
+
+Paper: https://danielarifriedman.com/works/Friedman2018MVEEFrameworkEvolutionaryStudies097.html
+
+#MediaTeaching
+~~~
+
+### LinkedIn · 498 characters
+
+~~~text
+MVEE: A Framework for Evolutionary Studies
+
+MVEE reflects where I was at in January 2018 ( solo presentation ) in thinking about Biology, Evolution, Active Inference, Free Energy Principle, and more. Uploaded to Zenodo in 2024.
+
+Implication: The talk claims EcoEvoDevo is stuck in a locally-optimizing regime because of an incoherent genotype-phenotype-environment and fitness framing.
+
+Paper: https://danielarifriedman.com/works/Friedman2018MVEEFrameworkEvolutionaryStudies097.html
+
+#MediaTeaching
+~~~
+
+### X · 148 characters
+
+~~~text
+MVEE: A Framework for Evolutionary Studies
+
+https://danielarifriedman.com/works/Friedman2018MVEEFrameworkEvolutionaryStudies097.html
+
+#MediaTeaching
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching
+
 ## Alt text
 
 - `papers/2018_MVEE/images/cover.webp` — Cover page of MVEE: A Framework for Evolutionary Studies
 - `papers/2018_MVEE/images/highlight-1.webp` — Figure from MVEE: A Framework for Evolutionary Studies, page 7
-- `papers/2018_MVEE/images/highlight-2.webp` — Figure from MVEE: A Framework for Evolutionary Studies, page 13
-- `papers/2018_MVEE/images/highlight-3.webp` — Figure from MVEE: A Framework for Evolutionary Studies, page 13
+- `papers/2018_MVEE/images/highlight-2.webp` — Figure from MVEE: A Framework for Evolutionary Studies, page 13 (image 1 of 2)
+- `papers/2018_MVEE/images/highlight-3.webp` — Figure from MVEE: A Framework for Evolutionary Studies, page 13 (image 2 of 2)
 - `papers/2018_MVEE/images/highlight-4.webp` — Figure from MVEE: A Framework for Evolutionary Studies, page 14
 
 ## Images
 
-- `papers/2018_MVEE/images/cover.webp` — Cover page
-- `papers/2018_MVEE/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2018_MVEE/images/highlight-2.webp` — Highlight figure · page 13
-- `papers/2018_MVEE/images/highlight-3.webp` — Highlight figure · page 13
-- `papers/2018_MVEE/images/highlight-4.webp` — Highlight figure · page 14
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2018_MVEE/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2018_MVEE/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2018_MVEE/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2018_MVEE/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 14](https://github.com/docxology/docxology/blob/main/papers/2018_MVEE/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -18,21 +18,73 @@ Implication: Reports that in 2024 the Institute received official recognition as
 Paper: https://danielarifriedman.com/works/Friedman2024ActiveInferenceInstituteActive041.html
 ```
 
+## Platform drafts
+
+### Bluesky · 162 characters
+
+~~~text
+The Active Inference Institute & Active Inference Ecosystem
+
+https://danielarifriedman.com/works/Friedman2024ActiveInferenceInstituteActive041.html
+
+#AIIEcosystem
+~~~
+
+### Mastodon · 498 characters
+
+~~~text
+The Active Inference Institute & Active Inference Ecosystem
+
+This document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem, in the context of our current and future directions. As embodied agents, we aim to update our decisions, goals and predictions as an institute by actively gathering (sampling) insights (observations) from our members.
+
+Paper: https://danielarifriedman.com/works/Friedman2024ActiveInferenceInstituteActive041.html
+
+#AIIEcosystem
+~~~
+
+### LinkedIn · 788 characters
+
+~~~text
+The Active Inference Institute & Active Inference Ecosystem
+
+This document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem, in the context of our current and future directions. As embodied agents, we aim to update our decisions, goals and predictions as an institute by actively gathering (sampling) insights (observations) from our members. As Heraclitus once said “No one ever steps in the same river twice. For it’s never the same river and it’s never the same person”.
+
+Implication: Reports that in 2024 the Institute received official recognition as a 501(c)(3) non-profit, with pro bono support from the Fried Frank law firm.
+
+Paper: https://danielarifriedman.com/works/Friedman2024ActiveInferenceInstituteActive041.html
+
+#AIIEcosystem
+~~~
+
+### X · 162 characters
+
+~~~text
+The Active Inference Institute & Active Inference Ecosystem
+
+https://danielarifriedman.com/works/Friedman2024ActiveInferenceInstituteActive041.html
+
+#AIIEcosystem
+~~~
+
+## Suggested hashtags
+
+#AIIEcosystem
+
 ## Alt text
 
 - `papers/2024_AII_v2/images/cover.webp` — Cover page of The Active Inference Institute & Active Inference Ecosystem
-- `papers/2024_AII_v2/images/highlight-1.webp` — Figure from The Active Inference Institute & Active Inference Ecosystem, page 6
-- `papers/2024_AII_v2/images/highlight-2.webp` — Figure from The Active Inference Institute & Active Inference Ecosystem, page 6
-- `papers/2024_AII_v2/images/highlight-3.webp` — Figure from The Active Inference Institute & Active Inference Ecosystem, page 6
+- `papers/2024_AII_v2/images/highlight-1.webp` — Figure from The Active Inference Institute & Active Inference Ecosystem, page 6 (image 1 of 3)
+- `papers/2024_AII_v2/images/highlight-2.webp` — Figure from The Active Inference Institute & Active Inference Ecosystem, page 6 (image 2 of 3)
+- `papers/2024_AII_v2/images/highlight-3.webp` — Figure from The Active Inference Institute & Active Inference Ecosystem, page 6 (image 3 of 3)
 - `papers/2024_AII_v2/images/highlight-4.webp` — Figure from The Active Inference Institute & Active Inference Ecosystem, page 7
 
 ## Images
 
-- `papers/2024_AII_v2/images/cover.webp` — Cover page
-- `papers/2024_AII_v2/images/highlight-1.webp` — Highlight figure · page 6
-- `papers/2024_AII_v2/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2024_AII_v2/images/highlight-3.webp` — Highlight figure · page 6
-- `papers/2024_AII_v2/images/highlight-4.webp` — Highlight figure · page 7
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_AII_v2/images/cover.webp) — cover.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2024_AII_v2/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2024_AII_v2/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2024_AII_v2/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2024_AII_v2/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

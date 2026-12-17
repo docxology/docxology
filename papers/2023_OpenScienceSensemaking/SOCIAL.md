@@ -18,19 +18,71 @@ Implication: Contends that frictions in scientific sensemaking arise from defici
 Paper: https://danielarifriedman.com/works/Friedman2023OpenAccessScienceNeeds059.html
 ```
 
+## Platform drafts
+
+### Bluesky · 271 characters
+
+~~~text
+Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data
+
+https://danielarifriedman.com/works/Friedman2023OpenAccessScienceNeeds059.html
+
+#CognitiveSecurity #OSSm #OpenScienceSensemaking #ScientificSensemaking
+~~~
+
+### Mastodon · 412 characters
+
+~~~text
+Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data
+
+While open access publishing broadens access to research products, making sense of volumes of new information is increasingly acute.
+
+Paper: https://danielarifriedman.com/works/Friedman2023OpenAccessScienceNeeds059.html
+
+#CognitiveSecurity #OSSm #OpenScienceSensemaking #ScientificSensemaking
+~~~
+
+### LinkedIn · 581 characters
+
+~~~text
+Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data
+
+While open access publishing broadens access to research products, making sense of volumes of new information is increasingly acute.
+
+Implication: Contends that frictions in scientific sensemaking arise from deficiencies in open access to diverse sensemaking data such as annotations and usage traces.
+
+Paper: https://danielarifriedman.com/works/Friedman2023OpenAccessScienceNeeds059.html
+
+#CognitiveSecurity #OSSm #OpenScienceSensemaking #ScientificSensemaking
+~~~
+
+### X · 271 characters
+
+~~~text
+Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data
+
+https://danielarifriedman.com/works/Friedman2023OpenAccessScienceNeeds059.html
+
+#CognitiveSecurity #OSSm #OpenScienceSensemaking #ScientificSensemaking
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #OSSm #OpenScienceSensemaking #ScientificSensemaking
+
 ## Alt text
 
 - `papers/2023_OpenScienceSensemaking/images/cover.webp` — Cover page of Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data
-- `papers/2023_OpenScienceSensemaking/images/highlight-1.webp` — Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6
-- `papers/2023_OpenScienceSensemaking/images/highlight-2.webp` — Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6
-- `papers/2023_OpenScienceSensemaking/images/highlight-3.webp` — Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6
+- `papers/2023_OpenScienceSensemaking/images/highlight-1.webp` — Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6 (image 1 of 3)
+- `papers/2023_OpenScienceSensemaking/images/highlight-2.webp` — Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6 (image 2 of 3)
+- `papers/2023_OpenScienceSensemaking/images/highlight-3.webp` — Figure from Open Access science needs Open Science Sensemaking (OSSm): open infrastructure for sharing scientific sensemaking data, page 6 (image 3 of 3)
 
 ## Images
 
-- `papers/2023_OpenScienceSensemaking/images/cover.webp` — Cover page
-- `papers/2023_OpenScienceSensemaking/images/highlight-1.webp` — Highlight figure · page 6
-- `papers/2023_OpenScienceSensemaking/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2023_OpenScienceSensemaking/images/highlight-3.webp` — Highlight figure · page 6
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_OpenScienceSensemaking/images/cover.webp) — cover.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2023_OpenScienceSensemaking/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2023_OpenScienceSensemaking/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2023_OpenScienceSensemaking/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

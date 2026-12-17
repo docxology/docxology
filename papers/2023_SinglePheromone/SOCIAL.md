@@ -20,21 +20,77 @@ Paper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccou
 Code: https://github.com/docxology/ant-pheromone
 ```
 
+## Platform drafts
+
+### Bluesky · 249 characters
+
+~~~text
+A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones
+
+https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html
+
+https://github.com/docxology/ant-pheromone
+~~~
+
+### Mastodon · 481 characters
+
+~~~text
+A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones
+
+We present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones.
+
+Paper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html
+
+Code: https://github.com/docxology/ant-pheromone
+
+#Entomology #Pheromone #AntForaging #ComputationalModel
+~~~
+
+### LinkedIn · 588 characters
+
+~~~text
+A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones
+
+We present a computational model showing that a single pheromone accounts for empirical patterns of ant colony foraging previously modeled using two pheromones.
+
+Implication: The main reported observations of Dussutour et al can be explained by a one-pheromone model.
+
+Paper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html
+
+Code: https://github.com/docxology/ant-pheromone
+
+#Entomology #Pheromone #AntForaging #ComputationalModel
+~~~
+
+### X · 249 characters
+
+~~~text
+A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones
+
+https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html
+
+https://github.com/docxology/ant-pheromone
+~~~
+
+## Suggested hashtags
+
+#Entomology #Pheromone #AntForaging #ComputationalModel
+
 ## Alt text
 
 - `papers/2023_SinglePheromone/images/cover.webp` — Cover page of A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones
-- `papers/2023_SinglePheromone/images/highlight-1.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 1
-- `papers/2023_SinglePheromone/images/highlight-2.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 1
+- `papers/2023_SinglePheromone/images/highlight-1.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 1 (image 1 of 2)
+- `papers/2023_SinglePheromone/images/highlight-2.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 1 (image 2 of 2)
 - `papers/2023_SinglePheromone/images/highlight-3.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 3
 - `papers/2023_SinglePheromone/images/highlight-4.webp` — Figure from A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones, page 4
 
 ## Images
 
-- `papers/2023_SinglePheromone/images/cover.webp` — Cover page
-- `papers/2023_SinglePheromone/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2023_SinglePheromone/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2023_SinglePheromone/images/highlight-3.webp` — Highlight figure · page 3
-- `papers/2023_SinglePheromone/images/highlight-4.webp` — Highlight figure · page 4
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_SinglePheromone/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_SinglePheromone/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_SinglePheromone/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2023_SinglePheromone/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2023_SinglePheromone/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

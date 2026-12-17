@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstru
 Code: https://github.com/docxology/blue_line
 ```
 
+## Platform drafts
+
+### Bluesky · 261 characters
+
+~~~text
+The Blue Line: A Stewardship Instrument for Maintained Commitments
+
+A stewardship instrument for maintained commitments: systems, obligations, and relationships to past work.
+
+https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html
+~~~
+
+### Mastodon · 367 characters
+
+~~~text
+The Blue Line: A Stewardship Instrument for Maintained Commitments
+
+A stewardship instrument for maintained commitments: systems, obligations, and relationships to past work.
+
+Paper: https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html
+
+Code: https://github.com/docxology/blue_line
+
+#ActiveInference #Stewardship #Maintenance #LineSet
+~~~
+
+### LinkedIn · 1001 characters
+
+~~~text
+The Blue Line: A Stewardship Instrument for Maintained Commitments
+
+A stewardship instrument for maintained commitments: systems, obligations, and relationships to past work. It reads a declared file of commitments against a versioned registry and returns a fail-closed declaration-coverage verdict (MAINTAINED, NEEDS_ATTENTION, STALE, OUTSIDE_SCOPE) over the care signals each commitment requires. It measures whether the care a steward declared was fresh at the review date — never whether the care happened; a MAINTAINED verdict is not a warranty, SLA, availability guarantee, or proof of maintenance, and it never authorizes an action. See LICENSE in the repository.
+
+Implication: An empty scan set (no matching commitment or unreadable file) returns OUTSIDE_SCOPE with notes and never yields MAINTAINED.
+
+Paper: https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html
+
+Code: https://github.com/docxology/blue_line
+
+#ActiveInference #Stewardship #Maintenance #LineSet
+~~~
+
+### X · 261 characters
+
+~~~text
+The Blue Line: A Stewardship Instrument for Maintained Commitments
+
+A stewardship instrument for maintained commitments: systems, obligations, and relationships to past work.
+
+https://danielarifriedman.com/works/Friedman2026BlueLineStewardshipInstrument221.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Stewardship #Maintenance #LineSet
+
 ## Alt text
 
 - `papers/2026_BlueLine/images/cover.webp` — Cover page of The Blue Line: A Stewardship Instrument for Maintained Commitments
@@ -30,11 +86,11 @@ Code: https://github.com/docxology/blue_line
 
 ## Images
 
-- `papers/2026_BlueLine/images/cover.webp` — Cover page
-- `papers/2026_BlueLine/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_BlueLine/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2026_BlueLine/images/highlight-3.webp` — Page screenshot · page 6
-- `papers/2026_BlueLine/images/highlight-4.webp` — Page screenshot · page 11
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_BlueLine/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_BlueLine/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_BlueLine/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_BlueLine/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_BlueLine/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

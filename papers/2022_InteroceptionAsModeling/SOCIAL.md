@@ -11,12 +11,58 @@
 ```text
 Interoception as modeling, allostasis as control
 
-Transcript of discussions of the 2022 paper “Interoception as modeling, allostasis as control” by Eli Sennesh, Jordan Theriault, Dana Brooks, Jan-Willemvan de Meent, Lisa Feldman Barrett, & Karen S Quigley… Interoception as modeling, allostasis as control is a Paper in the Active Inference domain.
-
 Implication: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.
 
 Paper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html
 ```
+
+## Platform drafts
+
+### Bluesky · 210 characters
+
+~~~text
+Interoception as modeling, allostasis as control
+
+https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html
+
+#ActiveInference #Interoception #Allostasis #StochasticOptimalControl
+~~~
+
+### Mastodon · 210 characters
+
+~~~text
+Interoception as modeling, allostasis as control
+
+https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html
+
+#ActiveInference #Interoception #Allostasis #StochasticOptimalControl
+~~~
+
+### LinkedIn · 351 characters
+
+~~~text
+Interoception as modeling, allostasis as control
+
+Implication: Interoception is proposed to provide performance feedback for allostasis, with allostasis studied as a control problem.
+
+Paper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html
+
+#ActiveInference #Interoception #Allostasis #StochasticOptimalControl
+~~~
+
+### X · 210 characters
+
+~~~text
+Interoception as modeling, allostasis as control
+
+https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAllostasis141.html
+
+#ActiveInference #Interoception #Allostasis #StochasticOptimalControl
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Interoception #Allostasis #StochasticOptimalControl
 
 ## Alt text
 
@@ -27,10 +73,10 @@ Paper: https://danielarifriedman.com/works/Friedman2022InteroceptionAsModelingAl
 
 ## Images
 
-- `papers/2022_InteroceptionAsModeling/images/cover.webp` — Cover page
-- `papers/2022_InteroceptionAsModeling/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2022_InteroceptionAsModeling/images/highlight-2.webp` — Page screenshot · page 49
-- `papers/2022_InteroceptionAsModeling/images/highlight-3.webp` — Page screenshot · page 97
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_InteroceptionAsModeling/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2022_InteroceptionAsModeling/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 49](https://github.com/docxology/docxology/blob/main/papers/2022_InteroceptionAsModeling/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 97](https://github.com/docxology/docxology/blob/main/papers/2022_InteroceptionAsModeling/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 
