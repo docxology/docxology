@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:10:57Z",
+  "generated_at": "2026-12-17T20:59:00Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -234,6 +234,8 @@
       "sources": [
         "data/current-counts.json",
         "reports/public_source_snapshot_*.json",
+        "pages/LINKS.md",
+        "code/orchestrators/check_external_links.py",
         "code/orchestrators/sync_site_facts.py"
       ],
       "command": "python3 code/orchestrators/sync_site_facts.py"
@@ -493,7 +495,7 @@
     {
       "name": "Paired publication sync report",
       "outputs": [
-        "reports/paired_publications_2026-12-16.json"
+        "reports/paired_publications_2026-12-17.json"
       ],
       "sources": [
         "GitHub Releases API",
@@ -512,7 +514,7 @@
         "reports/paired_publications_review_queue_2026-06-04.md"
       ],
       "sources": [
-        "reports/paired_publications_2026-12-16.json",
+        "reports/paired_publications_2026-12-17.json",
         "manual review decision"
       ],
       "command": "manual review; update data/paired-publication-decisions.json"
@@ -961,7 +963,7 @@
     {
       "name": "Public source snapshot",
       "outputs": [
-        "reports/public_source_snapshot_2026-12-16.json"
+        "reports/public_source_snapshot_2026-12-17.json"
       ],
       "sources": [
         "GitHub, ORCID, PubMed, Europe PMC, Crossref, Zenodo public APIs"
@@ -971,7 +973,7 @@
     {
       "name": "Public source inventory",
       "outputs": [
-        "reports/public_source_inventory_2026-12-16.json"
+        "reports/public_source_inventory_2026-12-17.json"
       ],
       "sources": [
         "ORCID, Crossref, PubMed, Europe PMC, Zenodo, Wikidata, Semantic Scholar, GitHub, AII pages"
@@ -981,8 +983,8 @@
     {
       "name": "Public-source review record",
       "outputs": [
-        "reports/public_source_review_2026-12-16.json",
-        "reports/public_source_review_2026-12-16.md"
+        "reports/public_source_review_2026-12-17.json",
+        "reports/public_source_review_2026-12-17.md"
       ],
       "sources": [
         "reports/public_source_snapshot_*.json",

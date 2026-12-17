@@ -30,6 +30,7 @@ from docxology_tools.public_source_review import (  # noqa: E402
     validate_review_report,
 )
 from docxology_tools.release_controls import source_payload_commit, source_tree_sha  # noqa: E402
+from docxology_tools.release_evidence import postdeploy_pairing_path  # noqa: E402
 from docxology_tools.report_paths import (  # noqa: E402
     control_tail_worktree_state,
     source_commit,
@@ -194,14 +195,22 @@ def _resolve_inputs(
     )
     if previous is None:
         previous = _latest("public_source_snapshot_*.json", exclude=[snapshot])
+    pairing = _repo_path(args.paired_publications) if args.paired_publications else None
+    companion = (
+        postdeploy_pairing_path(REPO_ROOT, snapshot) if args.exact_source_revision else None
+    )
+    if companion is not None:
+        if pairing is not None and pairing != companion:
+            raise ValueError("explicit pairing conflicts with the post-deploy scan")
+        pairing = companion
+    elif pairing and pairing.name.startswith("public_source_pairing_"):
+        raise ValueError("post-deploy pairing requires the exact snapshot and canonical path")
     return {
         "snapshot_path": snapshot,
         "inventory_path": _repo_path(args.inventory)
         if args.inventory
         else _latest("public_source_inventory_*.json"),
-        "paired_publications_path": _repo_path(args.paired_publications)
-        if args.paired_publications
-        else _latest("paired_publications_*.json"),
+        "paired_publications_path": pairing or _latest("paired_publications_*.json"),
         "pair_decisions_path": _repo_path(args.pair_decisions)
         if args.pair_decisions
         else REPO_ROOT / "data/paired-publication-decisions.json",

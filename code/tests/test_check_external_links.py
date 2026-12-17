@@ -423,3 +423,51 @@ def test_live_ebi_outage_retains_warning_and_requires_verified_dated_reader_copy
     assert checked_alternative(row, options, {}) is None
     assert checked_alternative(row, options, {archive: dict(target, access_error="checksum")}) is None
     assert checked_alternative(dict(row, status=404), options, {archive: target}) is None
+
+
+def test_access_alternative_requires_the_record_owners_orcid(tmp_path):
+    identifier = "0000-0001-6232-9096"
+    api = "https://pub.orcid.org/v3.0/" + identifier
+    original = "https://orcid.org/" + identifier
+    options = access_options(Path(__file__).resolve().parents[2])
+    assert options[original]["url"] == api and options[original]["coverage"] == "record"
+    scholar = next(u for u in options if u.startswith("https://scholargps.com/"))
+    assert options[scholar]["url"] == api and options[scholar]["coverage"] == "context"
+    xml = (
+        f'<record xmlns="http://www.orcid.org/ns/record" path="/{identifier}">'
+        f'<orcid-identifier xmlns="http://www.orcid.org/ns/common"><path>{identifier}</path>'
+        '</orcid-identifier></record>'
+    ).encode()
+    assert access_body_error(api, xml) == ""
+    for bad in (
+        b"<html>Redirect</html>", b"truncated", xml.replace(b"/0000", b"/1111"),
+        xml.replace(b">0000", b">1111"), xml.replace(b"orcid-identifier", b"work"),
+    ):
+        assert access_body_error(api, bad)
+    (tmp_path / "pages").mkdir()
+    (tmp_path / "pages/LINKS.md").write_text(
+        f"# Links\n## Access alternatives\n| [ORCID]({original}) | [XML]({api}1) | Record | Wrong. |\n"
+    )
+    with pytest.raises(ValueError, match="ORCID"):
+        access_options(tmp_path)
+
+
+def test_access_directory_matches_the_public_routes_and_escapes_notes(tmp_path):
+    from html import escape
+
+    from sync_site_facts import render_access_rows
+
+    repo = Path(__file__).resolve().parents[2]
+    rows = render_access_rows(repo)
+    assert rows in (repo / "discovery.html").read_text()
+    for url, option in access_options(repo).items():
+        assert f'href="{escape(url)}"' in rows
+        assert f'href="{escape(option["url"])}"' in rows
+    assert 'href="papers/' in rows and 'href="pages/BIBLIOGRAPHY.md"' in rows
+    (tmp_path / "pages").mkdir()
+    (tmp_path / "pages/LINKS.md").write_text(
+        "# Links\n## Access alternatives\n"
+        "| [A&B](https://example.org/a) | [Copy](https://example.org/b) | Context | <img> |\n"
+    )
+    rows = render_access_rows(tmp_path)
+    assert "&lt;img&gt;" in rows and "A&amp;B" in rows and "<img>" not in rows

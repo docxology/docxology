@@ -36,6 +36,7 @@ import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
+from docxology_tools.report_paths import source_commit, source_worktree_state  # noqa: E402
 from docxology_tools.publication_pairing import (  # noqa: E402
     GitHubAsset,
     GitHubRelease,
@@ -868,6 +869,7 @@ def build_sync_actions(
     *,
     repo_root: Path = REPO_ROOT,
     cache: ClassificationCache | None = None,
+    cached_observation: dict[str, Any] | None = None,
     already_reviewed_entries: list[PairFingerprintEntry] | None = None,
 ) -> list[SyncAction]:
     """Classify pairs into sync actions, optionally from a validated cache.
@@ -946,6 +948,7 @@ def build_sync_actions(
                 "folder",
                 "edition_record_id",
                 "edition_record_sha256",
+                "edition_variant_sha256",
                 "edition_binding_state",
             )
             reviewed = (
@@ -965,7 +968,7 @@ def build_sync_actions(
                 else None
             )
         edition_drift = reviewed is not None and not publication_edition_matches(
-            pair.record, reviewed
+            pair.record, reviewed, observation=cached_observation
         )
         if edition_drift:
             reviewed = None
@@ -1769,6 +1772,7 @@ def write_report(
     applied: list[AppliedPublication] | None = None,
     classification_cache: dict[str, Any] | None = None,
     previous_report: dict[str, Any] | None = None,
+    live_scan: dict[str, Any] | None = None,
     explicit_zenodo_record_ids: list[int] | None = None,
     repo_root: Path | None = None,
 ) -> None:
@@ -1858,6 +1862,8 @@ def write_report(
     }
     if explicit_zenodo_record_ids is not None:
         payload["explicit_zenodo_record_ids"] = list(explicit_zenodo_record_ids)
+    if live_scan is not None:
+        payload["live_scan"] = live_scan
     if classification_cache is not None:
         payload["classification_cache"] = classification_cache
     payload = redact_report_release_bodies(payload)
@@ -1871,6 +1877,15 @@ def write_report(
         payload["source_observations"] = deepcopy(
             previous_report["source_observations"]
         )
+    # Once a link is filtered, its public edition alone cannot distinguish a
+    # change to the hidden identifier. Never replace a live digest on replay.
+    if explicit_previous:
+        if "observed_edition_sha256" in previous_report:
+            payload["observed_edition_sha256"] = previous_report["observed_edition_sha256"]
+    elif records:
+        payload["observed_edition_sha256"] = {
+            record.record_id: publication_edition_sha256(record) for record in records
+        }
     payload = project_pairing_report(payload, public_repositories(repo_root or REPO_ROOT))
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
@@ -1891,8 +1906,8 @@ def display_report_path(path: Path, repo_root: Path = REPO_ROOT) -> str:
         return str(path)
 
 
-def check_report(repo_root: Path = REPO_ROOT) -> None:
-    path = latest_report(repo_root)
+def check_report(repo_root: Path = REPO_ROOT, *, path: Path | None = None) -> None:
+    path = path if path is not None else latest_report(repo_root)
     if path is None:
         raise SystemExit("Missing paired publication report")
     payload = current_pairing_report(json.loads(path.read_text(encoding="utf-8")))
@@ -2108,6 +2123,10 @@ def build_parser() -> argparse.ArgumentParser:
         epilog="Runbook: docs/operations/publication-sync.md",
     )
     parser.add_argument(
+        "--post-deploy", action="store_true",
+        help="Bind a full live dry run to a clean deployed revision for exact release review",
+    )
+    parser.add_argument(
         "--apply", action="store_true", help="Apply strong create/update actions"
     )
     parser.add_argument(
@@ -2158,6 +2177,20 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
+    live_scan = None
+    if args.post_deploy:
+        if (
+            not args.report or args.apply or args.cache_reports or args.since
+            or args.zenodo_record or args.check or args.redact_local_paths
+            or parse_owners(args.owners, args.include_aii) != [*DEFAULT_OWNERS, AII_OWNER]
+        ):
+            parser.error("--post-deploy requires a full live dry run with --include-aii and --report")
+        source = {"source_commit": source_commit(REPO_ROOT), **source_worktree_state(REPO_ROOT)}
+        if not source["source_worktree_clean"] or any(
+            not re.fullmatch("[0-9a-f]{40}", source[key]) for key in ("source_commit", "source_tree_sha")
+        ):
+            parser.error("--post-deploy requires a clean Git revision")
+        live_scan = {**source, "started_at": dt.datetime.now(dt.timezone.utc).isoformat()}
     requested_ids = sorted(set(args.zenodo_record))
     if len(requested_ids) > MAX_EXPLICIT_ZENODO_RECORDS:
         parser.error("--zenodo-record accepts at most 20 unique IDs")
@@ -2225,6 +2258,7 @@ def main(argv: list[str] | None = None) -> int:
     actions = build_sync_actions(
         pairs,
         cache=classification_cache_from_report(REPO_ROOT),
+        cached_observation=cached_observation,
         already_reviewed_entries=already_reviewed_entries,
     )
     warnings = [*github_warnings, *zenodo_warnings]
@@ -2266,8 +2300,13 @@ def main(argv: list[str] | None = None) -> int:
                 previous_report=cached_observation,
             )
 
+    if live_scan is not None and source != {
+        "source_commit": source_commit(REPO_ROOT), **source_worktree_state(REPO_ROOT)
+    }:
+        raise SystemExit("The deployed source changed during the live scan")
     write_report(
         report,
+        live_scan=live_scan,
         owners=owners,
         releases=releases,
         records=records,
