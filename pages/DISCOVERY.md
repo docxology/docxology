@@ -11,7 +11,7 @@ keywords: "Daniel Ari Friedman, discovery, ORCID, PubMed, Zenodo, GitHub, resear
 
 **Machine-readable public-source map for agents, search engines, and researchers**
 
-*Last updated: 2026-11-30 from public APIs and 2026-12-06 from curated repository indexes*
+*Public sources checked on 2026-12-16. Each index lists its observation date where available.*
 
 [Website version](../discovery.html) · [Agent route manifest](../data/agent-index.json) · [Search](../search.html) · [Data catalog](../catalog.html) · [Updates](../updates.html) · [Curated bibliography](../publications.html) · [All links](LINKS.md)
 
@@ -31,16 +31,18 @@ keywords: "Daniel Ari Friedman, discovery, ORCID, PubMed, Zenodo, GitHub, resear
 
 ## Paper PDF Media Plane
 
-Canonical paper PDFs are served by a separate deployment, not the main Pages artifact. The main artifact keeps the catalog, HTML, metadata, covers, search, and Scholar alias PDFs; `papers/**/*.pdf` resolve to the media plane declared in [`data/media-plane.json`](../data/media-plane.json).
+Existing PDF links on the media site remain valid. The main site hosts new local PDFs, extracted text and Scholar aliases. A work may also link to its publisher or an archived copy.
 
 | Surface | Link | Use |
 |---------|------|-----|
-| Media plane | [docxology.github.io/media](https://docxology.github.io/media/) | Base URL for canonical paper PDFs; mirrors the `papers/` path layout. Current set: 250 PDFs |
-| Media plane config | [`data/media-plane.json`](../data/media-plane.json) | Declares `base_url`, `paper_prefix`, and the split policy; generated PDF links resolve through this file |
+| Media plane | [docxology.github.io/media](https://docxology.github.io/media/) | Hosts reserved PDFs at their original paths. The manifest below lists each file. |
+| Media plane config | [`data/media-plane.json`](../data/media-plane.json) | Lists the base URL and reserved media paths. |
 | Media plane manifest | [`data/pages-artifact-manifest.json`](../data/pages-artifact-manifest.json) → `media_plane` | Per-file path, byte count, and SHA-256 for every moved PDF; authoritative current count |
 | Media plane runbook | [`docs/operations/pdf-media-plane.md`](../docs/operations/pdf-media-plane.md) | Deployment boundary, verification, and deferred improvements |
 
-**Resolution order:** start from the work page `works/{citation_key}.html` (or the work record in [`data/agent-index.json`](../data/agent-index.json) → `datasets.works` / [`data/works.json`](../data/works.json)), then follow the work's `citation_pdf_url` or download link to the media path mirroring the work PDF (`https://docxology.github.io/media/` plus the paper-relative path). Scholar alias PDFs under `works/` remain on the main site. Do not infer paper PDF locations from the main artifact.
+**Finding a PDF**
+
+Open `works/{citation_key}.html` or find the work through [`data/agent-index.json`](../data/agent-index.json) and [`data/works.json`](../data/works.json). Follow the download link or the work page’s `citation_pdf_url` for the edition you need. Only reserved paths use the `https://docxology.github.io/media/` base URL.
 
 ## Research Indexes
 
@@ -59,7 +61,7 @@ Canonical paper PDFs are served by a separate deployment, not the main Pages art
 
 | Release | Link | Notes |
 |---------|------|-------|
-| GeneralizedNotationNotation (GNN) | [10.5281/zenodo.19600217](https://doi.org/10.5281/zenodo.19600217) | Zenodo software record found in exact-name creator search; keep distinct from the GNN paper row |
+| GeneralizedNotationNotation (GNN) | [10.5281/zenodo.19600217](https://doi.org/10.5281/zenodo.19600217) | GNN software archive from April 16, 2026. The current software edition and its included manuscript are listed under work 168. |
 | Journal-Utilities v0.1.0 | [10.5281/zenodo.18686966](https://doi.org/10.5281/zenodo.18686966) | Active Inference Institute video-processing software release; authors include Active Inference Institute and Daniel Ari Friedman |
 | docxology/template v3.3.0 | [10.5281/zenodo.20584820](https://doi.org/10.5281/zenodo.20584820) | Latest Zenodo software/version metadata for the research template repository; keep distinct from bibliography work rows |
 
@@ -115,8 +117,8 @@ Canonical paper PDFs are served by a separate deployment, not the main Pages art
 | External-link report | [reports/external_links_2026-12-16.json](../reports/external_links_2026-12-16.json) | Cached scoped network check for site-critical outbound links |
 | External-link triage | [reports/external_links_triage_2026-12-16.md](../reports/external_links_triage_2026-12-16.md) | Categorized link warnings: bot-protected, transient, timeout, stale, and review |
 | Live-site verification | [latest dated report](../reports/live_site_verification_2026-12-14.json) | Deployed-site checks for expected markers, JSON contracts/counts, cache headers, deployment metadata, and GitHub Pages status |
-| Asset-size audit | [reports/asset_size_2026-12-16.json](../reports/asset_size_2026-12-16.json) | Size budget report for public assets and generated exports |
-| Static accessibility report | [reports/accessibility_static_2026-12-16.json](../reports/accessibility_static_2026-12-16.json) | Static accessibility checks for root HTML pages |
+| Asset-size audit | [reports/asset_size_2026-12-17.json](../reports/asset_size_2026-12-17.json) | Size budget report for public assets and generated exports |
+| Static accessibility report | [reports/accessibility_static_2026-12-17.json](../reports/accessibility_static_2026-12-17.json) | Static accessibility checks for root HTML pages |
 | Browser smoke manifest | [reports/browser-smoke/2026-10-05/manifest.json](../reports/browser-smoke/2026-10-05/manifest.json) | Browser-rendered smoke screenshots for high-priority pages |
 | Visual QA manifest | [reports/visual-qa/2026-10-05/manifest.json](../reports/visual-qa/2026-10-05/manifest.json) | Playwright screenshot manifest for key pages and mobile/desktop viewports |
 | Citation exports | [BibTeX](../bibliography.bib) · [CSL JSON](../bibliography.csl.json) · [RIS](../bibliography.ris) | Citation-manager formats generated from `BIBLIOGRAPHY.md` |
