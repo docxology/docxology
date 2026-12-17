@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026BlakeanEntomologySmallLiv
 Code: https://github.com/docxology/Blakean_Entomology
 ```
 
+## Platform drafts
+
+### Bluesky · 273 characters
+
+~~~text
+Blakean Entomology: Small Lives, Uncertain Bodies, and the Work of Attention
+
+How do Blake's small lives make another being's needs matter?
+
+https://danielarifriedman.com/works/Friedman2026BlakeanEntomologySmallLives233.html
+
+https://github.com/docxology/Blakean_Entomology
+~~~
+
+### Mastodon · 487 characters
+
+~~~text
+Blakean Entomology: Small Lives, Uncertain Bodies, and the Work of Attention
+
+How do Blake's small lives make another being's needs matter? This article argues that provision, feeding and aggregation give different forms to that question: help can enable another life, appetite can use it, and a collective body can redistribute its powers.
+
+Paper: https://danielarifriedman.com/works/Friedman2026BlakeanEntomologySmallLives233.html
+
+Code: https://github.com/docxology/Blakean_Entomology
+~~~
+
+### LinkedIn · 1086 characters
+
+~~~text
+Blakean Entomology: Small Lives, Uncertain Bodies, and the Work of Attention
+
+How do Blake's small lives make another being's needs matter? This article argues that provision, feeding and aggregation give different forms to that question: help can enable another life, appetite can use it, and a collective body can redistribute its powers. Copy-specific readings of four short poems, nine selected historical scans and bounded prophetic and prose passages test this account against symbolic, spiritual and human-centered alternatives. The emmet's offered route, the fly's reciprocal likeness and the Worm/infant comparison become visual arguments in which the complete impression remains beside the exact words, a rival reading and a limit on biological identification.
+
+Implication: The contextual ledger contains 47 authored decisions; 35,992 candidates remain unreviewed.
+
+Paper: https://danielarifriedman.com/works/Friedman2026BlakeanEntomologySmallLives233.html
+
+Code: https://github.com/docxology/Blakean_Entomology
+
+#Entomology #WilliamBlake #DigitalHumanities #SourceProvenance
+~~~
+
+### X · 273 characters
+
+~~~text
+Blakean Entomology: Small Lives, Uncertain Bodies, and the Work of Attention
+
+How do Blake's small lives make another being's needs matter?
+
+https://danielarifriedman.com/works/Friedman2026BlakeanEntomologySmallLives233.html
+
+https://github.com/docxology/Blakean_Entomology
+~~~
+
+## Suggested hashtags
+
+#Entomology #WilliamBlake #DigitalHumanities #SourceProvenance
+
 ## Alt text
 
 - `papers/2026_BlakeanEntomology/images/cover.webp` — Cover page of Blakean Entomology: Small Lives, Uncertain Bodies, and the Work of Attention
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/Blakean_Entomology
 
 ## Images
 
-- `papers/2026_BlakeanEntomology/images/cover.webp` — Cover page
-- `papers/2026_BlakeanEntomology/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_BlakeanEntomology/images/highlight-2.webp` — Page screenshot · page 21
-- `papers/2026_BlakeanEntomology/images/highlight-3.webp` — Page screenshot · page 42
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_BlakeanEntomology/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_BlakeanEntomology/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 21](https://github.com/docxology/docxology/blob/main/papers/2026_BlakeanEntomology/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 42](https://github.com/docxology/docxology/blob/main/papers/2026_BlakeanEntomology/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

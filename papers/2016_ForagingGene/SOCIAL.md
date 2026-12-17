@@ -18,6 +18,56 @@ Implication: Foraging mRNA levels are linked to changes over weeks in worker age
 Paper: https://danielarifriedman.com/works/Friedman2016ContextDependentExpressionForaging104.html
 ```
 
+## Platform drafts
+
+### Bluesky · 283 characters
+
+~~~text
+Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task
+
+https://danielarifriedman.com/works/Friedman2016ContextDependentExpressionForaging104.html
+
+#Entomology #ForagingGene #PogonomyrmexBarbatus #HarvesterAnts
+~~~
+
+### Mastodon · 388 characters
+
+~~~text
+Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task
+
+Previous work has found that workers of similar genotype adopt different behavioural phenotypes.
+
+Paper: https://danielarifriedman.com/works/Friedman2016ContextDependentExpressionForaging104.html
+
+#Entomology #ForagingGene #PogonomyrmexBarbatus #HarvesterAnts
+~~~
+
+### LinkedIn · 544 characters
+
+~~~text
+Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task
+
+Previous work has found that workers of similar genotype adopt different behavioural phenotypes.
+
+Implication: Foraging mRNA levels are linked to changes over weeks in worker age, location, and task, and show significant daily oscillations in foragers.
+
+Paper: https://danielarifriedman.com/works/Friedman2016ContextDependentExpressionForaging104.html
+
+#Entomology #ForagingGene #PogonomyrmexBarbatus #HarvesterAnts
+~~~
+
+### X · 219 characters
+
+~~~text
+Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task
+
+https://danielarifriedman.com/works/Friedman2016ContextDependentExpressionForaging104.html
+~~~
+
+## Suggested hashtags
+
+#Entomology #ForagingGene #PogonomyrmexBarbatus #HarvesterAnts
+
 ## Alt text
 
 - `papers/2016_ForagingGene/images/cover.webp` — Cover page of Context-dependent expression of the foraging gene in field colonies of ants: the interacting roles of age, environment and task
@@ -27,10 +77,10 @@ Paper: https://danielarifriedman.com/works/Friedman2016ContextDependentExpressio
 
 ## Images
 
-- `papers/2016_ForagingGene/images/cover.webp` — Cover page
-- `papers/2016_ForagingGene/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2016_ForagingGene/images/highlight-2.webp` — Page screenshot · page 5
-- `papers/2016_ForagingGene/images/highlight-3.webp` — Page screenshot · page 9
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2016_ForagingGene/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2016_ForagingGene/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 5](https://github.com/docxology/docxology/blob/main/papers/2016_ForagingGene/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 9](https://github.com/docxology/docxology/blob/main/papers/2016_ForagingGene/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

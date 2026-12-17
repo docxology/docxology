@@ -20,21 +20,79 @@ Paper: https://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgic
 Code: https://github.com/docxology/template_gold_refinement
 ```
 
+## Platform drafts
+
+### Bluesky · 293 characters
+
+~~~text
+Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition
+
+https://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html
+
+https://github.com/docxology/template_gold_refinement
+
+#Computational #GoldRefining #ManuscriptComposition #MegaMadlib
+~~~
+
+### Mastodon · 499 characters
+
+~~~text
+Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition
+
+This template exemplar maps gold-refining stages onto a scientific manuscript pipeline and describes deterministic token selection, equation-backed formalisms and a project-local claim assay.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html
+
+Code: https://github.com/docxology/template_gold_refinement
+
+#Computational #GoldRefining #ManuscriptComposition #MegaMadlib
+~~~
+
+### LinkedIn · 941 characters
+
+~~~text
+Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition
+
+This template exemplar maps gold-refining stages onto a scientific manuscript pipeline and describes deterministic token selection, equation-backed formalisms and a project-local claim assay. Its purity and karat vocabulary summarizes configured local validation states rather than external manuscript quality. The deposited edition reports its own contribution checks; external empirical validation of manuscript-quality metrics remains future work, and this catalog review does not rerun the pipeline.
+
+Implication: The reported purity value is a local descriptive validation state, not an externally validated quality measurement.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html
+
+Code: https://github.com/docxology/template_gold_refinement
+
+#Computational #GoldRefining #ManuscriptComposition #MegaMadlib
+~~~
+
+### X · 228 characters
+
+~~~text
+Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition
+
+https://danielarifriedman.com/works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html
+
+https://github.com/docxology/template_gold_refinement
+~~~
+
+## Suggested hashtags
+
+#Computational #GoldRefining #ManuscriptComposition #MegaMadlib
+
 ## Alt text
 
 - `papers/2026_RefinementGold/images/cover.webp` — Cover page of Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition
 - `papers/2026_RefinementGold/images/highlight-1.webp` — Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 7
 - `papers/2026_RefinementGold/images/highlight-2.webp` — Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 8
-- `papers/2026_RefinementGold/images/highlight-3.webp` — Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 9
-- `papers/2026_RefinementGold/images/highlight-4.webp` — Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 9
+- `papers/2026_RefinementGold/images/highlight-3.webp` — Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 9 (image 1 of 2)
+- `papers/2026_RefinementGold/images/highlight-4.webp` — Figure from Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition, page 9 (image 2 of 2)
 
 ## Images
 
-- `papers/2026_RefinementGold/images/cover.webp` — Cover page
-- `papers/2026_RefinementGold/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2026_RefinementGold/images/highlight-2.webp` — Highlight figure · page 8
-- `papers/2026_RefinementGold/images/highlight-3.webp` — Highlight figure · page 9
-- `papers/2026_RefinementGold/images/highlight-4.webp` — Highlight figure · page 9
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_RefinementGold/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_RefinementGold/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_RefinementGold/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_RefinementGold/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_RefinementGold/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -150,6 +150,7 @@ PAPER_BUNDLE_INPUTS = (
     "data/work-covers-manifest.json",
     "data/work-figures-manifest.json",
     "code/src/paper_bundles.py",
+    "code/src/site_nav.py",
     "code/orchestrators/build_paper_bundles.py",
 )
 
@@ -536,6 +537,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/src/software_table.py",
             "code/src/software_project_pages.py",
             "code/orchestrators/build_work_years.py",
+            "code/src/paper_bundles.py",
             "data/scholar-pdf-projections.json",
             "data/work-identifiers.json",
             "pages/BIBLIOGRAPHY.md",
@@ -907,6 +909,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Site search index",
         (
+            "code/orchestrators/build_work_years.py",
             "code/src/research_questions.py",
             "data/works.json",
             "data/work-enrichment.json",

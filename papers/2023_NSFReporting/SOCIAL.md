@@ -18,13 +18,65 @@ Implication: Proposes refining NSF postdoctoral reporting with generative intell
 Paper: https://danielarifriedman.com/works/Friedman2023EnhancedNSFPostdoctoralReporting054.html
 ```
 
+## Platform drafts
+
+### Bluesky · 262 characters
+
+~~~text
+Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing
+
+https://danielarifriedman.com/works/Friedman2023EnhancedNSFPostdoctoralReporting054.html
+
+#Computational #PostdoctoralReporting #NationalScienceFoundation #GenerativeIntelligence
+~~~
+
+### Mastodon · 420 characters
+
+~~~text
+Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing
+
+This report presents an approach for enhancing postdoctoral reporting at the National Science Foundation (NSF) using generative intelligence systems.
+
+Paper: https://danielarifriedman.com/works/Friedman2023EnhancedNSFPostdoctoralReporting054.html
+
+#Computational #PostdoctoralReporting #NationalScienceFoundation #GenerativeIntelligence
+~~~
+
+### LinkedIn · 995 characters
+
+~~~text
+Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing
+
+This report presents an approach for enhancing postdoctoral reporting at the National Science Foundation (NSF) using generative intelligence systems. The proposed system integrates updatable profiles, intelligent processing prompts, and a dynamic reporting system to transform how postdocs report their research progress and collaborations. The system's design focuses on operational efficiency, real-time evaluation, and a consistent reporting framework. Implementation strategies include a user-centric interface, robust cyber/cognitive security measures, and adaptive evolution.
+
+Implication: Proposes refining NSF postdoctoral reporting with generative intelligence systems to improve efficiency and widen dissemination.
+
+Paper: https://danielarifriedman.com/works/Friedman2023EnhancedNSFPostdoctoralReporting054.html
+
+#Computational #PostdoctoralReporting #NationalScienceFoundation #GenerativeIntelligence
+~~~
+
+### X · 262 characters
+
+~~~text
+Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing
+
+https://danielarifriedman.com/works/Friedman2023EnhancedNSFPostdoctoralReporting054.html
+
+#Computational #PostdoctoralReporting #NationalScienceFoundation #GenerativeIntelligence
+~~~
+
+## Suggested hashtags
+
+#Computational #PostdoctoralReporting #NationalScienceFoundation #GenerativeIntelligence
+
 ## Alt text
 
 - `papers/2023_NSFReporting/images/cover.webp` — Cover page of Enhanced NSF Postdoctoral Reporting via Synthetic Intelligence Language Processing
 
 ## Images
 
-- `papers/2023_NSFReporting/images/cover.webp` — Cover page
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_NSFReporting/images/cover.webp) — cover.webp
 
 ## Structured
 

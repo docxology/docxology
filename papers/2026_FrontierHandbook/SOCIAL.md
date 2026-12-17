@@ -20,6 +20,70 @@ Paper: https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html
 Code: https://github.com/docxology/Frontier_Studio
 ```
 
+## Platform drafts
+
+### Bluesky · 259 characters
+
+~~~text
+The Frontier Handbook
+
+An illustrated player handbook for Frontier Studio.
+
+https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html
+
+https://github.com/docxology/Frontier_Studio
+
+#Computational #InteractiveNarrative #PlayerHandbook #Storybook
+~~~
+
+### Mastodon · 403 characters
+
+~~~text
+The Frontier Handbook
+
+An illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html
+
+Code: https://github.com/docxology/Frontier_Studio
+
+#Computational #InteractiveNarrative #PlayerHandbook #Storybook
+~~~
+
+### LinkedIn · 569 characters
+
+~~~text
+The Frontier Handbook
+
+An illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.
+
+Implication: Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).
+
+Paper: https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html
+
+Code: https://github.com/docxology/Frontier_Studio
+
+#Computational #InteractiveNarrative #PlayerHandbook #Storybook
+~~~
+
+### X · 259 characters
+
+~~~text
+The Frontier Handbook
+
+An illustrated player handbook for Frontier Studio.
+
+https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html
+
+https://github.com/docxology/Frontier_Studio
+
+#Computational #InteractiveNarrative #PlayerHandbook #Storybook
+~~~
+
+## Suggested hashtags
+
+#Computational #InteractiveNarrative #PlayerHandbook #Storybook
+
 ## Alt text
 
 - `papers/2026_FrontierHandbook/images/cover.webp` — Cover page of The Frontier Handbook
@@ -29,10 +93,10 @@ Code: https://github.com/docxology/Frontier_Studio
 
 ## Images
 
-- `papers/2026_FrontierHandbook/images/cover.webp` — Cover page
-- `papers/2026_FrontierHandbook/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_FrontierHandbook/images/highlight-2.webp` — Page screenshot · page 27
-- `papers/2026_FrontierHandbook/images/highlight-3.webp` — Page screenshot · page 53
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_FrontierHandbook/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_FrontierHandbook/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_FrontierHandbook/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 53](https://github.com/docxology/docxology/blob/main/papers/2026_FrontierHandbook/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

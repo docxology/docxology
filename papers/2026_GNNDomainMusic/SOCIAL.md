@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html
 Code: https://github.com/ActiveInferenceInstitute/gnn-domain-music
 ```
 
+## Platform drafts
+
+### Bluesky · 271 characters
+
+~~~text
+Timing and tonal inference in changing musical ensembles
+
+Two simulated ensemble tasks test how the age of a timing cue and the memory of earlier pitches affect beat forecasts and key identification.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html
+~~~
+
+### Mastodon · 429 characters
+
+~~~text
+Timing and tonal inference in changing musical ensembles
+
+Two simulated ensemble tasks test how the age of a timing cue and the memory of earlier pitches affect beat forecasts and key identification.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-music
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### LinkedIn · 571 characters
+
+~~~text
+Timing and tonal inference in changing musical ensembles
+
+Two simulated ensemble tasks test how the age of a timing cue and the memory of earlier pitches affect beat forecasts and key identification.
+
+Implication: Under stress, measuring cue age from emission reduced beat period error by 0.7376 milliseconds (paired standard error 0.02539).
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-music
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### X · 271 characters
+
+~~~text
+Timing and tonal inference in changing musical ensembles
+
+Two simulated ensemble tasks test how the age of a timing cue and the memory of earlier pitches affect beat forecasts and key identification.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+
 ## Alt text
 
 - `papers/2026_GNNDomainMusic/images/cover.webp` — Cover page of Timing and tonal inference in changing musical ensembles
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/gnn-domain-music
 
 ## Images
 
-- `papers/2026_GNNDomainMusic/images/cover.webp` — Cover page
-- `papers/2026_GNNDomainMusic/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNDomainMusic/images/highlight-2.webp` — Page screenshot · page 14
-- `papers/2026_GNNDomainMusic/images/highlight-3.webp` — Page screenshot · page 27
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainMusic/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainMusic/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainMusic/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainMusic/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

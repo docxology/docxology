@@ -18,6 +18,56 @@ Implication: The document states the 2023-AD mission: characterizing mathematica
 Paper: https://danielarifriedman.com/works/Friedman2022CatechismTowardsActiveDiffusion067.html
 ```
 
+## Platform drafts
+
+### Bluesky · 293 characters
+
+~~~text
+Catechism for: "Towards Active Diffusion: A Tale of Multiple (den)Cities"
+
+This document is a call for participation in the initiative "Towards Active Diffusion: A Tale of Multiple (den)Cities" (2023-AD).
+
+https://danielarifriedman.com/works/Friedman2022CatechismTowardsActiveDiffusion067.html
+~~~
+
+### Mastodon · 459 characters
+
+~~~text
+Catechism for: "Towards Active Diffusion: A Tale of Multiple (den)Cities"
+
+This document is a call for participation in the initiative "Towards Active Diffusion: A Tale of Multiple (den)Cities" (2023-AD). The work will characterize mathematical formalisms and computational applications of Active Inference and Diffusion Models, and explore relevant applications.
+
+Paper: https://danielarifriedman.com/works/Friedman2022CatechismTowardsActiveDiffusion067.html
+~~~
+
+### LinkedIn · 685 characters
+
+~~~text
+Catechism for: "Towards Active Diffusion: A Tale of Multiple (den)Cities"
+
+This document is a call for participation in the initiative "Towards Active Diffusion: A Tale of Multiple (den)Cities" (2023-AD). The work will characterize mathematical formalisms and computational applications of Active Inference and Diffusion Models, and explore relevant applications.
+
+Implication: The document states the 2023-AD mission: characterizing mathematical formalisms and computational applications of Active Inference and Diffusion Models.
+
+Paper: https://danielarifriedman.com/works/Friedman2022CatechismTowardsActiveDiffusion067.html
+
+#AIIEcosystem #ActiveInference #DiffusionModel #Catechism
+~~~
+
+### X · 221 characters
+
+~~~text
+Catechism for: "Towards Active Diffusion: A Tale of Multiple (den)Cities"
+
+https://danielarifriedman.com/works/Friedman2022CatechismTowardsActiveDiffusion067.html
+
+#AIIEcosystem #ActiveInference #DiffusionModel #Catechism
+~~~
+
+## Suggested hashtags
+
+#AIIEcosystem #ActiveInference #DiffusionModel #Catechism
+
 ## Alt text
 
 - `papers/2022_ActiveDiffusion/images/cover.webp` — Cover page of Catechism for: "Towards Active Diffusion: A Tale of Multiple (den)Cities"
@@ -26,9 +76,9 @@ Paper: https://danielarifriedman.com/works/Friedman2022CatechismTowardsActiveDif
 
 ## Images
 
-- `papers/2022_ActiveDiffusion/images/cover.webp` — Cover page
-- `papers/2022_ActiveDiffusion/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2022_ActiveDiffusion/images/highlight-2.webp` — Page screenshot · page 3
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_ActiveDiffusion/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2022_ActiveDiffusion/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 3](https://github.com/docxology/docxology/blob/main/papers/2022_ActiveDiffusion/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

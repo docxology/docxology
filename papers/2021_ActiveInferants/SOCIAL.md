@@ -20,19 +20,79 @@ Paper: https://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInfe
 Code: https://github.com/docxology/MetaInformAnt
 ```
 
+## Platform drafts
+
+### Bluesky · 269 characters
+
+~~~text
+Active Inferants: An Active Inference Framework for Ant Colony Behavior
+
+https://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html
+
+https://github.com/docxology/MetaInformAnt
+
+#Entomology #ActiveInference #AntForaging #MarkovDecisionProcess
+~~~
+
+### Mastodon · 432 characters
+
+~~~text
+Active Inferants: An Active Inference Framework for Ant Colony Behavior
+
+In this paper, we introduce an active inference model of ant colony foraging behavior, and implement the model in a series of in silico experiments.
+
+Paper: https://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html
+
+Code: https://github.com/docxology/MetaInformAnt
+
+#Entomology #ActiveInference #AntForaging #MarkovDecisionProcess
+~~~
+
+### LinkedIn · 589 characters
+
+~~~text
+Active Inferants: An Active Inference Framework for Ant Colony Behavior
+
+In this paper, we introduce an active inference model of ant colony foraging behavior, and implement the model in a series of in silico experiments.
+
+Implication: Colonies of foragers with no internal map of the T-maze foraged successfully using local pheromone-following and return-trip deposition rules.
+
+Paper: https://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html
+
+Code: https://github.com/docxology/MetaInformAnt
+
+#Entomology #ActiveInference #AntForaging #MarkovDecisionProcess
+~~~
+
+### X · 269 characters
+
+~~~text
+Active Inferants: An Active Inference Framework for Ant Colony Behavior
+
+https://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html
+
+https://github.com/docxology/MetaInformAnt
+
+#Entomology #ActiveInference #AntForaging #MarkovDecisionProcess
+~~~
+
+## Suggested hashtags
+
+#Entomology #ActiveInference #AntForaging #MarkovDecisionProcess
+
 ## Alt text
 
 - `papers/2021_ActiveInferants/images/cover.webp` — Cover page of Active Inferants: An Active Inference Framework for Ant Colony Behavior
 - `papers/2021_ActiveInferants/images/highlight-1.webp` — Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 5
-- `papers/2021_ActiveInferants/images/highlight-2.webp` — Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 7
-- `papers/2021_ActiveInferants/images/highlight-3.webp` — Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 7
+- `papers/2021_ActiveInferants/images/highlight-2.webp` — Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 7 (image 1 of 2)
+- `papers/2021_ActiveInferants/images/highlight-3.webp` — Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 7 (image 2 of 2)
 
 ## Images
 
-- `papers/2021_ActiveInferants/images/cover.webp` — Cover page
-- `papers/2021_ActiveInferants/images/highlight-1.webp` — Highlight figure · page 5
-- `papers/2021_ActiveInferants/images/highlight-2.webp` — Highlight figure · page 7
-- `papers/2021_ActiveInferants/images/highlight-3.webp` — Highlight figure · page 7
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2021_ActiveInferants/images/cover.webp) — cover.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2021_ActiveInferants/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2021_ActiveInferants/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2021_ActiveInferants/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -20,6 +20,58 @@ Paper: https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenR
 Code: https://github.com/docxology/inference-coop-study
 ```
 
+## Platform drafts
+
+### Bluesky · 285 characters
+
+~~~text
+Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes
+
+https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html
+
+https://github.com/docxology/inference-coop-study
+~~~
+
+### Mastodon · 455 characters
+
+~~~text
+Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes
+
+The report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter.
+
+Paper: https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html
+
+Code: https://github.com/docxology/inference-coop-study
+~~~
+
+### LinkedIn · 639 characters
+
+~~~text
+Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes
+
+The report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter.
+
+Implication: The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.
+
+Paper: https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html
+
+Code: https://github.com/docxology/inference-coop-study
+
+#Computational #LLMInference #InferencePricing #OpenWeightModels
+~~~
+
+### X · 234 characters
+
+~~~text
+Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes
+
+https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html
+~~~
+
+## Suggested hashtags
+
+#Computational #LLMInference #InferencePricing #OpenWeightModels
+
 ## Alt text
 
 - `papers/2026_InferenceCooperative/images/cover.webp` — Cover page of Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes
@@ -29,10 +81,10 @@ Code: https://github.com/docxology/inference-coop-study
 
 ## Images
 
-- `papers/2026_InferenceCooperative/images/cover.webp` — Cover page
-- `papers/2026_InferenceCooperative/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_InferenceCooperative/images/highlight-2.webp` — Page screenshot · page 15
-- `papers/2026_InferenceCooperative/images/highlight-3.webp` — Page screenshot · page 30
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_InferenceCooperative/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_InferenceCooperative/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_InferenceCooperative/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 30](https://github.com/docxology/docxology/blob/main/papers/2026_InferenceCooperative/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

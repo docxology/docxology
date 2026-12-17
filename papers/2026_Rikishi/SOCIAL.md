@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperat
 Code: https://github.com/docxology/rikishi
 ```
 
+## Platform drafts
+
+### Bluesky · 255 characters
+
+~~~text
+Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology
+
+https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html
+
+https://github.com/docxology/rikishi
+
+#Computational #SUMO #SUOKIF #Ontology
+~~~
+
+### Mastodon · 392 characters
+
+~~~text
+Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology
+
+The Suggested Upper Merged Ontology (SUMO) supplies general categories, relations and axioms for knowledge representation.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html
+
+Code: https://github.com/docxology/rikishi
+
+#Computational #SUMO #SUOKIF #Ontology
+~~~
+
+### LinkedIn · 1042 characters
+
+~~~text
+Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology
+
+The Suggested Upper Merged Ontology (SUMO) supplies general categories, relations and axioms for knowledge representation. Its source language, Standard Upper Ontology Knowledge Interchange Format (SUO-KIF), and its reasoning environment, Sigma Knowledge Engineering Environment (KEE), have different roles. Rikishi is a source-bound workbench for inspecting those commitments, submitting selected reasoning problems, and retaining their inputs and evidence. This paper asks how that infrastructure can make a scientific modeling connection inspectable.
+
+Implication: Rikishi passes 4 of 4 boundary cases and rejects 8 of 8 invalid inputs while checking posterior inference against closed-form arithmetic across 2-, 3-, and 8-state witnesses within ~1e-15 reference error.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html
+
+Code: https://github.com/docxology/rikishi
+
+#Computational #SUMO #SUOKIF #Ontology
+~~~
+
+### X · 255 characters
+
+~~~text
+Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology
+
+https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html
+
+https://github.com/docxology/rikishi
+
+#Computational #SUMO #SUOKIF #Ontology
+~~~
+
+## Suggested hashtags
+
+#Computational #SUMO #SUOKIF #Ontology
+
 ## Alt text
 
 - `papers/2026_Rikishi/images/cover.webp` — Cover page of Rikishi: Reproducible operation and analysis of the Suggested Upper Merged Ontology
@@ -29,10 +89,10 @@ Code: https://github.com/docxology/rikishi
 
 ## Images
 
-- `papers/2026_Rikishi/images/cover.webp` — Cover page
-- `papers/2026_Rikishi/images/highlight-1.webp` — Highlight figure · page 15
-- `papers/2026_Rikishi/images/highlight-2.webp` — Highlight figure · page 16
-- `papers/2026_Rikishi/images/highlight-3.webp` — Highlight figure · page 27
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_Rikishi/images/cover.webp) — cover.webp
+- [Highlight figure · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_Rikishi/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_Rikishi/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_Rikishi/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

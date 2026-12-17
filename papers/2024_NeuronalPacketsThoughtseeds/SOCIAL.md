@@ -18,6 +18,58 @@ Implication: The four-level hierarchy of nested Markov blankets and reciprocal m
 Paper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html
 ```
 
+## Platform drafts
+
+### Bluesky · 260 characters
+
+~~~text
+From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace
+
+https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html
+
+#ActiveInference #Thoughtseeds #NeuronalPackets #GlobalWorkspace
+~~~
+
+### Mastodon · 470 characters
+
+~~~text
+From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace
+
+Link-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace.
+
+Paper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html
+
+#ActiveInference #Thoughtseeds #NeuronalPackets #GlobalWorkspace
+~~~
+
+### LinkedIn · 877 characters
+
+~~~text
+From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace
+
+Link-only catalog record for the 2024 arXiv preprint (arXiv:2408.15982, v2 dated 2024-10-17) investigating hierarchical cognitive modeling from neuronal packets to thoughtseeds in the Global Workspace. See the arXiv landing page for the complete text under its non-exclusive arXiv distribution license, and see catalog work #27 (2025_Thoughtseeds, DOI 10.3390/e27050459) for the related open-access journal framework.
+
+Implication: The four-level hierarchy of nested Markov blankets and reciprocal message passing yields thoughtseeds as coherent activity patterns that guide perception, action, and learning.
+
+Paper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html
+
+#ActiveInference #Thoughtseeds #NeuronalPackets #GlobalWorkspace
+~~~
+
+### X · 260 characters
+
+~~~text
+From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace
+
+https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThoughtseeds160.html
+
+#ActiveInference #Thoughtseeds #NeuronalPackets #GlobalWorkspace
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Thoughtseeds #NeuronalPackets #GlobalWorkspace
+
 ## Alt text
 
 - `papers/2024_NeuronalPacketsThoughtseeds/images/cover.webp` — Cover page of From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2024FromNeuronalPacketsThough
 
 ## Images
 
-- `papers/2024_NeuronalPacketsThoughtseeds/images/cover.webp` — Cover page
-- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp` — Highlight figure · page 9
-- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp` — Highlight figure · page 13
-- `papers/2024_NeuronalPacketsThoughtseeds/images/highlight-4.webp` — Highlight figure · page 31
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_NeuronalPacketsThoughtseeds/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2024_NeuronalPacketsThoughtseeds/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2024_NeuronalPacketsThoughtseeds/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2024_NeuronalPacketsThoughtseeds/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 31](https://github.com/docxology/docxology/blob/main/papers/2024_NeuronalPacketsThoughtseeds/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

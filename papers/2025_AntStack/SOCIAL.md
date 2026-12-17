@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2025AntStack025.html
 Code: https://github.com/docxology/ant_stack
 ```
 
+## Platform drafts
+
+### Bluesky · 285 characters
+
+~~~text
+The Ant Stack
+
+AntStack presents a multilevel framework for modeling ant colony organization, from molecular and neural processes at the individual scale through interaction networks to colony-level behavioral patterns.
+
+https://danielarifriedman.com/works/Friedman2025AntStack025.html
+~~~
+
+### Mastodon · 463 characters
+
+~~~text
+The Ant Stack
+
+AntStack presents a multilevel framework for modeling ant colony organization, from molecular and neural processes at the individual scale through interaction networks to colony-level behavioral patterns. The framework provides a structured approach to integrating diverse biological data across scales in social insect research.
+
+Paper: https://danielarifriedman.com/works/Friedman2025AntStack025.html
+
+Code: https://github.com/docxology/ant_stack
+~~~
+
+### LinkedIn · 678 characters
+
+~~~text
+The Ant Stack
+
+AntStack presents a multilevel framework for modeling ant colony organization, from molecular and neural processes at the individual scale through interaction networks to colony-level behavioral patterns. The framework provides a structured approach to integrating diverse biological data across scales in social insect research.
+
+Implication: The paper presents the Ant Stack, a compact modular framework (AntBody, AntBrain, AntMind) intended to emulate an ant from physics to cognition.
+
+Paper: https://danielarifriedman.com/works/Friedman2025AntStack025.html
+
+Code: https://github.com/docxology/ant_stack
+
+#Entomology #AntStack #MultilevelModeling #AntColonies
+~~~
+
+### X · 175 characters
+
+~~~text
+The Ant Stack
+
+https://danielarifriedman.com/works/Friedman2025AntStack025.html
+
+https://github.com/docxology/ant_stack
+
+#Entomology #AntStack #MultilevelModeling #AntColonies
+~~~
+
+## Suggested hashtags
+
+#Entomology #AntStack #MultilevelModeling #AntColonies
+
 ## Alt text
 
 - `papers/2025_AntStack/images/cover.webp` — Cover page of The Ant Stack
@@ -30,11 +86,11 @@ Code: https://github.com/docxology/ant_stack
 
 ## Images
 
-- `papers/2025_AntStack/images/cover.webp` — Cover page
-- `papers/2025_AntStack/images/highlight-1.webp` — Highlight figure · page 4
-- `papers/2025_AntStack/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2025_AntStack/images/highlight-3.webp` — Highlight figure · page 8
-- `papers/2025_AntStack/images/highlight-4.webp` — Highlight figure · page 11
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_AntStack/images/cover.webp) — cover.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2025_AntStack/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2025_AntStack/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2025_AntStack/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2025_AntStack/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

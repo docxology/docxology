@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": "https://danielarifriedman.com/papers/2025_AII_v3/full_text.md",
@@ -36,13 +36,13 @@
         "source_page": 3
       },
       {
-        "alt": "Figure from The Active Inference Institute & Active Inference Ecosystem, page 12",
+        "alt": "Figure from The Active Inference Institute & Active Inference Ecosystem, page 12 (image 1 of 2)",
         "caption": "Highlight figure · page 12",
         "path": "papers/2025_AII_v3/images/highlight-3.webp",
         "source_page": 12
       },
       {
-        "alt": "Figure from The Active Inference Institute & Active Inference Ecosystem, page 12",
+        "alt": "Figure from The Active Inference Institute & Active Inference Ecosystem, page 12 (image 2 of 2)",
         "caption": "Highlight figure · page 12",
         "path": "papers/2025_AII_v3/images/highlight-4.webp",
         "source_page": 12
@@ -55,26 +55,26 @@
       "papers/2025_AII_v3/images/cover.webp": "Cover page of The Active Inference Institute & Active Inference Ecosystem",
       "papers/2025_AII_v3/images/highlight-1.webp": "Figure from The Active Inference Institute & Active Inference Ecosystem, page 1",
       "papers/2025_AII_v3/images/highlight-2.webp": "Figure from The Active Inference Institute & Active Inference Ecosystem, page 3",
-      "papers/2025_AII_v3/images/highlight-3.webp": "Figure from The Active Inference Institute & Active Inference Ecosystem, page 12",
-      "papers/2025_AII_v3/images/highlight-4.webp": "Figure from The Active Inference Institute & Active Inference Ecosystem, page 12"
+      "papers/2025_AII_v3/images/highlight-3.webp": "Figure from The Active Inference Institute & Active Inference Ecosystem, page 12 (image 1 of 2)",
+      "papers/2025_AII_v3/images/highlight-4.webp": "Figure from The Active Inference Institute & Active Inference Ecosystem, page 12 (image 2 of 2)"
     },
     "hashtags": [
       "#AIIEcosystem"
     ],
     "implications": "Implication: Describes the Institute as a registered Delaware non-profit supporting education, research and ecosystem services, and a 501(c)(3) as of 2024.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=The%20Active%20Inference%20Institute%20%26%20Active%20Inference%20Ecosystem%0A%0AThis%20document%20surveys%20the%20current%20state%20of%20The%20Active%20Inference%20Institute%20and%20The%20Active%20Inference%20Ecosystem%2C%20in%20the%20context%20of%20our%20current%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ActiveInferenceInstituteActive024.html",
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Active%20Inference%20Institute%20%26%20Active%20Inference%20Ecosystem%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ActiveInferenceInstituteActive024.html%0A%0A%23AIIEcosystem",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ActiveInferenceInstituteActive024.html",
-      "x": "https://twitter.com/intent/tweet?text=The%20Active%20Inference%20Institute%20%26%20Active%20Inference%20Ecosystem%0A%0AThis%20document%20surveys%20the%20current%20state%20of%20The%20Active%20Inference%20Institute%20and%20The%20Active%20Inference%20Ecosystem%2C%20in%20the%20context%20of%20our%20current%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ActiveInferenceInstituteActive024.html"
+      "x": "https://twitter.com/intent/tweet?text=The%20Active%20Inference%20Institute%20%26%20Active%20Inference%20Ecosystem%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ActiveInferenceInstituteActive024.html%0A%0A%23AIIEcosystem"
     },
     "platforms": {
-      "bluesky": "The Active Inference Institute & Active Inference Ecosystem\n\nThis document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem, in the context of our current and…\n\nhttps://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html",
-      "linkedin": "The Active Inference Institute & Active Inference Ecosystem\n\nThis document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem, in the context of our current and future directions. As embodied agents, we aim to update our decisions, goals and predictions as an institute by actively gathering (sampling) insights (observations) from our members. As Heraclitus once said “No one ever steps in the same river twice. For it’s never the same river and it’s never the same person”.\n\nImplication: Describes the Institute as a registered Delaware non-profit supporting education, research and ecosystem services, and a 501(c)(3) as of 2024.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html",
-      "mastodon": "The Active Inference Institute & Active Inference Ecosystem\n\nThis document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem, in the context of our current and future directions. As embodied agents, we aim to update our decisions, goals and predictions as an institute by actively gathering (sampling) insights (observations) from our members.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html",
-      "x": "The Active Inference Institute & Active Inference Ecosystem\n\nThis document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem, in the context of…\n\nhttps://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html"
+      "bluesky": "The Active Inference Institute & Active Inference Ecosystem\n\nhttps://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html\n\n#AIIEcosystem",
+      "linkedin": "The Active Inference Institute & Active Inference Ecosystem\n\nThis document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem, in the context of our current and future directions. As embodied agents, we aim to update our decisions, goals and predictions as an institute by actively gathering (sampling) insights (observations) from our members. As Heraclitus once said “No one ever steps in the same river twice. For it’s never the same river and it’s never the same person”.\n\nImplication: Describes the Institute as a registered Delaware non-profit supporting education, research and ecosystem services, and a 501(c)(3) as of 2024.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html\n\n#AIIEcosystem",
+      "mastodon": "The Active Inference Institute & Active Inference Ecosystem\n\nThis document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem, in the context of our current and future directions. As embodied agents, we aim to update our decisions, goals and predictions as an institute by actively gathering (sampling) insights (observations) from our members.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html\n\n#AIIEcosystem",
+      "x": "The Active Inference Institute & Active Inference Ecosystem\n\nhttps://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html\n\n#AIIEcosystem"
     },
     "post": "The Active Inference Institute & Active Inference Ecosystem\n\nThis document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem, in the context of our current and future directions. As embodied agents, we aim to update our decisions, goals and predictions as an institute by actively gathering (sampling) insights (observations) from our members. As Heraclitus once said “No one ever steps in the same river twice. For it’s never the same river and it’s never the same person”.\n\nImplication: Describes the Institute as a registered Delaware non-profit supporting education, research and ecosystem services, and a 501(c)(3) as of 2024.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html",
-    "short_post": "The Active Inference Institute & Active Inference Ecosystem\n\nThis document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem, in the context of our current and…\n\nhttps://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html",
+    "short_post": "The Active Inference Institute & Active Inference Ecosystem\n\nhttps://danielarifriedman.com/works/Friedman2025ActiveInferenceInstituteActive024.html\n\n#AIIEcosystem",
     "summary": "This document surveys the current state of The Active Inference Institute and The Active Inference Ecosystem, in the context of our current and future directions. As embodied agents, we aim to update our decisions, goals and predictions as an institute by actively gathering (sampling) insights (observations) from our members. As Heraclitus once said “No one ever steps in the same river twice. For it’s never the same river and it’s never the same person”."
   },
   "structured": {

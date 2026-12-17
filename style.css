@@ -1493,7 +1493,7 @@ section h2:hover .anchor-link,
     /* Newspaper chrome keeps its dark press-plate background by design, but
        its text must stay readable for light-mode users. */
     nav { background: #f1ede4; border-top-color: rgba(26,23,19,0.26); border-bottom-color: rgba(26,23,19,0.3); }
-    .nav-logo { color: #1a1713; }
+    .nav-logo, .nav-logo:hover { color: #1a1713; }
     .nav-links a { color: #4a4338; }
     .nav-links a:hover, .nav-links a.active { color: #1a1713; }
     .nav-links .nav-art-link { color: #1a1713; border-color: rgba(26,23,19,0.28); }
@@ -2001,3 +2001,46 @@ section h2:hover .anchor-link,
     text-decoration-color: var(--red);
     text-underline-offset: .2em;
 }
+
+/* Publication archives and per-record social media kits. */
+.work-year-picker {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    max-width: 58rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+.work-year-picker > a:first-child { flex-basis: 100%; text-align: center; margin-bottom: .5rem; }
+/* Keep the year directory compact while retaining a comfortable tap target. */
+.work-year-list.year-directory { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+.year-directory a, .year-entry > a, .year-version > a {
+    color: var(--text-primary);
+    font-weight: 600;
+    text-decoration-color: var(--border-hover);
+    text-underline-offset: .2em;
+}
+.year-directory a { display: inline-block; padding: .45rem; font-size: 1.25rem; }
+.year-links a { display: inline-flex; align-items: center; min-height: 2.25rem; }
+.work-year-list a:hover, .work-year-picker > a:first-child:hover, .social-drafts a:hover {
+    color: var(--text-primary);
+    text-decoration-color: var(--red);
+}
+.social-kit, .version-citation { scroll-margin-top: 6rem; overflow-wrap: anywhere; }
+.social-kit details { margin: .7rem auto; max-width: 48rem; text-align: left; }
+.social-kit summary {
+    cursor: pointer;
+    padding: .9rem 1rem;
+    background: var(--bg-card);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+.social-kit summary:hover, .social-kit summary:focus-visible { border-color: var(--red); }
+.social-drafts { padding: .35rem 0; overflow-wrap: anywhere; }
+.social-drafts details { padding: 0 0 .5rem; }
+.social-drafts details > div { margin: 1rem 0; }
+.social-drafts p { white-space: pre-wrap; line-height: 1.6; margin: 1rem 0; user-select: all; }
+.social-drafts button { max-width: 100%; white-space: normal; }

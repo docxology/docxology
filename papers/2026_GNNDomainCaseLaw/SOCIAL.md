@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html
 Code: https://github.com/ActiveInferenceInstitute/gnn-domain-case-law
 ```
 
+## Platform drafts
+
+### Bluesky · 280 characters
+
+~~~text
+Retrieval and temporal validity in a synthetic case-law archive
+
+In a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html
+~~~
+
+### Mastodon · 441 characters
+
+~~~text
+Retrieval and temporal validity in a synthetic case-law archive
+
+In a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-case-law
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### LinkedIn · 557 characters
+
+~~~text
+Retrieval and temporal validity in a synthetic case-law archive
+
+In a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.
+
+Implication: Under stress, using clues gained 1.465 net citation credits per query (paired standard error 0.1439).
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-case-law
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### X · 280 characters
+
+~~~text
+Retrieval and temporal validity in a synthetic case-law archive
+
+In a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+
 ## Alt text
 
 - `papers/2026_GNNDomainCaseLaw/images/cover.webp` — Cover page of Retrieval and temporal validity in a synthetic case-law archive
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/gnn-domain-case-law
 
 ## Images
 
-- `papers/2026_GNNDomainCaseLaw/images/cover.webp` — Cover page
-- `papers/2026_GNNDomainCaseLaw/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNDomainCaseLaw/images/highlight-2.webp` — Page screenshot · page 14
-- `papers/2026_GNNDomainCaseLaw/images/highlight-3.webp` — Page screenshot · page 27
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCaseLaw/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCaseLaw/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCaseLaw/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCaseLaw/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

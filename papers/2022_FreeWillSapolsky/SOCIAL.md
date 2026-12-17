@@ -18,6 +18,62 @@ Implication: Sapolsky states he is fully convinced humans have no free will, a v
 Paper: https://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html
 ```
 
+## Platform drafts
+
+### Bluesky · 250 characters
+
+~~~text
+On free will or the lack thereof
+
+In this interview, Robert Sapolsky outlines his view on Free Will and related topics.
+
+https://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html
+
+#GeneticsBiomedical #FreeWill #HumanBehavior #LegalSystem
+~~~
+
+### Mastodon · 353 characters
+
+~~~text
+On free will or the lack thereof
+
+In this interview, Robert Sapolsky outlines his view on Free Will and related topics. The discussion anticipates his upcoming book Determined: The Science of Life Without Free Will.
+
+Paper: https://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html
+
+#GeneticsBiomedical #FreeWill #HumanBehavior #LegalSystem
+~~~
+
+### LinkedIn · 601 characters
+
+~~~text
+On free will or the lack thereof
+
+In this interview, Robert Sapolsky outlines his view on Free Will and related topics. The discussion anticipates his upcoming book Determined: The Science of Life Without Free Will. Various topics are covered at the intersection of neuroscience with philosophy, education, and the criminal justice system.
+
+Implication: Sapolsky states he is fully convinced humans have no free will, a view he says he has held since adolescence.
+
+Paper: https://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html
+
+#GeneticsBiomedical #FreeWill #HumanBehavior #LegalSystem
+~~~
+
+### X · 250 characters
+
+~~~text
+On free will or the lack thereof
+
+In this interview, Robert Sapolsky outlines his view on Free Will and related topics.
+
+https://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html
+
+#GeneticsBiomedical #FreeWill #HumanBehavior #LegalSystem
+~~~
+
+## Suggested hashtags
+
+#GeneticsBiomedical #FreeWill #HumanBehavior #LegalSystem
+
 ## Alt text
 
 - `papers/2022_FreeWillSapolsky/images/cover.webp` — Cover page of On free will or the lack thereof
@@ -27,10 +83,10 @@ Paper: https://danielarifriedman.com/works/Friedman2022FreeWillOrLack069.html
 
 ## Images
 
-- `papers/2022_FreeWillSapolsky/images/cover.webp` — Cover page
-- `papers/2022_FreeWillSapolsky/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2022_FreeWillSapolsky/images/highlight-2.webp` — Page screenshot · page 6
-- `papers/2022_FreeWillSapolsky/images/highlight-3.webp` — Page screenshot · page 11
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_FreeWillSapolsky/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2022_FreeWillSapolsky/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 6](https://github.com/docxology/docxology/blob/main/papers/2022_FreeWillSapolsky/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2022_FreeWillSapolsky/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

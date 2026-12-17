@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:57:26Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit",
     "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainTransit/full_text.md",
@@ -64,8 +64,8 @@
     },
     "platforms": {
       "bluesky": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html",
-      "linkedin": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nImplication: Under stress, forecast-based transfer protection saved 4.336 passenger-seconds per interchange (paired standard error 1.164). The policies tied in 493 of 512 pairs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-transit",
-      "mastodon": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-transit",
+      "linkedin": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nImplication: Under stress, forecast-based transfer protection saved 4.336 passenger-seconds per interchange (paired standard error 1.164). The policies tied in 493 of 512 pairs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-transit\n\n#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies",
+      "mastodon": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-transit\n\n#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies",
       "x": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html"
     },
     "post": "Transfer protection and headway regulation in stochastic transit networks\n\nSimulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.\n\nImplication: Under stress, forecast-based transfer protection saved 4.336 passenger-seconds per interchange (paired standard error 1.164). The policies tied in 493 of 512 pairs.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-transit",

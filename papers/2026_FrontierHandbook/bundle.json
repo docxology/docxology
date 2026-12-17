@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/docxology/Frontier_Studio",
     "full_text": "https://danielarifriedman.com/papers/2026_FrontierHandbook/full_text.md",
@@ -58,18 +58,18 @@
     ],
     "implications": "Implication: Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=The%20Frontier%20Handbook%0A%0AAn%20illustrated%20player%20handbook%20for%20Frontier%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FrontierHandbook245.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FFrontier_Studio",
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Frontier%20Handbook%0A%0AAn%20illustrated%20player%20handbook%20for%20Frontier%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FrontierHandbook245.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FFrontier_Studio%0A%0A%23Computational%20%23InteractiveNarrative%20%23PlayerHandbook%20%23Storybook",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FrontierHandbook245.html",
-      "x": "https://twitter.com/intent/tweet?text=The%20Frontier%20Handbook%0A%0AAn%20illustrated%20player%20handbook%20for%20Frontier%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FrontierHandbook245.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FFrontier_Studio"
+      "x": "https://twitter.com/intent/tweet?text=The%20Frontier%20Handbook%0A%0AAn%20illustrated%20player%20handbook%20for%20Frontier%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FrontierHandbook245.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FFrontier_Studio%0A%0A%23Computational%20%23InteractiveNarrative%20%23PlayerHandbook%20%23Storybook"
     },
     "platforms": {
-      "bluesky": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nhttps://github.com/docxology/Frontier_Studio",
-      "linkedin": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.\n\nImplication: Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).\n\nPaper: https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nCode: https://github.com/docxology/Frontier_Studio",
-      "mastodon": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nCode: https://github.com/docxology/Frontier_Studio",
-      "x": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nhttps://github.com/docxology/Frontier_Studio"
+      "bluesky": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nhttps://github.com/docxology/Frontier_Studio\n\n#Computational #InteractiveNarrative #PlayerHandbook #Storybook",
+      "linkedin": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.\n\nImplication: Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).\n\nPaper: https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nCode: https://github.com/docxology/Frontier_Studio\n\n#Computational #InteractiveNarrative #PlayerHandbook #Storybook",
+      "mastodon": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nCode: https://github.com/docxology/Frontier_Studio\n\n#Computational #InteractiveNarrative #PlayerHandbook #Storybook",
+      "x": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nhttps://github.com/docxology/Frontier_Studio\n\n#Computational #InteractiveNarrative #PlayerHandbook #Storybook"
     },
     "post": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic.\n\nImplication: Color enters only at the third reveal stage (Mono at 0.4), following Unseen (0) and grayscale Sketch (0.15), before Spectrum (0.6) and Metallic (0.85).\n\nPaper: https://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nCode: https://github.com/docxology/Frontier_Studio",
-    "short_post": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nhttps://github.com/docxology/Frontier_Studio",
+    "short_post": "The Frontier Handbook\n\nAn illustrated player handbook for Frontier Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FrontierHandbook245.html\n\nhttps://github.com/docxology/Frontier_Studio\n\n#Computational #InteractiveNarrative #PlayerHandbook #Storybook",
     "summary": "An illustrated player handbook for Frontier Studio. The storybook introduces the setting, shows how to explore the game interfaces, and guides the reader through the reveal mechanic."
   },
   "structured": {

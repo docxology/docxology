@@ -11,7 +11,7 @@
 ```text
 Transcript of Active Inference GuestStream 049.1: "Clickbait, consciousness science, and responsible journalism"
 
-Transcript of Active Inference GuestStream 049.1: "Clickbait, consciousness science, and responsible journalism" is a Paper in the Active Inference domain. Transcript from livestream on July 25, 2023 at the Active Inference Institute.
+Transcript from livestream on July 25, 2023 at the Active Inference Institute.
 
 Implication: Peters states that the results unveiled at the 2023 public event challenged both Global Neuronal Workspace and Integrated Information Theory, contrary to how the press framed them.
 
@@ -19,6 +19,62 @@ Paper: https://danielarifriedman.com/works/Friedman2023TranscriptActiveInference
 
 Code: https://github.com/ActiveInferenceInstitute/ActiveInferAnts
 ```
+
+## Platform drafts
+
+### Bluesky · 286 characters
+
+~~~text
+Transcript of Active Inference GuestStream 049.1: "Clickbait, consciousness science, and responsible journalism"
+
+Transcript from livestream on July 25, 2023 at the Active Inference Institute.
+
+https://danielarifriedman.com/works/Friedman2023TranscriptActiveInferenceGuestStream137.html
+~~~
+
+### Mastodon · 417 characters
+
+~~~text
+Transcript of Active Inference GuestStream 049.1: "Clickbait, consciousness science, and responsible journalism"
+
+Transcript from livestream on July 25, 2023 at the Active Inference Institute.
+
+Paper: https://danielarifriedman.com/works/Friedman2023TranscriptActiveInferenceGuestStream137.html
+
+Code: https://github.com/ActiveInferenceInstitute/ActiveInferAnts
+
+#ActiveInference #Consciousness #Science #Communication
+~~~
+
+### LinkedIn · 612 characters
+
+~~~text
+Transcript of Active Inference GuestStream 049.1: "Clickbait, consciousness science, and responsible journalism"
+
+Transcript from livestream on July 25, 2023 at the Active Inference Institute.
+
+Implication: Peters states that the results unveiled at the 2023 public event challenged both Global Neuronal Workspace and Integrated Information Theory, contrary to how the press framed them.
+
+Paper: https://danielarifriedman.com/works/Friedman2023TranscriptActiveInferenceGuestStream137.html
+
+Code: https://github.com/ActiveInferenceInstitute/ActiveInferAnts
+
+#ActiveInference #Consciousness #Science #Communication
+~~~
+
+### X · 267 characters
+
+~~~text
+Transcript of Active Inference GuestStream 049.1: "Clickbait, consciousness science, and responsible journalism"
+
+https://danielarifriedman.com/works/Friedman2023TranscriptActiveInferenceGuestStream137.html
+
+https://github.com/ActiveInferenceInstitute/ActiveInferAnts
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Consciousness #Science #Communication
 
 ## Alt text
 
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/ActiveInferAnts
 
 ## Images
 
-- `papers/2023_TranscriptActiveInference/images/cover.webp` — Cover page
-- `papers/2023_TranscriptActiveInference/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2023_TranscriptActiveInference/images/highlight-2.webp` — Page screenshot · page 11
-- `papers/2023_TranscriptActiveInference/images/highlight-3.webp` — Page screenshot · page 21
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_TranscriptActiveInference/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2023_TranscriptActiveInference/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2023_TranscriptActiveInference/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 21](https://github.com/docxology/docxology/blob/main/papers/2023_TranscriptActiveInference/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

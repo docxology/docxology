@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeMod
 Code: https://github.com/docxology/thanks_for_nothing
 ```
 
+## Platform drafts
+
+### Bluesky · 279 characters
+
+~~~text
+Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness
+
+https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html
+
+https://github.com/docxology/thanks_for_nothing
+
+#Computational #Gratitude #Emptiness #ActiveInference
+~~~
+
+### Mastodon · 424 characters
+
+~~~text
+Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness
+
+Gratitude can concern a benefit received, a harm that did not occur, or the conditions that make one's own assumptions examinable.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html
+
+Code: https://github.com/docxology/thanks_for_nothing
+
+#Computational #Gratitude #Emptiness #ActiveInference
+~~~
+
+### LinkedIn · 1215 characters
+
+~~~text
+Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness
+
+Gratitude can concern a benefit received, a harm that did not occur, or the conditions that make one's own assumptions examinable. We develop the proposal that appreciating these conditions can orient practice toward realizing emptiness: examining how distinctions arise, relinquishing their assumed intrinsic necessity, and retaining their conditional usefulness. The argument distinguishes an observed absence, a missing observation, counterfactual valuation and non-reification, and places their differences in dialogue with explicitly situated philosophical and scriptural sources. We reconstruct Fisher, Sandved Smith and Hohwy's gratitude and gaze notebooks, then separate faithful reconstruction from corrected experiments and new mechanisms.
+
+Implication: Positive recall shifts optimism summaries without establishing a general predictive accuracy advantage over dose-matched random recall or no-recall controls.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html
+
+Code: https://github.com/docxology/thanks_for_nothing
+
+#Computational #Gratitude #Emptiness #ActiveInference
+~~~
+
+### X · 279 characters
+
+~~~text
+Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness
+
+https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html
+
+https://github.com/docxology/thanks_for_nothing
+
+#Computational #Gratitude #Emptiness #ActiveInference
+~~~
+
+## Suggested hashtags
+
+#Computational #Gratitude #Emptiness #ActiveInference
+
 ## Alt text
 
 - `papers/2026_ThanksNothing/images/cover.webp` — Cover page of Thanks for Nothing: Gratitude, Model Revisability, and the Practice of Realizing Emptiness
@@ -29,10 +89,10 @@ Code: https://github.com/docxology/thanks_for_nothing
 
 ## Images
 
-- `papers/2026_ThanksNothing/images/cover.webp` — Cover page
-- `papers/2026_ThanksNothing/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ThanksNothing/images/highlight-2.webp` — Page screenshot · page 53
-- `papers/2026_ThanksNothing/images/highlight-3.webp` — Page screenshot · page 105
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ThanksNothing/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ThanksNothing/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 53](https://github.com/docxology/docxology/blob/main/papers/2026_ThanksNothing/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 105](https://github.com/docxology/docxology/blob/main/papers/2026_ThanksNothing/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

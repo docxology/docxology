@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotati
 Code: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
 ```
 
+## Platform drafts
+
+### Bluesky · 238 characters
+
+~~~text
+Generalized_Notation_Notation (GNN)
+
+A sensor reports a change in position.
+
+https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html
+
+https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
+~~~
+
+### Mastodon · 368 characters
+
+~~~text
+Generalized_Notation_Notation (GNN)
+
+A sensor reports a change in position. Did the object move, or did the sensor drift?
+
+Paper: https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html
+
+Code: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
+
+#ActiveInference #GenerativeModels #CognitiveModeling #NotationSystem
+~~~
+
+### LinkedIn · 816 characters
+
+~~~text
+Generalized_Notation_Notation (GNN)
+
+A sensor reports a change in position. Did the object move, or did the sensor drift? A model that attributes both effects to one hidden variable can fit a reading while giving a misleading account of its cause. Sharing the model therefore requires a precise record of what changes over time, what the instrument measures and what the analyst conditions on.
+
+Implication: In the oscillator example, a second sample distinguishes initial states that yield the same first readings in the noiseless model. Noise leaves some uncertainty.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html
+
+Code: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
+
+#ActiveInference #GenerativeModels #CognitiveModeling #NotationSystem
+~~~
+
+### X · 238 characters
+
+~~~text
+Generalized_Notation_Notation (GNN)
+
+A sensor reports a change in position.
+
+https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html
+
+https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GenerativeModels #CognitiveModeling #NotationSystem
+
 ## Alt text
 
 - `papers/2026_GeneralizedNotationNotationGNN/images/cover.webp` — Cover page of Generalized_Notation_Notation (GNN)
@@ -29,10 +89,10 @@ Code: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
 
 ## Images
 
-- `papers/2026_GeneralizedNotationNotationGNN/images/cover.webp` — Cover page
-- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp` — Page screenshot · page 25
-- `papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp` — Page screenshot · page 50
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GeneralizedNotationNotationGNN/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GeneralizedNotationNotationGNN/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 25](https://github.com/docxology/docxology/blob/main/papers/2026_GeneralizedNotationNotationGNN/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 50](https://github.com/docxology/docxology/blob/main/papers/2026_GeneralizedNotationNotationGNN/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

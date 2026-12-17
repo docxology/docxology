@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": "https://danielarifriedman.com/papers/2023_AccountActiveInference/full_text.md",
@@ -30,18 +30,18 @@
     ],
     "implications": "Implication: The author argues Active Inference's breadth rests on a first-principles scale-free approach rather than a scheme specific to cognitive systems: it can say more because it says less.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=An%20Account%20of%20Active%20Inference%20Modeling%0A%0AThis%20report%20provides%20a%20single-page%20account%20of%20Active%20Inference%20modeling.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023AccountActiveInferenceModeling050.html",
+      "bluesky": "https://bsky.app/intent/compose?text=An%20Account%20of%20Active%20Inference%20Modeling%0A%0AThis%20report%20provides%20a%20single-page%20account%20of%20Active%20Inference%20modeling.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023AccountActiveInferenceModeling050.html%0A%0A%23ActiveInference",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023AccountActiveInferenceModeling050.html",
-      "x": "https://twitter.com/intent/tweet?text=An%20Account%20of%20Active%20Inference%20Modeling%0A%0AThis%20report%20provides%20a%20single-page%20account%20of%20Active%20Inference%20modeling.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023AccountActiveInferenceModeling050.html"
+      "x": "https://twitter.com/intent/tweet?text=An%20Account%20of%20Active%20Inference%20Modeling%0A%0AThis%20report%20provides%20a%20single-page%20account%20of%20Active%20Inference%20modeling.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023AccountActiveInferenceModeling050.html%0A%0A%23ActiveInference"
     },
     "platforms": {
-      "bluesky": "An Account of Active Inference Modeling\n\nThis report provides a single-page account of Active Inference modeling.\n\nhttps://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html",
-      "linkedin": "An Account of Active Inference Modeling\n\nThis report provides a single-page account of Active Inference modeling. This report was written entirely by hand without any synthetic computational-linguistic intelligences. Thank you to the learners, interns, and participants of the Active Inference Institute to whom I've mostly learned from.\n\nImplication: The author argues Active Inference's breadth rests on a first-principles scale-free approach rather than a scheme specific to cognitive systems: it can say more because it says less.\n\nPaper: https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html",
-      "mastodon": "An Account of Active Inference Modeling\n\nThis report provides a single-page account of Active Inference modeling. This report was written entirely by hand without any synthetic computational-linguistic intelligences.\n\nPaper: https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html",
-      "x": "An Account of Active Inference Modeling\n\nThis report provides a single-page account of Active Inference modeling.\n\nhttps://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html"
+      "bluesky": "An Account of Active Inference Modeling\n\nThis report provides a single-page account of Active Inference modeling.\n\nhttps://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html\n\n#ActiveInference",
+      "linkedin": "An Account of Active Inference Modeling\n\nThis report provides a single-page account of Active Inference modeling. This report was written entirely by hand without any synthetic computational-linguistic intelligences. Thank you to the learners, interns, and participants of the Active Inference Institute to whom I've mostly learned from.\n\nImplication: The author argues Active Inference's breadth rests on a first-principles scale-free approach rather than a scheme specific to cognitive systems: it can say more because it says less.\n\nPaper: https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html\n\n#ActiveInference",
+      "mastodon": "An Account of Active Inference Modeling\n\nThis report provides a single-page account of Active Inference modeling. This report was written entirely by hand without any synthetic computational-linguistic intelligences.\n\nPaper: https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html\n\n#ActiveInference",
+      "x": "An Account of Active Inference Modeling\n\nThis report provides a single-page account of Active Inference modeling.\n\nhttps://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html\n\n#ActiveInference"
     },
     "post": "An Account of Active Inference Modeling\n\nThis report provides a single-page account of Active Inference modeling. This report was written entirely by hand without any synthetic computational-linguistic intelligences. Thank you to the learners, interns, and participants of the Active Inference Institute to whom I've mostly learned from.\n\nImplication: The author argues Active Inference's breadth rests on a first-principles scale-free approach rather than a scheme specific to cognitive systems: it can say more because it says less.\n\nPaper: https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html",
-    "short_post": "An Account of Active Inference Modeling\n\nThis report provides a single-page account of Active Inference modeling.\n\nhttps://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html",
+    "short_post": "An Account of Active Inference Modeling\n\nThis report provides a single-page account of Active Inference modeling.\n\nhttps://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html\n\n#ActiveInference",
     "summary": "This report provides a single-page account of Active Inference modeling. This report was written entirely by hand without any synthetic computational-linguistic intelligences. Thank you to the learners, interns, and participants of the Active Inference Institute to whom I've mostly learned from."
   },
   "structured": {

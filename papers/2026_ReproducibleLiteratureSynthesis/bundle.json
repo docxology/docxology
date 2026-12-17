@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/docxology/template_search_project",
     "full_text": "https://danielarifriedman.com/papers/2026_ReproducibleLiteratureSynthesis/full_text.md",
@@ -30,13 +30,13 @@
         "source_page": 7
       },
       {
-        "alt": "Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 8",
+        "alt": "Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 8 (image 1 of 2)",
         "caption": "Highlight figure · page 8",
         "path": "papers/2026_ReproducibleLiteratureSynthesis/images/highlight-2.webp",
         "source_page": 8
       },
       {
-        "alt": "Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 8",
+        "alt": "Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 8 (image 2 of 2)",
         "caption": "Highlight figure · page 8",
         "path": "papers/2026_ReproducibleLiteratureSynthesis/images/highlight-3.webp",
         "source_page": 8
@@ -54,8 +54,8 @@
     "alt_text": {
       "papers/2026_ReproducibleLiteratureSynthesis/images/cover.webp": "Cover page of Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference",
       "papers/2026_ReproducibleLiteratureSynthesis/images/highlight-1.webp": "Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 7",
-      "papers/2026_ReproducibleLiteratureSynthesis/images/highlight-2.webp": "Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 8",
-      "papers/2026_ReproducibleLiteratureSynthesis/images/highlight-3.webp": "Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 8",
+      "papers/2026_ReproducibleLiteratureSynthesis/images/highlight-2.webp": "Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 8 (image 1 of 2)",
+      "papers/2026_ReproducibleLiteratureSynthesis/images/highlight-3.webp": "Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 8 (image 2 of 2)",
       "papers/2026_ReproducibleLiteratureSynthesis/images/highlight-4.webp": "Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 12"
     },
     "hashtags": [
@@ -66,18 +66,18 @@
     ],
     "implications": "Implication: In the reported run, the query \"reproducible research optimization\" against the local backend returned 6 deduplicated papers (4 with a DOI, 6 with an abstract) and no backend errors.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Reproducible%20Literature%20Synthesis%20with%20infrastructure%2Fsearch%20and%20infrastructure%2Freference%0A%0AThis%20paper%20documents%20template_search_project%2C%20the%20literature-search%20exemplar%20shipped%20with%20the%20Research%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ReproducibleLiteratureSynthesisInfrastructure187.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Reproducible%20Literature%20Synthesis%20with%20infrastructure%2Fsearch%20and%20infrastructure%2Freference%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ReproducibleLiteratureSynthesisInfrastructure187.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ftemplate_search_project",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ReproducibleLiteratureSynthesisInfrastructure187.html",
-      "x": "https://twitter.com/intent/tweet?text=Reproducible%20Literature%20Synthesis%20with%20infrastructure%2Fsearch%20and%20infrastructure%2Freference%0A%0AThis%20paper%20documents%20template_search_project%2C%20the%20literature-search%20exemplar%20shipped%20with%20the%20Research%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ReproducibleLiteratureSynthesisInfrastructure187.html"
+      "x": "https://twitter.com/intent/tweet?text=Reproducible%20Literature%20Synthesis%20with%20infrastructure%2Fsearch%20and%20infrastructure%2Freference%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ReproducibleLiteratureSynthesisInfrastructure187.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ftemplate_search_project"
     },
     "platforms": {
-      "bluesky": "Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference\n\nThis paper documents template_search_project, the literature-search exemplar shipped with the Research…\n\nhttps://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html",
-      "linkedin": "Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference\n\nThis paper documents template_search_project, the literature-search exemplar shipped with the Research Project Template. The project demonstrates two configurable, reproducible pipelines sharing the same configuration file and the same infrastructure/search/ + infrastructure/reference/ modules. The standard pipeline (scripts/run_search_pipeline.py) handles a single SearchQuery end-to-end. The deep-search pipeline (scripts/run_deep_search.py, see ) fans out across a list of keywords (each capped at 100 papers per keyword from deep_search.max_results_per_keyword in manuscript/config.yaml), fully enriches every paper with its abstract and PDF fulltext, and (optionally) uses the local LLM to write a multi-section reading note for every paper.\n\nImplication: In the reported run, the query \"reproducible research optimization\" against the local backend returned 6 deduplicated papers (4 with a DOI, 6 with an abstract) and no backend errors.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html\n\nCode: https://github.com/docxology/template_search_project",
-      "mastodon": "Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference\n\nThis paper documents template_search_project, the literature-search exemplar shipped with the Research Project Template.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html\n\nCode: https://github.com/docxology/template_search_project",
-      "x": "Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference\n\nThis paper documents template_search_project, the literature-search exemplar…\n\nhttps://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html"
+      "bluesky": "Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference\n\nhttps://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html\n\nhttps://github.com/docxology/template_search_project",
+      "linkedin": "Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference\n\nThis paper documents template_search_project, the literature-search exemplar shipped with the Research Project Template. The project demonstrates two configurable, reproducible pipelines sharing the same configuration file and the same infrastructure/search/ + infrastructure/reference/ modules. The standard pipeline (scripts/run_search_pipeline.py) handles a single SearchQuery end-to-end. The deep-search pipeline (scripts/run_deep_search.py, see ) fans out across a list of keywords (each capped at 100 papers per keyword from deep_search.max_results_per_keyword in manuscript/config.yaml), fully enriches every paper with its abstract and PDF fulltext, and (optionally) uses the local LLM to write a multi-section reading note for every paper.\n\nImplication: In the reported run, the query \"reproducible research optimization\" against the local backend returned 6 deduplicated papers (4 with a DOI, 6 with an abstract) and no backend errors.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html\n\nCode: https://github.com/docxology/template_search_project\n\n#Computational #LiteratureSearch #AutomatedReferenceManagement #BibTeX",
+      "mastodon": "Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference\n\nThis paper documents template_search_project, the literature-search exemplar shipped with the Research Project Template.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html\n\nCode: https://github.com/docxology/template_search_project\n\n#Computational #LiteratureSearch #AutomatedReferenceManagement #BibTeX",
+      "x": "Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference\n\nhttps://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html\n\nhttps://github.com/docxology/template_search_project"
     },
     "post": "Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference\n\nThis paper documents template_search_project, the literature-search exemplar shipped with the Research Project Template. The project demonstrates two configurable, reproducible pipelines sharing the same configuration file and the same infrastructure/search/ + infrastructure/reference/ modules. The standard pipeline (scripts/run_search_pipeline.py) handles a single SearchQuery end-to-end.\n\nImplication: In the reported run, the query \"reproducible research optimization\" against the local backend returned 6 deduplicated papers (4 with a DOI, 6 with an abstract) and no backend errors.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html\n\nCode: https://github.com/docxology/template_search_project",
-    "short_post": "Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference\n\nThis paper documents template_search_project, the literature-search exemplar shipped with the Research…\n\nhttps://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html",
+    "short_post": "Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference\n\nhttps://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html\n\nhttps://github.com/docxology/template_search_project",
     "summary": "This paper documents template_search_project, the literature-search exemplar shipped with the Research Project Template. The project demonstrates two configurable, reproducible pipelines sharing the same configuration file and the same infrastructure/search/ + infrastructure/reference/ modules. The standard pipeline (scripts/run_search_pipeline.py) handles a single SearchQuery end-to-end. The deep-search pipeline (scripts/run_deep_search.py, see ) fans out across a list of keywords (each capped at 100 papers per keyword from deep_search.max_results_per_keyword in manuscript/config.yaml), fully enriches every paper with its abstract and PDF fulltext, and (optionally) uses the local LLM to write a multi-section reading note for every paper."
   },
   "structured": {

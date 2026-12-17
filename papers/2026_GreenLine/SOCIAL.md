@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220
 Code: https://github.com/docxology/green_line
 ```
 
+## Platform drafts
+
+### Bluesky · 256 characters
+
+~~~text
+Green Line: a capacity-under-development instrument
+
+A capacity-under-development instrument: the green line of the docxology line-set.
+
+https://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html
+
+https://github.com/docxology/green_line
+~~~
+
+### Mastodon · 466 characters
+
+~~~text
+Green Line: a capacity-under-development instrument
+
+A capacity-under-development instrument: the green line of the docxology line-set. It records what is deliberately still being learned — apprenticeships, skills not yet mastered — with marker/counter-signal staging, and reads declared growth records against a versioned registry.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html
+
+Code: https://github.com/docxology/green_line
+~~~
+
+### LinkedIn · 858 characters
+
+~~~text
+Green Line: a capacity-under-development instrument
+
+A capacity-under-development instrument: the green line of the docxology line-set. It records what is deliberately still being learned — apprenticeships, skills not yet mastered — with marker/counter-signal staging, and reads declared growth records against a versioned registry. Observations phrased as certification or credential language are staged aside with a note, never scored. It measures what is still growing — never competence, mastery, or virtue.
+
+Implication: A read returns one of four staged statuses describing marker coverage at a review date, explicitly not competence, mastery or permission.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html
+
+Code: https://github.com/docxology/green_line
+
+#Computational #ActiveInference #Governance #Apprenticeship
+~~~
+
+### X · 256 characters
+
+~~~text
+Green Line: a capacity-under-development instrument
+
+A capacity-under-development instrument: the green line of the docxology line-set.
+
+https://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html
+
+https://github.com/docxology/green_line
+~~~
+
+## Suggested hashtags
+
+#Computational #ActiveInference #Governance #Apprenticeship
+
 ## Alt text
 
 - `papers/2026_GreenLine/images/cover.webp` — Cover page of Green Line: a capacity-under-development instrument
@@ -30,11 +88,11 @@ Code: https://github.com/docxology/green_line
 
 ## Images
 
-- `papers/2026_GreenLine/images/cover.webp` — Cover page
-- `papers/2026_GreenLine/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_GreenLine/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2026_GreenLine/images/highlight-3.webp` — Page screenshot · page 5
-- `papers/2026_GreenLine/images/highlight-4.webp` — Page screenshot · page 10
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GreenLine/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_GreenLine/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GreenLine/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_GreenLine/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 10](https://github.com/docxology/docxology/blob/main/papers/2026_GreenLine/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

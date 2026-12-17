@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026AntropyNativeMultidimensi
 Code: https://github.com/docxology/antropy
 ```
 
+## Platform drafts
+
+### Bluesky · 252 characters
+
+~~~text
+antropy: native multidimensional entropy and configurable complexity analysis
+
+https://danielarifriedman.com/works/Friedman2026AntropyNativeMultidimensionalEntropy226.html
+
+https://github.com/docxology/antropy
+
+#Computational #Entropy #HDSE #Complexity
+~~~
+
+### Mastodon · 489 characters
+
+~~~text
+antropy: native multidimensional entropy and configurable complexity analysis
+
+antropy v0.3.1 provides typed, configurable entropy and complexity methods for native multidimensional data, including high-dimensional sample entropy (HDSE), related local-template estimators, probability and dependence measures, ordinal measures, FFT/SVD entropy, resource planning and whole-observation inference.
+
+https://danielarifriedman.com/works/Friedman2026AntropyNativeMultidimensionalEntropy226.html
+~~~
+
+### LinkedIn · 1330 characters
+
+~~~text
+antropy: native multidimensional entropy and configurable complexity analysis
+
+antropy v0.3.1 provides typed, configurable entropy and complexity methods for native multidimensional data, including high-dimensional sample entropy (HDSE), related local-template estimators, probability and dependence measures, ordinal measures, FFT/SVD entropy, resource planning and whole-observation inference. This software archive includes reproducible synthetic experiments, prospective power and null-calibration studies, tests, documentation, configuration plans, provenance and the methods manuscript rendered through the pinned docxology/template pipeline. Synthetic demonstrations do not establish biological sample sizes or reproduce the original HDSE paper’s empirical results. Version 0.3.1 adds an authenticated root-level copy of the rendered manuscript; the underlying scientific study snapshots retain their original producer metadata.
+
+Implication: Native spatial HDSE and row-major flattened sample entropy differ systematically because their template feature counts and extension geometries differ rather than merely reflecting flattening.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AntropyNativeMultidimensionalEntropy226.html
+
+Code: https://github.com/docxology/antropy
+
+#Computational #Entropy #HDSE #Complexity
+~~~
+
+### X · 252 characters
+
+~~~text
+antropy: native multidimensional entropy and configurable complexity analysis
+
+https://danielarifriedman.com/works/Friedman2026AntropyNativeMultidimensionalEntropy226.html
+
+https://github.com/docxology/antropy
+
+#Computational #Entropy #HDSE #Complexity
+~~~
+
+## Suggested hashtags
+
+#Computational #Entropy #HDSE #Complexity
+
 ## Alt text
 
 - `papers/2026_Antropy/images/cover.webp` — Cover page of antropy: native multidimensional entropy and configurable complexity analysis
@@ -29,10 +85,10 @@ Code: https://github.com/docxology/antropy
 
 ## Images
 
-- `papers/2026_Antropy/images/cover.webp` — Cover page
-- `papers/2026_Antropy/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_Antropy/images/highlight-2.webp` — Page screenshot · page 24
-- `papers/2026_Antropy/images/highlight-3.webp` — Page screenshot · page 48
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_Antropy/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_Antropy/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 24](https://github.com/docxology/docxology/blob/main/papers/2026_Antropy/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 48](https://github.com/docxology/docxology/blob/main/papers/2026_Antropy/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

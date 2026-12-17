@@ -18,21 +18,73 @@ Implication: Application domains dominated the corpus (Domain C 64.0%), with too
 Paper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html
 ```
 
+## Platform drafts
+
+### Bluesky · 226 characters
+
+~~~text
+A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring
+
+https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html
+
+#ActiveInference
+~~~
+
+### Mastodon · 370 characters
+
+~~~text
+A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring
+
+No prior automated system tracks hypothesis-level evidence across the full Active Inference and Free Energy Principle (FEP) literature.
+
+Paper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html
+
+#ActiveInference
+~~~
+
+### LinkedIn · 1165 characters
+
+~~~text
+A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring
+
+No prior automated system tracks hypothesis-level evidence across the full Active Inference and Free Energy Principle (FEP) literature. Manual synthesis cannot keep pace with a field that has grown at a compound annual rate of 20.36% across 2005–2026, and the FEP’s theoretical generality has invited falsifiability critiques that only hypothesis-specific evidence profiling can address. Building on pioneering systematic manual annotation paired with ontology-based anal- ysis at the scale of hundreds of papers, we present a computational meta-analysis framework that automates and scales this approach. The pipeline retrieves literature from arXiv, Semantic Scholar, and OpenAlex, deduplicating 𝑁 = 819 papers via a canonical identifier hierarchy (DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID).
+
+Implication: Application domains dominated the corpus (Domain C 64.0%), with tools (B) at 20.8% and core theory (A) at 15.2%.
+
+Paper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html
+
+#ActiveInference
+~~~
+
+### X · 226 characters
+
+~~~text
+A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring
+
+https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html
+
+#ActiveInference
+~~~
+
+## Suggested hashtags
+
+#ActiveInference
+
 ## Alt text
 
 - `papers/2026_ActInfMetaAnalysis/images/cover.webp` — Cover page of A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring
 - `papers/2026_ActInfMetaAnalysis/images/highlight-1.webp` — Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 18
-- `papers/2026_ActInfMetaAnalysis/images/highlight-2.webp` — Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 20
-- `papers/2026_ActInfMetaAnalysis/images/highlight-3.webp` — Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 20
+- `papers/2026_ActInfMetaAnalysis/images/highlight-2.webp` — Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 20 (image 1 of 2)
+- `papers/2026_ActInfMetaAnalysis/images/highlight-3.webp` — Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 20 (image 2 of 2)
 - `papers/2026_ActInfMetaAnalysis/images/highlight-4.webp` — Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 21
 
 ## Images
 
-- `papers/2026_ActInfMetaAnalysis/images/cover.webp` — Cover page
-- `papers/2026_ActInfMetaAnalysis/images/highlight-1.webp` — Highlight figure · page 18
-- `papers/2026_ActInfMetaAnalysis/images/highlight-2.webp` — Highlight figure · page 20
-- `papers/2026_ActInfMetaAnalysis/images/highlight-3.webp` — Highlight figure · page 20
-- `papers/2026_ActInfMetaAnalysis/images/highlight-4.webp` — Highlight figure · page 21
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActInfMetaAnalysis/images/cover.webp) — cover.webp
+- [Highlight figure · page 18](https://github.com/docxology/docxology/blob/main/papers/2026_ActInfMetaAnalysis/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 20](https://github.com/docxology/docxology/blob/main/papers/2026_ActInfMetaAnalysis/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 20](https://github.com/docxology/docxology/blob/main/papers/2026_ActInfMetaAnalysis/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 21](https://github.com/docxology/docxology/blob/main/papers/2026_ActInfMetaAnalysis/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

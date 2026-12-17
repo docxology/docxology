@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:34:24Z",
+  "generated_at": "2026-12-17T19:10:57Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -582,6 +582,7 @@
         "code/src/software_table.py",
         "code/src/software_project_pages.py",
         "code/orchestrators/build_work_years.py",
+        "code/src/paper_bundles.py",
         "code/src/scholar_pdf_projection.py",
         "data/works.json",
         "data/publishing-status.json",
@@ -701,8 +702,9 @@
       "outputs": [
         "papers/*/bundle.json",
         "papers/*/SOCIAL.md",
-        "papers/*/social/post.txt",
         "papers/*/social/*.json",
+        "papers/*/social/*.md",
+        "papers/*/social/*.txt",
         "data/social-bundles.json",
         "social/README.md"
       ],
@@ -717,6 +719,7 @@
         "data/work-covers-manifest.json",
         "data/work-figures-manifest.json",
         "code/src/paper_bundles.py",
+        "code/src/site_nav.py",
         "code/orchestrators/build_paper_bundles.py"
       ],
       "command": "python3 code/orchestrators/build_paper_bundles.py --apply"
@@ -897,6 +900,7 @@
         "reports/visual-qa/*/manifest.json",
         "reports/browser-smoke/*/manifest.json",
         "code/orchestrators/build_search_index.py",
+        "code/orchestrators/build_work_years.py",
         "code/src/research_questions.py",
         "code/src/abstract_text.py"
       ],

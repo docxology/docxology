@@ -13,10 +13,56 @@ SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transduc
 
 A tested Python reference engine, native libobs plugin, and obspython bridge for a telemetry-driven broadcast console. Includes deterministic figures, a versioned live OBS evidence bundle, fail-closed telemetry contracts, and a research-grade technical design manuscript. 1217 tests passing, 96.09% coverage on src/synthobs. This version replaces the PDF with one that carries its own DOI on the cover/citation page (the v1 PDF referenced the DOI only externally).
 
-The paper's stated implications are documented in the linked work.
-
 Paper: https://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html
 ```
+
+## Platform drafts
+
+### Bluesky · 290 characters
+
+~~~text
+SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer
+
+A tested Python reference engine, native libobs plugin, and obspython bridge for a telemetry-driven broadcast console.
+
+https://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html
+~~~
+
+### Mastodon · 450 characters
+
+~~~text
+SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer
+
+A tested Python reference engine, native libobs plugin, and obspython bridge for a telemetry-driven broadcast console. Includes deterministic figures, a versioned live OBS evidence bundle, fail-closed telemetry contracts, and a research-grade technical design manuscript.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html
+~~~
+
+### LinkedIn · 708 characters
+
+~~~text
+SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer
+
+A tested Python reference engine, native libobs plugin, and obspython bridge for a telemetry-driven broadcast console. Includes deterministic figures, a versioned live OBS evidence bundle, fail-closed telemetry contracts, and a research-grade technical design manuscript. 1217 tests passing, 96.09% coverage on src/synthobs. This version replaces the PDF with one that carries its own DOI on the cover/citation page (the v1 PDF referenced the DOI only externally).
+
+Paper: https://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html
+
+#Computational #OBSStudio #Libobs #ReproducibleResearchSoftware
+~~~
+
+### X · 235 characters
+
+~~~text
+SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transducer
+
+https://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html
+
+#Computational #OBSStudio #Libobs #ReproducibleResearchSoftware
+~~~
+
+## Suggested hashtags
+
+#Computational #OBSStudio #Libobs #ReproducibleResearchSoftware
 
 ## Alt text
 
@@ -27,10 +73,10 @@ Paper: https://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGolden
 
 ## Images
 
-- `papers/2026_SynthOBSFractiSynth/images/cover.webp` — Cover page
-- `papers/2026_SynthOBSFractiSynth/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_SynthOBSFractiSynth/images/highlight-2.webp` — Page screenshot · page 17
-- `papers/2026_SynthOBSFractiSynth/images/highlight-3.webp` — Page screenshot · page 34
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_SynthOBSFractiSynth/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_SynthOBSFractiSynth/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 17](https://github.com/docxology/docxology/blob/main/papers/2026_SynthOBSFractiSynth/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 34](https://github.com/docxology/docxology/blob/main/papers/2026_SynthOBSFractiSynth/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

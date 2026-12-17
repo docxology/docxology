@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -11,44 +11,19 @@
   },
   "media": {
     "attachments": [
-      "papers/2017_OsteopathyVariableVariability/images/cover.webp",
-      "papers/2017_OsteopathyVariableVariability/images/highlight-1.webp",
-      "papers/2017_OsteopathyVariableVariability/images/highlight-2.webp",
-      "papers/2017_OsteopathyVariableVariability/images/highlight-3.webp"
+      "papers/2017_OsteopathyVariableVariability/images/cover.webp"
     ],
     "cover": {
       "alt": "Cover page of Osteopathy and the Variable Variability of Health",
       "caption": "Cover page",
       "path": "papers/2017_OsteopathyVariableVariability/images/cover.webp"
     },
-    "highlights": [
-      {
-        "alt": "Figure from Osteopathy and the Variable Variability of Health",
-        "caption": "Highlight figure",
-        "path": "papers/2017_OsteopathyVariableVariability/images/highlight-1.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from Osteopathy and the Variable Variability of Health",
-        "caption": "Highlight figure",
-        "path": "papers/2017_OsteopathyVariableVariability/images/highlight-2.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from Osteopathy and the Variable Variability of Health",
-        "caption": "Highlight figure",
-        "path": "papers/2017_OsteopathyVariableVariability/images/highlight-3.webp",
-        "source_page": null
-      }
-    ]
+    "highlights": []
   },
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2017_OsteopathyVariableVariability/images/cover.webp": "Cover page of Osteopathy and the Variable Variability of Health",
-      "papers/2017_OsteopathyVariableVariability/images/highlight-1.webp": "Figure from Osteopathy and the Variable Variability of Health",
-      "papers/2017_OsteopathyVariableVariability/images/highlight-2.webp": "Figure from Osteopathy and the Variable Variability of Health",
-      "papers/2017_OsteopathyVariableVariability/images/highlight-3.webp": "Figure from Osteopathy and the Variable Variability of Health"
+      "papers/2017_OsteopathyVariableVariability/images/cover.webp": "Cover page of Osteopathy and the Variable Variability of Health"
     },
     "hashtags": [
       "#GeneticsBiomedical",
@@ -60,13 +35,13 @@
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Osteopathy%20and%20the%20Variable%20Variability%20of%20Health%0A%0AA%202017%20article%20listed%20in%20The%20Cranial%20Letter%20Volume%2070%2C%20Number%204%2C%20an%20Osteopathic%20Cranial%20Academy%20journal%20issue%20held%20by%20the%20Museum%20of%20Osteopathic%20Medicine.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2017OsteopathyVariableVariabilityHealth163.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2017OsteopathyVariableVariabilityHealth163.html",
-      "x": "https://twitter.com/intent/tweet?text=Osteopathy%20and%20the%20Variable%20Variability%20of%20Health%0A%0AA%202017%20article%20listed%20in%20The%20Cranial%20Letter%20Volume%2070%2C%20Number%204%2C%20an%20Osteopathic%20Cranial%20Academy%20journal%20issue%20held%20by%20the%20Museum%20of%20Osteopathic%20Medicine.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2017OsteopathyVariableVariabilityHealth163.html"
+      "x": "https://twitter.com/intent/tweet?text=Osteopathy%20and%20the%20Variable%20Variability%20of%20Health%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2017OsteopathyVariableVariabilityHealth163.html%0A%0A%23GeneticsBiomedical%20%23Osteopathy%20%23CranialField%20%23HealthVariability"
     },
     "platforms": {
       "bluesky": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nhttps://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html",
-      "linkedin": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nImplication: The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.\n\nPaper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html",
-      "mastodon": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nPaper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html",
-      "x": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of…\n\nhttps://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html"
+      "linkedin": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nImplication: The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.\n\nPaper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html\n\n#GeneticsBiomedical #Osteopathy #CranialField #HealthVariability",
+      "mastodon": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nPaper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html\n\n#GeneticsBiomedical #Osteopathy #CranialField #HealthVariability",
+      "x": "Osteopathy and the Variable Variability of Health\n\nhttps://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html\n\n#GeneticsBiomedical #Osteopathy #CranialField #HealthVariability"
     },
     "post": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nImplication: The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.\n\nPaper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html",
     "short_post": "Osteopathy and the Variable Variability of Health\n\nA 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.\n\nhttps://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html",

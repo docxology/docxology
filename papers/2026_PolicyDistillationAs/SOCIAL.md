@@ -20,21 +20,75 @@ Paper: https://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActiv
 Code: https://github.com/ActiveInferenceInstitute/on_policy_distillation
 ```
 
+## Platform drafts
+
+### Bluesky · 223 characters
+
+~~~text
+On-Policy Distillation as Active Inference in Finite Variational Models
+
+https://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html
+
+https://github.com/ActiveInferenceInstitute/on_policy_distillation
+~~~
+
+### Mastodon · 433 characters
+
+~~~text
+On-Policy Distillation as Active Inference in Finite Variational Models
+
+This paper formulates on-policy distillation as active inference in finite variational models, with exact claims only for declared objects and interpretive claims explicitly bounded outside them.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html
+
+Code: https://github.com/ActiveInferenceInstitute/on_policy_distillation
+~~~
+
+### LinkedIn · 1331 characters
+
+~~~text
+On-Policy Distillation as Active Inference in Finite Variational Models
+
+This paper formulates on-policy distillation as active inference in finite variational models, with exact claims only for declared objects and interpretive claims explicitly bounded outside them. In the construction, the intractable teacher policy plays the role of the generative model $p(o,s)$, the tractable student policy is the approximate posterior $q(s)$, and the per-token reverse-KL distillation loss is variational free energy up to the evidence constant, $F = D_{\mathrm{KL}}(q\,\|\,p(s\mid o)) - \log p(o)$, whose KL target is the teacher-induced posterior $p(s\mid o)\propto p(o,s)$. The title's "as" is therefore a scoped mathematical correspondence rather than the slogan OPD = Active Inference. Variational free energy names the realized-rollout distillation loss; expected free energy remains the planning-side objective by which the pymdp agent selects actions.
+
+Implication: The closed-form and independently recomputed mutual-information sweeps agree to machine precision (RMSE 2.1e-16 nats).
+
+Paper: https://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html
+
+Code: https://github.com/ActiveInferenceInstitute/on_policy_distillation
+
+#ActiveInference #OnPolicyDistillation #SelfDistillation #PrivilegedInformation
+~~~
+
+### X · 223 characters
+
+~~~text
+On-Policy Distillation as Active Inference in Finite Variational Models
+
+https://danielarifriedman.com/works/Friedman2026PolicyDistillationAsActive171.html
+
+https://github.com/ActiveInferenceInstitute/on_policy_distillation
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #OnPolicyDistillation #SelfDistillation #PrivilegedInformation
+
 ## Alt text
 
 - `papers/2026_PolicyDistillationAs/images/cover.webp` — Cover page of On-Policy Distillation as Active Inference in Finite Variational Models
-- `papers/2026_PolicyDistillationAs/images/highlight-1.webp` — Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 1
-- `papers/2026_PolicyDistillationAs/images/highlight-2.webp` — Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 1
+- `papers/2026_PolicyDistillationAs/images/highlight-1.webp` — Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 1 (image 1 of 2)
+- `papers/2026_PolicyDistillationAs/images/highlight-2.webp` — Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 1 (image 2 of 2)
 - `papers/2026_PolicyDistillationAs/images/highlight-3.webp` — Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 2
 - `papers/2026_PolicyDistillationAs/images/highlight-4.webp` — Figure from On-Policy Distillation as Active Inference in Finite Variational Models, page 6
 
 ## Images
 
-- `papers/2026_PolicyDistillationAs/images/cover.webp` — Cover page
-- `papers/2026_PolicyDistillationAs/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_PolicyDistillationAs/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2026_PolicyDistillationAs/images/highlight-3.webp` — Highlight figure · page 2
-- `papers/2026_PolicyDistillationAs/images/highlight-4.webp` — Highlight figure · page 6
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_PolicyDistillationAs/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_PolicyDistillationAs/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_PolicyDistillationAs/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_PolicyDistillationAs/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_PolicyDistillationAs/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves11
 Code: https://github.com/docxology/crescent_city
 ```
 
+## Platform drafts
+
+### Bluesky · 274 characters
+
+~~~text
+Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast
+
+https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html
+
+https://github.com/docxology/crescent_city
+
+#CognitiveSecurity #California #Cascadia #CrescentCity
+~~~
+
+### Mastodon · 489 characters
+
+~~~text
+Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast
+
+This manuscript offers a synthetic scholarly history of Crescent City, California — seat of Del Norte County on the north- ernmost developed strip of the California coast — where published accounts remain fragmentary or era-bound (Huntsinger et al 2014; Norton, 1979b).
+
+https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html
+
+https://github.com/docxology/crescent_city
+~~~
+
+### LinkedIn · 1592 characters
+
+~~~text
+Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast
+
+This manuscript offers a synthetic scholarly history of Crescent City, California — seat of Del Norte County on the north- ernmost developed strip of the California coast — where published accounts remain fragmentary or era-bound (Huntsinger et al 2014; Norton, 1979b). The narrative reads the town as an emergent nested system: Tolowa Dee-ni’ villages on the Smith River estuary; European contact and American settlement; genocide and dispossession in the 1850s; industrial tim- ber and commercial fishing; federal termination and 1983 federal recognition restoration under Tillie Hardwick v United States (Madley, 2016; U.S District Court, Northern District of California, 1983); Redwood National and State Parks and conservation governance beside a recovering working waterfront (National Park Service, 2021); and contemporary Indige- nous ocean stewardship including the 2023 Yurok–Tolowa Dee-ni’ Indigenous Marine Stewardship Area (Yurok Tribe and Tolowa Dee-ni’ Nation and Resighini Rancheria and Cher-Ae Heights Indian Community, 2024). Crescent City counted 6,673 residents at the 2020 Census, including Pelican Bay group quarters (U.S Census Bureau, 2026b, 2020).
+
+Implication: Argues that Crescent City is an emergent place in which Space, Time, People and Ideas continually alter one another.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html
+
+Code: https://github.com/docxology/crescent_city
+
+#CognitiveSecurity #California #Cascadia #CrescentCity
+~~~
+
+### X · 274 characters
+
+~~~text
+Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast
+
+https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html
+
+https://github.com/docxology/crescent_city
+
+#CognitiveSecurity #California #Cascadia #CrescentCity
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #California #Cascadia #CrescentCity
+
 ## Alt text
 
 - `papers/2026_CrescentCity/images/cover.webp` — Cover page of Crescent City in Living Waves: Space, Time, People, and Minds on the Southern Cascadian Coast
@@ -30,11 +88,11 @@ Code: https://github.com/docxology/crescent_city
 
 ## Images
 
-- `papers/2026_CrescentCity/images/cover.webp` — Cover page
-- `papers/2026_CrescentCity/images/highlight-1.webp` — Highlight figure · page 9
-- `papers/2026_CrescentCity/images/highlight-2.webp` — Highlight figure · page 13
-- `papers/2026_CrescentCity/images/highlight-3.webp` — Highlight figure · page 14
-- `papers/2026_CrescentCity/images/highlight-4.webp` — Highlight figure · page 16
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_CrescentCity/images/cover.webp) — cover.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_CrescentCity/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2026_CrescentCity/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_CrescentCity/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_CrescentCity/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

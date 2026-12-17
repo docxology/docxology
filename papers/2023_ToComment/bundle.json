@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -11,44 +11,19 @@
   },
   "media": {
     "attachments": [
-      "papers/2023_ToComment/images/cover.webp",
-      "papers/2023_ToComment/images/highlight-1.webp",
-      "papers/2023_ToComment/images/highlight-2.webp",
-      "papers/2023_ToComment/images/highlight-3.webp"
+      "papers/2023_ToComment/images/cover.webp"
     ],
     "cover": {
       "alt": "Cover page of To comment or not to comment, that is the question!",
       "caption": "Cover page",
       "path": "papers/2023_ToComment/images/cover.webp"
     },
-    "highlights": [
-      {
-        "alt": "Figure from To comment or not to comment, that is the question!",
-        "caption": "Highlight figure",
-        "path": "papers/2023_ToComment/images/highlight-1.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from To comment or not to comment, that is the question!",
-        "caption": "Highlight figure",
-        "path": "papers/2023_ToComment/images/highlight-2.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from To comment or not to comment, that is the question!",
-        "caption": "Highlight figure",
-        "path": "papers/2023_ToComment/images/highlight-3.webp",
-        "source_page": null
-      }
-    ]
+    "highlights": []
   },
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2023_ToComment/images/cover.webp": "Cover page of To comment or not to comment, that is the question!",
-      "papers/2023_ToComment/images/highlight-1.webp": "Figure from To comment or not to comment, that is the question!",
-      "papers/2023_ToComment/images/highlight-2.webp": "Figure from To comment or not to comment, that is the question!",
-      "papers/2023_ToComment/images/highlight-3.webp": "Figure from To comment or not to comment, that is the question!"
+      "papers/2023_ToComment/images/cover.webp": "Cover page of To comment or not to comment, that is the question!"
     },
     "hashtags": [
       "#GeneticsBiomedical",
@@ -58,18 +33,18 @@
     ],
     "implications": "Implication: The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=To%20comment%20or%20not%20to%20comment%2C%20that%20is%20the%20question%21%0A%0AA%20three-page%202023%20commentary%20by%20Dean%20Tickles%20and%20Daniel%20Friedman%20in%20Physics%20of%20Life%20Reviews%2C%20published%20as%20a%20comment%20on%20H%C3%A9ctor%20M%20Manrique%20and%20Michael%20J%20Walker%27s%20article%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023CommentOrNotComment063.html",
+      "bluesky": "https://bsky.app/intent/compose?text=To%20comment%20or%20not%20to%20comment%2C%20that%20is%20the%20question%21%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023CommentOrNotComment063.html%0A%0A%23GeneticsBiomedical%20%23Commentary%20%23Copying%20%23PeerCommentary",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023CommentOrNotComment063.html",
-      "x": "https://twitter.com/intent/tweet?text=To%20comment%20or%20not%20to%20comment%2C%20that%20is%20the%20question%21%0A%0AA%20three-page%202023%20commentary%20by%20Dean%20Tickles%20and%20Daniel%20Friedman%20in%20Physics%20of%20Life%20Reviews%2C%20published%20as%20a%20comment%20on%20H%C3%A9ctor%20M%20Manrique%20and%20Michael%20J%20Walker%27s%20article%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023CommentOrNotComment063.html"
+      "x": "https://twitter.com/intent/tweet?text=To%20comment%20or%20not%20to%20comment%2C%20that%20is%20the%20question%21%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023CommentOrNotComment063.html%0A%0A%23GeneticsBiomedical%20%23Commentary%20%23Copying%20%23PeerCommentary"
     },
     "platforms": {
-      "bluesky": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article…\n\nhttps://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html",
-      "linkedin": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article \"To copy or not to copy?…\".\n\nImplication: The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html",
-      "mastodon": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article \"To copy or not to copy?…\".\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html",
-      "x": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and…\n\nhttps://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html"
+      "bluesky": "To comment or not to comment, that is the question!\n\nhttps://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html\n\n#GeneticsBiomedical #Commentary #Copying #PeerCommentary",
+      "linkedin": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article \"To copy or not to copy?…\".\n\nImplication: The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html\n\n#GeneticsBiomedical #Commentary #Copying #PeerCommentary",
+      "mastodon": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article \"To copy or not to copy?…\".\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html\n\n#GeneticsBiomedical #Commentary #Copying #PeerCommentary",
+      "x": "To comment or not to comment, that is the question!\n\nhttps://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html\n\n#GeneticsBiomedical #Commentary #Copying #PeerCommentary"
     },
     "post": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article \"To copy or not to copy?…\".\n\nImplication: The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.\n\nPaper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html",
-    "short_post": "To comment or not to comment, that is the question!\n\nA three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article…\n\nhttps://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html",
+    "short_post": "To comment or not to comment, that is the question!\n\nhttps://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html\n\n#GeneticsBiomedical #Commentary #Copying #PeerCommentary",
     "summary": "A three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article \"To copy or not to copy?…\"."
   },
   "structured": {

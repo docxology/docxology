@@ -20,6 +20,58 @@ Paper: https://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveI
 Code: https://github.com/ActiveInferenceInstitute/policy_entanglement
 ```
 
+## Platform drafts
+
+### Bluesky · 281 characters
+
+~~~text
+Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary
+
+https://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveInference119.html
+~~~
+
+### Mastodon · 485 characters
+
+~~~text
+Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary
+
+Active inference models often need to choose among several policy streams at once, for example streams tied to different effectors, sensory channels, agents, agents within a group, or planning horizons.
+
+https://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveInference119.html
+~~~
+
+### LinkedIn · 1422 characters
+
+~~~text
+Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary
+
+Active inference models often need to choose among several policy streams at once, for example streams tied to different effectors, sensory channels, agents, agents within a group, or planning horizons. Standard discrete active-inference implementations keep this manageable by treating those streams as independent, but that simplification removes the dependencies that make coordinated action possible. This manuscript introduces policy entanglement: a controlled deformation of the usual independent policy posterior by a scalar coupling strength and explicit compatibility and preference potentials. The construction preserves the finite active inference setting while making cross-stream dependence a first-class modeling object rather than an implicit artifact of the chosen factorization.
+
+Implication: The central result is a free-energy decomposition into per-stream free energy, coupling preference terms, the coupling normalizer, and the information cost of leaving independence.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveInference119.html
+
+Code: https://github.com/ActiveInferenceInstitute/policy_entanglement
+
+#Computational #ActiveInference #FreeEnergyPrinciple #PolicyInference
+~~~
+
+### X · 266 characters
+
+~~~text
+Policy Entanglement in Active Inference
+
+https://danielarifriedman.com/works/Friedman2026PolicyEntanglementActiveInference119.html
+
+https://github.com/ActiveInferenceInstitute/policy_entanglement
+
+#Computational #ActiveInference #FreeEnergyPrinciple #PolicyInference
+~~~
+
+## Suggested hashtags
+
+#Computational #ActiveInference #FreeEnergyPrinciple #PolicyInference
+
 ## Alt text
 
 - `papers/2026_PolicyEntanglementActive/images/cover.webp` — Cover page of Policy Entanglement in Active Inference: A Coupling-Parameter Deformation Framework for Multi-Stream Policy Posterior Distributions, Machine-Checked and Simulated with a Typed Float Boundary
@@ -30,11 +82,11 @@ Code: https://github.com/ActiveInferenceInstitute/policy_entanglement
 
 ## Images
 
-- `papers/2026_PolicyEntanglementActive/images/cover.webp` — Cover page
-- `papers/2026_PolicyEntanglementActive/images/highlight-1.webp` — Highlight figure · page 26
-- `papers/2026_PolicyEntanglementActive/images/highlight-2.webp` — Highlight figure · page 27
-- `papers/2026_PolicyEntanglementActive/images/highlight-3.webp` — Highlight figure · page 28
-- `papers/2026_PolicyEntanglementActive/images/highlight-4.webp` — Highlight figure · page 29
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_PolicyEntanglementActive/images/cover.webp) — cover.webp
+- [Highlight figure · page 26](https://github.com/docxology/docxology/blob/main/papers/2026_PolicyEntanglementActive/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_PolicyEntanglementActive/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 28](https://github.com/docxology/docxology/blob/main/papers/2026_PolicyEntanglementActive/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 29](https://github.com/docxology/docxology/blob/main/papers/2026_PolicyEntanglementActive/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

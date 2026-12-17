@@ -18,6 +18,56 @@ Implication: Colonies foraged most between 10 and 15˚C regardless of maximum da
 Paper: https://danielarifriedman.com/works/Friedman2018ForagingBehaviorLocomotionInvasive096.html
 ```
 
+## Platform drafts
+
+### Bluesky · 242 characters
+
+~~~text
+Foraging behavior and locomotion of the invasive Argentine ant from winter aggregations
+
+https://danielarifriedman.com/works/Friedman2018ForagingBehaviorLocomotionInvasive096.html
+
+#Entomology #ArgentineAnt #LinepithemaHumile #InvasiveSpecies
+~~~
+
+### Mastodon · 441 characters
+
+~~~text
+Foraging behavior and locomotion of the invasive Argentine ant from winter aggregations
+
+The collective behavior of ant colonies, and locomotion of individuals within a colony, both respond to changing conditions. The invasive Argentine ant (Linepithema humile) thrives in Mediterranean climates with hot, dry summers and colder, wet winters.
+
+Paper: https://danielarifriedman.com/works/Friedman2018ForagingBehaviorLocomotionInvasive096.html
+~~~
+
+### LinkedIn · 868 characters
+
+~~~text
+Foraging behavior and locomotion of the invasive Argentine ant from winter aggregations
+
+The collective behavior of ant colonies, and locomotion of individuals within a colony, both respond to changing conditions. The invasive Argentine ant (Linepithema humile) thrives in Mediterranean climates with hot, dry summers and colder, wet winters. However, its foraging behavior and locomotion has rarely been studied in the winter. We examined how the foraging behavior of three distinct L humile colonies was related to environmental conditions and the locomotion of workers during winter in northern California.
+
+Implication: Colonies foraged most between 10 and 15˚C regardless of maximum daily temperature.
+
+Paper: https://danielarifriedman.com/works/Friedman2018ForagingBehaviorLocomotionInvasive096.html
+
+#Entomology #ArgentineAnt #LinepithemaHumile #InvasiveSpecies
+~~~
+
+### X · 242 characters
+
+~~~text
+Foraging behavior and locomotion of the invasive Argentine ant from winter aggregations
+
+https://danielarifriedman.com/works/Friedman2018ForagingBehaviorLocomotionInvasive096.html
+
+#Entomology #ArgentineAnt #LinepithemaHumile #InvasiveSpecies
+~~~
+
+## Suggested hashtags
+
+#Entomology #ArgentineAnt #LinepithemaHumile #InvasiveSpecies
+
 ## Alt text
 
 - `papers/2018_ArgentineAnt/images/cover.webp` — Cover page of Foraging behavior and locomotion of the invasive Argentine ant from winter aggregations
@@ -28,11 +78,11 @@ Paper: https://danielarifriedman.com/works/Friedman2018ForagingBehaviorLocomotio
 
 ## Images
 
-- `papers/2018_ArgentineAnt/images/cover.webp` — Cover page
-- `papers/2018_ArgentineAnt/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2018_ArgentineAnt/images/highlight-2.webp` — Highlight figure · page 3
-- `papers/2018_ArgentineAnt/images/highlight-3.webp` — Highlight figure · page 4
-- `papers/2018_ArgentineAnt/images/highlight-4.webp` — Highlight figure · page 5
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2018_ArgentineAnt/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2018_ArgentineAnt/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2018_ArgentineAnt/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2018_ArgentineAnt/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2018_ArgentineAnt/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

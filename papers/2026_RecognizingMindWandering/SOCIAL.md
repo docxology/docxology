@@ -18,17 +18,67 @@ Implication: Same-distractor recognition overlapped briefly in both phenotypes, 
 Paper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html
 ```
 
+## Platform drafts
+
+### Bluesky · 289 characters
+
+~~~text
+Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
+
+This preprint models how attention can recover from mind wandering during focused-attention meditation.
+
+https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html
+~~~
+
+### Mastodon · 427 characters
+
+~~~text
+Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
+
+This preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html
+~~~
+
+### LinkedIn · 613 characters
+
+~~~text
+Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
+
+This preprint models how attention can recover from mind wandering during focused-attention meditation. Its simulated architecture separates the experience of distraction, recognition of an attentional lapse, and return to the breath.
+
+Implication: Same-distractor recognition overlapped briefly in both phenotypes, with medians under a second.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html
+
+#ActiveInference #FocusedAttentionMeditation #MindWandering #MetaAwareness
+~~~
+
+### X · 260 characters
+
+~~~text
+Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
+
+https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html
+
+#ActiveInference #FocusedAttentionMeditation #MindWandering #MetaAwareness
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FocusedAttentionMeditation #MindWandering #MetaAwareness
+
 ## Alt text
 
 - `papers/2026_RecognizingMindWandering/images/cover.webp` — Cover page of Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation
-- `papers/2026_RecognizingMindWandering/images/highlight-1.webp` — Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13
-- `papers/2026_RecognizingMindWandering/images/highlight-2.webp` — Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13
+- `papers/2026_RecognizingMindWandering/images/highlight-1.webp` — Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13 (image 1 of 2)
+- `papers/2026_RecognizingMindWandering/images/highlight-2.webp` — Figure from Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation, page 13 (image 2 of 2)
 
 ## Images
 
-- `papers/2026_RecognizingMindWandering/images/cover.webp` — Cover page
-- `papers/2026_RecognizingMindWandering/images/highlight-1.webp` — Highlight figure · page 13
-- `papers/2026_RecognizingMindWandering/images/highlight-2.webp` — Highlight figure · page 13
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_RecognizingMindWandering/images/cover.webp) — cover.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2026_RecognizingMindWandering/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2026_RecognizingMindWandering/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

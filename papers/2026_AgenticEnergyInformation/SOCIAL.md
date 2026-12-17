@@ -13,12 +13,66 @@ An Agentic Energy and Information Ledger
 
 A methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself.
 
-The paper's stated implications are documented in the linked work.
-
 Paper: https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html
 
 Code: https://github.com/docxology/agentic-energy-ledger
 ```
+
+## Platform drafts
+
+### Bluesky · 299 characters
+
+~~~text
+An Agentic Energy and Information Ledger
+
+A methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project.
+
+https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html
+
+https://github.com/docxology/agentic-energy-ledger
+~~~
+
+### Mastodon · 437 characters
+
+~~~text
+An Agentic Energy and Information Ledger
+
+A methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html
+
+Code: https://github.com/docxology/agentic-energy-ledger
+
+#Computational #AgenticResearch #EnergyAccounting #Provenance
+~~~
+
+### LinkedIn · 437 characters
+
+~~~text
+An Agentic Energy and Information Ledger
+
+A methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html
+
+Code: https://github.com/docxology/agentic-energy-ledger
+
+#Computational #AgenticResearch #EnergyAccounting #Provenance
+~~~
+
+### X · 247 characters
+
+~~~text
+An Agentic Energy and Information Ledger
+
+A methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project.
+
+https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html
+~~~
+
+## Suggested hashtags
+
+#Computational #AgenticResearch #EnergyAccounting #Provenance
 
 ## Alt text
 
@@ -30,11 +84,11 @@ Code: https://github.com/docxology/agentic-energy-ledger
 
 ## Images
 
-- `papers/2026_AgenticEnergyInformation/images/cover.webp` — Cover page
-- `papers/2026_AgenticEnergyInformation/images/highlight-1.webp` — Highlight figure · page 3
-- `papers/2026_AgenticEnergyInformation/images/highlight-2.webp` — Highlight figure · page 7
-- `papers/2026_AgenticEnergyInformation/images/highlight-3.webp` — Highlight figure · page 8
-- `papers/2026_AgenticEnergyInformation/images/highlight-4.webp` — Highlight figure · page 9
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_AgenticEnergyInformation/images/cover.webp) — cover.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2026_AgenticEnergyInformation/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_AgenticEnergyInformation/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_AgenticEnergyInformation/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_AgenticEnergyInformation/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

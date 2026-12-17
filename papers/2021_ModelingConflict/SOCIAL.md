@@ -18,6 +18,58 @@ Implication: The survey indicated existing warfare models are underdeveloped for
 Paper: https://danielarifriedman.com/works/Friedman2021ActiveInferenceModelingConflict076.html
 ```
 
+## Platform drafts
+
+### Bluesky · 166 characters
+
+~~~text
+Active Inference in Modeling Conflict
+
+https://danielarifriedman.com/works/Friedman2021ActiveInferenceModelingConflict076.html
+
+#ActiveInference #Conflict #BOLTS #NIM
+~~~
+
+### Mastodon · 352 characters
+
+~~~text
+Active Inference in Modeling Conflict
+
+In this paper, we integrate conflict studies with Active Inference, a developing framework which provides an integrative and systems-level perspective on cognition and behavior.
+
+Paper: https://danielarifriedman.com/works/Friedman2021ActiveInferenceModelingConflict076.html
+
+#ActiveInference #Conflict #BOLTS #NIM
+~~~
+
+### LinkedIn · 1193 characters
+
+~~~text
+Active Inference in Modeling Conflict
+
+In this paper, we integrate conflict studies with Active Inference, a developing framework which provides an integrative and systems-level perspective on cognition and behavior. This formalization, the Active Inference Conflict (AIC) model, situates conflict in terms of a multiscale process of communication, trust, and relationship management enacted by interacting entities. The AIC model helps capture and extend the insights of previous models applied to aspects of conflict and war, such as OODA loops (observe-orient-decide-act), the generations of warfare model, and the Rumsfeld Matrix. The AIC model aids in the analysis of pertinent aspects of modern conflict, such as cyber, psychological, biological, informational, financial, and ideological conflict, that are not amenable to coherent or consistent analysis using traditional models of human conflict.
+
+Implication: The survey indicated existing warfare models are underdeveloped for non-kinetic, information-based conflict and are rarely interoperable.
+
+Paper: https://danielarifriedman.com/works/Friedman2021ActiveInferenceModelingConflict076.html
+
+#ActiveInference #Conflict #BOLTS #NIM
+~~~
+
+### X · 166 characters
+
+~~~text
+Active Inference in Modeling Conflict
+
+https://danielarifriedman.com/works/Friedman2021ActiveInferenceModelingConflict076.html
+
+#ActiveInference #Conflict #BOLTS #NIM
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Conflict #BOLTS #NIM
+
 ## Alt text
 
 - `papers/2021_ModelingConflict/images/cover.webp` — Cover page of Active Inference in Modeling Conflict
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2021ActiveInferenceModelingCo
 
 ## Images
 
-- `papers/2021_ModelingConflict/images/cover.webp` — Cover page
-- `papers/2021_ModelingConflict/images/highlight-1.webp` — Highlight figure · page 16
-- `papers/2021_ModelingConflict/images/highlight-2.webp` — Highlight figure · page 21
-- `papers/2021_ModelingConflict/images/highlight-3.webp` — Highlight figure · page 22
-- `papers/2021_ModelingConflict/images/highlight-4.webp` — Highlight figure · page 29
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2021_ModelingConflict/images/cover.webp) — cover.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2021_ModelingConflict/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 21](https://github.com/docxology/docxology/blob/main/papers/2021_ModelingConflict/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 22](https://github.com/docxology/docxology/blob/main/papers/2021_ModelingConflict/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 29](https://github.com/docxology/docxology/blob/main/papers/2021_ModelingConflict/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

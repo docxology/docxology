@@ -18,6 +18,58 @@ Implication: Dennett argues that anybody can, in principle, tell scientists how 
 Paper: https://danielarifriedman.com/works/Friedman2019DennettExplainedInterviewDaniel092.html
 ```
 
+## Platform drafts
+
+### Bluesky · 210 characters
+
+~~~text
+Dennett Explained. An interview with Daniel Dennett.
+
+https://danielarifriedman.com/works/Friedman2019DennettExplainedInterviewDaniel092.html
+
+#GeneticsBiomedical #Consciousness #PhilosophyOfMind #DanielDennett
+~~~
+
+### Mastodon · 392 characters
+
+~~~text
+Dennett Explained. An interview with Daniel Dennett.
+
+In this interview, Professor Daniel Dennett discusses his philosophical roots, his thoughts on Freud, predictive processing, psychedelics, consciousness, and ancient Athens.
+
+Paper: https://danielarifriedman.com/works/Friedman2019DennettExplainedInterviewDaniel092.html
+
+#GeneticsBiomedical #Consciousness #PhilosophyOfMind #DanielDennett
+~~~
+
+### LinkedIn · 573 characters
+
+~~~text
+Dennett Explained. An interview with Daniel Dennett.
+
+In this interview, Professor Daniel Dennett discusses his philosophical roots, his thoughts on Freud, predictive processing, psychedelics, consciousness, and ancient Athens.
+
+Implication: Dennett argues that anybody can, in principle, tell scientists how to do better science, since scientists are as vulnerable to illusion and sloppy thinking as anyone.
+
+Paper: https://danielarifriedman.com/works/Friedman2019DennettExplainedInterviewDaniel092.html
+
+#GeneticsBiomedical #Consciousness #PhilosophyOfMind #DanielDennett
+~~~
+
+### X · 210 characters
+
+~~~text
+Dennett Explained. An interview with Daniel Dennett.
+
+https://danielarifriedman.com/works/Friedman2019DennettExplainedInterviewDaniel092.html
+
+#GeneticsBiomedical #Consciousness #PhilosophyOfMind #DanielDennett
+~~~
+
+## Suggested hashtags
+
+#GeneticsBiomedical #Consciousness #PhilosophyOfMind #DanielDennett
+
 ## Alt text
 
 - `papers/2019_DennettExplained/images/cover.webp` — Cover page of Dennett Explained. An interview with Daniel Dennett.
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2019DennettExplainedInterview
 
 ## Images
 
-- `papers/2019_DennettExplained/images/cover.webp` — Cover page
-- `papers/2019_DennettExplained/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2019_DennettExplained/images/highlight-2.webp` — Page screenshot · page 8
-- `papers/2019_DennettExplained/images/highlight-3.webp` — Page screenshot · page 15
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2019_DennettExplained/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2019_DennettExplained/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 8](https://github.com/docxology/docxology/blob/main/papers/2019_DennettExplained/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 15](https://github.com/docxology/docxology/blob/main/papers/2019_DennettExplained/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -18,21 +18,73 @@ Implication: The authors propose that a substantial change in 'temporal depth' c
 Paper: https://danielarifriedman.com/works/Friedman2025TemporalDepthCoherentSelf023.html
 ```
 
+## Platform drafts
+
+### Bluesky · 288 characters
+
+~~~text
+Temporal depth in a coherent self and in depersonalization: theoretical model
+
+This paper develops a theoretical model of temporal depth in coherent self-experience and its disruption in depersonalization.
+
+https://danielarifriedman.com/works/Friedman2025TemporalDepthCoherentSelf023.html
+~~~
+
+### Mastodon · 362 characters
+
+~~~text
+Temporal depth in a coherent self and in depersonalization: theoretical model
+
+This paper develops a theoretical model of temporal depth in coherent self-experience and its disruption in depersonalization.
+
+Paper: https://danielarifriedman.com/works/Friedman2025TemporalDepthCoherentSelf023.html
+
+#ActiveInference #TemporalDepth #Depersonalization #SelfCoherence
+~~~
+
+### LinkedIn · 515 characters
+
+~~~text
+Temporal depth in a coherent self and in depersonalization: theoretical model
+
+This paper develops a theoretical model of temporal depth in coherent self-experience and its disruption in depersonalization.
+
+Implication: The authors propose that a substantial change in 'temporal depth' can be a common, causal factor in dissociative episodes of any etiology.
+
+Paper: https://danielarifriedman.com/works/Friedman2025TemporalDepthCoherentSelf023.html
+
+#ActiveInference #TemporalDepth #Depersonalization #SelfCoherence
+~~~
+
+### X · 227 characters
+
+~~~text
+Temporal depth in a coherent self and in depersonalization: theoretical model
+
+https://danielarifriedman.com/works/Friedman2025TemporalDepthCoherentSelf023.html
+
+#ActiveInference #TemporalDepth #Depersonalization #SelfCoherence
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #TemporalDepth #Depersonalization #SelfCoherence
+
 ## Alt text
 
 - `papers/2025_TemporalDepth/images/cover.webp` — Cover page of Temporal depth in a coherent self and in depersonalization: theoretical model
 - `papers/2025_TemporalDepth/images/highlight-1.webp` — Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 5
 - `papers/2025_TemporalDepth/images/highlight-2.webp` — Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 6
-- `papers/2025_TemporalDepth/images/highlight-3.webp` — Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 11
-- `papers/2025_TemporalDepth/images/highlight-4.webp` — Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 11
+- `papers/2025_TemporalDepth/images/highlight-3.webp` — Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 11 (image 1 of 2)
+- `papers/2025_TemporalDepth/images/highlight-4.webp` — Figure from Temporal depth in a coherent self and in depersonalization: theoretical model, page 11 (image 2 of 2)
 
 ## Images
 
-- `papers/2025_TemporalDepth/images/cover.webp` — Cover page
-- `papers/2025_TemporalDepth/images/highlight-1.webp` — Highlight figure · page 5
-- `papers/2025_TemporalDepth/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2025_TemporalDepth/images/highlight-3.webp` — Highlight figure · page 11
-- `papers/2025_TemporalDepth/images/highlight-4.webp` — Highlight figure · page 11
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_TemporalDepth/images/cover.webp) — cover.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2025_TemporalDepth/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2025_TemporalDepth/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2025_TemporalDepth/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2025_TemporalDepth/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

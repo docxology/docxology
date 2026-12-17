@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.
 Code: https://github.com/docxology/active_inference_meta_pragmatic
 ```
 
+## Platform drafts
+
+### Bluesky · 248 characters
+
+~~~text
+Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html
+
+https://github.com/docxology/active_inference_meta_pragmatic
+~~~
+
+### Mastodon · 473 characters
+
+~~~text
+Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision
+
+Active inference makes beliefs and policies conditional on a generative model, leaving open how its categories, evidence and purposes become warranted.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html
+
+Code: https://github.com/docxology/active_inference_meta_pragmatic
+
+#ActiveInference #MetaPragmatism #AmericanPragmatism #GNN
+~~~
+
+### LinkedIn · 1038 characters
+
+~~~text
+Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision
+
+Active inference makes beliefs and policies conditional on a generative model, leaving open how its categories, evidence and purposes become warranted. We develop active inference as a meta-pragmatic framework for making these conditions of inquiry themselves available to inquiry. Four overlapping roles organize the proposal: inferring states and evaluating actions, contextualizing evidence, monitoring uncertainty and resources, and evaluating or revising model commitments. These roles distinguish responsibilities within inquiry rather than successive stages or separate cognitive faculties.
+
+Implication: Reliable metadata and further sensing improve classification within the specified synthetic sensor task.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html
+
+Code: https://github.com/docxology/active_inference_meta_pragmatic
+
+#ActiveInference #MetaPragmatism #AmericanPragmatism #GNN
+~~~
+
+### X · 248 characters
+
+~~~text
+Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html
+
+https://github.com/docxology/active_inference_meta_pragmatic
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #MetaPragmatism #AmericanPragmatism #GNN
+
 ## Alt text
 
 - `papers/2026_ActiveInferenceAs/images/cover.webp` — Cover page of Active Inference as a Meta-Pragmatic Framework: Executable Models, Evidence, and the Discipline of Revision
@@ -29,10 +85,10 @@ Code: https://github.com/docxology/active_inference_meta_pragmatic
 
 ## Images
 
-- `papers/2026_ActiveInferenceAs/images/cover.webp` — Cover page
-- `papers/2026_ActiveInferenceAs/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ActiveInferenceAs/images/highlight-2.webp` — Page screenshot · page 20
-- `papers/2026_ActiveInferenceAs/images/highlight-3.webp` — Page screenshot · page 40
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceAs/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceAs/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 20](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceAs/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 40](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceAs/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePyth
 Code: https://github.com/docxology/daf-jev
 ```
 
+## Platform drafts
+
+### Bluesky · 262 characters
+
+~~~text
+daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation
+
+https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html
+
+https://github.com/docxology/daf-jev
+
+#Computational #DecisionModels #Benchmarking #TypedInterfaces
+~~~
+
+### Mastodon · 482 characters
+
+~~~text
+daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation
+
+daf-jev 0.7.2 provides typed native decision clients, provider-neutral backends, pure composition, exact discrete graphical inference, independently labeled dataset preparation, frozen benchmark protocols, decimal cost accounting, and reproducible manuscript evidence.
+
+Paper: https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html
+
+Code: https://github.com/docxology/daf-jev
+~~~
+
+### LinkedIn · 1216 characters
+
+~~~text
+daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation
+
+daf-jev 0.7.2 provides typed native decision clients, provider-neutral backends, pure composition, exact discrete graphical inference, independently labeled dataset preparation, frozen benchmark protocols, decimal cost accounting, and reproducible manuscript evidence. This release adds an explicitly bounded native OpenRouter execution contract for TypeSafe Jev, a separately defined Perplexity Decisions contract, and prospective interleaved native-model comparison protocols. The selected native hosted evidence contains 12 successful capability calls, including complete 77-way BANKING77 and 151-way CLINC option vocabularies, with reported billing of USD 0.000556920. These capability checks establish endpoint and task support; they do not establish dataset accuracy or calibrated probability meaning.
+
+Implication: Batching questions into one call gave wall-time speedups of 3.98, 8.77, and 18.55 across the configured batch widths.
+
+Paper: https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html
+
+Code: https://github.com/docxology/daf-jev
+
+#Computational #DecisionModels #Benchmarking #TypedInterfaces
+~~~
+
+### X · 262 characters
+
+~~~text
+daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation
+
+https://danielarifriedman.com/works/Friedman2026JevPracticeComposablePython219.html
+
+https://github.com/docxology/daf-jev
+
+#Computational #DecisionModels #Benchmarking #TypedInterfaces
+~~~
+
+## Suggested hashtags
+
+#Computational #DecisionModels #Benchmarking #TypedInterfaces
+
 ## Alt text
 
 - `papers/2026_JevPractice/images/cover.webp` — Cover page of daf-jev: Modular Decision Models, Orchestration, and Reproducible Evaluation
@@ -30,11 +88,11 @@ Code: https://github.com/docxology/daf-jev
 
 ## Images
 
-- `papers/2026_JevPractice/images/cover.webp` — Cover page
-- `papers/2026_JevPractice/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_JevPractice/images/highlight-2.webp` — Highlight figure · page 5
-- `papers/2026_JevPractice/images/highlight-3.webp` — Highlight figure · page 6
-- `papers/2026_JevPractice/images/highlight-4.webp` — Highlight figure · page 7
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_JevPractice/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_JevPractice/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_JevPractice/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_JevPractice/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_JevPractice/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

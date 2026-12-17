@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocume
 Code: https://github.com/docxology/docxplus
 ```
 
+## Platform drafts
+
+### Bluesky · 233 characters
+
+~~~text
+docxplus — the Intelligent Document Container
+
+https://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html
+
+https://github.com/docxology/docxplus
+
+#Computational #OOXML #DOCX #OpenPackagingConventions
+~~~
+
+### Mastodon · 466 characters
+
+~~~text
+docxplus — the Intelligent Document Container
+
+A standards-first reference implementation of a byte-valid OOXML.docx that also carries a modular, Ed25519-signed, AES-256-GCM-encrypted intelligence layer through spec-sanctioned side-channels, with an optional bridge to the docxology/steganographer signed-packet backend.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html
+
+Code: https://github.com/docxology/docxplus
+~~~
+
+### LinkedIn · 671 characters
+
+~~~text
+docxplus — the Intelligent Document Container
+
+A standards-first reference implementation of a byte-valid OOXML.docx that also carries a modular, Ed25519-signed, AES-256-GCM-encrypted intelligence layer through spec-sanctioned side-channels, with an optional bridge to the docxology/steganographer signed-packet backend.
+
+Implication: In the reference dossier, all 5 modules across all 4 sealing lineages extracted and verified, and the container passed OPC conformance.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html
+
+Code: https://github.com/docxology/docxplus
+
+#Computational #OOXML #DOCX #OpenPackagingConventions
+~~~
+
+### X · 233 characters
+
+~~~text
+docxplus — the Intelligent Document Container
+
+https://danielarifriedman.com/works/Friedman2026DocxplusIntelligentDocumentContainer212.html
+
+https://github.com/docxology/docxplus
+
+#Computational #OOXML #DOCX #OpenPackagingConventions
+~~~
+
+## Suggested hashtags
+
+#Computational #OOXML #DOCX #OpenPackagingConventions
+
 ## Alt text
 
 - `papers/2026_DocxplusIntelligentDocument/images/cover.webp` — Cover page of docxplus — the Intelligent Document Container
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/docxplus
 
 ## Images
 
-- `papers/2026_DocxplusIntelligentDocument/images/cover.webp` — Cover page
-- `papers/2026_DocxplusIntelligentDocument/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_DocxplusIntelligentDocument/images/highlight-2.webp` — Page screenshot · page 9
-- `papers/2026_DocxplusIntelligentDocument/images/highlight-3.webp` — Page screenshot · page 17
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_DocxplusIntelligentDocument/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_DocxplusIntelligentDocument/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_DocxplusIntelligentDocument/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 17](https://github.com/docxology/docxology/blob/main/papers/2026_DocxplusIntelligentDocument/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

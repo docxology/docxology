@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.h
 Code: https://github.com/docxology/golden_line
 ```
 
+## Platform drafts
+
+### Bluesky · 262 characters
+
+~~~text
+Golden Line: Toward What Matters
+
+Golden Line describes an aspirational thread and a versioned nine-entry registry evaluated against recorded markers, counter-signals and review dates.
+
+https://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html
+~~~
+
+### Mastodon · 442 characters
+
+~~~text
+Golden Line: Toward What Matters
+
+Golden Line describes an aspirational thread and a versioned nine-entry registry evaluated against recorded markers, counter-signals and review dates. Its directional readings are explicitly not compliance scores or certifications that work is good, safe, lawful or complete.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html
+
+Code: https://github.com/docxology/golden_line
+~~~
+
+### LinkedIn · 890 characters
+
+~~~text
+Golden Line: Toward What Matters
+
+Golden Line describes an aspirational thread and a versioned nine-entry registry evaluated against recorded markers, counter-signals and review dates. Its directional readings are explicitly not compliance scores or certifications that work is good, safe, lawful or complete. The retained methods and findings are statements in the selected manuscript and source-bound synthetic examples; this catalog refresh checks their quoted text but does not rerun the evaluator or verify observers' declarations.
+
+Implication: Counter-signal precedence: any recorded declared counter-signal yields DRIFTING regardless of how many markers were observed or staleness.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html
+
+Code: https://github.com/docxology/golden_line
+
+#Computational #Aspiration #LongHorizonWork #DirectionalAssessment
+~~~
+
+### X · 262 characters
+
+~~~text
+Golden Line: Toward What Matters
+
+Golden Line describes an aspirational thread and a versioned nine-entry registry evaluated against recorded markers, counter-signals and review dates.
+
+https://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html
+~~~
+
+## Suggested hashtags
+
+#Computational #Aspiration #LongHorizonWork #DirectionalAssessment
+
 ## Alt text
 
 - `papers/2026_GoldenLine/images/cover.webp` — Cover page of Golden Line: Toward What Matters
@@ -29,10 +83,10 @@ Code: https://github.com/docxology/golden_line
 
 ## Images
 
-- `papers/2026_GoldenLine/images/cover.webp` — Cover page
-- `papers/2026_GoldenLine/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GoldenLine/images/highlight-2.webp` — Page screenshot · page 20
-- `papers/2026_GoldenLine/images/highlight-3.webp` — Page screenshot · page 39
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GoldenLine/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GoldenLine/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 20](https://github.com/docxology/docxology/blob/main/papers/2026_GoldenLine/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 39](https://github.com/docxology/docxology/blob/main/papers/2026_GoldenLine/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

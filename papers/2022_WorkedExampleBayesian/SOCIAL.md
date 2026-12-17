@@ -11,12 +11,64 @@
 ```text
 A Worked Example of the Bayesian Mechanics of Classical Objects
 
-A Worked Example of the Bayesian Mechanics of Classical Objects is a Paper in the Active Inference domain. Transcripts of discussions of the 2022 preprint "A Worked Example of the Bayesian Mechanics of Classical Objects" by Dalton A R Sakthivadivel.
+Transcripts of discussions of the 2022 preprint "A Worked Example of the Bayesian Mechanics of Classical Objects" by Dalton A R Sakthivadivel.
 
 Implication: The paper presents new results deriving classical physics from constrained maximum entropy and reintroducing supersymmetry as an explanation for classical chaos.
 
 Paper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html
 ```
+
+## Platform drafts
+
+### Bluesky · 295 characters
+
+~~~text
+A Worked Example of the Bayesian Mechanics of Classical Objects
+
+Transcripts of discussions of the 2022 preprint "A Worked Example of the Bayesian Mechanics of Classical Objects" by Dalton A R Sakthivadivel.
+
+https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html
+~~~
+
+### Mastodon · 380 characters
+
+~~~text
+A Worked Example of the Bayesian Mechanics of Classical Objects
+
+Transcripts of discussions of the 2022 preprint "A Worked Example of the Bayesian Mechanics of Classical Objects" by Dalton A R Sakthivadivel.
+
+Paper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html
+
+#ActiveInference #BayesianMechanics #ClassicalMechanics #FreeEnergyPrinciple
+~~~
+
+### LinkedIn · 556 characters
+
+~~~text
+A Worked Example of the Bayesian Mechanics of Classical Objects
+
+Transcripts of discussions of the 2022 preprint "A Worked Example of the Bayesian Mechanics of Classical Objects" by Dalton A R Sakthivadivel.
+
+Implication: The paper presents new results deriving classical physics from constrained maximum entropy and reintroducing supersymmetry as an explanation for classical chaos.
+
+Paper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html
+
+#ActiveInference #BayesianMechanics #ClassicalMechanics #FreeEnergyPrinciple
+~~~
+
+### X · 229 characters
+
+~~~text
+A Worked Example of the Bayesian Mechanics of Classical Objects
+
+https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMechanics143.html
+
+#ActiveInference #BayesianMechanics #ClassicalMechanics #FreeEnergyPrinciple
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #BayesianMechanics #ClassicalMechanics #FreeEnergyPrinciple
 
 ## Alt text
 
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2022WorkedExampleBayesianMech
 
 ## Images
 
-- `papers/2022_WorkedExampleBayesian/images/cover.webp` — Cover page
-- `papers/2022_WorkedExampleBayesian/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2022_WorkedExampleBayesian/images/highlight-2.webp` — Page screenshot · page 17
-- `papers/2022_WorkedExampleBayesian/images/highlight-3.webp` — Page screenshot · page 34
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_WorkedExampleBayesian/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2022_WorkedExampleBayesian/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 17](https://github.com/docxology/docxology/blob/main/papers/2022_WorkedExampleBayesian/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 34](https://github.com/docxology/docxology/blob/main/papers/2022_WorkedExampleBayesian/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

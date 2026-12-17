@@ -20,6 +20,56 @@ Paper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutab
 Code: https://github.com/docxology/OPH-FEP-Synergetics
 ```
 
+## Platform drafts
+
+### Bluesky · 268 characters
+
+~~~text
+Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
+
+https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html
+~~~
+
+### Mastodon · 445 characters
+
+~~~text
+Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
+
+Observers working on the same network can receive every enrolled record and still differ in what they can infer.
+
+Paper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html
+
+Code: https://github.com/docxology/OPH-FEP-Synergetics
+~~~
+
+### LinkedIn · 957 characters
+
+~~~text
+Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
+
+Observers working on the same network can receive every enrolled record and still differ in what they can infer. We distinguish the strict repair and quiet contact of Reciprocal Seam from a fair-coin control on the icosahedral port graph. On matched fresh preparations a link reader has minimum error one-half under equal priors, and a joint phase reader has error one-quarter. Fixed-enrollment journals recover graph-distance arrival times.
+
+Implication: The registry classifies 101 claims as 47 identifications, 42 obstructions and 12 complementarities.
+
+Paper: https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html
+
+Code: https://github.com/docxology/OPH-FEP-Synergetics
+
+#ActiveInference #FreeEnergyPrinciple #CellularSheaves #Synergetics
+~~~
+
+### X · 268 characters
+
+~~~text
+Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
+
+https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FreeEnergyPrinciple #CellularSheaves #Synergetics
+
 ## Alt text
 
 - `papers/2026_OPHFEP_Synergetics/images/cover.webp` — Cover page of Observers, Blankets, and Screens: Executable Correspondences, Obstructions, and Complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics
@@ -29,10 +79,10 @@ Code: https://github.com/docxology/OPH-FEP-Synergetics
 
 ## Images
 
-- `papers/2026_OPHFEP_Synergetics/images/cover.webp` — Cover page
-- `papers/2026_OPHFEP_Synergetics/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_OPHFEP_Synergetics/images/highlight-2.webp` — Page screenshot · page 50
-- `papers/2026_OPHFEP_Synergetics/images/highlight-3.webp` — Page screenshot · page 100
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_OPHFEP_Synergetics/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_OPHFEP_Synergetics/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 50](https://github.com/docxology/docxology/blob/main/papers/2026_OPHFEP_Synergetics/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 100](https://github.com/docxology/docxology/blob/main/papers/2026_OPHFEP_Synergetics/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

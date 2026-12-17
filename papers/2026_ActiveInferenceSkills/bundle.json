@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
     "full_text": "https://danielarifriedman.com/papers/2026_ActiveInferenceSkills/full_text.md",
@@ -60,11 +60,11 @@
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Active%20Inference%20Skills%0A%0AActive%20Inference%20Skills%20connects%20modeling%20tasks%20to%20the%20software%2C%20inputs%2C%20and%20checks%20required%20to%20perform%20them.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceSkills263.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Faii-active-inference-skills",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceSkills263.html",
-      "x": "https://twitter.com/intent/tweet?text=Active%20Inference%20Skills%0A%0AActive%20Inference%20Skills%20connects%20modeling%20tasks%20to%20the%20software%2C%20inputs%2C%20and%20checks%20required%20to%20perform%20them.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceSkills263.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Faii-active-inference-skills"
+      "x": "https://twitter.com/intent/tweet?text=Active%20Inference%20Skills%0A%0AActive%20Inference%20Skills%20connects%20modeling%20tasks%20to%20the%20software%2C%20inputs%2C%20and%20checks%20required%20to%20perform%20them.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026ActiveInferenceSkills263.html"
     },
     "platforms": {
       "bluesky": "Active Inference Skills\n\nActive Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html\n\nhttps://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
-      "linkedin": "Active Inference Skills\n\nActive Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them. Worked examples let readers follow a model from its specification to a comparison of inferred probabilities, then examine which claims the evidence supports.\n\nImplication: The four packs contain 43 skills and 56 reference modules.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html\n\nCode: https://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
+      "linkedin": "Active Inference Skills\n\nActive Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them. Worked examples let readers follow a model from its specification to a comparison of inferred probabilities, then examine which claims the evidence supports.\n\nImplication: The four packs contain 43 skills and 56 reference modules.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html\n\nCode: https://github.com/ActiveInferenceInstitute/aii-active-inference-skills\n\n#ActiveInference #AgentSkills #ScientificReproducibility #ModelAudit",
       "mastodon": "Active Inference Skills\n\nActive Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them. Worked examples let readers follow a model from its specification to a comparison of inferred probabilities, then examine which claims the evidence supports.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html\n\nCode: https://github.com/ActiveInferenceInstitute/aii-active-inference-skills",
       "x": "Active Inference Skills\n\nActive Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html"
     },

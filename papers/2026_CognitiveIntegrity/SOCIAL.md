@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFramewo
 Code: https://github.com/docxology/cognitive_integrity
 ```
 
+## Platform drafts
+
+### Bluesky · 261 characters
+
+~~~text
+Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)
+
+https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkFormal005.html
+
+https://github.com/docxology/cognitive_integrity
+
+#CognitiveSecurity #Multiagent
+~~~
+
+### Mastodon · 470 characters
+
+~~~text
+Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)
+
+This theoretical manuscript presents a Cognitive Integrity Framework for multiagent security through trust calculus, defense composition, information-theoretic limits and an adversary hierarchy.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkFormal005.html
+
+Code: https://github.com/docxology/cognitive_integrity
+
+#CognitiveSecurity #Multiagent
+~~~
+
+### LinkedIn · 941 characters
+
+~~~text
+Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)
+
+This theoretical manuscript presents a Cognitive Integrity Framework for multiagent security through trust calculus, defense composition, information-theoretic limits and an adversary hierarchy. The selected Part 1 edition states formal models and assumptions; claims about computational validation and deployment belong to the separately identified Parts 2 and 3. Catalog review checks the source text and provenance, without independently certifying its theorems, security coverage or implementation.
+
+Implication: The manuscript describes five architectural defenses and composition rules; their stated guarantees remain conditional on its model and assumptions.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkFormal005.html
+
+Code: https://github.com/docxology/cognitive_integrity
+
+#CognitiveSecurity #Multiagent
+~~~
+
+### X · 261 characters
+
+~~~text
+Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)
+
+https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkFormal005.html
+
+https://github.com/docxology/cognitive_integrity
+
+#CognitiveSecurity #Multiagent
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #Multiagent
+
 ## Alt text
 
 - `papers/2026_CognitiveIntegrity/images/cover.webp` — Cover page of Cognitive Integrity Framework: Formal Foundations (Part 1 of 3: Theoretical Foundations)
@@ -29,10 +89,10 @@ Code: https://github.com/docxology/cognitive_integrity
 
 ## Images
 
-- `papers/2026_CognitiveIntegrity/images/cover.webp` — Cover page
-- `papers/2026_CognitiveIntegrity/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_CognitiveIntegrity/images/highlight-2.webp` — Page screenshot · page 67
-- `papers/2026_CognitiveIntegrity/images/highlight-3.webp` — Page screenshot · page 133
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrity/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrity/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 67](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrity/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 133](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrity/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

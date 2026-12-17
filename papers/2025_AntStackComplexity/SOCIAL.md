@@ -18,6 +18,58 @@ Implication: In the energy model, AntBody energy stayed constant despite morphol
 Paper: https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html
 ```
 
+## Platform drafts
+
+### Bluesky · 168 characters
+
+~~~text
+Computational Complexity and Energetics of the Ant Stack
+
+https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html
+
+#Entomology #Ant
+~~~
+
+### Mastodon · 353 characters
+
+~~~text
+Computational Complexity and Energetics of the Ant Stack
+
+We present a comprehensive computational complexity and energy analysis framework for the Ant Stack, an integrated biomimetic architecture for embodied artificial intelligence.
+
+Paper: https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html
+
+#Entomology #Ant
+~~~
+
+### LinkedIn · 1221 characters
+
+~~~text
+Computational Complexity and Energetics of the Ant Stack
+
+We present a comprehensive computational complexity and energy analysis framework for the Ant Stack, an integrated biomimetic architecture for embodied artificial intelligence. Our investigation employs analytical models for contact dynamics physics, sparse spiking neural networks, and active inference to characterize complexity and energy consumption in real-time embodied systems operating at 100 Hz control frequencies. Energy efficiency has emerged as a critical constraint in embodied AI systems, yet traditional complexity analysis fails to capture the nuanced energy-performance trade-offs inherent in real-world implementations. The Ant Stack represents a biologically-inspired approach to embodied intelligence that requires systematic analysis of its computational and energetic characteristics to inform practical design decisions.
+
+Implication: In the energy model, AntBody energy stayed constant despite morphological scaling, making sensor optimization and contact resolution the main efficiency targets rather than joint count.
+
+Paper: https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html
+
+#Entomology #Ant
+~~~
+
+### X · 168 characters
+
+~~~text
+Computational Complexity and Energetics of the Ant Stack
+
+https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEnergeticsAnt011.html
+
+#Entomology #Ant
+~~~
+
+## Suggested hashtags
+
+#Entomology #Ant
+
 ## Alt text
 
 - `papers/2025_AntStackComplexity/images/cover.webp` — Cover page of Computational Complexity and Energetics of the Ant Stack
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2025ComputationalComplexityEn
 
 ## Images
 
-- `papers/2025_AntStackComplexity/images/cover.webp` — Cover page
-- `papers/2025_AntStackComplexity/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2025_AntStackComplexity/images/highlight-2.webp` — Highlight figure · page 13
-- `papers/2025_AntStackComplexity/images/highlight-3.webp` — Highlight figure · page 25
-- `papers/2025_AntStackComplexity/images/highlight-4.webp` — Highlight figure · page 32
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_AntStackComplexity/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2025_AntStackComplexity/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2025_AntStackComplexity/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 25](https://github.com/docxology/docxology/blob/main/papers/2025_AntStackComplexity/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 32](https://github.com/docxology/docxology/blob/main/papers/2025_AntStackComplexity/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

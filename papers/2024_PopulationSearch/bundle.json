@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": "https://danielarifriedman.com/papers/2024_PopulationSearch/full_text.md",
@@ -68,13 +68,13 @@
     "intents": {
       "bluesky": "https://bsky.app/intent/compose?text=Enhancing%20Population-based%20Search%20with%20Active%20Inference%0A%0AWe%20propose%20integrating%20Active%20Inference%20into%20population-based%20metaheuristics%20to%20enhance%20performance%20through%20anticipatory%20environmental%20adaptation.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024EnhancingPopulationBasedSearch034.html",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024EnhancingPopulationBasedSearch034.html",
-      "x": "https://twitter.com/intent/tweet?text=Enhancing%20Population-based%20Search%20with%20Active%20Inference%0A%0AWe%20propose%20integrating%20Active%20Inference%20into%20population-based%20metaheuristics%20to%20enhance%20performance%20through%20anticipatory%20environmental%20adaptation.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024EnhancingPopulationBasedSearch034.html"
+      "x": "https://twitter.com/intent/tweet?text=Enhancing%20Population-based%20Search%20with%20Active%20Inference%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2024EnhancingPopulationBasedSearch034.html%0A%0A%23ActiveInference%20%23PopulationSearch%20%23AntColonyOptimization%20%23TSP"
     },
     "platforms": {
       "bluesky": "Enhancing Population-based Search with Active Inference\n\nWe propose integrating Active Inference into population-based metaheuristics to enhance performance through anticipatory environmental adaptation.\n\nhttps://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html",
-      "linkedin": "Enhancing Population-based Search with Active Inference\n\nWe propose integrating Active Inference into population-based metaheuristics to enhance performance through anticipatory environmental adaptation.\n\nImplication: The Active Inference-enhanced ACO gave mean tour-length improvements over basic ACO at every graph size tested, peaking at 8.81% for 100-node graphs.\n\nPaper: https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html",
-      "mastodon": "Enhancing Population-based Search with Active Inference\n\nWe propose integrating Active Inference into population-based metaheuristics to enhance performance through anticipatory environmental adaptation.\n\nPaper: https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html",
-      "x": "Enhancing Population-based Search with Active Inference\n\nWe propose integrating Active Inference into population-based metaheuristics to enhance performance through anticipatory…\n\nhttps://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html"
+      "linkedin": "Enhancing Population-based Search with Active Inference\n\nWe propose integrating Active Inference into population-based metaheuristics to enhance performance through anticipatory environmental adaptation.\n\nImplication: The Active Inference-enhanced ACO gave mean tour-length improvements over basic ACO at every graph size tested, peaking at 8.81% for 100-node graphs.\n\nPaper: https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html\n\n#ActiveInference #PopulationSearch #AntColonyOptimization #TSP",
+      "mastodon": "Enhancing Population-based Search with Active Inference\n\nWe propose integrating Active Inference into population-based metaheuristics to enhance performance through anticipatory environmental adaptation.\n\nPaper: https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html\n\n#ActiveInference #PopulationSearch #AntColonyOptimization #TSP",
+      "x": "Enhancing Population-based Search with Active Inference\n\nhttps://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html\n\n#ActiveInference #PopulationSearch #AntColonyOptimization #TSP"
     },
     "post": "Enhancing Population-based Search with Active Inference\n\nWe propose integrating Active Inference into population-based metaheuristics to enhance performance through anticipatory environmental adaptation.\n\nImplication: The Active Inference-enhanced ACO gave mean tour-length improvements over basic ACO at every graph size tested, peaking at 8.81% for 100-node graphs.\n\nPaper: https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html",
     "short_post": "Enhancing Population-based Search with Active Inference\n\nWe propose integrating Active Inference into population-based metaheuristics to enhance performance through anticipatory environmental adaptation.\n\nhttps://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html",

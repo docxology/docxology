@@ -18,6 +18,58 @@ Implication: Intellectual Capital Management (76%) and Data Fusion (71%) showed 
 Paper: https://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html
 ```
 
+## Platform drafts
+
+### Bluesky · 295 characters
+
+~~~text
+Knowledge Management Archipelago
+
+The theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field.
+
+https://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html
+~~~
+
+### Mastodon · 381 characters
+
+~~~text
+Knowledge Management Archipelago
+
+The theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field.
+
+Paper: https://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html
+
+#CognitiveSecurity #KnowledgeManagement #InformationManagement #Bibliometrics
+~~~
+
+### LinkedIn · 1289 characters
+
+~~~text
+Knowledge Management Archipelago
+
+The theory and practice of knowledge management shares concerns and approaches with a number of other areas of research, some of which preceded its formalization as a field. In the age of the internet, the challenges that the field of knowledge management addresses, such as the difficulty of synthesizing, interpreting, and managing large streams of information, are no longer confined to professional disciplines and are present in everyday life. The commonality and timelessness of these concerns presents a potential problem for the field of knowledge management that, ironically, the field itself often seeks to address: the creation of silos, sometimes referred to as “islands”, in the knowledge base. The purpose of this paper is to present an exploratory bibliometric analysis of the various areas of research which share concerns, approach, and scope in common with knowledge management.
+
+Implication: Intellectual Capital Management (76%) and Data Fusion (71%) showed the highest rates of cross-domain keyword co-occurrence, whereas SCADA Systems showed the lowest (15%).
+
+Paper: https://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html
+
+#CognitiveSecurity #KnowledgeManagement #InformationManagement #Bibliometrics
+~~~
+
+### X · 199 characters
+
+~~~text
+Knowledge Management Archipelago
+
+https://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchipelago161.html
+
+#CognitiveSecurity #KnowledgeManagement #InformationManagement #Bibliometrics
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #KnowledgeManagement #InformationManagement #Bibliometrics
+
 ## Alt text
 
 - `papers/2021_KnowledgeManagementArchipelago/images/cover.webp` — Cover page of Knowledge Management Archipelago
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2021KnowledgeManagementArchip
 
 ## Images
 
-- `papers/2021_KnowledgeManagementArchipelago/images/cover.webp` — Cover page
-- `papers/2021_KnowledgeManagementArchipelago/images/highlight-1.webp` — Highlight figure · page 11
-- `papers/2021_KnowledgeManagementArchipelago/images/highlight-2.webp` — Highlight figure · page 12
-- `papers/2021_KnowledgeManagementArchipelago/images/highlight-3.webp` — Highlight figure · page 14
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2021_KnowledgeManagementArchipelago/images/cover.webp) — cover.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2021_KnowledgeManagementArchipelago/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2021_KnowledgeManagementArchipelago/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 14](https://github.com/docxology/docxology/blob/main/papers/2021_KnowledgeManagementArchipelago/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

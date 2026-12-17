@@ -201,6 +201,7 @@ const button = {
 };
 const document = {
     readyState: 'complete',
+    querySelectorAll: () => [],  // This citation-only fixture has no social kits.
     getElementById: (id) => id === 'cite-bibtex-btn' ? button : {textContent: input.payload},
     createElement: () => scratch = {setAttribute() {}, style: {}, select() {}},
     body: {appendChild() {}, removeChild() {}},

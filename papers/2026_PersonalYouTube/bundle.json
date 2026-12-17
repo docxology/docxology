@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -11,44 +11,19 @@
   },
   "media": {
     "attachments": [
-      "papers/2026_PersonalYouTube/images/cover.webp",
-      "papers/2026_PersonalYouTube/images/highlight-1.webp",
-      "papers/2026_PersonalYouTube/images/highlight-2.webp",
-      "papers/2026_PersonalYouTube/images/highlight-3.webp"
+      "papers/2026_PersonalYouTube/images/cover.webp"
     ],
     "cover": {
       "alt": "Cover page of Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions",
       "caption": "Cover page",
       "path": "papers/2026_PersonalYouTube/images/cover.webp"
     },
-    "highlights": [
-      {
-        "alt": "Figure from Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions",
-        "caption": "Highlight figure",
-        "path": "papers/2026_PersonalYouTube/images/highlight-1.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions",
-        "caption": "Highlight figure",
-        "path": "papers/2026_PersonalYouTube/images/highlight-2.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions",
-        "caption": "Highlight figure",
-        "path": "papers/2026_PersonalYouTube/images/highlight-3.webp",
-        "source_page": null
-      }
-    ]
+    "highlights": []
   },
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2026_PersonalYouTube/images/cover.webp": "Cover page of Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions",
-      "papers/2026_PersonalYouTube/images/highlight-1.webp": "Figure from Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions",
-      "papers/2026_PersonalYouTube/images/highlight-2.webp": "Figure from Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions",
-      "papers/2026_PersonalYouTube/images/highlight-3.webp": "Figure from Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions"
+      "papers/2026_PersonalYouTube/images/cover.webp": "Cover page of Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions"
     },
     "hashtags": [
       "#MediaTeaching",
@@ -58,18 +33,18 @@
     ],
     "implications": "Implication: The archive establishes a durable public record of long-form personal livestreams spanning art, geometry, field entomology, and research software.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Personal%20YouTube%20%E2%80%94%20200%2B%20livestreams%3A%20drawings%2C%20Synergetics%2C%20paper%20discussions%0A%0ALong-form%20creative%20and%20intellectual%20livestreams%20including%20pen%20drawings%2C%20Synergetics%20explorations%2C%20paper%20read-throughs%2C%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PersonalYouTube200Livestreams006.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Personal%20YouTube%20%E2%80%94%20200%2B%20livestreams%3A%20drawings%2C%20Synergetics%2C%20paper%20discussions%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PersonalYouTube200Livestreams006.html%0A%0A%23MediaTeaching%20%23Livestreams%20%23Synergetics%20%23PenDrawings",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PersonalYouTube200Livestreams006.html",
-      "x": "https://twitter.com/intent/tweet?text=Personal%20YouTube%20%E2%80%94%20200%2B%20livestreams%3A%20drawings%2C%20Synergetics%2C%20paper%20discussions%0A%0ALong-form%20creative%20and%20intellectual%20livestreams%20including%20pen%20drawings%2C%20Synergetics%20explorations%2C%20paper%20read-throughs%2C%20and%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PersonalYouTube200Livestreams006.html"
+      "x": "https://twitter.com/intent/tweet?text=Personal%20YouTube%20%E2%80%94%20200%2B%20livestreams%3A%20drawings%2C%20Synergetics%2C%20paper%20discussions%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026PersonalYouTube200Livestreams006.html%0A%0A%23MediaTeaching%20%23Livestreams%20%23Synergetics%20%23PenDrawings"
     },
     "platforms": {
-      "bluesky": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and…\n\nhttps://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html",
-      "linkedin": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.\n\nImplication: The archive establishes a durable public record of long-form personal livestreams spanning art, geometry, field entomology, and research software.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html",
-      "mastodon": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html",
-      "x": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper…\n\nhttps://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html"
+      "bluesky": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nhttps://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html\n\n#MediaTeaching #Livestreams #Synergetics #PenDrawings",
+      "linkedin": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.\n\nImplication: The archive establishes a durable public record of long-form personal livestreams spanning art, geometry, field entomology, and research software.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html\n\n#MediaTeaching #Livestreams #Synergetics #PenDrawings",
+      "mastodon": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html\n\n#MediaTeaching #Livestreams #Synergetics #PenDrawings",
+      "x": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nhttps://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html\n\n#MediaTeaching #Livestreams #Synergetics #PenDrawings"
     },
     "post": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.\n\nImplication: The archive establishes a durable public record of long-form personal livestreams spanning art, geometry, field entomology, and research software.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html",
-    "short_post": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nLong-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and…\n\nhttps://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html",
+    "short_post": "Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions\n\nhttps://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html\n\n#MediaTeaching #Livestreams #Synergetics #PenDrawings",
     "summary": "Long-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions."
   },
   "structured": {

@@ -18,6 +18,56 @@ Implication: All seven operational observer clauses are inhabited at one finite 
 Paper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html
 ```
 
+## Platform drafts
+
+### Bluesky · 232 characters
+
+~~~text
+Observers are all you need
+
+Observer Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement.
+
+https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html
+~~~
+
+### Mastodon · 452 characters
+
+~~~text
+Observers are all you need
+
+Observer Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html
+~~~
+
+### LinkedIn · 842 characters
+
+~~~text
+Observers are all you need
+
+Observer Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises. Its fine-structure comparisons are diagnostics; one executed interval excludes the measured value. The opening text explicitly states that the finite constructions do not establish physical realization or select a unique universe.
+
+Implication: All seven operational observer clauses are inhabited at one finite cut.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html
+
+#Computational #EmergentSpacetime #QuantumGravity #HolographicPrinciple
+~~~
+
+### X · 232 characters
+
+~~~text
+Observers are all you need
+
+Observer Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement.
+
+https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html
+~~~
+
+## Suggested hashtags
+
+#Computational #EmergentSpacetime #QuantumGravity #HolographicPrinciple
+
 ## Alt text
 
 - `papers/2026_ObserversAllYouNeed/images/cover.webp` — Cover page of Observers are all you need
@@ -27,10 +77,10 @@ Paper: https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.htm
 
 ## Images
 
-- `papers/2026_ObserversAllYouNeed/images/cover.webp` — Cover page
-- `papers/2026_ObserversAllYouNeed/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ObserversAllYouNeed/images/highlight-2.webp` — Page screenshot · page 36
-- `papers/2026_ObserversAllYouNeed/images/highlight-3.webp` — Page screenshot · page 71
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ObserversAllYouNeed/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ObserversAllYouNeed/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 36](https://github.com/docxology/docxology/blob/main/papers/2026_ObserversAllYouNeed/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 71](https://github.com/docxology/docxology/blob/main/papers/2026_ObserversAllYouNeed/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

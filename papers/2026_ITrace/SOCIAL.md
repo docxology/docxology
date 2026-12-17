@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026ITraceVerificationFirstWe
 Code: https://github.com/docxology/itrace
 ```
 
+## Platform drafts
+
+### Bluesky · 245 characters
+
+~~~text
+iTrace: verification-first webcam eye-movement analysis (corrected manuscript)
+
+https://danielarifriedman.com/works/Friedman2026ITraceVerificationFirstWebcam165.html
+
+https://github.com/docxology/itrace
+
+#Computational #EyeTracking #Webcam #Gaze
+~~~
+
+### Mastodon · 499 characters
+
+~~~text
+iTrace: verification-first webcam eye-movement analysis (corrected manuscript)
+
+Archive note: The extracted image thumbnails are retained from itrace-0.4.1-manuscript.pdf and are not figures from the corrected 2026-10-16 manuscript. Use itrace-manuscript-2026-10-16.pdf or its pinned source archive for current figures.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ITraceVerificationFirstWebcam165.html
+
+Code: https://github.com/docxology/itrace
+
+#Computational #EyeTracking #Webcam #Gaze
+~~~
+
+### LinkedIn · 860 characters
+
+~~~text
+iTrace: verification-first webcam eye-movement analysis (corrected manuscript)
+
+Archive note: The extracted image thumbnails are retained from itrace-0.4.1-manuscript.pdf and are not figures from the corrected 2026-10-16 manuscript. Use itrace-manuscript-2026-10-16.pdf or its pinned source archive for current figures. # iTrace manuscript revision, 2026-10-16 This deposit archives the corrected 30-page manuscript from reviewed commit `310be17ace8ae61621afe01329356427a3e6c861`. Exact source and figure artifacts are at.
+
+Implication: In the specified synthetic landmark-noise sweep, gaze remains below 2 deg RMS to sigma approximately 0.0048, about 3 pixels at 640-pixel width.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ITraceVerificationFirstWebcam165.html
+
+Code: https://github.com/docxology/itrace
+
+#Computational #EyeTracking #Webcam #Gaze
+~~~
+
+### X · 245 characters
+
+~~~text
+iTrace: verification-first webcam eye-movement analysis (corrected manuscript)
+
+https://danielarifriedman.com/works/Friedman2026ITraceVerificationFirstWebcam165.html
+
+https://github.com/docxology/itrace
+
+#Computational #EyeTracking #Webcam #Gaze
+~~~
+
+## Suggested hashtags
+
+#Computational #EyeTracking #Webcam #Gaze
+
 ## Alt text
 
 - `papers/2026_ITrace/images/cover.webp` — Cover page of iTrace: verification-first webcam eye-movement analysis (corrected manuscript)
@@ -30,11 +90,11 @@ Code: https://github.com/docxology/itrace
 
 ## Images
 
-- `papers/2026_ITrace/images/cover.webp` — Cover page
-- `papers/2026_ITrace/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_ITrace/images/highlight-2.webp` — Highlight figure · page 10
-- `papers/2026_ITrace/images/highlight-3.webp` — Highlight figure · page 11
-- `papers/2026_ITrace/images/highlight-4.webp` — Highlight figure · page 12
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ITrace/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_ITrace/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2026_ITrace/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_ITrace/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_ITrace/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

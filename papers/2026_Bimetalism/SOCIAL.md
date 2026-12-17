@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026GoldenCompassLunarFlux004
 Code: https://github.com/docxology/blake_bimetalism
 ```
 
+## Platform drafts
+
+### Bluesky · 254 characters
+
+~~~text
+The Golden Compass and the Lunar Flux: William Blake, Bimetallic Meta-stability, and the Architecture of Value
+
+https://danielarifriedman.com/works/Friedman2026GoldenCompassLunarFlux004.html
+
+https://github.com/docxology/blake_bimetalism
+
+#ArtSynergetics
+~~~
+
+### Mastodon · 491 characters
+
+~~~text
+The Golden Compass and the Lunar Flux: William Blake, Bimetallic Meta-stability, and the Architecture of Value
+
+This manuscript overlays the history of British and American bimetallism with the mythopoetic architecture of William Blake’s prophetic corpus, reading the disintegration of the gold–silver standard as a material enactment of the catastrophic cosmological fracture Blake dramatized.
+
+https://danielarifriedman.com/works/Friedman2026GoldenCompassLunarFlux004.html
+
+#ArtSynergetics
+~~~
+
+### LinkedIn · 1398 characters
+
+~~~text
+The Golden Compass and the Lunar Flux: William Blake, Bimetallic Meta-stability, and the Architecture of Value
+
+This manuscript overlays the history of British and American bimetallism with the mythopoetic architecture of William Blake’s prophetic corpus, reading the disintegration of the gold–silver standard as a material enactment of the catastrophic cosmological fracture Blake dramatized. We trace this trajectory from the Newtonian golden compass of rigid, atomistic metrology, identifying the 1717 Mint ratio (.21) not merely as a failed economic policy but as the operationalization of "Newton's sleep"—a cognitive pathology of pathologically rigid priors that crushed variable sensory evidence of silver’s circulation. This Urizenic enclosure unleashed Gresham's entropy, draining silver and hollowing out domestic coinage, leading to the 1797 Bank Restriction and the subsequent 1816 codification of a golden "Single Vision". This entropic pattern resonated transatlantically, reflecting the revolutionary rupture Blake experienced in America a Prophecy (1793).
+
+Implication: The author reads Newton's 1717 Mint ratio (.21) as an operationalization of 'Newton's sleep', a rigid prior that ignored evidence of silver's circulation.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GoldenCompassLunarFlux004.html
+
+Code: https://github.com/docxology/blake_bimetalism
+
+#ArtSynergetics
+~~~
+
+### X · 254 characters
+
+~~~text
+The Golden Compass and the Lunar Flux: William Blake, Bimetallic Meta-stability, and the Architecture of Value
+
+https://danielarifriedman.com/works/Friedman2026GoldenCompassLunarFlux004.html
+
+https://github.com/docxology/blake_bimetalism
+
+#ArtSynergetics
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics
+
 ## Alt text
 
 - `papers/2026_Bimetalism/images/cover.webp` — Cover page of The Golden Compass and the Lunar Flux: William Blake, Bimetallic Meta-stability, and the Architecture of Value
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/blake_bimetalism
 
 ## Images
 
-- `papers/2026_Bimetalism/images/cover.webp` — Cover page
-- `papers/2026_Bimetalism/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_Bimetalism/images/highlight-2.webp` — Page screenshot · page 25
-- `papers/2026_Bimetalism/images/highlight-3.webp` — Page screenshot · page 49
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_Bimetalism/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_Bimetalism/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 25](https://github.com/docxology/docxology/blob/main/papers/2026_Bimetalism/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 49](https://github.com/docxology/docxology/blob/main/papers/2026_Bimetalism/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

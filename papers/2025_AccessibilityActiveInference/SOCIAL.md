@@ -18,6 +18,54 @@ Implication: The letter commits to producing playbooks for Active Inference adop
 Paper: https://danielarifriedman.com/works/Friedman2025IncreasingAccessibilityApplicabilityActive013.html
 ```
 
+## Platform drafts
+
+### Bluesky · 283 characters
+
+~~~text
+Increasing the Accessibility and Applicability of Active Inference: Generative Playbooks and Open-Source Summer School Curriculum Development
+
+https://danielarifriedman.com/works/Friedman2025IncreasingAccessibilityApplicabilityActive013.html
+
+#ActiveInference #Education #Application
+~~~
+
+### Mastodon · 494 characters
+
+~~~text
+Increasing the Accessibility and Applicability of Active Inference: Generative Playbooks and Open-Source Summer School Curriculum Development
+
+This letter was submitted to the Dana Frontiers program in January 2025, on behalf of the Active Inference Institute, in pursuit of funding several promising activities (generative playbooks for applying Active Inference, and a Summer School program).
+
+https://danielarifriedman.com/works/Friedman2025IncreasingAccessibilityApplicabilityActive013.html
+~~~
+
+### LinkedIn · 895 characters
+
+~~~text
+Increasing the Accessibility and Applicability of Active Inference: Generative Playbooks and Open-Source Summer School Curriculum Development
+
+This letter was submitted to the Dana Frontiers program in January 2025, on behalf of the Active Inference Institute, in pursuit of funding several promising activities (generative playbooks for applying Active Inference, and a Summer School program). Though this application was not funded, we have uploaded it as an open source artefact here, seeking participation and resourcing for these and other projects, in due time, place, and fashion.
+
+Implication: The letter commits to producing playbooks for Active Inference adoption targeted at neuroscience graduate students, educators and policy-makers.
+
+Paper: https://danielarifriedman.com/works/Friedman2025IncreasingAccessibilityApplicabilityActive013.html
+
+#ActiveInference #Education #Application
+~~~
+
+### X · 241 characters
+
+~~~text
+Increasing the Accessibility and Applicability of Active Inference: Generative Playbooks and Open-Source Summer School Curriculum Development
+
+https://danielarifriedman.com/works/Friedman2025IncreasingAccessibilityApplicabilityActive013.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Education #Application
+
 ## Alt text
 
 - `papers/2025_AccessibilityActiveInference/images/cover.webp` — Cover page of Increasing the Accessibility and Applicability of Active Inference: Generative Playbooks and Open-Source Summer School Curriculum Development
@@ -26,9 +74,9 @@ Paper: https://danielarifriedman.com/works/Friedman2025IncreasingAccessibilityAp
 
 ## Images
 
-- `papers/2025_AccessibilityActiveInference/images/cover.webp` — Cover page
-- `papers/2025_AccessibilityActiveInference/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2025_AccessibilityActiveInference/images/highlight-2.webp` — Page screenshot · page 3
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_AccessibilityActiveInference/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_AccessibilityActiveInference/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 3](https://github.com/docxology/docxology/blob/main/papers/2025_AccessibilityActiveInference/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

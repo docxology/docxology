@@ -84,7 +84,7 @@ INTERACTIVE_SCRIPTS = (
 # Copy-BibTeX wiring (js/cite-export.js). Loaded only on generated work pages
 # (build_work_pages.py); external file keeps the site CSP (script-src 'self').
 CITE_EXPORT_SCRIPT_TAG = (
-    '<script src="/js/cite-export.js?v=work-access-20261001" defer></script>'
+    '<script src="/js/cite-export.js?v=social-20261217" defer></script>'
 )
 
 # Work pages that are duplicates of another cataloged work (same paper, different

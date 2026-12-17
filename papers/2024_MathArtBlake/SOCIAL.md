@@ -11,12 +11,68 @@
 ```text
 MathArt Stream #8 ~ William Blake and Active Inference
 
-MathArt Stream #8 ~ William Blake and Active Inference is a Presentation in the Media & Teaching domain. What might Blake have to do with any of this?
+What might Blake have to do with any of this?
 
 Implication: Proposes reading Blake's 'Four-Fold vision' as one contextualization of how Blake situates science and formality, with 'Newton's Sleep' as single vision.
 
 Paper: https://danielarifriedman.com/works/Friedman2024MathArtStream8William038.html
 ```
+
+## Platform drafts
+
+### Bluesky · 196 characters
+
+~~~text
+MathArt Stream #8 ~ William Blake and Active Inference
+
+What might Blake have to do with any of this?
+
+https://danielarifriedman.com/works/Friedman2024MathArtStream8William038.html
+
+#MediaTeaching
+~~~
+
+### Mastodon · 203 characters
+
+~~~text
+MathArt Stream #8 ~ William Blake and Active Inference
+
+What might Blake have to do with any of this?
+
+Paper: https://danielarifriedman.com/works/Friedman2024MathArtStream8William038.html
+
+#MediaTeaching
+~~~
+
+### LinkedIn · 371 characters
+
+~~~text
+MathArt Stream #8 ~ William Blake and Active Inference
+
+What might Blake have to do with any of this?
+
+Implication: Proposes reading Blake's 'Four-Fold vision' as one contextualization of how Blake situates science and formality, with 'Newton's Sleep' as single vision.
+
+Paper: https://danielarifriedman.com/works/Friedman2024MathArtStream8William038.html
+
+#MediaTeaching
+~~~
+
+### X · 196 characters
+
+~~~text
+MathArt Stream #8 ~ William Blake and Active Inference
+
+What might Blake have to do with any of this?
+
+https://danielarifriedman.com/works/Friedman2024MathArtStream8William038.html
+
+#MediaTeaching
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching
 
 ## Alt text
 
@@ -28,11 +84,11 @@ Paper: https://danielarifriedman.com/works/Friedman2024MathArtStream8William038.
 
 ## Images
 
-- `papers/2024_MathArtBlake/images/cover.webp` — Cover page
-- `papers/2024_MathArtBlake/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2024_MathArtBlake/images/highlight-2.webp` — Highlight figure · page 2
-- `papers/2024_MathArtBlake/images/highlight-3.webp` — Highlight figure · page 3
-- `papers/2024_MathArtBlake/images/highlight-4.webp` — Highlight figure · page 5
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_MathArtBlake/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2024_MathArtBlake/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2024_MathArtBlake/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2024_MathArtBlake/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2024_MathArtBlake/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

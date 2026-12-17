@@ -20,6 +20,58 @@ Paper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization
 Code: https://github.com/ActiveInferenceInstitute/fep_formal
 ```
 
+## Platform drafts
+
+### Bluesky · 286 characters
+
+~~~text
+Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics
+
+https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html
+
+https://github.com/ActiveInferenceInstitute/fep_formal
+~~~
+
+### Mastodon · 431 characters
+
+~~~text
+Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics
+
+The selected FEP_Formal 2.1.0 manuscript describes 168 stable Lean topics across five areas, using Lean 4.35.0 and Mathlib 4.35.0.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html
+
+Code: https://github.com/ActiveInferenceInstitute/fep_formal
+~~~
+
+### LinkedIn · 1113 characters
+
+~~~text
+Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics
+
+The selected FEP_Formal 2.1.0 manuscript describes 168 stable Lean topics across five areas, using Lean 4.35.0 and Mathlib 4.35.0. It reports a semantic audit with 149 directly formalized rows at narrowed scopes and separates compilation maturity from scientific adequacy. Native receipt-backed compilation and optional Hermes/OpenGauss execution remain different evidence contracts. The manuscript does not prove the empirical FEP, generic Markov blankets or equivalence of its motivating formalisms; this catalog refresh does not rerun Lean, numerical examples or provider workflows.
+
+Implication: The manuscript reports 149 of 168 rows as directly formalized at deliberately narrowed scopes, independently of compilation maturity.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html
+
+Code: https://github.com/ActiveInferenceInstitute/fep_formal
+
+#ActiveInference #FreeEnergyPrinciple #BayesianMechanics #InformationGeometry
+~~~
+
+### X · 230 characters
+
+~~~text
+Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics
+
+https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FreeEnergyPrinciple #BayesianMechanics #InformationGeometry
+
 ## Alt text
 
 - `papers/2026_FEPLean/images/cover.webp` — Cover page of Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics
@@ -30,11 +82,11 @@ Code: https://github.com/ActiveInferenceInstitute/fep_formal
 
 ## Images
 
-- `papers/2026_FEPLean/images/cover.webp` — Cover page
-- `papers/2026_FEPLean/images/highlight-1.webp` — Highlight figure · page 32
-- `papers/2026_FEPLean/images/highlight-2.webp` — Highlight figure · page 37
-- `papers/2026_FEPLean/images/highlight-3.webp` — Highlight figure · page 47
-- `papers/2026_FEPLean/images/highlight-4.webp` — Highlight figure · page 48
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/cover.webp) — cover.webp
+- [Highlight figure · page 32](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 37](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 47](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 48](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

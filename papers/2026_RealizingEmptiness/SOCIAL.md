@@ -20,21 +20,75 @@ Paper: https://danielarifriedman.com/works/Friedman2026RealizingEmptinessOperati
 Code: https://github.com/docxology/realizing_emptiness
 ```
 
+## Platform drafts
+
+### Bluesky · 260 characters
+
+~~~text
+Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction
+
+https://danielarifriedman.com/works/Friedman2026RealizingEmptinessOperationalSurrogates175.html
+
+https://github.com/docxology/realizing_emptiness
+~~~
+
+### Mastodon · 425 characters
+
+~~~text
+Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction
+
+This project operationalizes the 2026 preprint "There is no self-evidence: A physics of emptiness realisation" as a source-anchored software artifact.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RealizingEmptinessOperationalSurrogates175.html
+
+Code: https://github.com/docxology/realizing_emptiness
+~~~
+
+### LinkedIn · 1268 characters
+
+~~~text
+Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction
+
+This project operationalizes the 2026 preprint "There is no self-evidence: A physics of emptiness realisation" as a source-anchored software artifact. Its central claim is that a finite agent can use a boundary for prediction while never obtaining evidence that the boundary is ontologically real, and the software separates three local artifact roles: formal sanity checks for source equations, positive-control-style finite mechanism checks, and discriminating tests that reject stronger readings when a control is perturbed. The formal layer maps the paper's quantum free-energy principle (qFEP) and quantum reference frame (QRF) equations into finite operational surrogates, bridging each paper equation to a specific software artifact.
+
+Implication: Within the finite ledger, the same bitstream supports different QRF partitions, so the partition organizes the model without being evidence for its ontology.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RealizingEmptinessOperationalSurrogates175.html
+
+Code: https://github.com/docxology/realizing_emptiness
+
+#Computational #ActiveInference #BayesianModelReduction #QuantumReferenceFrames
+~~~
+
+### X · 260 characters
+
+~~~text
+Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction
+
+https://danielarifriedman.com/works/Friedman2026RealizingEmptinessOperationalSurrogates175.html
+
+https://github.com/docxology/realizing_emptiness
+~~~
+
+## Suggested hashtags
+
+#Computational #ActiveInference #BayesianModelReduction #QuantumReferenceFrames
+
 ## Alt text
 
 - `papers/2026_RealizingEmptiness/images/cover.webp` — Cover page of Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction
 - `papers/2026_RealizingEmptiness/images/highlight-1.webp` — Figure from Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction, page 1
-- `papers/2026_RealizingEmptiness/images/highlight-2.webp` — Figure from Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction, page 5
-- `papers/2026_RealizingEmptiness/images/highlight-3.webp` — Figure from Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction, page 5
+- `papers/2026_RealizingEmptiness/images/highlight-2.webp` — Figure from Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction, page 5 (image 1 of 2)
+- `papers/2026_RealizingEmptiness/images/highlight-3.webp` — Figure from Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction, page 5 (image 2 of 2)
 - `papers/2026_RealizingEmptiness/images/highlight-4.webp` — Figure from Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction, page 6
 
 ## Images
 
-- `papers/2026_RealizingEmptiness/images/cover.webp` — Cover page
-- `papers/2026_RealizingEmptiness/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_RealizingEmptiness/images/highlight-2.webp` — Highlight figure · page 5
-- `papers/2026_RealizingEmptiness/images/highlight-3.webp` — Highlight figure · page 5
-- `papers/2026_RealizingEmptiness/images/highlight-4.webp` — Highlight figure · page 6
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_RealizingEmptiness/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_RealizingEmptiness/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_RealizingEmptiness/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_RealizingEmptiness/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_RealizingEmptiness/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

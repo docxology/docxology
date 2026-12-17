@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorpo
 Code: https://github.com/docxology/alphacogant
 ```
 
+## Platform drafts
+
+### Bluesky · 281 characters
+
+~~~text
+AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference
+
+https://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html
+
+https://github.com/docxology/alphacogant
+
+#Computational #ActiveInference #ExpectedFreeEnergy #RecursiveSelfImprovement
+~~~
+
+### Mastodon · 281 characters
+
+~~~text
+AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference
+
+https://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html
+
+https://github.com/docxology/alphacogant
+
+#Computational #ActiveInference #ExpectedFreeEnergy #RecursiveSelfImprovement
+~~~
+
+### LinkedIn · 1450 characters
+
+~~~text
+AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference
+
+The AlphaFund whitepaper reframes recursive self-improvement (RSI) as a portfolio optimization problem: a corporation recursively improves when realized economic gains finance the next cycle of better prediction and deployment, and the firm's standing is summarized by t-RSI, a standardized gap between alpha-creation and alpha-decay rates. AlphaCOGANT observes that this construction is, term for term, an Active Inference agent — and makes the correspondence executable. We render AlphaFund's Economic World Model (EWM) as a generative model written in Generalized Notation Notation (GNN), produced by the COGANT codebase-to-GNN translation pattern. The firm's five capital channels Investments, Sensors, Actuators, Parameters, and R&D — become the hidden-state factors of a partially-observed model; capital allocation becomes the control vector; and the portfolio optimizer's marginal-return objective becomes Expected Free Energy (EFE) minimization.
+
+Implication: The paper argues AlphaFund's recursive-self-improvement-as-portfolio-optimization has an Active Inference representation that is expressible in GNN and producible by the COGANT pattern.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html
+
+Code: https://github.com/docxology/alphacogant
+
+#Computational #ActiveInference #ExpectedFreeEnergy #RecursiveSelfImprovement
+~~~
+
+### X · 202 characters
+
+~~~text
+AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference
+
+https://danielarifriedman.com/works/Friedman2026AlphaCOGANTRecursiveCorporateSelf178.html
+
+https://github.com/docxology/alphacogant
+~~~
+
+## Suggested hashtags
+
+#Computational #ActiveInference #ExpectedFreeEnergy #RecursiveSelfImprovement
+
 ## Alt text
 
 - `papers/2026_AlphaCOGANT/images/cover.webp` — Cover page of AlphaCOGANT: Recursive Corporate Self-Improvement as Active Inference
@@ -30,11 +86,11 @@ Code: https://github.com/docxology/alphacogant
 
 ## Images
 
-- `papers/2026_AlphaCOGANT/images/cover.webp` — Cover page
-- `papers/2026_AlphaCOGANT/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_AlphaCOGANT/images/highlight-2.webp` — Highlight figure · page 5
-- `papers/2026_AlphaCOGANT/images/highlight-3.webp` — Highlight figure · page 7
-- `papers/2026_AlphaCOGANT/images/highlight-4.webp` — Highlight figure · page 9
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_AlphaCOGANT/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_AlphaCOGANT/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_AlphaCOGANT/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_AlphaCOGANT/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_AlphaCOGANT/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

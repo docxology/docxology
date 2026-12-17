@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalyti
 Code: https://github.com/docxology/thalia
 ```
 
+## Platform drafts
+
+### Bluesky · 267 characters
+
+~~~text
+THALIA: Typed Harness with Analytical Lexical-Integrated Architecture
+
+THALIA is an executable research harness for long-context memory systems.
+
+https://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html
+
+https://github.com/docxology/thalia
+~~~
+
+### Mastodon · 498 characters
+
+~~~text
+THALIA: Typed Harness with Analytical Lexical-Integrated Architecture
+
+THALIA is an executable research harness for long-context memory systems. It combines typed stage contracts, inspectable context selection, evidence-preserving episodic state, lexical-first retrieval, and bounded compiler search with source-bound evaluation and reproducible artifact checks.
+
+Paper: https://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html
+
+Code: https://github.com/docxology/thalia
+~~~
+
+### LinkedIn · 898 characters
+
+~~~text
+THALIA: Typed Harness with Analytical Lexical-Integrated Architecture
+
+THALIA is an executable research harness for long-context memory systems. It combines typed stage contracts, inspectable context selection, evidence-preserving episodic state, lexical-first retrieval, and bounded compiler search with source-bound evaluation and reproducible artifact checks. The deterministic results are finite diagnostic evidence; model-quality, integrity-advantage, and production-readiness claims remain separately gated.
+
+Implication: On the fixed 6-example diagnostic set the default configuration reaches composite 0.621 (token-F1 0.477, citation-support proxy 0.830, efficiency 0.854).
+
+Paper: https://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html
+
+Code: https://github.com/docxology/thalia
+
+#Computational #AgenticSystems #LongContextMemory #RetrievalAugmentedGeneration
+~~~
+
+### X · 267 characters
+
+~~~text
+THALIA: Typed Harness with Analytical Lexical-Integrated Architecture
+
+THALIA is an executable research harness for long-context memory systems.
+
+https://danielarifriedman.com/works/Friedman2026THALIATypedHarnessAnalytical207.html
+
+https://github.com/docxology/thalia
+~~~
+
+## Suggested hashtags
+
+#Computational #AgenticSystems #LongContextMemory #RetrievalAugmentedGeneration
+
 ## Alt text
 
 - `papers/2026_THALIA/images/cover.webp` — Cover page of THALIA: Typed Harness with Analytical Lexical-Integrated Architecture
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/thalia
 
 ## Images
 
-- `papers/2026_THALIA/images/cover.webp` — Cover page
-- `papers/2026_THALIA/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_THALIA/images/highlight-2.webp` — Page screenshot · page 36
-- `papers/2026_THALIA/images/highlight-3.webp` — Page screenshot · page 72
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_THALIA/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_THALIA/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 36](https://github.com/docxology/docxology/blob/main/papers/2026_THALIA/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 72](https://github.com/docxology/docxology/blob/main/papers/2026_THALIA/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

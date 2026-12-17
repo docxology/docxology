@@ -61,6 +61,19 @@ def archive_year_for(work: dict) -> str | None:
     return publication_date[:4] if publication_date else None
 
 
+def year_anchor(work: dict) -> str:
+    """A work points back to its own archive entry, including deposited versions."""
+    return "work-" + work["citation_key"]
+
+
+def work_href(key: str, section: str = "") -> str:
+    """Link distinct version records to stable sections of the primary page."""
+    primary = canonical_work_key(key)
+    if key != primary:
+        section = f"{section or 'citation'}-{key}"
+    return f"{primary}.html" + (f"#{section}" if section else "")
+
+
 def _group_by_year(works: Iterable[dict]) -> dict[str, list[tuple[str, dict]]]:
     groups = {}
     for work in works:
@@ -121,7 +134,7 @@ def _page(
     <link rel="canonical" href="{canonical}">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <link rel="manifest" href="/manifest.json">
-    <link rel="stylesheet" href="../../style.css?v=site-20261103a">
+    <link rel="stylesheet" href="../../style.css?v=years-20261217">
     <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Daniel Ari Friedman updates">
 {HEAD_EXTRAS}
     <meta property="og:type" content="website">
@@ -138,6 +151,12 @@ def _page(
         .work-year-list {{display:grid;gap:.75rem;list-style:none;margin:0 auto;max-width:60rem;padding:0}}
         .work-year-list li {{padding:.75rem 1rem}}
         .work-year-list p {{margin:.25rem 0 0}}
+        .work-year-list [id] {{scroll-margin-top:7.5rem}}
+        .work-year-list li:target,.work-year-list li:has(:target) {{outline:2px solid var(--red);outline-offset:2px}}
+        .work-year-list .year-entry {{min-width:0;overflow-wrap:anywhere}}
+        .year-links {{display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.88rem;margin-top:.45rem}}
+        .year-version {{border-top:1px solid var(--border);padding-top:.65rem;margin-top:.65rem}}
+        .work-year-list li:has(.work-year-thumb) .work-year-thumb {{grid-row:1}}
         .work-year-navigation {{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin-top:1.5rem}}
     </style>
 {breadcrumb_jsonld_script(trail)}
@@ -166,27 +185,47 @@ def _page(
 """
 
 
-def _render_index(repo_root: Path, groups: dict[str, list[tuple[str, dict]]]) -> str:
+def _count_label(entries: list[tuple[str, dict]], versions: dict[str, list[dict]]) -> str:
+    """List additional citable records without counting a work twice."""
+    count = len(entries)
+    extra = sum(len(versions.get(work["citation_key"], ())) for _, work in entries)
+    label = f"{count} {'work' if count == 1 else 'works'}"
+    return f"{label} ({count + extra} records)" if extra else label
+
+
+def _render_index(
+    repo_root: Path,
+    groups: dict[str, list[tuple[str, dict]]],
+    versions: dict[str, list[dict]],
+) -> str:
     rows = []
     for year, entries in groups.items():
-        count = len(entries)
-        label = f"{count} {'work' if count == 1 else 'works'}"
+        label = _count_label(entries, versions)
         rows.append(
             f'            <li class="mini-card"><a href="{year}.html">{year}</a> '
             f'<span class="text-muted">· {label}</span></li>'
         )
     main = f"""        <section class="section" aria-label="Publication years">
-            <ul class="work-year-list">
+            <ul class="work-year-list year-directory">
 {chr(10).join(rows)}
             </ul>
         </section>"""
     return _page(
         repo_root,
         ARCHIVE_HEADING,
-        "Browse Daniel Ari Friedman’s bibliography by initial publication year and open canonical work pages for citations and sources.",
+        "Browse Daniel Ari Friedman’s bibliography by initial publication year and find citations, sources and social media kits.",
         _ARCHIVE_TRAIL,
         main,
         [(year, _year_path(year)) for year in groups],
+    )
+
+
+def _record_links(work: dict) -> str:
+    key = work["citation_key"]
+    label = escape(str(work.get("num") or work["title"]))
+    return (
+        f'<div class="year-links"><a href="../{escape(work_href(key, "citation"))}" aria-label="Citation for work {label}">Citation</a>'
+        f'<a href="../{escape(work_href(key, "share"))}" aria-label="Social media kit for work {label}">Social media kit</a></div>'
     )
 
 
@@ -195,6 +234,8 @@ def _render_year(
     year: str,
     entries: list[tuple[str, dict]],
     adjacent_years: list[str],
+    versions: dict[str, list[dict]],
+    citations: list[dict],
 ) -> str:
     # Stable alphabetical order for works whose known publication dates tie.
     entries = sorted(
@@ -220,11 +261,35 @@ def _render_year(
             if cover and cover.get("path")
             else ""
         )
+        version_links = []
+        for version in versions.get(ckey, ()):
+            href = escape(work_href(version["citation_key"]))
+            label = escape(str(version.get("doi") or version["title"]))
+            version_links.append(
+                f'<div class="year-version" id="{escape(year_anchor(version))}">'
+                f'<a href="../{href}">Version record · {label}</a>'
+                f'{_record_links(version)}</div>'
+            )
         rows.append(
-            f'            <li class="mini-card"><a href="../{escape(filename)}">{escape(title)}</a>'
-            f'<p class="text-muted">{metadata}</p>{thumb_html}</li>'
+            f'            <li class="mini-card" id="{escape(year_anchor(work))}">'
+            f'{thumb_html}<div class="year-entry"><a href="../{escape(filename)}">{escape(title)}</a>'
+            f'<p class="text-muted">{metadata}</p>{_record_links(work)}'
+            f'{"".join(version_links)}</div></li>'
         )
         items.append((title, f"works/{filename}"))
+    crossrefs = ""
+    if citations:
+        links = []
+        for work in citations:
+            first = archive_year_for(work)
+            links.append(
+                f'<li><a href="../{escape(work["citation_key"])}.html">{escape(work["title"])}</a>'
+                f' · <a href="{first}.html#{escape(year_anchor(work))}">First published in {first}</a></li>'
+            )
+        crossrefs = (
+            f'            <aside class="section"><h2>Also cited as {year}</h2>'
+            f'<ul>{"".join(links)}</ul></aside>'
+        )
     year_links = "\n".join(
         f'                <a class="btn btn-outline" href="{neighbor}.html">Publications from {neighbor}</a>'
         for neighbor in adjacent_years
@@ -233,16 +298,16 @@ def _render_year(
             <ul class="work-year-list">
 {chr(10).join(rows)}
             </ul>
-            <nav class="work-year-navigation" aria-label="Publication archive">
+{crossrefs}
+            <div role="navigation" class="work-year-navigation" aria-label="Publication archive">
 {year_links}
                 <a class="btn btn-outline" href="./">Browse all publication years</a>
-            </nav>
+            </div>
         </section>"""
-    count = len(entries)
     return _page(
         repo_root,
         f"Publications from {year}",
-        f"Browse {count} {'work' if count == 1 else 'works'} from {year} in Daniel Ari Friedman’s bibliography, with links to canonical citations and sources.",
+        f"Browse {_count_label(entries, versions)} from {year} in Daniel Ari Friedman’s bibliography, with citations, sources and social media kits.",
         [*_ARCHIVE_TRAIL, (year, _year_path(year))],
         main,
         items,
@@ -256,15 +321,25 @@ def render_outputs(
         works = json.loads(
             (repo_root / "data" / "works.json").read_text(encoding="utf-8")
         )["works"]
+    works = list(works)
     groups = _group_by_year(works)
+    versions: dict[str, list[dict]] = {}
+    citations: dict[str, list[dict]] = {}
+    for work in works:
+        key = work["citation_key"]
+        primary = canonical_work_key(key)
+        if primary != key:
+            versions.setdefault(primary, []).append(work)
+        elif (year := str(work.get("year"))) in groups and year != archive_year_for(work):
+            citations.setdefault(year, []).append(work)
     years = list(groups)
     outputs = {
-        repo_root / YEAR_ARCHIVE_INDEX / "index.html": _render_index(repo_root, groups)
+        repo_root / YEAR_ARCHIVE_INDEX / "index.html": _render_index(repo_root, groups, versions)
     }
     for index, year in enumerate(years):
         neighbors = years[max(0, index - 1) : index] + years[index + 1 : index + 2]
         outputs[repo_root / _year_path(year)] = _render_year(
-            repo_root, year, groups[year], neighbors
+            repo_root, year, groups[year], neighbors, versions, citations.get(year, [])
         )
     return outputs
 

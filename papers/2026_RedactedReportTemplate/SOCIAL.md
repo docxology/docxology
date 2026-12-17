@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026RedactedReportTemplateDis
 Code: https://github.com/docxology/template_redacted_report
 ```
 
+## Platform drafts
+
+### Bluesky · 257 characters
+
+~~~text
+Redacted Report Template: Disclosure Control and Release Audit
+
+This exemplar demonstrates a complete disclosure-control pipeline for sanitized public release reports.
+
+https://danielarifriedman.com/works/Friedman2026RedactedReportTemplateDisclosure189.html
+~~~
+
+### Mastodon · 385 characters
+
+~~~text
+Redacted Report Template: Disclosure Control and Release Audit
+
+This exemplar demonstrates a complete disclosure-control pipeline for sanitized public release reports.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RedactedReportTemplateDisclosure189.html
+
+Code: https://github.com/docxology/template_redacted_report
+
+#Computational #Redaction #DisclosureControl #ReleaseAudit
+~~~
+
+### LinkedIn · 1161 characters
+
+~~~text
+Redacted Report Template: Disclosure Control and Release Audit
+
+This exemplar demonstrates a complete disclosure-control pipeline for sanitized public release reports. The methodology combines classification-ceiling enforcement, source-protection validation, mosaic-risk scoring, and TPM-backed sealed sidecars across a sixteen-variant visual proof matrix. Four redaction styles—blackout, whiteout, grayout, and blur—are rendered across four PDF backgrounds—white, gray, black, and blur—yielding sixteen base proof PDFs. Each receives nine steganographic security methods including SHA-256/SHA-512 hash manifests, diagonal watermark overlays, footer provenance stamps, invisible text, QR and Code128 barcodes, PDF Info and XMP metadata, and embedded manifest attachments.
+
+Implication: On the fixture packet (fourteen segments), the audit reported the packet releasable with redaction coverage 1.0, plus warning-level residual-marker findings.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RedactedReportTemplateDisclosure189.html
+
+Code: https://github.com/docxology/template_redacted_report
+
+#Computational #Redaction #DisclosureControl #ReleaseAudit
+~~~
+
+### X · 257 characters
+
+~~~text
+Redacted Report Template: Disclosure Control and Release Audit
+
+This exemplar demonstrates a complete disclosure-control pipeline for sanitized public release reports.
+
+https://danielarifriedman.com/works/Friedman2026RedactedReportTemplateDisclosure189.html
+~~~
+
+## Suggested hashtags
+
+#Computational #Redaction #DisclosureControl #ReleaseAudit
+
 ## Alt text
 
 - `papers/2026_RedactedReportTemplate/images/cover.webp` — Cover page of Redacted Report Template: Disclosure Control and Release Audit
@@ -29,10 +85,10 @@ Code: https://github.com/docxology/template_redacted_report
 
 ## Images
 
-- `papers/2026_RedactedReportTemplate/images/cover.webp` — Cover page
-- `papers/2026_RedactedReportTemplate/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_RedactedReportTemplate/images/highlight-2.webp` — Page screenshot · page 4
-- `papers/2026_RedactedReportTemplate/images/highlight-3.webp` — Page screenshot · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_RedactedReportTemplate/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_RedactedReportTemplate/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 4](https://github.com/docxology/docxology/blob/main/papers/2026_RedactedReportTemplate/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_RedactedReportTemplate/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

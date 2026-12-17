@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": "https://danielarifriedman.com/papers/2026_ActInfMetaAnalysis/full_text.md",
@@ -30,13 +30,13 @@
         "source_page": 18
       },
       {
-        "alt": "Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 20",
+        "alt": "Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 20 (image 1 of 2)",
         "caption": "Highlight figure · page 20",
         "path": "papers/2026_ActInfMetaAnalysis/images/highlight-2.webp",
         "source_page": 20
       },
       {
-        "alt": "Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 20",
+        "alt": "Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 20 (image 2 of 2)",
         "caption": "Highlight figure · page 20",
         "path": "papers/2026_ActInfMetaAnalysis/images/highlight-3.webp",
         "source_page": 20
@@ -54,8 +54,8 @@
     "alt_text": {
       "papers/2026_ActInfMetaAnalysis/images/cover.webp": "Cover page of A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring",
       "papers/2026_ActInfMetaAnalysis/images/highlight-1.webp": "Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 18",
-      "papers/2026_ActInfMetaAnalysis/images/highlight-2.webp": "Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 20",
-      "papers/2026_ActInfMetaAnalysis/images/highlight-3.webp": "Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 20",
+      "papers/2026_ActInfMetaAnalysis/images/highlight-2.webp": "Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 20 (image 1 of 2)",
+      "papers/2026_ActInfMetaAnalysis/images/highlight-3.webp": "Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 20 (image 2 of 2)",
       "papers/2026_ActInfMetaAnalysis/images/highlight-4.webp": "Figure from A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring, page 21"
     },
     "hashtags": [
@@ -63,18 +63,18 @@
     ],
     "implications": "Implication: Application domains dominated the corpus (Domain C 64.0%), with tools (B) at 20.8% and core theory (A) at 15.2%.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=A%20Living%20Meta-Analysis%20Architecture%20for%20Active%20Inference%3A%20Assertion%20Extraction%2C%20Nanopublications%2C%20and%20Hypothesis%20Scoring%0A%0ANo%20prior%20automated%20system%20tracks%20hypothesis-level%20evidence%20across%20the%20full%20Active%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LivingMetaAnalysisArchitecture110.html",
+      "bluesky": "https://bsky.app/intent/compose?text=A%20Living%20Meta-Analysis%20Architecture%20for%20Active%20Inference%3A%20Assertion%20Extraction%2C%20Nanopublications%2C%20and%20Hypothesis%20Scoring%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LivingMetaAnalysisArchitecture110.html%0A%0A%23ActiveInference",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LivingMetaAnalysisArchitecture110.html",
-      "x": "https://twitter.com/intent/tweet?text=A%20Living%20Meta-Analysis%20Architecture%20for%20Active%20Inference%3A%20Assertion%20Extraction%2C%20Nanopublications%2C%20and%20Hypothesis%20Scoring%0A%0ANo%20prior%20automated%20system%20tracks%20hypothesis-level%20evidence%20across%20the%20full%20Active%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LivingMetaAnalysisArchitecture110.html"
+      "x": "https://twitter.com/intent/tweet?text=A%20Living%20Meta-Analysis%20Architecture%20for%20Active%20Inference%3A%20Assertion%20Extraction%2C%20Nanopublications%2C%20and%20Hypothesis%20Scoring%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LivingMetaAnalysisArchitecture110.html%0A%0A%23ActiveInference"
     },
     "platforms": {
-      "bluesky": "A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring\n\nNo prior automated system tracks hypothesis-level evidence across the full Active…\n\nhttps://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html",
-      "linkedin": "A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring\n\nNo prior automated system tracks hypothesis-level evidence across the full Active Inference and Free Energy Principle (FEP) literature. Manual synthesis cannot keep pace with a field that has grown at a compound annual rate of 20.36% across 2005–2026, and the FEP’s theoretical generality has invited falsifiability critiques that only hypothesis-specific evidence profiling can address. Building on pioneering systematic manual annotation paired with ontology-based anal- ysis at the scale of hundreds of papers, we present a computational meta-analysis framework that automates and scales this approach. The pipeline retrieves literature from arXiv, Semantic Scholar, and OpenAlex, deduplicating 𝑁 = 819 papers via a canonical identifier hierarchy (DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID).\n\nImplication: Application domains dominated the corpus (Domain C 64.0%), with tools (B) at 20.8% and core theory (A) at 15.2%.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html",
-      "mastodon": "A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring\n\nNo prior automated system tracks hypothesis-level evidence across the full Active Inference and Free Energy Principle (FEP) literature.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html",
-      "x": "A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring\n\nNo prior automated system tracks hypothesis-level evidence across…\n\nhttps://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html"
+      "bluesky": "A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring\n\nhttps://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html\n\n#ActiveInference",
+      "linkedin": "A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring\n\nNo prior automated system tracks hypothesis-level evidence across the full Active Inference and Free Energy Principle (FEP) literature. Manual synthesis cannot keep pace with a field that has grown at a compound annual rate of 20.36% across 2005–2026, and the FEP’s theoretical generality has invited falsifiability critiques that only hypothesis-specific evidence profiling can address. Building on pioneering systematic manual annotation paired with ontology-based anal- ysis at the scale of hundreds of papers, we present a computational meta-analysis framework that automates and scales this approach. The pipeline retrieves literature from arXiv, Semantic Scholar, and OpenAlex, deduplicating 𝑁 = 819 papers via a canonical identifier hierarchy (DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID).\n\nImplication: Application domains dominated the corpus (Domain C 64.0%), with tools (B) at 20.8% and core theory (A) at 15.2%.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html\n\n#ActiveInference",
+      "mastodon": "A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring\n\nNo prior automated system tracks hypothesis-level evidence across the full Active Inference and Free Energy Principle (FEP) literature.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html\n\n#ActiveInference",
+      "x": "A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring\n\nhttps://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html\n\n#ActiveInference"
     },
     "post": "A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring\n\nNo prior automated system tracks hypothesis-level evidence across the full Active Inference and Free Energy Principle (FEP) literature. Manual synthesis cannot keep pace with a field that has grown at a compound annual rate of 20.36% across 2005–2026, and the FEP’s theoretical generality has invited falsifiability critiques that only hypothesis-specific evidence profiling can address. Building on pioneering systematic manual annotation paired with ontology-based anal- ysis at the scale of hundreds of papers, we present a computational meta-analysis framework that automates and scales this approach. The pipeline retrieves literature from arXiv, Semantic Scholar, and OpenAlex, deduplicating 𝑁 = 819 papers via a canonical identifier hierarchy (DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID).\n\nImplication: Application domains dominated the corpus (Domain C 64.0%), with tools (B) at 20.8% and core theory (A) at 15.2%.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html",
-    "short_post": "A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring\n\nNo prior automated system tracks hypothesis-level evidence across the full Active…\n\nhttps://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html",
+    "short_post": "A Living Meta-Analysis Architecture for Active Inference: Assertion Extraction, Nanopublications, and Hypothesis Scoring\n\nhttps://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisArchitecture110.html\n\n#ActiveInference",
     "summary": "No prior automated system tracks hypothesis-level evidence across the full Active Inference and Free Energy Principle (FEP) literature. Manual synthesis cannot keep pace with a field that has grown at a compound annual rate of 20.36% across 2005–2026, and the FEP’s theoretical generality has invited falsifiability critiques that only hypothesis-specific evidence profiling can address. Building on pioneering systematic manual annotation paired with ontology-based anal- ysis at the scale of hundreds of papers, we present a computational meta-analysis framework that automates and scales this approach. The pipeline retrieves literature from arXiv, Semantic Scholar, and OpenAlex, deduplicating 𝑁 = 819 papers via a canonical identifier hierarchy (DOI > arXiv ID > Semantic Scholar ID > OpenAlex ID)."
   },
   "structured": {

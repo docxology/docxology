@@ -85,7 +85,7 @@ from docxology_tools.author_entities import (  # noqa: E402
     verified_author_types,
 )
 from docxology_tools.series_catalog import series_hub_summary  # noqa: E402
-from build_work_years import archive_year_for  # noqa: E402
+from build_work_years import archive_year_for, work_href, year_anchor  # noqa: E402
 
 
 def h(value: object) -> str:
@@ -995,9 +995,61 @@ def work_dates_html(work: dict, resources: PaperResources) -> str:
         )
     if year := archive_year_for(work):
         items.append(
-            f'<a href="years/{h(year)}.html">{h(year)} publication archive</a>'
+            f'<a href="years/{h(year)}.html#{h(year_anchor(work))}">{h(year)} publication archive</a>'
         )
     return '<p class="muted work-dates">' + " · ".join(items) + "</p>" if items else ""
+
+
+def version_sections(work: dict) -> str:
+    """Keep version citations and kits discoverable under the canonical URL."""
+    sections = []
+    for version in work.get("_versions", ()):
+        key = h(version["citation_key"])
+        year = archive_year_for(version)
+        archive = (
+            f'<a href="years/{year}.html#{h(year_anchor(version))}">{year} publication archive</a>'
+            if year else ""
+        )
+        sections.append(f"""
+        <section class="section section-alt version-citation" id="citation-{key}">
+            <div class="section-header"><h2>Version record · {h(str(version["num"]))}</h2>
+                <p>This deposit has its own DOI and citation.</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="cite-box">{h(citation_text(version))}</div>
+            <div class="work-actions">
+                <a href="{h(version['url'])}">{h(version['doi'])}</a>
+                {archive}
+                <a href="#share-{key}">Social media kit for this version</a>
+            </div>
+        </section>
+{social_kit_html(version, embedded=True)}""")
+    return "".join(sections)
+
+
+def social_kit_html(work: dict, *, embedded: bool = False) -> str:
+    """Keep the kit usable without JavaScript or requests to a social network."""
+    if not (paths := work.get("_social")):
+        return ""
+    bundle, guide, post = (h(path.as_posix()) for path in paths)
+    key = h(work["citation_key"])
+    anchor = f"share-{key}" if embedded else "share"
+    label = f" · {h(work['doi'])}" if (embedded or work.get("_versions")) and work.get("doi") else ""
+    return f"""
+        <section class="section social-kit" id="{anchor}" data-work-key="{key}">
+            <div class="section-header"><h2>Social media kit{label}</h2>
+                <p>Drafts for Bluesky, Mastodon, LinkedIn and X. Review the generated alt text and describe any figure you choose to share.</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="work-actions">
+                <a class="btn btn-outline" href="https://github.com/docxology/docxology/blob/main/{guide}">Posts and images</a>
+                <a class="btn btn-outline" href="../{post}" download>Post text</a>
+                <a class="btn btn-outline" href="../{bundle}" data-social-bundle download>Bundle JSON</a>
+            </div>
+            <details hidden><summary>Preview and copy posts</summary>
+                <div class="social-drafts"></div>
+            </details>
+        </section>"""
 
 
 def keyword_html(keyword: str) -> str:
@@ -1272,7 +1324,7 @@ def page_head(work: dict) -> str:
     <meta name="twitter:description" content="{h(description)}">
     <meta name="twitter:image" content="{h(og_image_url)}">
     <meta name="twitter:image:alt" content="{h(og_alt)}">
-    <link rel="stylesheet" href="../style.css?v=site-20261103a">
+    <link rel="stylesheet" href="../style.css?v=years-20261217">
     <meta name="theme-color" content="#0c0c0e">
     <style>
         {BREADCRUMB_CSS}
@@ -1445,6 +1497,8 @@ def render_work_page(work: dict) -> str:
         actions.append(
             f'<a class="btn btn-outline" href="{h(primary)}">Publication source</a>'
         )
+    if work.get("_social"):
+        actions.append('<a class="btn btn-outline" href="#share">Social media kit</a>')
     if leanpub := work.get("_leanpub_url"):
         actions.append(
             f'<a class="btn btn-outline" href="{h(leanpub)}">View on Leanpub</a>'
@@ -1656,6 +1710,8 @@ def render_work_page(work: dict) -> str:
             <div class="cite-box">{h(citation_text(work))}</div>
             <div class="work-actions">{citation_buttons}</div>
         </section>
+{social_kit_html(work)}
+{version_sections(work)}
         <section class="section" id="catalog-details">
             <div class="section-header"><h2>Catalog details and resources</h2><div class="section-divider"></div></div>
             <div class="meta-grid">{meta_cards_html}</div>{extras_html}
@@ -1681,12 +1737,10 @@ def render_work_page(work: dict) -> str:
 
 
 def render_index(works: list[dict]) -> str:
-    years = sorted(
-        {
-            int(str(w.get("year", "")).strip()[:4])
-            for w in works
-            if str(w.get("year", "")).strip()[:4].isdigit()
-        }
+    years = sorted({year for w in works if (year := archive_year_for(w))})
+    year_links = " ".join(
+        f'<a class="btn btn-outline" href="years/{year}.html">{year}</a>'
+        for year in reversed(years)
     )
     min_year, max_year = (years[0], years[-1]) if years else ("", "")
     covers = load_work_covers_manifest(REPO_ROOT)
@@ -1694,10 +1748,13 @@ def render_index(works: list[dict]) -> str:
     for w in sorted(
         works, key=lambda x: (int(x["year"]), -int(x["num"])), reverse=True
     ):
-        ckey = canonical_work_key(w["citation_key"])
-        cover = covers.get(ckey)
+        ckey = w["citation_key"]
+        primary = canonical_work_key(ckey)
+        href = h(work_href(ckey))
+        cover = covers.get(primary)
+        version = f" · Version {w.get('doi') or ckey}" if ckey != primary else ""
         thumb_html = (
-            f'<a class="work-row-thumb" href="{h(ckey)}.html" tabindex="-1">'
+            f'<a class="work-row-thumb" href="{href}" tabindex="-1">'
             f'<img src="../{h(cover["path"])}" alt="{h(cover_alt_text(w, cover))}" '
             f'width="160" height="84" loading="lazy" decoding="async"></a>'
             if cover and cover.get("path")
@@ -1707,7 +1764,7 @@ def render_index(works: list[dict]) -> str:
         row_chunks.append(
             f"""                <article class="{row_cls}">
                     {thumb_html}<div class="year">{h(w["year"])}</div>
-                    <div><a href="{h(ckey)}.html">{h(w["title"])}</a><div class="venue">{h(w["domain_name"])} · {h(w["venue"])}</div></div>
+                    <div><a href="{href}">{h(w["title"])}{h(version)}</a><div class="venue">{h(w["domain_name"])} · {h(w["venue"])}</div></div>
                     <a href="{h(w.get("url") or "../publications.html")}">Source</a>
                 </article>"""
         )
@@ -1717,7 +1774,7 @@ def render_index(works: list[dict]) -> str:
             {
                 "@type": "ListItem",
                 "position": index + 1,
-                "url": f"https://danielarifriedman.com/works/{canonical_work_key(w['citation_key'])}.html",
+                "url": f"https://danielarifriedman.com/works/{work_href(w['citation_key'])}",
                 "name": w["title"],
             }
             for index, w in enumerate(
@@ -1738,7 +1795,7 @@ def render_index(works: list[dict]) -> str:
     <meta name="description" content="Browse {len(works)} per-work pages — the paper trail of a longitudinal thinking practice: papers, books, courses, and presentations across Active Inference, computational biology, cognitive security, entomology, and art, each with DOI, citation tools, and related works.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://danielarifriedman.com/works/">
-    <link rel="stylesheet" href="../style.css?v=site-20261103a">
+    <link rel="stylesheet" href="../style.css?v=years-20261217">
     <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Daniel Ari Friedman updates">
     <link rel="search" type="application/opensearchdescription+xml" href="/opensearch.xml" title="Daniel Ari Friedman">
     <link rel="alternate" type="application/json" href="/search-index.json" title="Site search index">
@@ -1783,7 +1840,11 @@ def render_index(works: list[dict]) -> str:
     <a href="#main" class="skip-link">Skip to main content</a>
 {render_nav(active="works", depth=1)}
     <header class="page-hero"><h1>Works Index</h1><p class="sub">{len(works)} per-work pages — the paper trail of a thinking practice: versioned deposits from {min_year} to {max_year}, preserving beliefs held, positions updated, and wrong turns along the way.</p></header>
-    <main id="main" class="main"><section class="section"><div class="work-list">
+    <main id="main" class="main">
+    <div role="navigation" class="work-year-picker" aria-label="Browse by first publication year">
+        <a href="years/">Publications by year</a>{year_links}
+    </div>
+    <section class="section"><div class="work-list">
 {rows}
     </div></section></main>
 """
@@ -1830,8 +1891,12 @@ def _prepare_work_context() -> tuple[list[dict], dict[str, dict]]:
                     software_by_doi.setdefault(doi_match[1].casefold(), []).append(
                         project
                     )
+    from docxology_tools.paper_bundles import bundle_paths
+
+    catalog = load_works()
+    bundles = bundle_paths(catalog)
     works = []
-    for work in load_works():
+    for work in catalog:
         linked: list[tuple[str, str]] = list(
             software_by_paper.get(work.get("docs_path", "").rstrip("/") + "/", ())
         )
@@ -1846,6 +1911,7 @@ def _prepare_work_context() -> tuple[list[dict], dict[str, dict]]:
                     REPO_ROOT, work.get("docs_path", ""), visible
                 ),
                 "_bibtex": citations.get(work["citation_key"], ""),
+                "_social": bundles.get(work["citation_key"]),
                 "_catalog_software": tuple(linked),
             }
         )
@@ -1879,6 +1945,12 @@ def _prepare_work_context() -> tuple[list[dict], dict[str, dict]]:
             software_rows_by_fragment,
             repositories[key],
         )
+    catalog_by_key = {w["citation_key"]: w for w in works}
+    for version in works:
+        key = version["citation_key"]
+        primary = canonical_work_key(key)
+        if primary != key and primary in catalog_by_key:
+            catalog_by_key[primary].setdefault("_versions", []).append(version)
     return works, enrichments
 
 

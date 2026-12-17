@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge
 Code: https://github.com/docxology/template_newspaper
 ```
 
+## Platform drafts
+
+### Bluesky · 254 characters
+
+~~~text
+The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine
+
+https://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html
+
+https://github.com/docxology/template_newspaper
+
+#Computational #NewspaperLayout #Typography #Reportlab
+~~~
+
+### Mastodon · 495 characters
+
+~~~text
+The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine
+
+We present template_newspaper, a pure-Python engine that renders a complete twelve-page, large-format newspaper to a print-ready PDF from structured YAML content. The exemplar edition is The Triplicate, a homage to the historic newspaper of Crescent City, California (founded 1879).
+
+Paper: https://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html
+
+Code: https://github.com/docxology/template_newspaper
+~~~
+
+### LinkedIn · 1306 characters
+
+~~~text
+The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine
+
+We present template_newspaper, a pure-Python engine that renders a complete twelve-page, large-format newspaper to a print-ready PDF from structured YAML content. The exemplar edition is The Triplicate, a homage to the historic newspaper of Crescent City, California (founded 1879). The engine demonstrates designed multi-column page layout — nameplate and ears, spanning headlines flowing column frames with an optional rail, drop caps, pull quotes, ruled modular boxes, data tables, halftone "engraving" figures and running folios while keeping a strict separation between content (data) and engine (code) a new title is a data edit, never a code change. The layout strategy is a hybrid in which fixed furniture is drawn directly on the canvas to establish where the column grid begins, after which body copy flows through ReportLab frames that split paragraphs across columns automatically.
+
+Implication: The engine keeps content and code strictly separate, so producing a new newspaper title is a data edit rather than a code change.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html
+
+Code: https://github.com/docxology/template_newspaper
+
+#Computational #NewspaperLayout #Typography #Reportlab
+~~~
+
+### X · 254 characters
+
+~~~text
+The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine
+
+https://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html
+
+https://github.com/docxology/template_newspaper
+
+#Computational #NewspaperLayout #Typography #Reportlab
+~~~
+
+## Suggested hashtags
+
+#Computational #NewspaperLayout #Typography #Reportlab
+
 ## Alt text
 
 - `papers/2026_Triplicate/images/cover.webp` — Cover page of The Triplicate: A Data-Driven Large-Format Newspaper Layout Engine
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/template_newspaper
 
 ## Images
 
-- `papers/2026_Triplicate/images/cover.webp` — Cover page
-- `papers/2026_Triplicate/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_Triplicate/images/highlight-2.webp` — Page screenshot · page 5
-- `papers/2026_Triplicate/images/highlight-3.webp` — Page screenshot · page 9
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_Triplicate/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_Triplicate/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_Triplicate/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_Triplicate/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

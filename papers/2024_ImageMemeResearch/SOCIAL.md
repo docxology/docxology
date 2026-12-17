@@ -18,6 +18,58 @@ Implication: The authors argue that image memes function as quasi-arguments whos
 Paper: https://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html
 ```
 
+## Platform drafts
+
+### Bluesky · 249 characters
+
+~~~text
+Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses
+
+https://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html
+
+#CognitiveSecurity #ImageMemes #MemeResearch #DigitalCommunication
+~~~
+
+### Mastodon · 450 characters
+
+~~~text
+Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses
+
+This work advances the systematic study of image memes as communicative artifacts, developing research methodologies for analyzing their creation, distribution, and impact on public discourse.
+
+Paper: https://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html
+
+#CognitiveSecurity #ImageMemes #MemeResearch #DigitalCommunication
+~~~
+
+### LinkedIn · 611 characters
+
+~~~text
+Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses
+
+This work advances the systematic study of image memes as communicative artifacts, developing research methodologies for analyzing their creation, distribution, and impact on public discourse.
+
+Implication: The authors argue that image memes function as quasi-arguments whose truncated structure and visual boundary insulate them from counter-arguments.
+
+Paper: https://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html
+
+#CognitiveSecurity #ImageMemes #MemeResearch #DigitalCommunication
+~~~
+
+### X · 249 characters
+
+~~~text
+Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses
+
+https://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.html
+
+#CognitiveSecurity #ImageMemes #MemeResearch #DigitalCommunication
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #ImageMemes #MemeResearch #DigitalCommunication
+
 ## Alt text
 
 - `papers/2024_ImageMemeResearch/images/cover.webp` — Cover page of Bridging gaps in image meme research: A multidisciplinary paradigm for scaling up qualitative analyses
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2024BridgingGapsImageMeme031.
 
 ## Images
 
-- `papers/2024_ImageMemeResearch/images/cover.webp` — Cover page
-- `papers/2024_ImageMemeResearch/images/highlight-1.webp` — Highlight figure · page 2
-- `papers/2024_ImageMemeResearch/images/highlight-2.webp` — Highlight figure · page 5
-- `papers/2024_ImageMemeResearch/images/highlight-3.webp` — Highlight figure · page 9
-- `papers/2024_ImageMemeResearch/images/highlight-4.webp` — Highlight figure · page 10
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_ImageMemeResearch/images/cover.webp) — cover.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2024_ImageMemeResearch/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2024_ImageMemeResearch/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2024_ImageMemeResearch/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2024_ImageMemeResearch/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2025MDKVMultitrackMarkdownCon
 Code: https://github.com/docxology/mdkv
 ```
 
+## Platform drafts
+
+### Bluesky · 289 characters
+
+~~~text
+MDKV: A Multitrack Markdown Container for Structured, Portable Documents
+
+Digital knowledge work increasingly demands documents that are simultaneously multilingual, multi‑audience, and multi‑channel.
+
+https://danielarifriedman.com/works/Friedman2025MDKVMultitrackMarkdownContainer014.html
+~~~
+
+### Mastodon · 390 characters
+
+~~~text
+MDKV: A Multitrack Markdown Container for Structured, Portable Documents
+
+Digital knowledge work increasingly demands documents that are simultaneously multilingual, multi‑audience, and multi‑channel.
+
+Paper: https://danielarifriedman.com/works/Friedman2025MDKVMultitrackMarkdownContainer014.html
+
+Code: https://github.com/docxology/mdkv
+
+#Computational #MDKV #Markdown #MultitrackDocuments
+~~~
+
+### LinkedIn · 1108 characters
+
+~~~text
+MDKV: A Multitrack Markdown Container for Structured, Portable Documents
+
+Digital knowledge work increasingly demands documents that are simultaneously multilingual, multi‑audience, and multi‑channel. Traditional single‑file Markdown struggles when the same canonical content must coexist with translations, commentary, references, code exemplars, and revision notes – each with distinct lifecycles and audiences. This paper introduces MDKV, a simple but rigorous multitrack Markdown container that packages a document’s canonical content and auxiliary tracks into a single, portable `.mdkv` file. An `.mdkv` is a ZIP archive with a YAML `manifest.yaml` and a `tracks/` directory of UTF‑8 Markdown files.
+
+Implication: The paper lists four contributions: a precise model and container format, a modular architecture exposed via CLI and GUI, detailed use cases, and guidance on cryptographic provenance and conformance.
+
+Paper: https://danielarifriedman.com/works/Friedman2025MDKVMultitrackMarkdownContainer014.html
+
+Code: https://github.com/docxology/mdkv
+
+#Computational #MDKV #Markdown #MultitrackDocuments
+~~~
+
+### X · 249 characters
+
+~~~text
+MDKV: A Multitrack Markdown Container for Structured, Portable Documents
+
+https://danielarifriedman.com/works/Friedman2025MDKVMultitrackMarkdownContainer014.html
+
+https://github.com/docxology/mdkv
+
+#Computational #MDKV #Markdown #MultitrackDocuments
+~~~
+
+## Suggested hashtags
+
+#Computational #MDKV #Markdown #MultitrackDocuments
+
 ## Alt text
 
 - `papers/2025_MDKV/images/cover.webp` — Cover page of MDKV: A Multitrack Markdown Container for Structured, Portable Documents
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/mdkv
 
 ## Images
 
-- `papers/2025_MDKV/images/cover.webp` — Cover page
-- `papers/2025_MDKV/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2025_MDKV/images/highlight-2.webp` — Page screenshot · page 6
-- `papers/2025_MDKV/images/highlight-3.webp` — Page screenshot · page 12
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_MDKV/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_MDKV/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 6](https://github.com/docxology/docxology/blob/main/papers/2025_MDKV/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 12](https://github.com/docxology/docxology/blob/main/papers/2025_MDKV/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

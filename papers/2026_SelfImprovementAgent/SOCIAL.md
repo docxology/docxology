@@ -20,21 +20,81 @@ Paper: https://danielarifriedman.com/works/Friedman2026SelfImprovementAgentHarne
 Code: https://github.com/docxology/template_sia
 ```
 
+## Platform drafts
+
+### Bluesky · 267 characters
+
+~~~text
+Self-Improvement Agent Harness: A Deterministic SIA Exemplar
+
+https://danielarifriedman.com/works/Friedman2026SelfImprovementAgentHarness127.html
+
+https://github.com/docxology/template_sia
+
+#Computational #SelfImprovementAgents #BenchmarkHarness #ReproducibleResearch
+~~~
+
+### Mastodon · 493 characters
+
+~~~text
+Self-Improvement Agent Harness: A Deterministic SIA Exemplar
+
+This exemplar documents template_sia, a deterministic implementation of the Self-Improvement Agent (SIA) harness contract described in the Self-Improvement Agents specification (Hexo AI, 2026, arXiv:2605.27276).
+
+Paper: https://danielarifriedman.com/works/Friedman2026SelfImprovementAgentHarness127.html
+
+Code: https://github.com/docxology/template_sia
+
+#Computational #SelfImprovementAgents #BenchmarkHarness #ReproducibleResearch
+~~~
+
+### LinkedIn · 915 characters
+
+~~~text
+Self-Improvement Agent Harness: A Deterministic SIA Exemplar
+
+This exemplar documents template_sia, a deterministic implementation of the Self-Improvement Agent (SIA) harness contract described in the Self-Improvement Agents specification (Hexo AI, 2026, arXiv:2605.27276). The default pipeline replays fixture-backed generations for the mini_classify task; opt-in live mode runs bounded target subprocesses and optional Ollama-backed meta/feedback steps. Task mini_classify, run 1, 3 generation(s), live=false. Final accuracy=0.8333 over 6 held-out samples.
+
+Implication: In the bundled fixture-replay run, final accuracy on mini_classify was 0.8333 over 6 held-out samples after 3 generations.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SelfImprovementAgentHarness127.html
+
+Code: https://github.com/docxology/template_sia
+
+#Computational #SelfImprovementAgents #BenchmarkHarness #ReproducibleResearch
+~~~
+
+### X · 267 characters
+
+~~~text
+Self-Improvement Agent Harness: A Deterministic SIA Exemplar
+
+https://danielarifriedman.com/works/Friedman2026SelfImprovementAgentHarness127.html
+
+https://github.com/docxology/template_sia
+
+#Computational #SelfImprovementAgents #BenchmarkHarness #ReproducibleResearch
+~~~
+
+## Suggested hashtags
+
+#Computational #SelfImprovementAgents #BenchmarkHarness #ReproducibleResearch
+
 ## Alt text
 
 - `papers/2026_SelfImprovementAgent/images/cover.webp` — Cover page of Self-Improvement Agent Harness: A Deterministic SIA Exemplar
 - `papers/2026_SelfImprovementAgent/images/highlight-1.webp` — Figure from Self-Improvement Agent Harness: A Deterministic SIA Exemplar, page 5
-- `papers/2026_SelfImprovementAgent/images/highlight-2.webp` — Figure from Self-Improvement Agent Harness: A Deterministic SIA Exemplar, page 6
-- `papers/2026_SelfImprovementAgent/images/highlight-3.webp` — Figure from Self-Improvement Agent Harness: A Deterministic SIA Exemplar, page 6
+- `papers/2026_SelfImprovementAgent/images/highlight-2.webp` — Figure from Self-Improvement Agent Harness: A Deterministic SIA Exemplar, page 6 (image 1 of 2)
+- `papers/2026_SelfImprovementAgent/images/highlight-3.webp` — Figure from Self-Improvement Agent Harness: A Deterministic SIA Exemplar, page 6 (image 2 of 2)
 - `papers/2026_SelfImprovementAgent/images/highlight-4.webp` — Figure from Self-Improvement Agent Harness: A Deterministic SIA Exemplar, page 7
 
 ## Images
 
-- `papers/2026_SelfImprovementAgent/images/cover.webp` — Cover page
-- `papers/2026_SelfImprovementAgent/images/highlight-1.webp` — Highlight figure · page 5
-- `papers/2026_SelfImprovementAgent/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2026_SelfImprovementAgent/images/highlight-3.webp` — Highlight figure · page 6
-- `papers/2026_SelfImprovementAgent/images/highlight-4.webp` — Highlight figure · page 7
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_SelfImprovementAgent/images/cover.webp) — cover.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_SelfImprovementAgent/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_SelfImprovementAgent/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_SelfImprovementAgent/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_SelfImprovementAgent/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

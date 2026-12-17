@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2025EvoJumpStochasticModeling
 Code: https://github.com/docxology/EvoJump
 ```
 
+## Platform drafts
+
+### Bluesky · 298 characters
+
+~~~text
+EvoJump: A Unified Framework for Stochastic Modeling of Evolutionary Ontogenetic Trajectories
+
+https://danielarifriedman.com/works/Friedman2025EvoJumpStochasticModelingEvolutionary012.html
+
+https://github.com/docxology/EvoJump
+
+#ActiveInference #EvoJump #StochasticModeling #OntogeneticTrajectories
+~~~
+
+### Mastodon · 298 characters
+
+~~~text
+EvoJump: A Unified Framework for Stochastic Modeling of Evolutionary Ontogenetic Trajectories
+
+https://danielarifriedman.com/works/Friedman2025EvoJumpStochasticModelingEvolutionary012.html
+
+https://github.com/docxology/EvoJump
+
+#ActiveInference #EvoJump #StochasticModeling #OntogeneticTrajectories
+~~~
+
+### LinkedIn · 1352 characters
+
+~~~text
+EvoJump: A Unified Framework for Stochastic Modeling of Evolutionary Ontogenetic Trajectories
+
+Biological development unfolds as a stochastic process characterized by continuous variation and discrete transitions, yet traditional analytical methods fail to capture this complexity, and we present EvoJump, a unified computational framework that models developmental trajectories as stochastic processes analyzed through cross-sectional laser plane views of phenotypic distributions. EvoJump integrates multiple stochastic process models including jump-diffusion, fractional Brownian motion, Cox-Ingersoll-Ross, and Lévy processes with advanced statistical methods including wavelet analysis, copula modeling, extreme value theory, and regime-switching detection, enabling analysis of developmental trajectories and evolutionary constraints, prediction of phenotypic outcomes with uncertainty quantification, and identification of developmental phase transitions and dependencies.
+
+Implication: Validation tests confirmed expected properties, e.g fBM recovered standard Brownian motion at H = 0.5 and distinguished persistence regimes.
+
+Paper: https://danielarifriedman.com/works/Friedman2025EvoJumpStochasticModelingEvolutionary012.html
+
+Code: https://github.com/docxology/EvoJump
+
+#ActiveInference #EvoJump #StochasticModeling #OntogeneticTrajectories
+~~~
+
+### X · 226 characters
+
+~~~text
+EvoJump: A Unified Framework for Stochastic Modeling of Evolutionary Ontogenetic Trajectories
+
+https://danielarifriedman.com/works/Friedman2025EvoJumpStochasticModelingEvolutionary012.html
+
+https://github.com/docxology/EvoJump
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #EvoJump #StochasticModeling #OntogeneticTrajectories
+
 ## Alt text
 
 - `papers/2025_EvoJump/images/cover.webp` — Cover page of EvoJump: A Unified Framework for Stochastic Modeling of Evolutionary Ontogenetic Trajectories
@@ -30,11 +86,11 @@ Code: https://github.com/docxology/EvoJump
 
 ## Images
 
-- `papers/2025_EvoJump/images/cover.webp` — Cover page
-- `papers/2025_EvoJump/images/highlight-1.webp` — Highlight figure · page 27
-- `papers/2025_EvoJump/images/highlight-2.webp` — Highlight figure · page 28
-- `papers/2025_EvoJump/images/highlight-3.webp` — Highlight figure · page 29
-- `papers/2025_EvoJump/images/highlight-4.webp` — Highlight figure · page 30
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_EvoJump/images/cover.webp) — cover.webp
+- [Highlight figure · page 27](https://github.com/docxology/docxology/blob/main/papers/2025_EvoJump/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 28](https://github.com/docxology/docxology/blob/main/papers/2025_EvoJump/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 29](https://github.com/docxology/docxology/blob/main/papers/2025_EvoJump/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 30](https://github.com/docxology/docxology/blob/main/papers/2025_EvoJump/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

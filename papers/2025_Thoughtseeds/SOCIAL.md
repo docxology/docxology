@@ -20,21 +20,77 @@ Paper: https://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalA
 Code: https://github.com/docxology/enactive_inference_model
 ```
 
+## Platform drafts
+
+### Bluesky · 259 characters
+
+~~~text
+Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States
+
+https://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html
+
+https://github.com/docxology/enactive_inference_model
+~~~
+
+### Mastodon · 450 characters
+
+~~~text
+Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States
+
+Thoughtseeds presents a hierarchical and agentic framework for investigating thought dynamics in meditative states.
+
+Paper: https://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html
+
+Code: https://github.com/docxology/enactive_inference_model
+
+#ActiveInference #Thoughtseeds #Meditation #ThoughtDynamics
+~~~
+
+### LinkedIn · 620 characters
+
+~~~text
+Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States
+
+Thoughtseeds presents a hierarchical and agentic framework for investigating thought dynamics in meditative states.
+
+Implication: Four meditation states (breath_control, mind_wandering, meta_awareness, redirect_breath) emerge from thoughtseed interactions rather than being hard-coded.
+
+Paper: https://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html
+
+Code: https://github.com/docxology/enactive_inference_model
+
+#ActiveInference #Thoughtseeds #Meditation #ThoughtDynamics
+~~~
+
+### X · 259 characters
+
+~~~text
+Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States
+
+https://danielarifriedman.com/works/Friedman2025ThoughtseedsHierarchicalAgenticFramework027.html
+
+https://github.com/docxology/enactive_inference_model
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Thoughtseeds #Meditation #ThoughtDynamics
+
 ## Alt text
 
 - `papers/2025_Thoughtseeds/images/cover.webp` — Cover page of Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States
-- `papers/2025_Thoughtseeds/images/highlight-1.webp` — Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4
-- `papers/2025_Thoughtseeds/images/highlight-2.webp` — Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4
-- `papers/2025_Thoughtseeds/images/highlight-3.webp` — Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4
+- `papers/2025_Thoughtseeds/images/highlight-1.webp` — Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4 (image 1 of 3)
+- `papers/2025_Thoughtseeds/images/highlight-2.webp` — Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4 (image 2 of 3)
+- `papers/2025_Thoughtseeds/images/highlight-3.webp` — Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 4 (image 3 of 3)
 - `papers/2025_Thoughtseeds/images/highlight-4.webp` — Figure from Thoughtseeds: A Hierarchical and Agentic Framework for Investigating Thought Dynamics in Meditative States, page 6
 
 ## Images
 
-- `papers/2025_Thoughtseeds/images/cover.webp` — Cover page
-- `papers/2025_Thoughtseeds/images/highlight-1.webp` — Highlight figure · page 4
-- `papers/2025_Thoughtseeds/images/highlight-2.webp` — Highlight figure · page 4
-- `papers/2025_Thoughtseeds/images/highlight-3.webp` — Highlight figure · page 4
-- `papers/2025_Thoughtseeds/images/highlight-4.webp` — Highlight figure · page 6
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_Thoughtseeds/images/cover.webp) — cover.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2025_Thoughtseeds/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2025_Thoughtseeds/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2025_Thoughtseeds/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2025_Thoughtseeds/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

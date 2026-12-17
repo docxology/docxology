@@ -11,28 +11,84 @@
 ```text
 Of Ants & Aging
 
-Of Ants & Aging is a Presentation in the Media & Teaching domain. A presentation exploring the relationship between social organization and aging in ant colonies, titled 'Of Ants & Aging'.
+A presentation exploring the relationship between social organization and aging in ant colonies, titled 'Of Ants & Aging'.
 
 Implication: The speaker distinguishes age (clock time elapsed) from aging (a process and embodied outcome linked to species-specific phenotypes and disease/death risk), stating the definition is not normative.
 
 Paper: https://danielarifriedman.com/works/Friedman2023AntsAging058.html
 ```
 
+## Platform drafts
+
+### Bluesky · 235 characters
+
+~~~text
+Of Ants & Aging
+
+A presentation exploring the relationship between social organization and aging in ant colonies, titled 'Of Ants & Aging'.
+
+https://danielarifriedman.com/works/Friedman2023AntsAging058.html
+
+#MediaTeaching #Ants #Aging
+~~~
+
+### Mastodon · 242 characters
+
+~~~text
+Of Ants & Aging
+
+A presentation exploring the relationship between social organization and aging in ant colonies, titled 'Of Ants & Aging'.
+
+Paper: https://danielarifriedman.com/works/Friedman2023AntsAging058.html
+
+#MediaTeaching #Ants #Aging
+~~~
+
+### LinkedIn · 454 characters
+
+~~~text
+Of Ants & Aging
+
+A presentation exploring the relationship between social organization and aging in ant colonies, titled 'Of Ants & Aging'.
+
+Implication: The speaker distinguishes age (clock time elapsed) from aging (a process and embodied outcome linked to species-specific phenotypes and disease/death risk), stating the definition is not normative.
+
+Paper: https://danielarifriedman.com/works/Friedman2023AntsAging058.html
+
+#MediaTeaching #Ants #Aging
+~~~
+
+### X · 235 characters
+
+~~~text
+Of Ants & Aging
+
+A presentation exploring the relationship between social organization and aging in ant colonies, titled 'Of Ants & Aging'.
+
+https://danielarifriedman.com/works/Friedman2023AntsAging058.html
+
+#MediaTeaching #Ants #Aging
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching #Ants #Aging
+
 ## Alt text
 
 - `papers/2023_AntsAging/images/cover.webp` — Cover page of Of Ants & Aging
-- `papers/2023_AntsAging/images/highlight-1.webp` — Figure from Of Ants & Aging, page 1
-- `papers/2023_AntsAging/images/highlight-2.webp` — Figure from Of Ants & Aging, page 1
+- `papers/2023_AntsAging/images/highlight-1.webp` — Figure from Of Ants & Aging, page 1 (image 1 of 2)
+- `papers/2023_AntsAging/images/highlight-2.webp` — Figure from Of Ants & Aging, page 1 (image 2 of 2)
 - `papers/2023_AntsAging/images/highlight-3.webp` — Figure from Of Ants & Aging, page 2
 - `papers/2023_AntsAging/images/highlight-4.webp` — Figure from Of Ants & Aging, page 5
 
 ## Images
 
-- `papers/2023_AntsAging/images/cover.webp` — Cover page
-- `papers/2023_AntsAging/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2023_AntsAging/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2023_AntsAging/images/highlight-3.webp` — Highlight figure · page 2
-- `papers/2023_AntsAging/images/highlight-4.webp` — Highlight figure · page 5
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_AntsAging/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_AntsAging/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_AntsAging/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2023_AntsAging/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2023_AntsAging/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

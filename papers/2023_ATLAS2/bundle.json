@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": "https://danielarifriedman.com/papers/2023_ATLAS2/full_text.md",
@@ -30,13 +30,13 @@
         "source_page": 6
       },
       {
-        "alt": "Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 7",
+        "alt": "Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 7 (image 1 of 2)",
         "caption": "Highlight figure · page 7",
         "path": "papers/2023_ATLAS2/images/highlight-2.webp",
         "source_page": 7
       },
       {
-        "alt": "Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 7",
+        "alt": "Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 7 (image 2 of 2)",
         "caption": "Highlight figure · page 7",
         "path": "papers/2023_ATLAS2/images/highlight-3.webp",
         "source_page": 7
@@ -54,8 +54,8 @@
     "alt_text": {
       "papers/2023_ATLAS2/images/cover.webp": "Cover page of ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management",
       "papers/2023_ATLAS2/images/highlight-1.webp": "Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 6",
-      "papers/2023_ATLAS2/images/highlight-2.webp": "Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 7",
-      "papers/2023_ATLAS2/images/highlight-3.webp": "Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 7",
+      "papers/2023_ATLAS2/images/highlight-2.webp": "Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 7 (image 1 of 2)",
+      "papers/2023_ATLAS2/images/highlight-3.webp": "Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 7 (image 2 of 2)",
       "papers/2023_ATLAS2/images/highlight-4.webp": "Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 8"
     },
     "hashtags": [
@@ -66,18 +66,18 @@
     ],
     "implications": "Implication: The prototype work revealed that numerous communities maintain pattern languages with limited interoperability.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=ATLAS%3A%20A%20Question%20Oriented%20Approach%20to%20the%20Use%20of%20Pattern%20Languages%20in%20Knowledge%20Management%0A%0AThe%20ATLAS%20system%2C%20evolving%20since%20the%20late%201990s%2C%20stands%20as%20a%20dynamic%20and%20comprehensive%20knowledge%20management%20tool%20that%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023ATLASQuestionOrientedApproach136.html",
+      "bluesky": "https://bsky.app/intent/compose?text=ATLAS%3A%20A%20Question%20Oriented%20Approach%20to%20the%20Use%20of%20Pattern%20Languages%20in%20Knowledge%20Management%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023ATLASQuestionOrientedApproach136.html%0A%0A%23CognitiveSecurity%20%23ATLAS%20%23PatternLanguages%20%23KnowledgeManagement",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023ATLASQuestionOrientedApproach136.html",
-      "x": "https://twitter.com/intent/tweet?text=ATLAS%3A%20A%20Question%20Oriented%20Approach%20to%20the%20Use%20of%20Pattern%20Languages%20in%20Knowledge%20Management%0A%0AThe%20ATLAS%20system%2C%20evolving%20since%20the%20late%201990s%2C%20stands%20as%20a%20dynamic%20and%20comprehensive%20knowledge%20management%20tool%20that%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023ATLASQuestionOrientedApproach136.html"
+      "x": "https://twitter.com/intent/tweet?text=ATLAS%3A%20A%20Question%20Oriented%20Approach%20to%20the%20Use%20of%20Pattern%20Languages%20in%20Knowledge%20Management%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023ATLASQuestionOrientedApproach136.html%0A%0A%23CognitiveSecurity%20%23ATLAS%20%23PatternLanguages%20%23KnowledgeManagement"
     },
     "platforms": {
-      "bluesky": "ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management\n\nThe ATLAS system, evolving since the late 1990s, stands as a dynamic and comprehensive knowledge management tool that…\n\nhttps://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html",
-      "linkedin": "ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management\n\nThe ATLAS system, evolving since the late 1990s, stands as a dynamic and comprehensive knowledge management tool that intends to address the complexities of modern information supply chains. The antecedent to ATLAS was the Atlas of Risk, an informal assemblage of various risks associated with digital interactions. Here we provide an initial specification for digital prototypes and paper-and-pencil implementations of a matured ATLAS architecture which integrates pattern language approaches with question-oriented procedures to manage and interpret meaning and context. The ATLAS system facilitates the management and communication of nuanced data sets and knowledge bases with an eye towards interoperability without the need for fully shared standards.\n\nImplication: The prototype work revealed that numerous communities maintain pattern languages with limited interoperability.\n\nPaper: https://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html",
-      "mastodon": "ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management\n\nThe ATLAS system, evolving since the late 1990s, stands as a dynamic and comprehensive knowledge management tool that intends to address the complexities of modern information supply chains.\n\nPaper: https://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html",
-      "x": "ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management\n\nThe ATLAS system, evolving since the late 1990s, stands as a dynamic and comprehensive knowledge…\n\nhttps://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html"
+      "bluesky": "ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management\n\nhttps://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html\n\n#CognitiveSecurity #ATLAS #PatternLanguages #KnowledgeManagement",
+      "linkedin": "ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management\n\nThe ATLAS system, evolving since the late 1990s, stands as a dynamic and comprehensive knowledge management tool that intends to address the complexities of modern information supply chains. The antecedent to ATLAS was the Atlas of Risk, an informal assemblage of various risks associated with digital interactions. Here we provide an initial specification for digital prototypes and paper-and-pencil implementations of a matured ATLAS architecture which integrates pattern language approaches with question-oriented procedures to manage and interpret meaning and context. The ATLAS system facilitates the management and communication of nuanced data sets and knowledge bases with an eye towards interoperability without the need for fully shared standards.\n\nImplication: The prototype work revealed that numerous communities maintain pattern languages with limited interoperability.\n\nPaper: https://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html\n\n#CognitiveSecurity #ATLAS #PatternLanguages #KnowledgeManagement",
+      "mastodon": "ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management\n\nThe ATLAS system, evolving since the late 1990s, stands as a dynamic and comprehensive knowledge management tool that intends to address the complexities of modern information supply chains.\n\nPaper: https://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html\n\n#CognitiveSecurity #ATLAS #PatternLanguages #KnowledgeManagement",
+      "x": "ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management\n\nhttps://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html\n\n#CognitiveSecurity #ATLAS #PatternLanguages #KnowledgeManagement"
     },
     "post": "ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management\n\nThe ATLAS system, evolving since the late 1990s, stands as a dynamic and comprehensive knowledge management tool that intends to address the complexities of modern information supply chains. The antecedent to ATLAS was the Atlas of Risk, an informal assemblage of various risks associated with digital interactions. Here we provide an initial specification for digital prototypes and paper-and-pencil implementations of a matured ATLAS architecture which integrates pattern language approaches with question-oriented procedures to manage and interpret meaning and context. The ATLAS system facilitates the management and communication of nuanced data sets and knowledge bases with an eye towards interoperability without the need for fully shared standards.\n\nImplication: The prototype work revealed that numerous communities maintain pattern languages with limited interoperability.\n\nPaper: https://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html",
-    "short_post": "ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management\n\nThe ATLAS system, evolving since the late 1990s, stands as a dynamic and comprehensive knowledge management tool that…\n\nhttps://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html",
+    "short_post": "ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management\n\nhttps://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html\n\n#CognitiveSecurity #ATLAS #PatternLanguages #KnowledgeManagement",
     "summary": "The ATLAS system, evolving since the late 1990s, stands as a dynamic and comprehensive knowledge management tool that intends to address the complexities of modern information supply chains. The antecedent to ATLAS was the Atlas of Risk, an informal assemblage of various risks associated with digital interactions. Here we provide an initial specification for digital prototypes and paper-and-pencil implementations of a matured ATLAS architecture which integrates pattern language approaches with question-oriented procedures to manage and interpret meaning and context. The ATLAS system facilitates the management and communication of nuanced data sets and knowledge bases with an eye towards interoperability without the need for fully shared standards."
   },
   "structured": {

@@ -20,6 +20,58 @@ Paper: https://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFedera
 Code: https://github.com/ActiveInferenceInstitute/Active_Fedference
 ```
 
+## Platform drafts
+
+### Bluesky · 299 characters
+
+~~~text
+Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus
+
+https://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html
+
+https://github.com/ActiveInferenceInstitute/Active_Fedference
+~~~
+
+### Mastodon · 476 characters
+
+~~~text
+Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus
+
+The selected Active Fedference 1.1.0 manuscript presents a discrete-categorical connection between active-inference belief sharing and a generalized-Bayes family.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html
+
+Code: https://github.com/ActiveInferenceInstitute/Active_Fedference
+~~~
+
+### LinkedIn · 1116 characters
+
+~~~text
+Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus
+
+The selected Active Fedference 1.1.0 manuscript presents a discrete-categorical connection between active-inference belief sharing and a generalized-Bayes family. It separately assigns claims to source-conditional client updates, a recovery-only heuristic server rule and an objective-backed variational server rule; no robustness guarantee transfers between those axes. The manuscript reports recovery, contamination, sensitivity and socket-backed studies from deterministic artifacts. This catalog refresh does not reproduce those studies or establish general robustness or real-world deployment efficacy.
+
+Implication: The reported containment result recovers ordinary belief sharing when robustness is turned off.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html
+
+Code: https://github.com/ActiveInferenceInstitute/Active_Fedference
+
+#ActiveInference #FederatedLearning #GeneralisedVariationalInference #BeliefSharing
+~~~
+
+### X · 236 characters
+
+~~~text
+Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus
+
+https://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FederatedLearning #GeneralisedVariationalInference #BeliefSharing
+
 ## Alt text
 
 - `papers/2026_RobustBeliefSharing/images/cover.webp` — Cover page of Robust Belief Sharing in Federated Active Inference: A Recovery-Tested Generalized-Variational Framework for Categorical Contamination-Aware Consensus
@@ -29,10 +81,10 @@ Code: https://github.com/ActiveInferenceInstitute/Active_Fedference
 
 ## Images
 
-- `papers/2026_RobustBeliefSharing/images/cover.webp` — Cover page
-- `papers/2026_RobustBeliefSharing/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_RobustBeliefSharing/images/highlight-2.webp` — Page screenshot · page 45
-- `papers/2026_RobustBeliefSharing/images/highlight-3.webp` — Page screenshot · page 90
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_RobustBeliefSharing/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_RobustBeliefSharing/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 45](https://github.com/docxology/docxology/blob/main/papers/2026_RobustBeliefSharing/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 90](https://github.com/docxology/docxology/blob/main/papers/2026_RobustBeliefSharing/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

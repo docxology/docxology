@@ -20,21 +20,77 @@ Paper: https://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterminist
 Code: https://github.com/docxology/template_madlib
 ```
 
+## Platform drafts
+
+### Bluesky · 290 characters
+
+~~~text
+Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts
+
+https://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html
+
+https://github.com/docxology/template_madlib
+
+#Computational #MadlibGeneration #TokenInjection #ConditionalManuscripts
+~~~
+
+### Mastodon · 439 characters
+
+~~~text
+Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts
+
+This exemplar asks whether a reviewable pipeline can hydrate a complete IMRAD manuscript from configuration-owned lexical data while preserving an audit trail that remains readable before and after rendering.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html
+
+Code: https://github.com/docxology/template_madlib
+~~~
+
+### LinkedIn · 1137 characters
+
+~~~text
+Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts
+
+This exemplar asks whether a reviewable pipeline can hydrate a complete IMRAD manuscript from configuration-owned lexical data while preserving an audit trail that remains readable before and after rendering. The project deliberately keeps playful Mad Lib mechanics inside a serious reproducibility contract: the manuscript shell names large placeholders, the config declares allowable language, and the source code decides what text is emitted. The committed seed is 431 and the current schema expands 22 slot rule(s) into 40 token choice(s) across 10 lexicon categories. The configured narrative moves are state the manuscript-generation problem, name the deterministic intervention, and summarize the audit surface.
+
+Implication: With seed 431, the schema expands 22 slot rules into 40 token choices across 10 lexicon categories.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html
+
+Code: https://github.com/docxology/template_madlib
+
+#Computational #MadlibGeneration #TokenInjection #ConditionalManuscripts
+~~~
+
+### X · 216 characters
+
+~~~text
+Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts
+
+https://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html
+
+https://github.com/docxology/template_madlib
+~~~
+
+## Suggested hashtags
+
+#Computational #MadlibGeneration #TokenInjection #ConditionalManuscripts
+
 ## Alt text
 
 - `papers/2026_TemplateMadlib/images/cover.webp` — Cover page of Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts
 - `papers/2026_TemplateMadlib/images/highlight-1.webp` — Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 1
 - `papers/2026_TemplateMadlib/images/highlight-2.webp` — Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 14
-- `papers/2026_TemplateMadlib/images/highlight-3.webp` — Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 17
-- `papers/2026_TemplateMadlib/images/highlight-4.webp` — Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 17
+- `papers/2026_TemplateMadlib/images/highlight-3.webp` — Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 17 (image 1 of 2)
+- `papers/2026_TemplateMadlib/images/highlight-4.webp` — Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 17 (image 2 of 2)
 
 ## Images
 
-- `papers/2026_TemplateMadlib/images/cover.webp` — Cover page
-- `papers/2026_TemplateMadlib/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_TemplateMadlib/images/highlight-2.webp` — Highlight figure · page 14
-- `papers/2026_TemplateMadlib/images/highlight-3.webp` — Highlight figure · page 17
-- `papers/2026_TemplateMadlib/images/highlight-4.webp` — Highlight figure · page 17
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateMadlib/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateMadlib/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateMadlib/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 17](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateMadlib/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 17](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateMadlib/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

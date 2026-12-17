@@ -18,6 +18,58 @@ Implication: The essay contrasts "gap-filling" epistemic modes (solid, wide, slo
 Paper: https://danielarifriedman.com/works/Friedman2024WayFindingInfiniteImaginarium042.html
 ```
 
+## Platform drafts
+
+### Bluesky · 233 characters
+
+~~~text
+Way Finding in the Infinite Imaginarium: Juxtaposing Epistemic Tempos and Modes
+
+https://danielarifriedman.com/works/Friedman2024WayFindingInfiniteImaginarium042.html
+
+#ArtSynergetics #ActiveInference #DarkImaginarium #EpistemicValue
+~~~
+
+### Mastodon · 433 characters
+
+~~~text
+Way Finding in the Infinite Imaginarium: Juxtaposing Epistemic Tempos and Modes
+
+Way Finding in the Infinite Imaginarium explores epistemic tempos and modes of knowledge production, using structured operational frameworks to navigate creative and intellectual exploration.
+
+Paper: https://danielarifriedman.com/works/Friedman2024WayFindingInfiniteImaginarium042.html
+
+#ArtSynergetics #ActiveInference #DarkImaginarium #EpistemicValue
+~~~
+
+### LinkedIn · 708 characters
+
+~~~text
+Way Finding in the Infinite Imaginarium: Juxtaposing Epistemic Tempos and Modes
+
+Way Finding in the Infinite Imaginarium explores epistemic tempos and modes of knowledge production, using structured operational frameworks to navigate creative and intellectual exploration. The work juxtaposes different rhythms of knowing—from rapid intuitive insight to slow deliberate analysis—within creative production contexts.
+
+Implication: The essay contrasts "gap-filling" epistemic modes (solid, wide, slow) with "gap-respecting" modes (diaphanous, fast).
+
+Paper: https://danielarifriedman.com/works/Friedman2024WayFindingInfiniteImaginarium042.html
+
+#ArtSynergetics #ActiveInference #DarkImaginarium #EpistemicValue
+~~~
+
+### X · 233 characters
+
+~~~text
+Way Finding in the Infinite Imaginarium: Juxtaposing Epistemic Tempos and Modes
+
+https://danielarifriedman.com/works/Friedman2024WayFindingInfiniteImaginarium042.html
+
+#ArtSynergetics #ActiveInference #DarkImaginarium #EpistemicValue
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics #ActiveInference #DarkImaginarium #EpistemicValue
+
 ## Alt text
 
 - `papers/2024_InfiniteImaginarium/images/cover.webp` — Cover page of Way Finding in the Infinite Imaginarium: Juxtaposing Epistemic Tempos and Modes
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2024WayFindingInfiniteImagina
 
 ## Images
 
-- `papers/2024_InfiniteImaginarium/images/cover.webp` — Cover page
-- `papers/2024_InfiniteImaginarium/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2024_InfiniteImaginarium/images/highlight-2.webp` — Page screenshot · page 3
-- `papers/2024_InfiniteImaginarium/images/highlight-3.webp` — Page screenshot · page 6
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_InfiniteImaginarium/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2024_InfiniteImaginarium/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 3](https://github.com/docxology/docxology/blob/main/papers/2024_InfiniteImaginarium/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 6](https://github.com/docxology/docxology/blob/main/papers/2024_InfiniteImaginarium/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

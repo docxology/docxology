@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.h
 Code: https://github.com/docxology/py-CIPro
 ```
 
+## Platform drafts
+
+### Bluesky · 275 characters
+
+~~~text
+py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds
+
+py-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces.
+
+https://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html
+~~~
+
+### Mastodon · 445 characters
+
+~~~text
+py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds
+
+py-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces. This release includes an interactive audit of the Riemann–Roch index fixed divisor on ambient CICY3 divisor lattices.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html
+
+Code: https://github.com/docxology/py-CIPro
+~~~
+
+### LinkedIn · 904 characters
+
+~~~text
+py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds
+
+py-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces. This release includes an interactive audit of the Riemann–Roch index fixed divisor on ambient CICY3 divisor lattices. The archive contains the software wheel, manuscript, graphical abstract, vector figures, and record-level analysis data. Source code: (release v0.9.3).
+
+Implication: Finite-difference Riemann–Roch gcd invariants refine the 50 joint cubic/Chern signatures to 51 across 7,868 non-product CICY3 configurations, separating CIPro records 7626 (all even indices) and 7635 (index 5).
+
+Paper: https://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html
+
+Code: https://github.com/docxology/py-CIPro
+
+#Computational #CalabiYauThreefolds #CompleteIntersections #LineBundleCohomology
+~~~
+
+### X · 275 characters
+
+~~~text
+py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds
+
+py-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces.
+
+https://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html
+~~~
+
+## Suggested hashtags
+
+#Computational #CalabiYauThreefolds #CompleteIntersections #LineBundleCohomology
+
 ## Alt text
 
 - `papers/2026_PyCIPro/images/cover.webp` — Cover page of py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds
@@ -29,10 +83,10 @@ Code: https://github.com/docxology/py-CIPro
 
 ## Images
 
-- `papers/2026_PyCIPro/images/cover.webp` — Cover page
-- `papers/2026_PyCIPro/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_PyCIPro/images/highlight-2.webp` — Page screenshot · page 14
-- `papers/2026_PyCIPro/images/highlight-3.webp` — Page screenshot · page 28
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_PyCIPro/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_PyCIPro/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_PyCIPro/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 28](https://github.com/docxology/docxology/blob/main/papers/2026_PyCIPro/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

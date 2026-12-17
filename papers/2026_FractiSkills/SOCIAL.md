@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026FractiSkillsOnePortableAg
 Code: https://github.com/docxology/FractiSkills
 ```
 
+## Platform drafts
+
+### Bluesky · 227 characters
+
+~~~text
+FractiSkills: One Portable Agent Skill per Page
+
+https://danielarifriedman.com/works/Friedman2026FractiSkillsOnePortableAgent217.html
+
+https://github.com/docxology/FractiSkills
+
+#Computational #AgentSkills #SKILLMd #WebScraping
+~~~
+
+### Mastodon · 460 characters
+
+~~~text
+FractiSkills: One Portable Agent Skill per Page
+
+FractiSkills treats an entire website as a corpus of agent skills: every reachable page is normalized into a SKILL.md-style artifact so that a whole site — not a single document — becomes loadable context for an agent.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FractiSkillsOnePortableAgent217.html
+
+Code: https://github.com/docxology/FractiSkills
+
+#Computational #AgentSkills #SKILLMd #WebScraping
+~~~
+
+### LinkedIn · 1286 characters
+
+~~~text
+FractiSkills: One Portable Agent Skill per Page
+
+FractiSkills treats an entire website as a corpus of agent skills: every reachable page is normalized into a SKILL.md-style artifact so that a whole site — not a single document — becomes loadable context for an agent. The work is organized around a four-stage pipeline — discover, render, publish, research — with Skillarum serving as the engine that turns raw crawl output into citable, receipt-bearing skill documents. Discovery unions the declared sitemap with a bounded, robots-respecting breadth-first crawl (reaching a maximum depth of 5), resolves redirect and canonical aliases, and partitions every page into site-derived sections; the render stage emits one receipt-bearing skill per page; publish and research then validate, organize, and measure the corpus. The resulting corpus covers 405 pages from 53 sitemap URLs, organized into 12 sections and 405 skills totaling 497896 words (3887524 characters).
+
+Implication: The run produced a corpus of 405 pages from 53 sitemap URLs, in 12 sections and 405 skills totaling 497896 words.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FractiSkillsOnePortableAgent217.html
+
+Code: https://github.com/docxology/FractiSkills
+
+#Computational #AgentSkills #SKILLMd #WebScraping
+~~~
+
+### X · 227 characters
+
+~~~text
+FractiSkills: One Portable Agent Skill per Page
+
+https://danielarifriedman.com/works/Friedman2026FractiSkillsOnePortableAgent217.html
+
+https://github.com/docxology/FractiSkills
+
+#Computational #AgentSkills #SKILLMd #WebScraping
+~~~
+
+## Suggested hashtags
+
+#Computational #AgentSkills #SKILLMd #WebScraping
+
 ## Alt text
 
 - `papers/2026_FractiSkills/images/cover.webp` — Cover page of FractiSkills: One Portable Agent Skill per Page
@@ -30,11 +90,11 @@ Code: https://github.com/docxology/FractiSkills
 
 ## Images
 
-- `papers/2026_FractiSkills/images/cover.webp` — Cover page
-- `papers/2026_FractiSkills/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_FractiSkills/images/highlight-2.webp` — Highlight figure · page 11
-- `papers/2026_FractiSkills/images/highlight-3.webp` — Highlight figure · page 12
-- `papers/2026_FractiSkills/images/highlight-4.webp` — Highlight figure · page 13
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_FractiSkills/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_FractiSkills/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_FractiSkills/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_FractiSkills/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2026_FractiSkills/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

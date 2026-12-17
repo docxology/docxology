@@ -18,19 +18,65 @@ Implication: A remote-team mindset is presented as the starting point for effect
 Paper: https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html
 ```
 
+## Platform drafts
+
+### Bluesky · 244 characters
+
+~~~text
+Communication for Remote Teams
+
+A 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.
+
+https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html
+~~~
+
+### Mastodon · 312 characters
+
+~~~text
+Communication for Remote Teams
+
+A 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.
+
+Paper: https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html
+
+#MediaTeaching #RemoteWork #DistributedTeams #Communication
+~~~
+
+### LinkedIn · 457 characters
+
+~~~text
+Communication for Remote Teams
+
+A 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.
+
+Implication: A remote-team mindset is presented as the starting point for effective distributed work, before specific communication techniques.
+
+Paper: https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html
+
+#MediaTeaching #RemoteWork #DistributedTeams #Communication
+~~~
+
+### X · 244 characters
+
+~~~text
+Communication for Remote Teams
+
+A 2020 Udemy course for remote-team members and leaders, created by Remotor Consulting with Daniel A Friedman as primary lecturer.
+
+https://danielarifriedman.com/works/Friedman2020CommunicationRemoteTeams083.html
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching #RemoteWork #DistributedTeams #Communication
+
 ## Alt text
 
 - `papers/2020_CommunicationRemoteTeams/images/cover.webp` — Cover page of Communication for Remote Teams
-- `papers/2020_CommunicationRemoteTeams/images/highlight-1.webp` — Figure from Communication for Remote Teams
-- `papers/2020_CommunicationRemoteTeams/images/highlight-2.webp` — Figure from Communication for Remote Teams
-- `papers/2020_CommunicationRemoteTeams/images/highlight-3.webp` — Figure from Communication for Remote Teams
 
 ## Images
 
-- `papers/2020_CommunicationRemoteTeams/images/cover.webp` — Cover page
-- `papers/2020_CommunicationRemoteTeams/images/highlight-1.webp` — Highlight figure
-- `papers/2020_CommunicationRemoteTeams/images/highlight-2.webp` — Highlight figure
-- `papers/2020_CommunicationRemoteTeams/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_CommunicationRemoteTeams/images/cover.webp) — cover.webp
 
 ## Structured
 

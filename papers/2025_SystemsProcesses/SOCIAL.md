@@ -18,21 +18,77 @@ Implication: The talk presents the Free Energy Principle's Markov blankets as a 
 Paper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html
 ```
 
+## Platform drafts
+
+### Bluesky · 280 characters
+
+~~~text
+Systems Processes, Active Inference, and Beyond
+
+Slides for a session at "Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale", an online event in September 2025.
+
+https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html
+
+#MediaTeaching
+~~~
+
+### Mastodon · 287 characters
+
+~~~text
+Systems Processes, Active Inference, and Beyond
+
+Slides for a session at "Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale", an online event in September 2025.
+
+Paper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html
+
+#MediaTeaching
+~~~
+
+### LinkedIn · 420 characters
+
+~~~text
+Systems Processes, Active Inference, and Beyond
+
+Slides for a session at "Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale", an online event in September 2025.
+
+Implication: The talk presents the Free Energy Principle's Markov blankets as a formalization of the systems process of Boundaries.
+
+Paper: https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html
+
+#MediaTeaching
+~~~
+
+### X · 280 characters
+
+~~~text
+Systems Processes, Active Inference, and Beyond
+
+Slides for a session at "Enduring Patterns, Emerging Futures: Celebrating Dr Len Troncale", an online event in September 2025.
+
+https://danielarifriedman.com/works/Friedman2025SystemsProcessesActiveInference022.html
+
+#MediaTeaching
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching
+
 ## Alt text
 
 - `papers/2025_SystemsProcesses/images/cover.webp` — Cover page of Systems Processes, Active Inference, and Beyond
 - `papers/2025_SystemsProcesses/images/highlight-1.webp` — Figure from Systems Processes, Active Inference, and Beyond, page 1
-- `papers/2025_SystemsProcesses/images/highlight-2.webp` — Figure from Systems Processes, Active Inference, and Beyond, page 2
-- `papers/2025_SystemsProcesses/images/highlight-3.webp` — Figure from Systems Processes, Active Inference, and Beyond, page 2
-- `papers/2025_SystemsProcesses/images/highlight-4.webp` — Figure from Systems Processes, Active Inference, and Beyond, page 2
+- `papers/2025_SystemsProcesses/images/highlight-2.webp` — Figure from Systems Processes, Active Inference, and Beyond, page 2 (image 1 of 3)
+- `papers/2025_SystemsProcesses/images/highlight-3.webp` — Figure from Systems Processes, Active Inference, and Beyond, page 2 (image 2 of 3)
+- `papers/2025_SystemsProcesses/images/highlight-4.webp` — Figure from Systems Processes, Active Inference, and Beyond, page 2 (image 3 of 3)
 
 ## Images
 
-- `papers/2025_SystemsProcesses/images/cover.webp` — Cover page
-- `papers/2025_SystemsProcesses/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2025_SystemsProcesses/images/highlight-2.webp` — Highlight figure · page 2
-- `papers/2025_SystemsProcesses/images/highlight-3.webp` — Highlight figure · page 2
-- `papers/2025_SystemsProcesses/images/highlight-4.webp` — Highlight figure · page 2
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_SystemsProcesses/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2025_SystemsProcesses/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_SystemsProcesses/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_SystemsProcesses/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_SystemsProcesses/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

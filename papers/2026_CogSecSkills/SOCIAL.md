@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessA
 Code: https://github.com/docxology/CogSecSkills
 ```
 
+## Platform drafts
+
+### Bluesky · 285 characters
+
+~~~text
+CogSecSkills: Multiharness Agentic Skills for Cognitive Security
+
+https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html
+
+https://github.com/docxology/CogSecSkills
+
+#CognitiveSecurity #StructuredAnalyticTechniques #AgenticAI #IntelligenceAnalysis
+~~~
+
+### Mastodon · 285 characters
+
+~~~text
+CogSecSkills: Multiharness Agentic Skills for Cognitive Security
+
+https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html
+
+https://github.com/docxology/CogSecSkills
+
+#CognitiveSecurity #StructuredAnalyticTechniques #AgenticAI #IntelligenceAnalysis
+~~~
+
+### LinkedIn · 852 characters
+
+~~~text
+CogSecSkills: Multiharness Agentic Skills for Cognitive Security
+
+A defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.
+
+Implication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html
+
+Code: https://github.com/docxology/CogSecSkills
+
+#CognitiveSecurity #StructuredAnalyticTechniques #AgenticAI #IntelligenceAnalysis
+~~~
+
+### X · 202 characters
+
+~~~text
+CogSecSkills: Multiharness Agentic Skills for Cognitive Security
+
+https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html
+
+https://github.com/docxology/CogSecSkills
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #StructuredAnalyticTechniques #AgenticAI #IntelligenceAnalysis
+
 ## Alt text
 
 - `papers/2026_CogSecSkills/images/cover.webp` — Cover page of CogSecSkills: Multiharness Agentic Skills for Cognitive Security
@@ -30,11 +86,11 @@ Code: https://github.com/docxology/CogSecSkills
 
 ## Images
 
-- `papers/2026_CogSecSkills/images/cover.webp` — Cover page
-- `papers/2026_CogSecSkills/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_CogSecSkills/images/highlight-2.webp` — Highlight figure · page 7
-- `papers/2026_CogSecSkills/images/highlight-3.webp` — Highlight figure · page 11
-- `papers/2026_CogSecSkills/images/highlight-4.webp` — Highlight figure · page 12
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_CogSecSkills/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_CogSecSkills/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_CogSecSkills/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_CogSecSkills/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_CogSecSkills/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

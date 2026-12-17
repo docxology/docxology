@@ -18,21 +18,73 @@ Implication: With communication, the third agent resolved uncertainty about the 
 Paper: https://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html
 ```
 
+## Platform drafts
+
+### Bluesky · 243 characters
+
+~~~text
+Federated inference and belief sharing
+
+This paper formulates federated inference and belief sharing as a principled approach to distributed intelligence.
+
+https://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html
+~~~
+
+### Mastodon · 328 characters
+
+~~~text
+Federated inference and belief sharing
+
+This paper formulates federated inference and belief sharing as a principled approach to distributed intelligence.
+
+Paper: https://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html
+
+#ActiveInference #FederatedInference #BeliefSharing #DistributedIntelligence
+~~~
+
+### LinkedIn · 518 characters
+
+~~~text
+Federated inference and belief sharing
+
+This paper formulates federated inference and belief sharing as a principled approach to distributed intelligence.
+
+Implication: With communication, the third agent resolved uncertainty about the subject's location by the third epoch, versus only after seeing it at the fifth epoch without communication.
+
+Paper: https://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html
+
+#ActiveInference #FederatedInference #BeliefSharing #DistributedIntelligence
+~~~
+
+### X · 243 characters
+
+~~~text
+Federated inference and belief sharing
+
+This paper formulates federated inference and belief sharing as a principled approach to distributed intelligence.
+
+https://danielarifriedman.com/works/Friedman2024FederatedInferenceBeliefSharing036.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FederatedInference #BeliefSharing #DistributedIntelligence
+
 ## Alt text
 
 - `papers/2024_FederatedInference/images/cover.webp` — Cover page of Federated inference and belief sharing
-- `papers/2024_FederatedInference/images/highlight-1.webp` — Figure from Federated inference and belief sharing, page 1
-- `papers/2024_FederatedInference/images/highlight-2.webp` — Figure from Federated inference and belief sharing, page 1
+- `papers/2024_FederatedInference/images/highlight-1.webp` — Figure from Federated inference and belief sharing, page 1 (image 1 of 2)
+- `papers/2024_FederatedInference/images/highlight-2.webp` — Figure from Federated inference and belief sharing, page 1 (image 2 of 2)
 - `papers/2024_FederatedInference/images/highlight-3.webp` — Figure from Federated inference and belief sharing, page 4
 - `papers/2024_FederatedInference/images/highlight-4.webp` — Figure from Federated inference and belief sharing, page 5
 
 ## Images
 
-- `papers/2024_FederatedInference/images/cover.webp` — Cover page
-- `papers/2024_FederatedInference/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2024_FederatedInference/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2024_FederatedInference/images/highlight-3.webp` — Highlight figure · page 4
-- `papers/2024_FederatedInference/images/highlight-4.webp` — Highlight figure · page 5
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_FederatedInference/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2024_FederatedInference/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2024_FederatedInference/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2024_FederatedInference/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2024_FederatedInference/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

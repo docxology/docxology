@@ -18,21 +18,77 @@ Implication: The document presents ResNei as an AI-augmented research discovery 
 Paper: https://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html
 ```
 
+## Platform drafts
+
+### Bluesky · 267 characters
+
+~~~text
+ResNei: Solution Design Document
+
+ResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas.
+
+https://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html
+
+#Computational
+~~~
+
+### Mastodon · 491 characters
+
+~~~text
+ResNei: Solution Design Document
+
+ResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas. At its core is the Research Discovery Engine, which constructs a living, responsive knowledge graph through the distillation of verified concepts and the dynamic linking of an evolving corpus of scientific knowledge.
+
+Paper: https://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html
+
+#Computational
+~~~
+
+### LinkedIn · 1049 characters
+
+~~~text
+ResNei: Solution Design Document
+
+ResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas. At its core is the Research Discovery Engine, which constructs a living, responsive knowledge graph through the distillation of verified concepts and the dynamic linking of an evolving corpus of scientific knowledge. This graph is structured as a set of Conceptual Nexus Models (CNMs)—modular representations of connected ideas, designed to surface signals to support impactful inquiry and collaboration. Our UX design moves away from conventional passive, attention-driven systems toward a dynamic, action-intention model that centres collaboration, responsiveness, and contextual insight.
+
+Implication: The document presents ResNei as an AI-augmented research discovery and collaboration environment, and states the project is in early development with working prototypes.
+
+Paper: https://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html
+
+#Computational
+~~~
+
+### X · 267 characters
+
+~~~text
+ResNei: Solution Design Document
+
+ResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas.
+
+https://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html
+
+#Computational
+~~~
+
+## Suggested hashtags
+
+#Computational
+
 ## Alt text
 
 - `papers/2025_ResNei/images/cover.webp` — Cover page of ResNei: Solution Design Document
-- `papers/2025_ResNei/images/highlight-1.webp` — Figure from ResNei: Solution Design Document, page 4
-- `papers/2025_ResNei/images/highlight-2.webp` — Figure from ResNei: Solution Design Document, page 4
+- `papers/2025_ResNei/images/highlight-1.webp` — Figure from ResNei: Solution Design Document, page 4 (image 1 of 2)
+- `papers/2025_ResNei/images/highlight-2.webp` — Figure from ResNei: Solution Design Document, page 4 (image 2 of 2)
 - `papers/2025_ResNei/images/highlight-3.webp` — Figure from ResNei: Solution Design Document, page 8
 - `papers/2025_ResNei/images/highlight-4.webp` — Figure from ResNei: Solution Design Document, page 10
 
 ## Images
 
-- `papers/2025_ResNei/images/cover.webp` — Cover page
-- `papers/2025_ResNei/images/highlight-1.webp` — Highlight figure · page 4
-- `papers/2025_ResNei/images/highlight-2.webp` — Highlight figure · page 4
-- `papers/2025_ResNei/images/highlight-3.webp` — Highlight figure · page 8
-- `papers/2025_ResNei/images/highlight-4.webp` — Highlight figure · page 10
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_ResNei/images/cover.webp) — cover.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2025_ResNei/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2025_ResNei/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2025_ResNei/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2025_ResNei/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 
