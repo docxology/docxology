@@ -3,9 +3,9 @@
   <url><loc>https://danielarifriedman.com/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://danielarifriedman.com/publications.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://danielarifriedman.com/works/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://danielarifriedman.com/domains.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://danielarifriedman.com/domain-entomology.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://danielarifriedman.com/domain-active-inference.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://danielarifriedman.com/domains.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://danielarifriedman.com/domain-entomology.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://danielarifriedman.com/domain-active-inference.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/domain-cognitive-security.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/cognitive-security.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://danielarifriedman.com/computational-entomology.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -15,7 +15,7 @@
   <url><loc>https://danielarifriedman.com/domain-art-synergetics.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/domain-computational.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/domain-biomedicine.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://danielarifriedman.com/start-here.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://danielarifriedman.com/start-here.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/collections.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://danielarifriedman.com/trails.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/research-map.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -33,18 +33,18 @@
   <url><loc>https://danielarifriedman.com/repositories.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://danielarifriedman.com/repositories-forks.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/search.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://danielarifriedman.com/catalog.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://danielarifriedman.com/exports.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://danielarifriedman.com/catalog.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://danielarifriedman.com/exports.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/updates.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://danielarifriedman.com/discovery.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://danielarifriedman.com/blake-pathway.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://danielarifriedman.com/blake-pathway.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://danielarifriedman.com/cite-verify.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/evidence.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://danielarifriedman.com/reproducibility.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/resume/resume.pdf</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://danielarifriedman.com/resume/resume.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://danielarifriedman.com/resume/verify.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://danielarifriedman.com/works/years/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://danielarifriedman.com/works/years/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://danielarifriedman.com/works/years/2026.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://danielarifriedman.com/works/years/2025.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://danielarifriedman.com/works/years/2024.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -69,39 +69,39 @@
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--active_inferants.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--active_inference_battleship.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--active_inference_language_model.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--active_inference_ontology.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--active_inference_ontology.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--active_inference_power.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--active_inference_un0.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--active_skillference.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--activeblockference.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--activeinferencecategorytheory.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--activeinferencecategorytheory.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--activeinferenceimplementations.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--activeinferencejournal.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--aeos.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--aii-active-inference-skills.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--aii-config.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--aii-config.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--aii-evidence.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--aii-publish.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--aii-software.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--aii-visualize.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--atlas.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--aii-publish.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--aii-software.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--aii-visualize.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--atlas.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--biofirm.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--bots.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--cerebrum.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--cogant.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--cogant.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--cognitive.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--courses.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--courses.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--fep_evolution.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--fep_formal.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--fieldshifter.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--fundamentals.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--fundamentals.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--garden-of-iris.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gen24.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gen25.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--generalized_notation_notation.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--generalized_notation_notation.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--geo_infer.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-benchmarks.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-categorical.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-categorical.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-connector.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-domain-ants.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-domain-astronomy.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
@@ -118,21 +118,21 @@
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-orchestrate.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-research.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-router.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-viz.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-viz.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--isss.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--journal_utilities.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--journal_utilities.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--knowledge-engineering.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--noorg.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--on_policy_distillation.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--parr_et_al_2022_actinf_textbook.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--policy_entanglement.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--policy_entanglement.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--pymcp.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--research-discovery-engine.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--start.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--start.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--step_by_step_active_inference.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--symposium.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--working_groups.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/docxology--active-inference-pocket-lab.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/docxology--active-inference-pocket-lab.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--active_assembly_theory_and_practice.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--active_inference.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--active_inference_meta_pragmatic.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
@@ -202,7 +202,7 @@
   <url><loc>https://danielarifriedman.com/software/docxology--cognitive-engine.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--cognitive_case_diagrams.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--cognitive_integrity.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/docxology--cogsecskills.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/docxology--cogsecskills.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--cohereants.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--copper_line.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--course.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
@@ -658,7 +658,7 @@
   <url><loc>https://danielarifriedman.com/videos/institute-3iQBiClVHuo.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-3iY8ICcmd2E.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-3oFfxaKBBXY.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
-  <url><loc>https://danielarifriedman.com/videos/institute-3tYOBVIOLyU.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
+  <url><loc>https://danielarifriedman.com/videos/institute-3tYOBVIOLyU.html</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-3zdTINcxZC0.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-40oviQkOjbc.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-4IL6KtlCn_o.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
@@ -916,7 +916,7 @@
   <url><loc>https://danielarifriedman.com/videos/institute-Qbmuu61dnWY.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-QdyHzs1Slec.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-QjGcN1l6NXg.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
-  <url><loc>https://danielarifriedman.com/videos/institute-QmVuId8SY8k.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
+  <url><loc>https://danielarifriedman.com/videos/institute-QmVuId8SY8k.html</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-QqEp4jtaQ2E.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-QvAApEfYBmk.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-QyOslBrs2qA.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
@@ -938,7 +938,7 @@
   <url><loc>https://danielarifriedman.com/videos/institute-SMQvRspIzpQ.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-SNbfAkOokAI.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-SV0glS6stuA.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
-  <url><loc>https://danielarifriedman.com/videos/institute-Sb8A0jNzWPE.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
+  <url><loc>https://danielarifriedman.com/videos/institute-Sb8A0jNzWPE.html</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-SerC9wYOMHs.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-StyeVhPobXg.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-SwUzTlGNI2A.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
@@ -1298,7 +1298,7 @@
   <url><loc>https://danielarifriedman.com/videos/institute-uO1QgxI9B3g.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-uWovMDhfINU.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-uX8iSoDR83g.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
-  <url><loc>https://danielarifriedman.com/videos/institute-uePR4DQv0yI.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
+  <url><loc>https://danielarifriedman.com/videos/institute-uePR4DQv0yI.html</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-usPw16z06to.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-v0oJvbVuAF0.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-v60cQUiu1NE.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
@@ -1324,7 +1324,7 @@
   <url><loc>https://danielarifriedman.com/videos/institute-wFZSLtbhDLE.html</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-wFjXz896pKU.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-wI9O5B2m3xM.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
-  <url><loc>https://danielarifriedman.com/videos/institute-wNCZmPM0V44.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
+  <url><loc>https://danielarifriedman.com/videos/institute-wNCZmPM0V44.html</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-wNrcVOKwpOY.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-wiUDw6vk644.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/institute-wqoeyrW2Yqg.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
@@ -1373,7 +1373,7 @@
   <url><loc>https://danielarifriedman.com/videos/personal--so3A195ge0.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/personal-0Fw28Izc79M.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/personal-0PWQ9s8Sqoc.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
-  <url><loc>https://danielarifriedman.com/videos/personal-0UfYicZcl3s.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
+  <url><loc>https://danielarifriedman.com/videos/personal-0UfYicZcl3s.html</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/personal-0cjkd8oJBj8.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/personal-100XUT8x45E.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/personal-12BiiIuKp-E.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
@@ -1645,7 +1645,7 @@
   <url><loc>https://danielarifriedman.com/videos/personal-i04yvNf75IU.html</loc><lastmod>2026-12-07</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/personal-i6hfw2s1mNc.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/personal-iIEMsDVeU9U.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
-  <url><loc>https://danielarifriedman.com/videos/personal-iIUf1VNtx3E.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
+  <url><loc>https://danielarifriedman.com/videos/personal-iIUf1VNtx3E.html</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/personal-iK-cIiXchdc.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/personal-iKNJBy_eUBA.html</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>
   <url><loc>https://danielarifriedman.com/videos/personal-icywp8U2TgY.html</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.35</priority></url>

@@ -127,6 +127,16 @@ def render(path: Path) -> str:
     if path.name in {"discovery.html", "DISCOVERY.md"}:
         checked = public_source_checked_date()
         europe_count, observed, notice = europe_pmc_display(public_facts, checked)
+        for fact, pattern, replacement in (
+            ("ORCID work groups", r"public record currently groups \d+ works", "public record currently groups {} works"),
+            ("PubMed exact author records", r"NCBI E-utilities returned \d+ records", "NCBI E-utilities returned {} records"),
+            ("Crossref ORCID DOI records", r"Returned \d+ DOI records attached to the ORCID", "Returned {} DOI records attached to the ORCID"),
+        ):
+            if re.search(pattern, text):
+                value = public_facts.get(fact)
+                if type(value) is not int or value < 0:
+                    raise SiteFactsError(f"Missing or invalid count for {fact}")
+                text = re.sub(pattern, replacement.format(value), text)
         europe_result = f"{europe_count} exact-author results, including preprints, on {observed}{notice}"
         europe_pattern = (
             r"\d+ exact-author results, including preprints(?:, on \d{4}-\d{2}-\d{2})?"
@@ -197,11 +207,22 @@ def render(path: Path) -> str:
             text,
         )
     elif path.name == "discovery.html":
-        text = re.sub(
-            r'(<div class="num">)\d+(</div><div class="lbl">Europe PMC results</div>)',
-            rf"\g<1>{europe_count}\g<2>",
-            text,
-        )
+        # The inventory total already covers both owners and includes forks.
+        for label, value in (
+            ("GitHub repos", github.get("public")),
+            ("ORCID work groups", public_facts.get("ORCID work groups")),
+            ("PubMed exact records", public_facts.get("PubMed exact author records")),
+            ("Crossref DOI records", public_facts.get("Crossref ORCID DOI records")),
+            ("Europe PMC results", europe_count),
+        ):
+            marker = f'<div class="lbl">{label}</div>'
+            if marker in text:
+                if type(value) is not int or value < 0:
+                    raise SiteFactsError(f"Missing or invalid count for {label}")
+                pattern = rf'(<div class="num">)\d+(</div>{re.escape(marker)})'
+                text, count = re.subn(pattern, rf"\g<1>{value}\g<2>", text)
+                if count != 1:
+                    raise SiteFactsError(f"Expected one discovery total for {label}")
         text = re.sub(
             "Returned " + europe_pattern,
             "Returned " + europe_result,
