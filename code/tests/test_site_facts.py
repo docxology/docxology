@@ -323,3 +323,36 @@ def test_europe_pmc_inventory_uses_latest_verified_source_and_original_date(tmp_
     prior.write_text(json.dumps(successful))
     with pytest.raises(ValueError, match="Invalid Europe PMC"):
         europe_pmc.last_inventory([prior], "2026-12-20")
+
+
+def test_discovery_uses_public_inventory_once_and_tracks_source_totals(tmp_path, monkeypatch):
+    facts = {
+        "ORCID work groups": 19,
+        "PubMed exact author records": 11,
+        "Crossref ORCID DOI records": 17,
+        "Europe PMC exact author records": 10,
+    }
+    inventory = {"public": 15, "docxology": 9, "ActiveInferenceInstitute": 6}
+    counts = {"public_source_snapshot": facts, "github_inventory": inventory}
+    monkeypatch.setattr(sync_site_facts, "counts", lambda: counts)
+    monkeypatch.setattr(sync_site_facts, "dataset_count", lambda *args: 1)
+    monkeypatch.setattr(sync_site_facts, "public_source_checked_date", lambda: "2026-12-16")
+    page = tmp_path / "discovery.html"
+    totals = {"GitHub repos": 15, "ORCID work groups": 19,
+              "PubMed exact records": 11, "Crossref DOI records": 17}
+    page.write_text("".join(
+        f'<div class="num">999</div><div class="lbl">{name}</div>' for name in totals
+    ) + "public record currently groups 999 works. NCBI E-utilities returned 999 records. "
+        "Returned 999 DOI records attached to the ORCID.")
+    result = sync_site_facts.render(page)
+    for name, value in totals.items():
+        assert f'<div class="num">{value}</div><div class="lbl">{name}</div>' in result
+    assert "999" not in result
+    page.write_text(result)
+    assert sync_site_facts.render(page) == result
+    inventory["public"] = 0
+    assert 'class="num">0</div>' in sync_site_facts.render(page)
+    for bad in (None, False, -1):
+        inventory["public"] = bad
+        with pytest.raises(site_facts.SiteFactsError, match="GitHub repos"):
+            sync_site_facts.render(page)
