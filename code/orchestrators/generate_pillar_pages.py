@@ -239,8 +239,9 @@ QUESTIONS_CSS = """
         .question-topic{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;border-bottom:3px double var(--border-hover);padding-bottom:.85rem}
         .question-topic h2{font-size:clamp(1.25rem,2.6vw,1.7rem);line-height:1.2;color:inherit}
         .question-topic>a{flex-shrink:0}
-        .question{padding:1.5rem 0;border-bottom:1px solid var(--border)}
-        .question:target{background:var(--bg-card);box-shadow:-4px 0 var(--red);padding-inline:1rem}
+        /* Reserve the same space before and after a fragment jump. */
+        .question{padding:1.5rem 1rem;border-bottom:1px solid var(--border)}
+        .question:target{background:var(--bg-card);box-shadow:-4px 0 var(--red)}
         .question h3{font:700 clamp(1.3rem,2.6vw,1.7rem)/1.25 Georgia,serif;color:inherit}
         .question h3 a{text-decoration:none}
         .question h3 a:hover,.question h3 a:focus-visible{text-decoration:underline}
