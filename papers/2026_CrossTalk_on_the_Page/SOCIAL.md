@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026CrossTalkPage239.html
 Code: https://github.com/docxology/CrossTalk-study
 ```
 
+## Platform drafts
+
+### Bluesky · 261 characters
+
+~~~text
+CrossTalk on the Page
+
+A literature review, corpus linguistic analysis, and visual study of CrossTalk, the defense software engineering journal.
+
+https://danielarifriedman.com/works/Friedman2026CrossTalkPage239.html
+
+https://github.com/docxology/CrossTalk-study
+~~~
+
+### Mastodon · 483 characters
+
+~~~text
+CrossTalk on the Page
+
+A literature review, corpus linguistic analysis, and visual study of CrossTalk, the defense software engineering journal. The retained corpus comprises 281 issue PDFs and 9,660 measured physical pages, with 2,708 distinct complete AI-assisted journal article appraisals and exact article counts for 270 of 281 retained PDF scopes.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CrossTalkPage239.html
+
+Code: https://github.com/docxology/CrossTalk-study
+~~~
+
+### LinkedIn · 755 characters
+
+~~~text
+CrossTalk on the Page
+
+A literature review, corpus linguistic analysis, and visual study of CrossTalk, the defense software engineering journal. The retained corpus comprises 281 issue PDFs and 9,660 measured physical pages, with 2,708 distinct complete AI-assisted journal article appraisals and exact article counts for 270 of 281 retained PDF scopes.
+
+Implication: Of 9,660 physical pages across 281 retained issues, 9,641 pages (99.80%) are searchable via native text (7,102) or admitted OCR/transcription (2,539), with 19 blank or scan-noise interleaves.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CrossTalkPage239.html
+
+Code: https://github.com/docxology/CrossTalk-study
+
+#Computational #CrossTalk #SoftwareEngineering #LiteratureReview
+~~~
+
+### X · 261 characters
+
+~~~text
+CrossTalk on the Page
+
+A literature review, corpus linguistic analysis, and visual study of CrossTalk, the defense software engineering journal.
+
+https://danielarifriedman.com/works/Friedman2026CrossTalkPage239.html
+
+https://github.com/docxology/CrossTalk-study
+~~~
+
+## Suggested hashtags
+
+#Computational #CrossTalk #SoftwareEngineering #LiteratureReview
+
 ## Alt text
 
 - `papers/2026_CrossTalk_on_the_Page/images/cover.webp` — Cover page of CrossTalk on the Page
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/CrossTalk-study
 
 ## Images
 
-- `papers/2026_CrossTalk_on_the_Page/images/cover.webp` — Cover page
-- `papers/2026_CrossTalk_on_the_Page/images/highlight-1.webp` — Highlight figure · page 2
-- `papers/2026_CrossTalk_on_the_Page/images/highlight-2.webp` — Highlight figure · page 3
-- `papers/2026_CrossTalk_on_the_Page/images/highlight-3.webp` — Highlight figure · page 15
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_CrossTalk_on_the_Page/images/cover.webp) — cover.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_CrossTalk_on_the_Page/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2026_CrossTalk_on_the_Page/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_CrossTalk_on_the_Page/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

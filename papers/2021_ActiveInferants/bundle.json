@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/docxology/MetaInformAnt",
     "full_text": "https://danielarifriedman.com/papers/2021_ActiveInferants/full_text.md",
@@ -29,13 +29,13 @@
         "source_page": 5
       },
       {
-        "alt": "Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 7",
+        "alt": "Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 7 (image 1 of 2)",
         "caption": "Highlight figure · page 7",
         "path": "papers/2021_ActiveInferants/images/highlight-2.webp",
         "source_page": 7
       },
       {
-        "alt": "Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 7",
+        "alt": "Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 7 (image 2 of 2)",
         "caption": "Highlight figure · page 7",
         "path": "papers/2021_ActiveInferants/images/highlight-3.webp",
         "source_page": 7
@@ -47,8 +47,8 @@
     "alt_text": {
       "papers/2021_ActiveInferants/images/cover.webp": "Cover page of Active Inferants: An Active Inference Framework for Ant Colony Behavior",
       "papers/2021_ActiveInferants/images/highlight-1.webp": "Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 5",
-      "papers/2021_ActiveInferants/images/highlight-2.webp": "Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 7",
-      "papers/2021_ActiveInferants/images/highlight-3.webp": "Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 7"
+      "papers/2021_ActiveInferants/images/highlight-2.webp": "Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 7 (image 1 of 2)",
+      "papers/2021_ActiveInferants/images/highlight-3.webp": "Figure from Active Inferants: An Active Inference Framework for Ant Colony Behavior, page 7 (image 2 of 2)"
     },
     "hashtags": [
       "#Entomology",
@@ -58,18 +58,18 @@
     ],
     "implications": "Implication: Colonies of foragers with no internal map of the T-maze foraged successfully using local pheromone-following and return-trip deposition rules.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Active%20Inferants%3A%20An%20Active%20Inference%20Framework%20for%20Ant%20Colony%20Behavior%0A%0AIn%20this%20paper%2C%20we%20introduce%20an%20active%20inference%20model%20of%20ant%20colony%20foraging%20behavior%2C%20and%20implement%20the%20model%20in%20a%20series%20of%20in%20silico%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021ActiveInferantsActiveInference075.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Active%20Inferants%3A%20An%20Active%20Inference%20Framework%20for%20Ant%20Colony%20Behavior%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021ActiveInferantsActiveInference075.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FMetaInformAnt%0A%0A%23Entomology%20%23ActiveInference%20%23AntForaging%20%23MarkovDecisionProcess",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021ActiveInferantsActiveInference075.html",
-      "x": "https://twitter.com/intent/tweet?text=Active%20Inferants%3A%20An%20Active%20Inference%20Framework%20for%20Ant%20Colony%20Behavior%0A%0AIn%20this%20paper%2C%20we%20introduce%20an%20active%20inference%20model%20of%20ant%20colony%20foraging%20behavior%2C%20and%20implement%20the%20model%20in%20a%20series%20of%20in%20silico%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021ActiveInferantsActiveInference075.html"
+      "x": "https://twitter.com/intent/tweet?text=Active%20Inferants%3A%20An%20Active%20Inference%20Framework%20for%20Ant%20Colony%20Behavior%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021ActiveInferantsActiveInference075.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FMetaInformAnt%0A%0A%23Entomology%20%23ActiveInference%20%23AntForaging%20%23MarkovDecisionProcess"
     },
     "platforms": {
-      "bluesky": "Active Inferants: An Active Inference Framework for Ant Colony Behavior\n\nIn this paper, we introduce an active inference model of ant colony foraging behavior, and implement the model in a series of in silico…\n\nhttps://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html",
-      "linkedin": "Active Inferants: An Active Inference Framework for Ant Colony Behavior\n\nIn this paper, we introduce an active inference model of ant colony foraging behavior, and implement the model in a series of in silico experiments.\n\nImplication: Colonies of foragers with no internal map of the T-maze foraged successfully using local pheromone-following and return-trip deposition rules.\n\nPaper: https://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html\n\nCode: https://github.com/docxology/MetaInformAnt",
-      "mastodon": "Active Inferants: An Active Inference Framework for Ant Colony Behavior\n\nIn this paper, we introduce an active inference model of ant colony foraging behavior, and implement the model in a series of in silico experiments.\n\nPaper: https://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html\n\nCode: https://github.com/docxology/MetaInformAnt",
-      "x": "Active Inferants: An Active Inference Framework for Ant Colony Behavior\n\nIn this paper, we introduce an active inference model of ant colony foraging behavior, and implement the model in a…\n\nhttps://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html"
+      "bluesky": "Active Inferants: An Active Inference Framework for Ant Colony Behavior\n\nhttps://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html\n\nhttps://github.com/docxology/MetaInformAnt\n\n#Entomology #ActiveInference #AntForaging #MarkovDecisionProcess",
+      "linkedin": "Active Inferants: An Active Inference Framework for Ant Colony Behavior\n\nIn this paper, we introduce an active inference model of ant colony foraging behavior, and implement the model in a series of in silico experiments.\n\nImplication: Colonies of foragers with no internal map of the T-maze foraged successfully using local pheromone-following and return-trip deposition rules.\n\nPaper: https://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html\n\nCode: https://github.com/docxology/MetaInformAnt\n\n#Entomology #ActiveInference #AntForaging #MarkovDecisionProcess",
+      "mastodon": "Active Inferants: An Active Inference Framework for Ant Colony Behavior\n\nIn this paper, we introduce an active inference model of ant colony foraging behavior, and implement the model in a series of in silico experiments.\n\nPaper: https://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html\n\nCode: https://github.com/docxology/MetaInformAnt\n\n#Entomology #ActiveInference #AntForaging #MarkovDecisionProcess",
+      "x": "Active Inferants: An Active Inference Framework for Ant Colony Behavior\n\nhttps://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html\n\nhttps://github.com/docxology/MetaInformAnt\n\n#Entomology #ActiveInference #AntForaging #MarkovDecisionProcess"
     },
     "post": "Active Inferants: An Active Inference Framework for Ant Colony Behavior\n\nIn this paper, we introduce an active inference model of ant colony foraging behavior, and implement the model in a series of in silico experiments.\n\nImplication: Colonies of foragers with no internal map of the T-maze foraged successfully using local pheromone-following and return-trip deposition rules.\n\nPaper: https://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html\n\nCode: https://github.com/docxology/MetaInformAnt",
-    "short_post": "Active Inferants: An Active Inference Framework for Ant Colony Behavior\n\nIn this paper, we introduce an active inference model of ant colony foraging behavior, and implement the model in a series of in silico…\n\nhttps://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html",
+    "short_post": "Active Inferants: An Active Inference Framework for Ant Colony Behavior\n\nhttps://danielarifriedman.com/works/Friedman2021ActiveInferantsActiveInference075.html\n\nhttps://github.com/docxology/MetaInformAnt\n\n#Entomology #ActiveInference #AntForaging #MarkovDecisionProcess",
     "summary": "In this paper, we introduce an active inference model of ant colony foraging behavior, and implement the model in a series of in silico experiments."
   },
   "structured": {

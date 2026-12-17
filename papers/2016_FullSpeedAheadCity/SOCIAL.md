@@ -18,19 +18,65 @@ Implication: The publisher classifies the item as a Letter in the Ingenuity: Nex
 Paper: https://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html
 ```
 
+## Platform drafts
+
+### Bluesky · 175 characters
+
+~~~text
+Full speed ahead to the City on the Hill
+
+https://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html
+
+#AIIEcosystem #UrbanFutures #NextGenVoices #SciencePolicy
+~~~
+
+### Mastodon · 367 characters
+
+~~~text
+Full speed ahead to the City on the Hill
+
+A four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare for a mostly urban future.
+
+Paper: https://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html
+
+#AIIEcosystem #UrbanFutures #NextGenVoices #SciencePolicy
+~~~
+
+### LinkedIn · 474 characters
+
+~~~text
+Full speed ahead to the City on the Hill
+
+A four-page Science Letter in the Ingenuity: NextGen's Vision collection, edited by Jennifer Sills, that combines short responses on how science can prepare for a mostly urban future.
+
+Implication: The publisher classifies the item as a Letter in the Ingenuity: NextGen's Vision collection.
+
+Paper: https://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html
+
+#AIIEcosystem #UrbanFutures #NextGenVoices #SciencePolicy
+~~~
+
+### X · 175 characters
+
+~~~text
+Full speed ahead to the City on the Hill
+
+https://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html
+
+#AIIEcosystem #UrbanFutures #NextGenVoices #SciencePolicy
+~~~
+
+## Suggested hashtags
+
+#AIIEcosystem #UrbanFutures #NextGenVoices #SciencePolicy
+
 ## Alt text
 
 - `papers/2016_FullSpeedAheadCity/images/cover.webp` — Cover page of Full speed ahead to the City on the Hill
-- `papers/2016_FullSpeedAheadCity/images/highlight-1.webp` — Figure from Full speed ahead to the City on the Hill
-- `papers/2016_FullSpeedAheadCity/images/highlight-2.webp` — Figure from Full speed ahead to the City on the Hill
-- `papers/2016_FullSpeedAheadCity/images/highlight-3.webp` — Figure from Full speed ahead to the City on the Hill
 
 ## Images
 
-- `papers/2016_FullSpeedAheadCity/images/cover.webp` — Cover page
-- `papers/2016_FullSpeedAheadCity/images/highlight-1.webp` — Highlight figure
-- `papers/2016_FullSpeedAheadCity/images/highlight-2.webp` — Highlight figure
-- `papers/2016_FullSpeedAheadCity/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2016_FullSpeedAheadCity/images/cover.webp) — cover.webp
 
 ## Structured
 

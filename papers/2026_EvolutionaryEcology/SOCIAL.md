@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolut
 Code: https://github.com/ActiveInferenceInstitute/FEP_Evolution
 ```
 
+## Platform drafts
+
+### Bluesky · 274 characters
+
+~~~text
+Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference
+
+Organisms adjust their behavior within a lifetime.
+
+https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html
+~~~
+
+### Mastodon · 470 characters
+
+~~~text
+Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference
+
+Organisms adjust their behavior within a lifetime. Populations change across generations through who reproduces, what is transmitted, and which environments descendants meet.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html
+
+Code: https://github.com/ActiveInferenceInstitute/FEP_Evolution
+~~~
+
+### LinkedIn · 980 characters
+
+~~~text
+Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference
+
+Organisms adjust their behavior within a lifetime. Populations change across generations through who reproduces, what is transmitted, and which environments descendants meet. Active inference describes the first process as inference and action under a generative model. Classical evolutionary theory describes the second with laws for selection, drift, inheritance and growth.
+
+Implication: Reproductive-weight selection matches Bayesian conditioning only when weights are proportional to stated observation likelihoods; expected free energy and long-run growth optimization diverge in the primary experiment.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html
+
+Code: https://github.com/ActiveInferenceInstitute/FEP_Evolution
+
+#ActiveInference #FreeEnergyPrinciple #EvolutionaryEcology #PriceEquation
+~~~
+
+### X · 274 characters
+
+~~~text
+Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference
+
+Organisms adjust their behavior within a lifetime.
+
+https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FreeEnergyPrinciple #EvolutionaryEcology #PriceEquation
+
 ## Alt text
 
 - `papers/2026_EvolutionaryEcology/images/cover.webp` — Cover page of Recovering Classical Evolutionary Ecology from Generative Models: Selection, Drift, and Coarse-Graining under Active Inference
@@ -29,10 +83,10 @@ Code: https://github.com/ActiveInferenceInstitute/FEP_Evolution
 
 ## Images
 
-- `papers/2026_EvolutionaryEcology/images/cover.webp` — Cover page
-- `papers/2026_EvolutionaryEcology/images/highlight-1.webp` — Highlight figure · page 16
-- `papers/2026_EvolutionaryEcology/images/highlight-2.webp` — Highlight figure · page 22
-- `papers/2026_EvolutionaryEcology/images/highlight-3.webp` — Highlight figure · page 64
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_EvolutionaryEcology/images/cover.webp) — cover.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_EvolutionaryEcology/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_EvolutionaryEcology/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 64](https://github.com/docxology/docxology/blob/main/papers/2026_EvolutionaryEcology/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

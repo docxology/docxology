@@ -18,21 +18,71 @@ Implication: Solms asserts that affect is the foundational form of consciousness
 Paper: https://danielarifriedman.com/works/Friedman2022TranscriptMarkSolmsConsciousness142.html
 ```
 
+## Platform drafts
+
+### Bluesky · 295 characters
+
+~~~text
+Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016
+
+https://danielarifriedman.com/works/Friedman2022TranscriptMarkSolmsConsciousness142.html
+
+#ActiveInference #Consciousness #Neuroanatomy #Psychology
+~~~
+
+### Mastodon · 450 characters
+
+~~~text
+Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016
+
+This document is an enhanced transcript of the live presentations and group discussions with Mark Solms in 2022 at the Active Inference Institute.
+
+Paper: https://danielarifriedman.com/works/Friedman2022TranscriptMarkSolmsConsciousness142.html
+
+#ActiveInference #Consciousness #Neuroanatomy #Psychology
+~~~
+
+### LinkedIn · 720 characters
+
+~~~text
+Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016
+
+This document is an enhanced transcript of the live presentations and group discussions with Mark Solms in 2022 at the Active Inference Institute. The focus is the 2018 paper "How and Why Consciousness Arises: Some Considerations from Physics and Physiology" by Mark Solms and Karl Friston.
+
+Implication: Solms asserts that affect is the foundational form of consciousness and that affect is intrinsically conscious.
+
+Paper: https://danielarifriedman.com/works/Friedman2022TranscriptMarkSolmsConsciousness142.html
+
+#ActiveInference #Consciousness #Neuroanatomy #Psychology
+~~~
+
+### X · 236 characters
+
+~~~text
+Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016
+
+https://danielarifriedman.com/works/Friedman2022TranscriptMarkSolmsConsciousness142.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Consciousness #Neuroanatomy #Psychology
+
 ## Alt text
 
 - `papers/2022_Transcript/images/cover.webp` — Cover page of Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016
-- `papers/2022_Transcript/images/highlight-1.webp` — Figure from Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016, page 1
-- `papers/2022_Transcript/images/highlight-2.webp` — Figure from Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016, page 1
-- `papers/2022_Transcript/images/highlight-3.webp` — Figure from Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016, page 1
-- `papers/2022_Transcript/images/highlight-4.webp` — Figure from Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016, page 1
+- `papers/2022_Transcript/images/highlight-1.webp` — Figure from Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016, page 1 (image 1 of 4)
+- `papers/2022_Transcript/images/highlight-2.webp` — Figure from Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016, page 1 (image 2 of 4)
+- `papers/2022_Transcript/images/highlight-3.webp` — Figure from Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016, page 1 (image 3 of 4)
+- `papers/2022_Transcript/images/highlight-4.webp` — Figure from Transcript of: Mark Solms, "Consciousness as Precision Optimization: Some Physiological and Philosophical Considerations", ActInf GuestStream #016, page 1 (image 4 of 4)
 
 ## Images
 
-- `papers/2022_Transcript/images/cover.webp` — Cover page
-- `papers/2022_Transcript/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2022_Transcript/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2022_Transcript/images/highlight-3.webp` — Highlight figure · page 1
-- `papers/2022_Transcript/images/highlight-4.webp` — Highlight figure · page 1
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_Transcript/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2022_Transcript/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2022_Transcript/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2022_Transcript/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2022_Transcript/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": "https://danielarifriedman.com/papers/2020_InfiniteGamesInfinite/full_text.md",
@@ -22,13 +22,13 @@
     },
     "highlights": [
       {
-        "alt": "Figure from Infinite Games for Infinite Teams, page 14",
+        "alt": "Figure from Infinite Games for Infinite Teams, page 14 (image 1 of 2)",
         "caption": "Highlight figure · page 14",
         "path": "papers/2020_InfiniteGamesInfinite/images/highlight-1.webp",
         "source_page": 14
       },
       {
-        "alt": "Figure from Infinite Games for Infinite Teams, page 14",
+        "alt": "Figure from Infinite Games for Infinite Teams, page 14 (image 2 of 2)",
         "caption": "Highlight figure · page 14",
         "path": "papers/2020_InfiniteGamesInfinite/images/highlight-2.webp",
         "source_page": 14
@@ -39,8 +39,8 @@
   "social": {
     "alt_text": {
       "papers/2020_InfiniteGamesInfinite/images/cover.webp": "Cover page of Infinite Games for Infinite Teams",
-      "papers/2020_InfiniteGamesInfinite/images/highlight-1.webp": "Figure from Infinite Games for Infinite Teams, page 14",
-      "papers/2020_InfiniteGamesInfinite/images/highlight-2.webp": "Figure from Infinite Games for Infinite Teams, page 14"
+      "papers/2020_InfiniteGamesInfinite/images/highlight-1.webp": "Figure from Infinite Games for Infinite Teams, page 14 (image 1 of 2)",
+      "papers/2020_InfiniteGamesInfinite/images/highlight-2.webp": "Figure from Infinite Games for Infinite Teams, page 14 (image 2 of 2)"
     },
     "hashtags": [
       "#CognitiveSecurity",
@@ -50,18 +50,18 @@
     ],
     "implications": "Implication: Introduces the term Instantaneous Remote Teams (IRT) for rapidly formed online-native teams, described as essential for institutional function and resilience.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Infinite%20Games%20for%20Infinite%20Teams%0A%0AInfinite%20Games%20for%20Infinite%20Teams%20was%20published%20by%20and%20in%20response%20to%20the%20DARPA%20Polyplexus%20Citizen%20Incubator%3A%20%E2%80%9CInventing%20a%20Remote%20Culture%20to%20Deal%20with%20Pandemics%E2%80%9D%2C%20and%20was%20done%20so%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020InfiniteGamesInfiniteTeams149.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Infinite%20Games%20for%20Infinite%20Teams%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020InfiniteGamesInfiniteTeams149.html%0A%0A%23CognitiveSecurity%20%23InfiniteGames%20%23InstantaneousRemoteTeams%20%23ComplexAdaptiveSystems",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020InfiniteGamesInfiniteTeams149.html",
-      "x": "https://twitter.com/intent/tweet?text=Infinite%20Games%20for%20Infinite%20Teams%0A%0AInfinite%20Games%20for%20Infinite%20Teams%20was%20published%20by%20and%20in%20response%20to%20the%20DARPA%20Polyplexus%20Citizen%20Incubator%3A%20%E2%80%9CInventing%20a%20Remote%20Culture%20to%20Deal%20with%20Pandemics%E2%80%9D%2C%20and%20was%20done%20so%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020InfiniteGamesInfiniteTeams149.html"
+      "x": "https://twitter.com/intent/tweet?text=Infinite%20Games%20for%20Infinite%20Teams%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020InfiniteGamesInfiniteTeams149.html%0A%0A%23CognitiveSecurity%20%23InfiniteGames%20%23InstantaneousRemoteTeams%20%23ComplexAdaptiveSystems"
     },
     "platforms": {
-      "bluesky": "Infinite Games for Infinite Teams\n\nInfinite Games for Infinite Teams was published by and in response to the DARPA Polyplexus Citizen Incubator: “Inventing a Remote Culture to Deal with Pandemics”, and was done so…\n\nhttps://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html",
-      "linkedin": "Infinite Games for Infinite Teams\n\nInfinite Games for Infinite Teams was published by and in response to the DARPA Polyplexus Citizen Incubator: “Inventing a Remote Culture to Deal with Pandemics”, and was done so with the intent of discussing the questions outlined below. How are global online narratives constructed and received in 2020? Why are the processes of narrative design and culture production so important for security and governance? What is possible now or soon that was not possible before?\n\nImplication: Introduces the term Instantaneous Remote Teams (IRT) for rapidly formed online-native teams, described as essential for institutional function and resilience.\n\nPaper: https://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html",
+      "bluesky": "Infinite Games for Infinite Teams\n\nhttps://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html\n\n#CognitiveSecurity #InfiniteGames #InstantaneousRemoteTeams #ComplexAdaptiveSystems",
+      "linkedin": "Infinite Games for Infinite Teams\n\nInfinite Games for Infinite Teams was published by and in response to the DARPA Polyplexus Citizen Incubator: “Inventing a Remote Culture to Deal with Pandemics”, and was done so with the intent of discussing the questions outlined below. How are global online narratives constructed and received in 2020? Why are the processes of narrative design and culture production so important for security and governance? What is possible now or soon that was not possible before?\n\nImplication: Introduces the term Instantaneous Remote Teams (IRT) for rapidly formed online-native teams, described as essential for institutional function and resilience.\n\nPaper: https://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html\n\n#CognitiveSecurity #InfiniteGames #InstantaneousRemoteTeams #ComplexAdaptiveSystems",
       "mastodon": "Infinite Games for Infinite Teams\n\nInfinite Games for Infinite Teams was published by and in response to the DARPA Polyplexus Citizen Incubator: “Inventing a Remote Culture to Deal with Pandemics”, and was done so with the intent of discussing the questions outlined below. How are global online narratives constructed and received in 2020?\n\nPaper: https://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html",
-      "x": "Infinite Games for Infinite Teams\n\nInfinite Games for Infinite Teams was published by and in response to the DARPA Polyplexus Citizen Incubator: “Inventing a Remote Culture to Deal with…\n\nhttps://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html"
+      "x": "Infinite Games for Infinite Teams\n\nhttps://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html\n\n#CognitiveSecurity #InfiniteGames #InstantaneousRemoteTeams #ComplexAdaptiveSystems"
     },
     "post": "Infinite Games for Infinite Teams\n\nInfinite Games for Infinite Teams was published by and in response to the DARPA Polyplexus Citizen Incubator: “Inventing a Remote Culture to Deal with Pandemics”, and was done so with the intent of discussing the questions outlined below. How are global online narratives constructed and received in 2020? Why are the processes of narrative design and culture production so important for security and governance? What is possible now or soon that was not possible before?\n\nImplication: Introduces the term Instantaneous Remote Teams (IRT) for rapidly formed online-native teams, described as essential for institutional function and resilience.\n\nPaper: https://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html",
-    "short_post": "Infinite Games for Infinite Teams\n\nInfinite Games for Infinite Teams was published by and in response to the DARPA Polyplexus Citizen Incubator: “Inventing a Remote Culture to Deal with Pandemics”, and was done so…\n\nhttps://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html",
+    "short_post": "Infinite Games for Infinite Teams\n\nhttps://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html\n\n#CognitiveSecurity #InfiniteGames #InstantaneousRemoteTeams #ComplexAdaptiveSystems",
     "summary": "Infinite Games for Infinite Teams was published by and in response to the DARPA Polyplexus Citizen Incubator: “Inventing a Remote Culture to Deal with Pandemics”, and was done so with the intent of discussing the questions outlined below. How are global online narratives constructed and received in 2020? Why are the processes of narrative design and culture production so important for security and governance? What is possible now or soon that was not possible before?"
   },
   "structured": {

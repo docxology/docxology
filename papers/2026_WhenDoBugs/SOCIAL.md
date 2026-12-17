@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026WhenDoBugsSee126.html
 Code: https://github.com/docxology/cohereants
 ```
 
+## Platform drafts
+
+### Bluesky · 222 characters
+
+~~~text
+When do bugs see (infra)red?
+
+https://danielarifriedman.com/works/Friedman2026WhenDoBugsSee126.html
+
+https://github.com/docxology/cohereants
+
+#Computational #InsectOlfaction #InfraredDetection #VibrationalTheoryOfOlfaction
+~~~
+
+### Mastodon · 453 characters
+
+~~~text
+When do bugs see (infra)red?
+
+Objective: To review the plausibility of insect detection of infrared (IR) cues that covary with semiochemical vibrational signatures, and to produce falsifiable predictions through the integration of comparative entomology, spectroscopy, neural timing analysis, and computational electromagnetism.
+
+Paper: https://danielarifriedman.com/works/Friedman2026WhenDoBugsSee126.html
+
+Code: https://github.com/docxology/cohereants
+~~~
+
+### LinkedIn · 1403 characters
+
+~~~text
+When do bugs see (infra)red?
+
+Objective: To review the plausibility of insect detection of infrared (IR) cues that covary with semiochemical vibrational signatures, and to produce falsifiable predictions through the integration of comparative entomology, spectroscopy, neural timing analysis, and computational electromagnetism. The vibrational theory remains contested, so the framework treats IR/vibrational sensing as a testable complement to molecular recognition rather than a replacement for receptor binding. Methods: We integrate: (i) literature-grounded morphometric ranges for antennal sensilla, (ii) ATR-FTIR evidence that insect body chemistry can support species discrimination, (iii) published olfactory receptor neuron timing constraints, and (iv) deterministic electromagnetic models that expose their assumptions and parameter sensitivity. Preregistered experimental protocols specify QCL/LED bands (2--25 µm), thermal matched controls, power density 0.1--2 mW/cm², and N≥50 per condition.
+
+Implication: The computed figures show where sensillum dimensions, CHC-associated mid-IR bands, and atmospheric windows overlap, but do not by themselves establish biological IR olfaction.
+
+Paper: https://danielarifriedman.com/works/Friedman2026WhenDoBugsSee126.html
+
+Code: https://github.com/docxology/cohereants
+
+#Computational #InsectOlfaction #InfraredDetection #VibrationalTheoryOfOlfaction
+~~~
+
+### X · 222 characters
+
+~~~text
+When do bugs see (infra)red?
+
+https://danielarifriedman.com/works/Friedman2026WhenDoBugsSee126.html
+
+https://github.com/docxology/cohereants
+
+#Computational #InsectOlfaction #InfraredDetection #VibrationalTheoryOfOlfaction
+~~~
+
+## Suggested hashtags
+
+#Computational #InsectOlfaction #InfraredDetection #VibrationalTheoryOfOlfaction
+
 ## Alt text
 
 - `papers/2026_WhenDoBugs/images/cover.webp` — Cover page of When do bugs see (infra)red?
@@ -30,11 +88,11 @@ Code: https://github.com/docxology/cohereants
 
 ## Images
 
-- `papers/2026_WhenDoBugs/images/cover.webp` — Cover page
-- `papers/2026_WhenDoBugs/images/highlight-1.webp` — Highlight figure · page 11
-- `papers/2026_WhenDoBugs/images/highlight-2.webp` — Highlight figure · page 12
-- `papers/2026_WhenDoBugs/images/highlight-3.webp` — Highlight figure · page 13
-- `papers/2026_WhenDoBugs/images/highlight-4.webp` — Highlight figure · page 15
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_WhenDoBugs/images/cover.webp) — cover.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_WhenDoBugs/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_WhenDoBugs/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2026_WhenDoBugs/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_WhenDoBugs/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

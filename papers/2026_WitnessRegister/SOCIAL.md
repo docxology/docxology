@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistra
 Code: https://github.com/docxology/witness_register
 ```
 
+## Platform drafts
+
+### Bluesky · 250 characters
+
+~~~text
+The Witness Register: Co-Registration Without Aggregation
+
+https://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html
+
+https://github.com/docxology/witness_register
+
+#Computational #CoRegistration #AppendOnlyLog #Provenance
+~~~
+
+### Mastodon · 478 characters
+
+~~~text
+The Witness Register: Co-Registration Without Aggregation
+
+The selected Witness Register edition describes a co-registration layer that retains line-report envelopes and authored cross-line relations without ranking or aggregating native statuses. It specifies digest-sealed chained states and a requested non-compensatory posture.
+
+Paper: https://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html
+
+Code: https://github.com/docxology/witness_register
+~~~
+
+### LinkedIn · 900 characters
+
+~~~text
+The Witness Register: Co-Registration Without Aggregation
+
+The selected Witness Register edition describes a co-registration layer that retains line-report envelopes and authored cross-line relations without ranking or aggregating native statuses. It specifies digest-sealed chained states and a requested non-compensatory posture. The text distinguishes intake shape checks from truth checks, notes that the chain tip needs an external anchor, and denies that its posture supplies a decision or permission. These are manuscript-reported design boundaries, not newly executed software guarantees.
+
+Implication: The manuscript explicitly distinguishes intake shape validation from a truth check.
+
+Paper: https://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html
+
+Code: https://github.com/docxology/witness_register
+
+#Computational #CoRegistration #AppendOnlyLog #Provenance
+~~~
+
+### X · 250 characters
+
+~~~text
+The Witness Register: Co-Registration Without Aggregation
+
+https://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html
+
+https://github.com/docxology/witness_register
+
+#Computational #CoRegistration #AppendOnlyLog #Provenance
+~~~
+
+## Suggested hashtags
+
+#Computational #CoRegistration #AppendOnlyLog #Provenance
+
 ## Alt text
 
 - `papers/2026_WitnessRegister/images/cover.webp` — Cover page of The Witness Register: Co-Registration Without Aggregation
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/witness_register
 
 ## Images
 
-- `papers/2026_WitnessRegister/images/cover.webp` — Cover page
-- `papers/2026_WitnessRegister/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_WitnessRegister/images/highlight-2.webp` — Page screenshot · page 11
-- `papers/2026_WitnessRegister/images/highlight-3.webp` — Page screenshot · page 21
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_WitnessRegister/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_WitnessRegister/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_WitnessRegister/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 21](https://github.com/docxology/docxology/blob/main/papers/2026_WitnessRegister/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

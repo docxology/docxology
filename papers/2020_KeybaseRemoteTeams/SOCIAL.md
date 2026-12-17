@@ -18,19 +18,65 @@ Implication: Keybase is presented as an encrypted platform for chat, file sharin
 Paper: https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html
 ```
 
+## Platform drafts
+
+### Bluesky · 268 characters
+
+~~~text
+How to use Keybase for remote teams
+
+A 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.
+
+https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html
+~~~
+
+### Mastodon · 327 characters
+
+~~~text
+How to use Keybase for remote teams
+
+A 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.
+
+Paper: https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html
+
+#MediaTeaching #Keybase #RemoteWork #EncryptedChat
+~~~
+
+### LinkedIn · 462 characters
+
+~~~text
+How to use Keybase for remote teams
+
+A 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.
+
+Implication: Keybase is presented as an encrypted platform for chat, file sharing, cryptocurrency transactions, and related features.
+
+Paper: https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html
+
+#MediaTeaching #Keybase #RemoteWork #EncryptedChat
+~~~
+
+### X · 268 characters
+
+~~~text
+How to use Keybase for remote teams
+
+A 2020 Udemy course created by Remotor Consulting with Daniel A Friedman as primary lecturer, introducing Keybase through mobile and desktop walkthroughs.
+
+https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching #Keybase #RemoteWork #EncryptedChat
+
 ## Alt text
 
 - `papers/2020_KeybaseRemoteTeams/images/cover.webp` — Cover page of How to use Keybase for remote teams
-- `papers/2020_KeybaseRemoteTeams/images/highlight-1.webp` — Figure from How to use Keybase for remote teams
-- `papers/2020_KeybaseRemoteTeams/images/highlight-2.webp` — Figure from How to use Keybase for remote teams
-- `papers/2020_KeybaseRemoteTeams/images/highlight-3.webp` — Figure from How to use Keybase for remote teams
 
 ## Images
 
-- `papers/2020_KeybaseRemoteTeams/images/cover.webp` — Cover page
-- `papers/2020_KeybaseRemoteTeams/images/highlight-1.webp` — Highlight figure
-- `papers/2020_KeybaseRemoteTeams/images/highlight-2.webp` — Highlight figure
-- `papers/2020_KeybaseRemoteTeams/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_KeybaseRemoteTeams/images/cover.webp) — cover.webp
 
 ## Structured
 

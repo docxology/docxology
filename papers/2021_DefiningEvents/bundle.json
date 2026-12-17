@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:17:08Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -33,18 +33,18 @@
     ],
     "implications": "Implication: The article collects contributor-defined terms for shared experiences of 2020.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Defining%20events%3A%202020%20in%20hindsight%0A%0AA%20multi-author%20Science%20feature%20collecting%20short%20definitions%20of%20terms%20that%20captured%20distinctive%20experiences%20of%202020.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021DefiningEvents2020Hindsight158.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Defining%20events%3A%202020%20in%20hindsight%0A%0AA%20multi-author%20Science%20feature%20collecting%20short%20definitions%20of%20terms%20that%20captured%20distinctive%20experiences%20of%202020.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021DefiningEvents2020Hindsight158.html%0A%0A%23CognitiveSecurity%20%23COVID19%20%23Neologisms%20%23Tourism",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021DefiningEvents2020Hindsight158.html",
       "x": "https://twitter.com/intent/tweet?text=Defining%20events%3A%202020%20in%20hindsight%0A%0AA%20multi-author%20Science%20feature%20collecting%20short%20definitions%20of%20terms%20that%20captured%20distinctive%20experiences%20of%202020.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021DefiningEvents2020Hindsight158.html"
     },
     "platforms": {
-      "bluesky": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020.\n\nhttps://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html",
-      "linkedin": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.\n\nImplication: The article collects contributor-defined terms for shared experiences of 2020.\n\nPaper: https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html",
-      "mastodon": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.\n\nPaper: https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html",
+      "bluesky": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020.\n\nhttps://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html\n\n#CognitiveSecurity #COVID19 #Neologisms #Tourism",
+      "linkedin": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.\n\nImplication: The article collects contributor-defined terms for shared experiences of 2020.\n\nPaper: https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html\n\n#CognitiveSecurity #COVID19 #Neologisms #Tourism",
+      "mastodon": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.\n\nPaper: https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html\n\n#CognitiveSecurity #COVID19 #Neologisms #Tourism",
       "x": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020.\n\nhttps://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html"
     },
     "post": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.\n\nImplication: The article collects contributor-defined terms for shared experiences of 2020.\n\nPaper: https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html",
-    "short_post": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020.\n\nhttps://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html",
+    "short_post": "Defining events: 2020 in hindsight\n\nA multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020.\n\nhttps://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html\n\n#CognitiveSecurity #COVID19 #Neologisms #Tourism",
     "summary": "A multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article."
   },
   "structured": {

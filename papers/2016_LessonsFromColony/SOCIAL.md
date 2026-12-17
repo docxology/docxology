@@ -18,19 +18,67 @@ Implication: Ant nests can circulate air through passive thermal gradients, offe
 Paper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html
 ```
 
+## Platform drafts
+
+### Bluesky · 285 characters
+
+~~~text
+Lessons from the colony
+
+A short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.
+
+https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html
+
+#Entomology #Ants #UrbanEcology #Biomimicry
+~~~
+
+### Mastodon · 292 characters
+
+~~~text
+Lessons from the colony
+
+A short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.
+
+Paper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html
+
+#Entomology #Ants #UrbanEcology #Biomimicry
+~~~
+
+### LinkedIn · 424 characters
+
+~~~text
+Lessons from the colony
+
+A short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.
+
+Implication: Ant nests can circulate air through passive thermal gradients, offering a model for ventilation without powered HVAC.
+
+Paper: https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html
+
+#Entomology #Ants #UrbanEcology #Biomimicry
+~~~
+
+### X · 240 characters
+
+~~~text
+Lessons from the colony
+
+A short Science essay drawing design lessons for cities from the architecture, collective behavior, hygiene, and brood care of ant colonies.
+
+https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html
+~~~
+
+## Suggested hashtags
+
+#Entomology #Ants #UrbanEcology #Biomimicry
+
 ## Alt text
 
 - `papers/2016_LessonsFromColony/images/cover.webp` — Cover page of Lessons from the colony
-- `papers/2016_LessonsFromColony/images/highlight-1.webp` — Figure from Lessons from the colony
-- `papers/2016_LessonsFromColony/images/highlight-2.webp` — Figure from Lessons from the colony
-- `papers/2016_LessonsFromColony/images/highlight-3.webp` — Figure from Lessons from the colony
 
 ## Images
 
-- `papers/2016_LessonsFromColony/images/cover.webp` — Cover page
-- `papers/2016_LessonsFromColony/images/highlight-1.webp` — Highlight figure
-- `papers/2016_LessonsFromColony/images/highlight-2.webp` — Highlight figure
-- `papers/2016_LessonsFromColony/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2016_LessonsFromColony/images/cover.webp) — cover.webp
 
 ## Structured
 

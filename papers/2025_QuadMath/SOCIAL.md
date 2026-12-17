@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2025QuadMathAnalyticalReview4
 Code: https://github.com/docxology/QuadMath
 ```
 
+## Platform drafts
+
+### Bluesky · 200 characters
+
+~~~text
+QuadMath: An Analytical Review of 4D and Quadray Coordinates
+
+https://danielarifriedman.com/works/Friedman2025QuadMathAnalyticalReview4D018.html
+
+https://github.com/docxology/QuadMath
+
+#ArtSynergetics
+~~~
+
+### Mastodon · 415 characters
+
+~~~text
+QuadMath: An Analytical Review of 4D and Quadray Coordinates
+
+We review a unified analytical framework for four dimensional (4D) modeling and Quadray coordinates, synthesizing geometric foundations, optimization on tetrahedral lattices, and information geometry.
+
+Paper: https://danielarifriedman.com/works/Friedman2025QuadMathAnalyticalReview4D018.html
+
+Code: https://github.com/docxology/QuadMath
+
+#ArtSynergetics
+~~~
+
+### LinkedIn · 1309 characters
+
+~~~text
+QuadMath: An Analytical Review of 4D and Quadray Coordinates
+
+We review a unified analytical framework for four dimensional (4D) modeling and Quadray coordinates, synthesizing geometric foundations, optimization on tetrahedral lattices, and information geometry. Building on R Buckminster Fuller’s Synergetics and the Quadray coordinate system, with extensive reference to Kirby Urner’s computational implementations across multiple programming languages (see the comprehensive 4dsolutions ecosystem including Python, Rust, Clojure, and POV-Ray implementations), we review how integer lattice constraints yield integer volume quantization of tetrahedral simplexes, creating discrete “energy levels” that regularize optimization and enable integer-based optimization. We adapt standard methods (e.g Nelder–Mead method) to the quadray lattice, define Fisher information in Quadray parameter space, and analyze optimization as geodesic motion on an information manifold via the natural gradient.
+
+Implication: The review describes how integer lattice constraints quantize tetrahedral simplex volumes into discrete 'energy levels' that regularize optimization.
+
+Paper: https://danielarifriedman.com/works/Friedman2025QuadMathAnalyticalReview4D018.html
+
+Code: https://github.com/docxology/QuadMath
+
+#ArtSynergetics
+~~~
+
+### X · 200 characters
+
+~~~text
+QuadMath: An Analytical Review of 4D and Quadray Coordinates
+
+https://danielarifriedman.com/works/Friedman2025QuadMathAnalyticalReview4D018.html
+
+https://github.com/docxology/QuadMath
+
+#ArtSynergetics
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics
+
 ## Alt text
 
 - `papers/2025_QuadMath/images/cover.webp` — Cover page of QuadMath: An Analytical Review of 4D and Quadray Coordinates
@@ -30,11 +90,11 @@ Code: https://github.com/docxology/QuadMath
 
 ## Images
 
-- `papers/2025_QuadMath/images/cover.webp` — Cover page
-- `papers/2025_QuadMath/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2025_QuadMath/images/highlight-2.webp` — Highlight figure · page 10
-- `papers/2025_QuadMath/images/highlight-3.webp` — Highlight figure · page 11
-- `papers/2025_QuadMath/images/highlight-4.webp` — Highlight figure · page 18
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_QuadMath/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2025_QuadMath/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2025_QuadMath/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2025_QuadMath/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 18](https://github.com/docxology/docxology/blob/main/papers/2025_QuadMath/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

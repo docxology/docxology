@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026TemplatePitchDeckReproduc
 Code: https://github.com/docxology/template-pitch-deck
 ```
 
+## Platform drafts
+
+### Bluesky · 282 characters
+
+~~~text
+template_pitch_deck: Reproducible, Validated Pitch-Deck Generation
+
+https://danielarifriedman.com/works/Friedman2026TemplatePitchDeckReproducible186.html
+
+https://github.com/docxology/template-pitch-deck
+
+#Computational #PitchDeck #SlideGeneration #ReproducibleResearchCommunication
+~~~
+
+### Mastodon · 465 characters
+
+~~~text
+template_pitch_deck: Reproducible, Validated Pitch-Deck Generation
+
+Research groups routinely need to pitch their work — to funders, partners, or collaborators — yet pitch decks are almost never treated as reproducible research artifacts: they are hand-assembled in proprietary slide tools contain unverifiable claims, and cannot be regenerated when the underlying facts change.
+
+https://danielarifriedman.com/works/Friedman2026TemplatePitchDeckReproducible186.html
+~~~
+
+### LinkedIn · 1419 characters
+
+~~~text
+template_pitch_deck: Reproducible, Validated Pitch-Deck Generation
+
+Research groups routinely need to pitch their work — to funders, partners, or collaborators — yet pitch decks are almost never treated as reproducible research artifacts: they are hand-assembled in proprietary slide tools contain unverifiable claims, and cannot be regenerated when the underlying facts change. template_pitch_deck closes that gap. It generates six artifacts from one token-resolved content source — short, medium, and long decks, each in both PDF and PPTX — with every numeric claim traced back to a live introspection of the repository it describes, every {{TOKEN}} substitution verified to have actually landed, and every sentence checked against a denylist of pitch-deck clichés. The flagship content pitches template_template (…/…/template_template/), this monorepo's own autopoietic meta-project, to a meta-science and science-integrity audience — the kind of pitch an organization like the Active Inference Institute or COGSEC would actually hand to a funder.
+
+Implication: The tool generates six artifacts (short, medium and long decks, each as PDF and PPTX) from one token-resolved content source.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TemplatePitchDeckReproducible186.html
+
+Code: https://github.com/docxology/template-pitch-deck
+
+#Computational #PitchDeck #SlideGeneration #ReproducibleResearchCommunication
+~~~
+
+### X · 203 characters
+
+~~~text
+template_pitch_deck: Reproducible, Validated Pitch-Deck Generation
+
+https://danielarifriedman.com/works/Friedman2026TemplatePitchDeckReproducible186.html
+
+https://github.com/docxology/template-pitch-deck
+~~~
+
+## Suggested hashtags
+
+#Computational #PitchDeck #SlideGeneration #ReproducibleResearchCommunication
+
 ## Alt text
 
 - `papers/2026_TemplatePitchDeck/images/cover.webp` — Cover page of template_pitch_deck: Reproducible, Validated Pitch-Deck Generation
@@ -29,10 +83,10 @@ Code: https://github.com/docxology/template-pitch-deck
 
 ## Images
 
-- `papers/2026_TemplatePitchDeck/images/cover.webp` — Cover page
-- `papers/2026_TemplatePitchDeck/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_TemplatePitchDeck/images/highlight-2.webp` — Page screenshot · page 4
-- `papers/2026_TemplatePitchDeck/images/highlight-3.webp` — Page screenshot · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_TemplatePitchDeck/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_TemplatePitchDeck/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 4](https://github.com/docxology/docxology/blob/main/papers/2026_TemplatePitchDeck/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_TemplatePitchDeck/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

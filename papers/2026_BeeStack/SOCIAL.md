@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaf
 Code: https://github.com/docxology/BeeStack
 ```
 
+## Platform drafts
+
+### Bluesky · 257 characters
+
+~~~text
+BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation
+
+https://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaffold125.html
+
+https://github.com/docxology/BeeStack
+
+#Computational #Honeybee #ApisMellifera #ActiveInference
+~~~
+
+### Mastodon · 462 characters
+
+~~~text
+BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation
+
+BeeStack is an executable, evidence-typed research scaffold for whole-colony simulation of the Western honey bee (Apis mellifera), organized as five layers (Body, Brain, Mind, Swarm, Niche).
+
+Paper: https://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaffold125.html
+
+Code: https://github.com/docxology/BeeStack
+
+#Computational #Honeybee #ApisMellifera #ActiveInference
+~~~
+
+### LinkedIn · 1187 characters
+
+~~~text
+BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation
+
+BeeStack is an executable, evidence-typed research scaffold for whole-colony simulation of the Western honey bee (Apis mellifera), organized as five layers (Body, Brain, Mind, Swarm, Niche). It pairs FlyBody/MuJoCo body and small-scene swarm renders with curated empirical BeeBrain datasets and reduced deterministic kernels, keeping fidelity a declared per-module property: every quoted number is traceable from configuration to artifact to manuscript, gaps are catalogued rather than hidden, and the validation rate is a config-band self-test measure, not a biological-realism score. This 1.0 release accompanies the manuscript 'BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation' and includes the combined PDF and the full source archive.
+
+Implication: The empirical run integrates 48 response panels, 7 anatomy inventories and 24 odor templates, with a parseable-source fraction of 0.800.
+
+Paper: https://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaffold125.html
+
+Code: https://github.com/docxology/BeeStack
+
+#Computational #Honeybee #ApisMellifera #ActiveInference
+~~~
+
+### X · 257 characters
+
+~~~text
+BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation
+
+https://danielarifriedman.com/works/Friedman2026BeeStackEvidenceTypedScaffold125.html
+
+https://github.com/docxology/BeeStack
+
+#Computational #Honeybee #ApisMellifera #ActiveInference
+~~~
+
+## Suggested hashtags
+
+#Computational #Honeybee #ApisMellifera #ActiveInference
+
 ## Alt text
 
 - `papers/2026_BeeStack/images/cover.webp` — Cover page of BeeStack: An Evidence-Typed Scaffold for Whole-Colony Honeybee Simulation
@@ -30,11 +90,11 @@ Code: https://github.com/docxology/BeeStack
 
 ## Images
 
-- `papers/2026_BeeStack/images/cover.webp` — Cover page
-- `papers/2026_BeeStack/images/highlight-1.webp` — Highlight figure · page 10
-- `papers/2026_BeeStack/images/highlight-2.webp` — Highlight figure · page 12
-- `papers/2026_BeeStack/images/highlight-3.webp` — Highlight figure · page 15
-- `papers/2026_BeeStack/images/highlight-4.webp` — Highlight figure · page 16
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_BeeStack/images/cover.webp) — cover.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2026_BeeStack/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_BeeStack/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_BeeStack/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_BeeStack/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -18,6 +18,58 @@ Implication: The editors report that Chapter 1 found rapid reorganization, resil
 Paper: https://danielarifriedman.com/works/Friedman2020GreatPresetRemoteTeams089.html
 ```
 
+## Platform drafts
+
+### Bluesky · 297 characters
+
+~~~text
+The Great Preset: Remote Teams and Operational Art
+
+This essay examines what the Great Reset means from a cognitive security perspective, analyzing how global socioeconomic narratives shape public belief and behavior.
+
+https://danielarifriedman.com/works/Friedman2020GreatPresetRemoteTeams089.html
+~~~
+
+### Mastodon · 370 characters
+
+~~~text
+The Great Preset: Remote Teams and Operational Art
+
+This essay examines what the Great Reset means from a cognitive security perspective, analyzing how global socioeconomic narratives shape public belief and behavior.
+
+Paper: https://danielarifriedman.com/works/Friedman2020GreatPresetRemoteTeams089.html
+
+#CognitiveSecurity #NarrativeEcosystems #GreatReset #Sensemaking
+~~~
+
+### LinkedIn · 571 characters
+
+~~~text
+The Great Preset: Remote Teams and Operational Art
+
+This essay examines what the Great Reset means from a cognitive security perspective, analyzing how global socioeconomic narratives shape public belief and behavior.
+
+Implication: The editors report that Chapter 1 found rapid reorganization, resilience, and integration of new information channels to be instrumental for both terrorist and counterterrorist activity.
+
+Paper: https://danielarifriedman.com/works/Friedman2020GreatPresetRemoteTeams089.html
+
+#CognitiveSecurity #NarrativeEcosystems #GreatReset #Sensemaking
+~~~
+
+### X · 196 characters
+
+~~~text
+The Great Preset: Remote Teams and Operational Art
+
+https://danielarifriedman.com/works/Friedman2020GreatPresetRemoteTeams089.html
+
+#CognitiveSecurity #NarrativeEcosystems #GreatReset #Sensemaking
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #NarrativeEcosystems #GreatReset #Sensemaking
+
 ## Alt text
 
 - `papers/2020_GreatPreset/images/cover.webp` — Cover page of The Great Preset: Remote Teams and Operational Art
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2020GreatPresetRemoteTeams089
 
 ## Images
 
-- `papers/2020_GreatPreset/images/cover.webp` — Cover page
-- `papers/2020_GreatPreset/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2020_GreatPreset/images/highlight-2.webp` — Highlight figure · page 2
-- `papers/2020_GreatPreset/images/highlight-3.webp` — Highlight figure · page 49
-- `papers/2020_GreatPreset/images/highlight-4.webp` — Highlight figure · page 50
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_GreatPreset/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2020_GreatPreset/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2020_GreatPreset/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 49](https://github.com/docxology/docxology/blob/main/papers/2020_GreatPreset/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 50](https://github.com/docxology/docxology/blob/main/papers/2020_GreatPreset/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

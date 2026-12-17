@@ -20,21 +20,81 @@ Paper: https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradie
 Code: https://github.com/docxology/template_code_project
 ```
 
+## Platform drafts
+
+### Bluesky · 275 characters
+
+~~~text
+Convergence Analysis of Gradient Descent Optimization
+
+https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html
+
+https://github.com/docxology/template_code_project
+
+#Computational #OptimizationAlgorithms #GradientDescent #ConvergenceAnalysis
+~~~
+
+### Mastodon · 454 characters
+
+~~~text
+Convergence Analysis of Gradient Descent Optimization
+
+This paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research Project Template.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html
+
+Code: https://github.com/docxology/template_code_project
+
+#Computational #OptimizationAlgorithms #GradientDescent #ConvergenceAnalysis
+~~~
+
+### LinkedIn · 1362 characters
+
+~~~text
+Convergence Analysis of Gradient Descent Optimization
+
+This paper presents a convergence study of fixed-step gradient descent on a convex quadratic, framed as the computational exemplar of the Research Project Template. The implementation lives in projects/templates/template_code_project/src/template_code_project/core/optimizer.py; experiments and figures are orchestrated by projects/templates/template_code_project/scripts/optimization_analysis.py and hydrated into the manuscript through scripts/z_generate_manuscript_variables.py, so tables and prose track output/data/optimization_results.csv after every pipeline run. We evaluate 4 step sizes from $\alpha = 0.25$ to $\alpha = 2.5$, spanning conservative, near-optimal, aggressive, and divergent regimes for a unit Hessian model. The build chain exercises template infrastructure end-to-end: scientific helpers (infrastructure.scientific.stability, infrastructure.scientific.benchmarking), validation, rendering (infrastructure/rendering/pdf_renderer.py), and reporting.
+
+Implication: Three of four step sizes converged. The run at α = 2.5 reached the 80-iteration cap.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html
+
+Code: https://github.com/docxology/template_code_project
+
+#Computational #OptimizationAlgorithms #GradientDescent #ConvergenceAnalysis
+~~~
+
+### X · 275 characters
+
+~~~text
+Convergence Analysis of Gradient Descent Optimization
+
+https://danielarifriedman.com/works/Friedman2026ConvergenceAnalysisGradientDescent121.html
+
+https://github.com/docxology/template_code_project
+
+#Computational #OptimizationAlgorithms #GradientDescent #ConvergenceAnalysis
+~~~
+
+## Suggested hashtags
+
+#Computational #OptimizationAlgorithms #GradientDescent #ConvergenceAnalysis
+
 ## Alt text
 
 - `papers/2026_ConvergenceAnalysisGradient/images/cover.webp` — Cover page of Convergence Analysis of Gradient Descent Optimization
-- `papers/2026_ConvergenceAnalysisGradient/images/highlight-1.webp` — Figure from Convergence Analysis of Gradient Descent Optimization, page 1
-- `papers/2026_ConvergenceAnalysisGradient/images/highlight-2.webp` — Figure from Convergence Analysis of Gradient Descent Optimization, page 1
+- `papers/2026_ConvergenceAnalysisGradient/images/highlight-1.webp` — Figure from Convergence Analysis of Gradient Descent Optimization, page 1 (image 1 of 2)
+- `papers/2026_ConvergenceAnalysisGradient/images/highlight-2.webp` — Figure from Convergence Analysis of Gradient Descent Optimization, page 1 (image 2 of 2)
 - `papers/2026_ConvergenceAnalysisGradient/images/highlight-3.webp` — Figure from Convergence Analysis of Gradient Descent Optimization, page 10
 - `papers/2026_ConvergenceAnalysisGradient/images/highlight-4.webp` — Figure from Convergence Analysis of Gradient Descent Optimization, page 11
 
 ## Images
 
-- `papers/2026_ConvergenceAnalysisGradient/images/cover.webp` — Cover page
-- `papers/2026_ConvergenceAnalysisGradient/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_ConvergenceAnalysisGradient/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2026_ConvergenceAnalysisGradient/images/highlight-3.webp` — Highlight figure · page 10
-- `papers/2026_ConvergenceAnalysisGradient/images/highlight-4.webp` — Highlight figure · page 11
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ConvergenceAnalysisGradient/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_ConvergenceAnalysisGradient/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_ConvergenceAnalysisGradient/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2026_ConvergenceAnalysisGradient/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_ConvergenceAnalysisGradient/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

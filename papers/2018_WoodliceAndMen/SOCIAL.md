@@ -18,6 +18,58 @@ Implication: Friston recounts that the prototype of the FEP came from noticing, 
 Paper: https://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html
 ```
 
+## Platform drafts
+
+### Bluesky · 260 characters
+
+~~~text
+Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.
+
+https://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html
+
+#ActiveInference #FreeEnergyPrinciple #KarlFriston #BayesianBrain
+~~~
+
+### Mastodon · 498 characters
+
+~~~text
+Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.
+
+In this interview, Karl Friston discusses the origins and implications of the Free Energy Principle (FEP), from childhood observations of woodlice to a comprehensive framework for understanding cognition, life, and consciousness.
+
+Paper: https://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html
+
+#ActiveInference #FreeEnergyPrinciple #KarlFriston #BayesianBrain
+~~~
+
+### LinkedIn · 845 characters
+
+~~~text
+Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.
+
+In this interview, Karl Friston discusses the origins and implications of the Free Energy Principle (FEP), from childhood observations of woodlice to a comprehensive framework for understanding cognition, life, and consciousness. Friston recounts how watching woodlice scurry in sunlight and slow in shade led to the insight that biological self-organization can be explained by principles of self-organization.
+
+Implication: Friston recounts that the prototype of the FEP came from noticing, at age eight, that woodlice simply moved faster in the sun and slower in the shade.
+
+Paper: https://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html
+
+#ActiveInference #FreeEnergyPrinciple #KarlFriston #BayesianBrain
+~~~
+
+### X · 260 characters
+
+~~~text
+Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.
+
+https://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccount098.html
+
+#ActiveInference #FreeEnergyPrinciple #KarlFriston #BayesianBrain
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FreeEnergyPrinciple #KarlFriston #BayesianBrain
+
 ## Alt text
 
 - `papers/2018_WoodliceAndMen/images/cover.webp` — Cover page of Of woodlice and men: A Bayesian account of cognition, life and consciousness. An interview with Karl Friston.
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2018WoodliceMenBayesianAccoun
 
 ## Images
 
-- `papers/2018_WoodliceAndMen/images/cover.webp` — Cover page
-- `papers/2018_WoodliceAndMen/images/highlight-1.webp` — Highlight figure · page 2
-- `papers/2018_WoodliceAndMen/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2018_WoodliceAndMen/images/highlight-3.webp` — Page screenshot · page 14
-- `papers/2018_WoodliceAndMen/images/highlight-4.webp` — Page screenshot · page 27
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2018_WoodliceAndMen/images/cover.webp) — cover.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2018_WoodliceAndMen/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2018_WoodliceAndMen/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2018_WoodliceAndMen/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 27](https://github.com/docxology/docxology/blob/main/papers/2018_WoodliceAndMen/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -18,19 +18,65 @@ Implication: The commentary is a short peer response in Physics of Life Reviews 
 Paper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html
 ```
 
+## Platform drafts
+
+### Bluesky · 186 characters
+
+~~~text
+To comment or not to comment, that is the question!
+
+https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html
+
+#GeneticsBiomedical #Commentary #Copying #PeerCommentary
+~~~
+
+### Mastodon · 390 characters
+
+~~~text
+To comment or not to comment, that is the question!
+
+A three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article "To copy or not to copy?…".
+
+Paper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html
+
+#GeneticsBiomedical #Commentary #Copying #PeerCommentary
+~~~
+
+### LinkedIn · 519 characters
+
+~~~text
+To comment or not to comment, that is the question!
+
+A three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M Manrique and Michael J Walker's article "To copy or not to copy?…".
+
+Implication: The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.
+
+Paper: https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html
+
+#GeneticsBiomedical #Commentary #Copying #PeerCommentary
+~~~
+
+### X · 186 characters
+
+~~~text
+To comment or not to comment, that is the question!
+
+https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html
+
+#GeneticsBiomedical #Commentary #Copying #PeerCommentary
+~~~
+
+## Suggested hashtags
+
+#GeneticsBiomedical #Commentary #Copying #PeerCommentary
+
 ## Alt text
 
 - `papers/2023_ToComment/images/cover.webp` — Cover page of To comment or not to comment, that is the question!
-- `papers/2023_ToComment/images/highlight-1.webp` — Figure from To comment or not to comment, that is the question!
-- `papers/2023_ToComment/images/highlight-2.webp` — Figure from To comment or not to comment, that is the question!
-- `papers/2023_ToComment/images/highlight-3.webp` — Figure from To comment or not to comment, that is the question!
 
 ## Images
 
-- `papers/2023_ToComment/images/cover.webp` — Cover page
-- `papers/2023_ToComment/images/highlight-1.webp` — Highlight figure
-- `papers/2023_ToComment/images/highlight-2.webp` — Highlight figure
-- `papers/2023_ToComment/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_ToComment/images/cover.webp) — cover.webp
 
 ## Structured
 

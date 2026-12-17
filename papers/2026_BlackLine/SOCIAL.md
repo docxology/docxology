@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.ht
 Code: https://github.com/docxology/black_line
 ```
 
+## Platform drafts
+
+### Bluesky · 261 characters
+
+~~~text
+Black Line: Strong Work in Public
+
+Black Line describes an operating discipline implemented through eleven practices in six families and a staged evaluator of declared evidence labels.
+
+https://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html
+~~~
+
+### Mastodon · 443 characters
+
+~~~text
+Black Line: Strong Work in Public
+
+Black Line describes an operating discipline implemented through eleven practices in six families and a staged evaluator of declared evidence labels. The selected manuscript states that ALIGNED concerns fresh declarations, not source truth, safety, accreditation or permission.
+
+Paper: https://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html
+
+Code: https://github.com/docxology/black_line
+~~~
+
+### LinkedIn · 908 characters
+
+~~~text
+Black Line: Strong Work in Public
+
+Black Line describes an operating discipline implemented through eleven practices in six families and a staged evaluator of declared evidence labels. The selected manuscript states that ALIGNED concerns fresh declarations, not source truth, safety, accreditation or permission. It includes structural checks and adversarial self-declaration examples while explicitly reporting no user-study or outcome comparison. This catalog refresh checks source quotations without rerunning those software experiments.
+
+Implication: An ALIGNED status only means every required label for each applicable practice was declared fresh, never that a source is real or a claim true.
+
+Paper: https://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html
+
+Code: https://github.com/docxology/black_line
+
+#CognitiveSecurity #ResearchPractice #DeclarationCoverage #EvidenceDiscipline
+~~~
+
+### X · 261 characters
+
+~~~text
+Black Line: Strong Work in Public
+
+Black Line describes an operating discipline implemented through eleven practices in six families and a staged evaluator of declared evidence labels.
+
+https://danielarifriedman.com/works/Friedman2026BlackLineStrongWork205.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #ResearchPractice #DeclarationCoverage #EvidenceDiscipline
+
 ## Alt text
 
 - `papers/2026_BlackLine/images/cover.webp` — Cover page of Black Line: Strong Work in Public
@@ -29,10 +83,10 @@ Code: https://github.com/docxology/black_line
 
 ## Images
 
-- `papers/2026_BlackLine/images/cover.webp` — Cover page
-- `papers/2026_BlackLine/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_BlackLine/images/highlight-2.webp` — Page screenshot · page 21
-- `papers/2026_BlackLine/images/highlight-3.webp` — Page screenshot · page 42
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_BlackLine/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_BlackLine/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 21](https://github.com/docxology/docxology/blob/main/papers/2026_BlackLine/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 42](https://github.com/docxology/docxology/blob/main/papers/2026_BlackLine/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

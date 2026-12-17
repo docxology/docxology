@@ -20,21 +20,81 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceMultiTrack
 Code: https://github.com/docxology/template_active_inference
 ```
 
+## Platform drafts
+
+### Bluesky · 240 characters
+
+~~~text
+Active Inference Multi-Track Exemplar
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceMultiTrack124.html
+
+https://github.com/docxology/template_active_inference
+
+#Computational #ActiveInference #Pymdp #SophisticatedInference
+~~~
+
+### Mastodon · 468 characters
+
+~~~text
+Active Inference Multi-Track Exemplar
+
+We study a minimal Active Inference stack on toy models: a Bernoulli–Ising analytical oracle, a pymdp T-maze rollout, and a sheaf-indexed compose contract that binds 34 fragment tracks into 12 flat IMRAD sections.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceMultiTrack124.html
+
+Code: https://github.com/docxology/template_active_inference
+
+#Computational #ActiveInference #Pymdp #SophisticatedInference
+~~~
+
+### LinkedIn · 1206 characters
+
+~~~text
+Active Inference Multi-Track Exemplar
+
+We study a minimal Active Inference stack on toy models: a Bernoulli–Ising analytical oracle, a pymdp T-maze rollout, and a sheaf-indexed compose contract that binds 34 fragment tracks into 12 flat IMRAD sections. The methodological contribution is a discipline rather than a domain finding: every reported number is hydrated from a generated artifact and every cross-track claim is machine-checked before rendering, so no figure or statistic can drift from the artifact that produced it — 6 sheaf axioms are verified before composition and 25 negative controls keep each failure path live. Claims are limited to those models and their generated artifacts. reports a 17-row coverage matrix (5 IMRAD group headers) regenerated from the live manifest at compose time.
+
+Implication: The paper frames its result as a methodological discipline rather than a domain claim: 6 sheaf axioms are machine-checked and 25 negative controls keep failure paths live.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceMultiTrack124.html
+
+Code: https://github.com/docxology/template_active_inference
+
+#Computational #ActiveInference #Pymdp #SophisticatedInference
+~~~
+
+### X · 240 characters
+
+~~~text
+Active Inference Multi-Track Exemplar
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceMultiTrack124.html
+
+https://github.com/docxology/template_active_inference
+
+#Computational #ActiveInference #Pymdp #SophisticatedInference
+~~~
+
+## Suggested hashtags
+
+#Computational #ActiveInference #Pymdp #SophisticatedInference
+
 ## Alt text
 
 - `papers/2026_ActiveInferenceMulti/images/cover.webp` — Cover page of Active Inference Multi-Track Exemplar
-- `papers/2026_ActiveInferenceMulti/images/highlight-1.webp` — Figure from Active Inference Multi-Track Exemplar, page 1
-- `papers/2026_ActiveInferenceMulti/images/highlight-2.webp` — Figure from Active Inference Multi-Track Exemplar, page 1
+- `papers/2026_ActiveInferenceMulti/images/highlight-1.webp` — Figure from Active Inference Multi-Track Exemplar, page 1 (image 1 of 2)
+- `papers/2026_ActiveInferenceMulti/images/highlight-2.webp` — Figure from Active Inference Multi-Track Exemplar, page 1 (image 2 of 2)
 - `papers/2026_ActiveInferenceMulti/images/highlight-3.webp` — Figure from Active Inference Multi-Track Exemplar, page 5
 - `papers/2026_ActiveInferenceMulti/images/highlight-4.webp` — Figure from Active Inference Multi-Track Exemplar, page 8
 
 ## Images
 
-- `papers/2026_ActiveInferenceMulti/images/cover.webp` — Cover page
-- `papers/2026_ActiveInferenceMulti/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_ActiveInferenceMulti/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2026_ActiveInferenceMulti/images/highlight-3.webp` — Highlight figure · page 5
-- `papers/2026_ActiveInferenceMulti/images/highlight-4.webp` — Highlight figure · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceMulti/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceMulti/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceMulti/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceMulti/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceMulti/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

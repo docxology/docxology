@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:50:56Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/docxology/fourcast",
     "full_text": "https://danielarifriedman.com/papers/2026_FourCast/full_text.md",
@@ -58,18 +58,18 @@
     ],
     "implications": "Implication: The same error occurred before and after a cut. Retrying without checking reversed one successful cut.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=FourCast%20%E2%80%94%20What%20a%20cut%20can%20tell%20us%20about%20a%20live%20stream%0A%0AFourCast%20connects%20a%20browser%20rundown%20to%20OBS%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourCastRecoveringFromUncertain265.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ffourcast",
+      "bluesky": "https://bsky.app/intent/compose?text=FourCast%20%E2%80%94%20What%20a%20cut%20can%20tell%20us%20about%20a%20live%20stream%0A%0AFourCast%20connects%20a%20browser%20rundown%20to%20OBS%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourCastRecoveringFromUncertain265.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ffourcast%0A%0A%23Computational%20%23OBSStudio%20%23LiveProduction%20%23MediaStudies",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourCastRecoveringFromUncertain265.html",
       "x": "https://twitter.com/intent/tweet?text=FourCast%20%E2%80%94%20What%20a%20cut%20can%20tell%20us%20about%20a%20live%20stream%0A%0AFourCast%20connects%20a%20browser%20rundown%20to%20OBS%20Studio.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FourCastRecoveringFromUncertain265.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ffourcast"
     },
     "platforms": {
-      "bluesky": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast",
-      "linkedin": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?\n\nImplication: The same error occurred before and after a cut. Retrying without checking reversed one successful cut.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast",
-      "mastodon": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast",
+      "bluesky": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast\n\n#Computational #OBSStudio #LiveProduction #MediaStudies",
+      "linkedin": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?\n\nImplication: The same error occurred before and after a cut. Retrying without checking reversed one successful cut.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast\n\n#Computational #OBSStudio #LiveProduction #MediaStudies",
+      "mastodon": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast\n\n#Computational #OBSStudio #LiveProduction #MediaStudies",
       "x": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast"
     },
     "post": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?\n\nImplication: The same error occurred before and after a cut. Retrying without checking reversed one successful cut.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nCode: https://github.com/docxology/fourcast",
-    "short_post": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast",
+    "short_post": "FourCast — What a cut can tell us about a live stream\n\nFourCast connects a browser rundown to OBS Studio.\n\nhttps://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html\n\nhttps://github.com/docxology/fourcast\n\n#Computational #OBSStudio #LiveProduction #MediaStudies",
     "summary": "FourCast connects a browser rundown to OBS Studio. What can a producer learn from a command response, a scene name or the picture that reaches the audience?"
   },
   "structured": {

@@ -18,6 +18,58 @@ Implication: From 4349 samples and 12,398 loci, AMALGKIT processing retained 731
 Paper: https://danielarifriedman.com/works/Friedman2023SnapshotPipelineTissueSpecific047.html
 ```
 
+## Platform drafts
+
+### Bluesky · 261 characters
+
+~~~text
+A snapshot and pipeline for tissue-specific gene expression meta-analysis in honey bees (Apis mellifera)
+
+https://danielarifriedman.com/works/Friedman2023SnapshotPipelineTissueSpecific047.html
+
+#Entomology #HoneyBees #ApisMellifera #TissueSpecificGeneExpression
+~~~
+
+### Mastodon · 459 characters
+
+~~~text
+A snapshot and pipeline for tissue-specific gene expression meta-analysis in honey bees (Apis mellifera)
+
+The honey bee ( Apis mellifera ) is a pivotal species in both ecological and research contexts, serving as a model organism for studying complex social behavior and physiological processes.
+
+Paper: https://danielarifriedman.com/works/Friedman2023SnapshotPipelineTissueSpecific047.html
+
+#Entomology #HoneyBees #ApisMellifera #TissueSpecificGeneExpression
+~~~
+
+### LinkedIn · 1148 characters
+
+~~~text
+A snapshot and pipeline for tissue-specific gene expression meta-analysis in honey bees (Apis mellifera)
+
+The honey bee ( Apis mellifera ) is a pivotal species in both ecological and research contexts, serving as a model organism for studying complex social behavior and physiological processes. A critical aspect of understanding these complexities is the analysis of tissue-specific gene expression (TSGE), a challenging task due to the need to handle large bioinformatics data and manual tissue processing. In this study, we present a meta-analytic approach to investigate TSGE in A mellifera, harnessing various open-source bioinformatics packages. From an initial pool of 4349 samples and 12,398 loci, our rigorous analysis resulted in a snapshot of 731 samples and 177 loci, representing high-quality estimates of TSGE patterns.
+
+Implication: From 4349 samples and 12,398 loci, AMALGKIT processing retained 731 samples and 177 loci, released as a public July 2023 TSGE snapshot.
+
+Paper: https://danielarifriedman.com/works/Friedman2023SnapshotPipelineTissueSpecific047.html
+
+#Entomology #HoneyBees #ApisMellifera #TissueSpecificGeneExpression
+~~~
+
+### X · 261 characters
+
+~~~text
+A snapshot and pipeline for tissue-specific gene expression meta-analysis in honey bees (Apis mellifera)
+
+https://danielarifriedman.com/works/Friedman2023SnapshotPipelineTissueSpecific047.html
+
+#Entomology #HoneyBees #ApisMellifera #TissueSpecificGeneExpression
+~~~
+
+## Suggested hashtags
+
+#Entomology #HoneyBees #ApisMellifera #TissueSpecificGeneExpression
+
 ## Alt text
 
 - `papers/2023_HoneyBeeGeneExpression/images/cover.webp` — Cover page of A snapshot and pipeline for tissue-specific gene expression meta-analysis in honey bees (Apis mellifera)
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2023SnapshotPipelineTissueSpe
 
 ## Images
 
-- `papers/2023_HoneyBeeGeneExpression/images/cover.webp` — Cover page
-- `papers/2023_HoneyBeeGeneExpression/images/highlight-1.webp` — Highlight figure · page 3
-- `papers/2023_HoneyBeeGeneExpression/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2023_HoneyBeeGeneExpression/images/highlight-3.webp` — Highlight figure · page 7
-- `papers/2023_HoneyBeeGeneExpression/images/highlight-4.webp` — Highlight figure · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_HoneyBeeGeneExpression/images/cover.webp) — cover.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2023_HoneyBeeGeneExpression/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2023_HoneyBeeGeneExpression/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2023_HoneyBeeGeneExpression/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2023_HoneyBeeGeneExpression/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

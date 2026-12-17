@@ -18,19 +18,65 @@ Implication: The catalog establishes the Journal as a multi-format educational p
 Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html
 ```
 
+## Platform drafts
+
+### Bluesky · 253 characters
+
+~~~text
+Active Inference Journal — 500+ videos on Active Inference with transcripts
+
+The Active Inference Institute's primary educational output, hosted and produced by Friedman.
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html
+~~~
+
+### Mastodon · 422 characters
+
+~~~text
+Active Inference Journal — 500+ videos on Active Inference with transcripts
+
+The Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html
+
+#MediaTeaching #ActiveInference #FreeEnergyPrinciple #Livestreams
+~~~
+
+### LinkedIn · 638 characters
+
+~~~text
+Active Inference Journal — 500+ videos on Active Inference with transcripts
+
+The Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.
+
+Implication: The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html
+
+#MediaTeaching #ActiveInference #FreeEnergyPrinciple #Livestreams
+~~~
+
+### X · 253 characters
+
+~~~text
+Active Inference Journal — 500+ videos on Active Inference with transcripts
+
+The Active Inference Institute's primary educational output, hosted and produced by Friedman.
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching #ActiveInference #FreeEnergyPrinciple #Livestreams
+
 ## Alt text
 
 - `papers/2026_ActiveInferenceJournal/images/cover.webp` — Cover page of Active Inference Journal — 500+ videos on Active Inference with transcripts
-- `papers/2026_ActiveInferenceJournal/images/highlight-1.webp` — Figure from Active Inference Journal — 500+ videos on Active Inference with transcripts
-- `papers/2026_ActiveInferenceJournal/images/highlight-2.webp` — Figure from Active Inference Journal — 500+ videos on Active Inference with transcripts
-- `papers/2026_ActiveInferenceJournal/images/highlight-3.webp` — Figure from Active Inference Journal — 500+ videos on Active Inference with transcripts
 
 ## Images
 
-- `papers/2026_ActiveInferenceJournal/images/cover.webp` — Cover page
-- `papers/2026_ActiveInferenceJournal/images/highlight-1.webp` — Highlight figure
-- `papers/2026_ActiveInferenceJournal/images/highlight-2.webp` — Highlight figure
-- `papers/2026_ActiveInferenceJournal/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceJournal/images/cover.webp) — cover.webp
 
 ## Structured
 

@@ -20,21 +20,77 @@ Paper: https://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEn
 Code: https://github.com/docxology/active_inference
 ```
 
+## Platform drafts
+
+### Bluesky · 255 characters
+
+~~~text
+Active Inference & Behavior Engineering for Teams
+
+https://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html
+
+https://github.com/docxology/active_inference
+
+#ActiveInference #FreeEnergyPrinciple #RemoteTeams #Communication
+~~~
+
+### Mastodon · 462 characters
+
+~~~text
+Active Inference & Behavior Engineering for Teams
+
+Comprehensive frameworks for Teams should include various functionalities and structures in order to capture the broad range of affordances available for modern Remote Teams, including, but not limited to, synchronous & asynchronous communications, memes, geospatial maps, hardware/software use, and contact escalation.
+
+https://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html
+~~~
+
+### LinkedIn · 1244 characters
+
+~~~text
+Active Inference & Behavior Engineering for Teams
+
+Comprehensive frameworks for Teams should include various functionalities and structures in order to capture the broad range of affordances available for modern Remote Teams, including, but not limited to, synchronous & asynchronous communications, memes, geospatial maps, hardware/software use, and contact escalation. We suggest that Systems Engineering provides guidelines to define the functions of Ontologies, Narratives, Formal documents, and Tools (ONFT) within the context of the life cycle of any System of Interest. Following this ONFT assessment it is possible to break out to sub-systems levels and mechanistic analysis. In this paper we explore how a new generation of ONFT for Remote Teams could be based on Active Inference, a process theory related to the Free Energy Principle.
+
+Implication: The authors propose three classes of functional small teams by how members reduce uncertainty about each other: ontological, intimate-trust, and narrative alignment.
+
+Paper: https://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html
+
+Code: https://github.com/docxology/active_inference
+
+#ActiveInference #FreeEnergyPrinciple #RemoteTeams #Communication
+~~~
+
+### X · 255 characters
+
+~~~text
+Active Inference & Behavior Engineering for Teams
+
+https://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html
+
+https://github.com/docxology/active_inference
+
+#ActiveInference #FreeEnergyPrinciple #RemoteTeams #Communication
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FreeEnergyPrinciple #RemoteTeams #Communication
+
 ## Alt text
 
 - `papers/2020_BehaviorEngineering/images/cover.webp` — Cover page of Active Inference & Behavior Engineering for Teams
 - `papers/2020_BehaviorEngineering/images/highlight-1.webp` — Figure from Active Inference & Behavior Engineering for Teams, page 7
 - `papers/2020_BehaviorEngineering/images/highlight-2.webp` — Figure from Active Inference & Behavior Engineering for Teams, page 8
-- `papers/2020_BehaviorEngineering/images/highlight-3.webp` — Figure from Active Inference & Behavior Engineering for Teams, page 10
-- `papers/2020_BehaviorEngineering/images/highlight-4.webp` — Figure from Active Inference & Behavior Engineering for Teams, page 10
+- `papers/2020_BehaviorEngineering/images/highlight-3.webp` — Figure from Active Inference & Behavior Engineering for Teams, page 10 (image 1 of 2)
+- `papers/2020_BehaviorEngineering/images/highlight-4.webp` — Figure from Active Inference & Behavior Engineering for Teams, page 10 (image 2 of 2)
 
 ## Images
 
-- `papers/2020_BehaviorEngineering/images/cover.webp` — Cover page
-- `papers/2020_BehaviorEngineering/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2020_BehaviorEngineering/images/highlight-2.webp` — Highlight figure · page 8
-- `papers/2020_BehaviorEngineering/images/highlight-3.webp` — Highlight figure · page 10
-- `papers/2020_BehaviorEngineering/images/highlight-4.webp` — Highlight figure · page 10
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_BehaviorEngineering/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2020_BehaviorEngineering/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2020_BehaviorEngineering/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2020_BehaviorEngineering/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2020_BehaviorEngineering/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -18,6 +18,58 @@ Implication: Introduces GNN as a standardized method for describing cognitive mo
 Paper: https://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html
 ```
 
+## Platform drafts
+
+### Bluesky · 233 characters
+
+~~~text
+Generalized Notation Notation for Active Inference Models
+
+https://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html
+
+#ActiveInference #GenerativeModels #BayesianStatistics #HierarchicalCognitiveModels
+~~~
+
+### Mastodon · 459 characters
+
+~~~text
+Generalized Notation Notation for Active Inference Models
+
+This paper introduces Generalized Notation Notation (GNN), a novel approach to generative model representation that facilitates communication, understanding, and application of Active Inference across various domains.
+
+Paper: https://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html
+
+#ActiveInference #GenerativeModels #BayesianStatistics #HierarchicalCognitiveModels
+~~~
+
+### LinkedIn · 1033 characters
+
+~~~text
+Generalized Notation Notation for Active Inference Models
+
+This paper introduces Generalized Notation Notation (GNN), a novel approach to generative model representation that facilitates communication, understanding, and application of Active Inference across various domains. GNN complements the Active Inference Ontology as a flexible and expressive language for education and modeling, by providing a standardized method for describing cognitive models. In this paper we introduce GNN, and provide a Step-by-Step example of what GNN looks like in practice. We then explore "the Triple Play", a pragmatic approach to expressing GNN in linguistic, visual, and executable cognitive models.
+
+Implication: Introduces GNN as a standardized method for describing cognitive models that complements the Active Inference Ontology for education and modeling.
+
+Paper: https://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html
+
+#ActiveInference #GenerativeModels #BayesianStatistics #HierarchicalCognitiveModels
+~~~
+
+### X · 233 characters
+
+~~~text
+Generalized Notation Notation for Active Inference Models
+
+https://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html
+
+#ActiveInference #GenerativeModels #BayesianStatistics #HierarchicalCognitiveModels
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GenerativeModels #BayesianStatistics #HierarchicalCognitiveModels
+
 ## Alt text
 
 - `papers/2023_GNN/images/cover.webp` — Cover page of Generalized Notation Notation for Active Inference Models
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotati
 
 ## Images
 
-- `papers/2023_GNN/images/cover.webp` — Cover page
-- `papers/2023_GNN/images/highlight-1.webp` — Highlight figure · page 3
-- `papers/2023_GNN/images/highlight-2.webp` — Highlight figure · page 4
-- `papers/2023_GNN/images/highlight-3.webp` — Highlight figure · page 5
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_GNN/images/cover.webp) — cover.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2023_GNN/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2023_GNN/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2023_GNN/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

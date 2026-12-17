@@ -18,6 +18,58 @@ Implication: The essay argues that alternating 2→3 analytical and 4→3 genera
 Paper: https://danielarifriedman.com/works/Friedman2025CognitiveArtScienceToward016.html
 ```
 
+## Platform drafts
+
+### Bluesky · 160 characters
+
+~~~text
+On Cognitive Art & Science: Toward Wholeness From Both Sides
+
+https://danielarifriedman.com/works/Friedman2025CognitiveArtScienceToward016.html
+
+#ArtSynergetics
+~~~
+
+### Mastodon · 351 characters
+
+~~~text
+On Cognitive Art & Science: Toward Wholeness From Both Sides
+
+Positioning cognitive science as the systematic study of intra-action and cognitive art as its reflexive twin, this paper traces a bidirectional trajectory toward systemic wholeness.
+
+Paper: https://danielarifriedman.com/works/Friedman2025CognitiveArtScienceToward016.html
+
+#ArtSynergetics
+~~~
+
+### LinkedIn · 1294 characters
+
+~~~text
+On Cognitive Art & Science: Toward Wholeness From Both Sides
+
+Positioning cognitive science as the systematic study of intra-action and cognitive art as its reflexive twin, this paper traces a bidirectional trajectory toward systemic wholeness. Procedural craft (firstness) and conceptual articulation (secondness) co-evolve into adaptive intelligence (thirdness), as continuously audited by the observing niche that embeds, measures, and reinterprets those intelligences (fourthness). This four-fold schema maps onto concrete information architectures: from insect bodies, to cryptographically verifiable plain texts, on through variational Bayesian simulations approached from the Low Road of Active Inference. Alternating 2→3 analytical moves which compress past data into predictive structure, with 4→3 generative moves which open space for unknown futures – these systems are capable of balancing exploitation with exploration, measurement with meaning, and optimization with open-ended creativity.
+
+Implication: The essay argues that alternating 2→3 analytical and 4→3 generative moves lets systems balance exploitation with exploration and optimization with open-ended creativity.
+
+Paper: https://danielarifriedman.com/works/Friedman2025CognitiveArtScienceToward016.html
+
+#ArtSynergetics
+~~~
+
+### X · 160 characters
+
+~~~text
+On Cognitive Art & Science: Toward Wholeness From Both Sides
+
+https://danielarifriedman.com/works/Friedman2025CognitiveArtScienceToward016.html
+
+#ArtSynergetics
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics
+
 ## Alt text
 
 - `papers/2025_CognitiveArtScience/images/cover.webp` — Cover page of On Cognitive Art & Science: Toward Wholeness From Both Sides
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2025CognitiveArtScienceToward
 
 ## Images
 
-- `papers/2025_CognitiveArtScience/images/cover.webp` — Cover page
-- `papers/2025_CognitiveArtScience/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2025_CognitiveArtScience/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2025_CognitiveArtScience/images/highlight-3.webp` — Page screenshot · page 3
-- `papers/2025_CognitiveArtScience/images/highlight-4.webp` — Page screenshot · page 5
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_CognitiveArtScience/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2025_CognitiveArtScience/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_CognitiveArtScience/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 3](https://github.com/docxology/docxology/blob/main/papers/2025_CognitiveArtScience/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 5](https://github.com/docxology/docxology/blob/main/papers/2025_CognitiveArtScience/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

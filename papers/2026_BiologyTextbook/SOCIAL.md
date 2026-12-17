@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026IntroductionBiologyGenera
 Code: https://github.com/docxology/biology_textbook
 ```
 
+## Platform drafts
+
+### Bluesky · 213 characters
+
+~~~text
+Introduction to Biology: A Generative Approach
+
+https://danielarifriedman.com/works/Friedman2026IntroductionBiologyGenerativeApproach117.html
+
+https://github.com/docxology/biology_textbook
+
+#Computational #Biology
+~~~
+
+### Mastodon · 469 characters
+
+~~~text
+Introduction to Biology: A Generative Approach
+
+Introduction to Biology: A Generative Approach is an open biology textbook with forty-four chapters, ranging from systems science and chemical foundations through cells, metabolism, genetics, microbiology, physiology, evolution, and ecology.
+
+Paper: https://danielarifriedman.com/works/Friedman2026IntroductionBiologyGenerativeApproach117.html
+
+Code: https://github.com/docxology/biology_textbook
+
+#Computational #Biology
+~~~
+
+### LinkedIn · 1248 characters
+
+~~~text
+Introduction to Biology: A Generative Approach
+
+Introduction to Biology: A Generative Approach is an open biology textbook with forty-four chapters, ranging from systems science and chemical foundations through cells, metabolism, genetics, microbiology, physiology, evolution, and ecology. Organized as Unit 0 plus Units I–X, the text presents biology as an evidence-grounded discipline in which mechanisms, measurements, and simple models are developed together, so readers can move between narrative explanation and the quantitative constraints that shape biological claims. Five recurring themes—evolution, information, structure and function, systems and emergence, and the cell—provide orientation across scales and align with mainstream undergraduate biology competencies; Unit 0 adds an optional systems, historical, and philosophical lens without replacing the traditional molecular-to-ecological sequence.
+
+Implication: The book covers introductory biology in a systems unit plus Units I-X with 44 core chapters, plus optional laboratories and question banks.
+
+Paper: https://danielarifriedman.com/works/Friedman2026IntroductionBiologyGenerativeApproach117.html
+
+Code: https://github.com/docxology/biology_textbook
+
+#Computational #Biology
+~~~
+
+### X · 213 characters
+
+~~~text
+Introduction to Biology: A Generative Approach
+
+https://danielarifriedman.com/works/Friedman2026IntroductionBiologyGenerativeApproach117.html
+
+https://github.com/docxology/biology_textbook
+
+#Computational #Biology
+~~~
+
+## Suggested hashtags
+
+#Computational #Biology
+
 ## Alt text
 
 - `papers/2026_BiologyTextbook/images/cover.webp` — Cover page of Introduction to Biology: A Generative Approach
@@ -30,11 +90,11 @@ Code: https://github.com/docxology/biology_textbook
 
 ## Images
 
-- `papers/2026_BiologyTextbook/images/cover.webp` — Cover page
-- `papers/2026_BiologyTextbook/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_BiologyTextbook/images/highlight-2.webp` — Highlight figure · page 74
-- `papers/2026_BiologyTextbook/images/highlight-3.webp` — Highlight figure · page 81
-- `papers/2026_BiologyTextbook/images/highlight-4.webp` — Highlight figure · page 83
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_BiologyTextbook/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_BiologyTextbook/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 74](https://github.com/docxology/docxology/blob/main/papers/2026_BiologyTextbook/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 81](https://github.com/docxology/docxology/blob/main/papers/2026_BiologyTextbook/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 83](https://github.com/docxology/docxology/blob/main/papers/2026_BiologyTextbook/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

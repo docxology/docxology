@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticO
 Code: https://github.com/docxology/ActiveInferenceSynthetic
 ```
 
+## Platform drafts
+
+### Bluesky · 257 characters
+
+~~~text
+Active Inference -- A Synthetic Overview
+
+Public distribution 0.6.1 of Active Inference -- A Synthetic Overview.
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html
+
+https://github.com/docxology/ActiveInferenceSynthetic
+~~~
+
+### Mastodon · 484 characters
+
+~~~text
+Active Inference -- A Synthetic Overview
+
+Public distribution 0.6.1 of Active Inference -- A Synthetic Overview. This successor archives the revised 28-page paper, complete twenty-minute Daniel lecture, linked slides, English captions, current repository source archive, frozen lecture replay inputs and verification metadata.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html
+
+Code: https://github.com/docxology/ActiveInferenceSynthetic
+~~~
+
+### LinkedIn · 939 characters
+
+~~~text
+Active Inference -- A Synthetic Overview
+
+Public distribution 0.6.1 of Active Inference -- A Synthetic Overview. This successor archives the revised 28-page paper, complete twenty-minute Daniel lecture, linked slides, English captions, current repository source archive, frozen lecture replay inputs and verification metadata. Scientific package/manuscript version remains 0.5.0; the paper and lecture preserve the verified edition_v15 teaching-release bytes. Documentation is updated throughout the public repository.
+
+Implication: Variational free energy minimization reproduces exact Bayesian posteriors on finite categorical models while bounding surprisal from above by the posterior KL gap.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html
+
+Code: https://github.com/docxology/ActiveInferenceSynthetic
+
+#ActiveInference #FreeEnergyPrinciple #BayesianMechanics #NonEquilibriumSteadyState
+~~~
+
+### X · 257 characters
+
+~~~text
+Active Inference -- A Synthetic Overview
+
+Public distribution 0.6.1 of Active Inference -- A Synthetic Overview.
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html
+
+https://github.com/docxology/ActiveInferenceSynthetic
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FreeEnergyPrinciple #BayesianMechanics #NonEquilibriumSteadyState
+
 ## Alt text
 
 - `papers/2026_ActiveInferenceSynthetic/images/cover.webp` — Cover page of Active Inference -- A Synthetic Overview
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/ActiveInferenceSynthetic
 
 ## Images
 
-- `papers/2026_ActiveInferenceSynthetic/images/cover.webp` — Cover page
-- `papers/2026_ActiveInferenceSynthetic/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ActiveInferenceSynthetic/images/highlight-2.webp` — Page screenshot · page 14
-- `papers/2026_ActiveInferenceSynthetic/images/highlight-3.webp` — Page screenshot · page 28
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceSynthetic/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceSynthetic/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceSynthetic/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 28](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceSynthetic/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

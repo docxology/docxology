@@ -31,7 +31,7 @@ RUNTIME_FILES = (
 @pytest.fixture(scope="module")
 def breadcrumb_site(tmp_path_factory):
     directory = tmp_path_factory.mktemp("work-breadcrumb-site")
-    for name in (*ROUTES, "questions.html", *RUNTIME_FILES):
+    for name in (*ROUTES, "questions.html", "papers/2026_Rikishi/bundle.json", *RUNTIME_FILES):
         target = directory / name
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(REPO_ROOT / name, target)
@@ -139,3 +139,44 @@ def test_mobile_question_jump_keeps_the_next_heading_below_the_breadcrumb(
         assert crumb["y"] + crumb["height"] <= heading["y"] < 844 - heading["height"]
     finally:
         page.close()
+
+
+def test_kit_loads_on_demand_and_copies_exact_post_and_alt(breadcrumb_site, breadcrumb_browser):
+    import json
+
+    from playwright.sync_api import expect
+
+    bundle = json.loads((REPO_ROOT / "papers/2026_Rikishi/bundle.json").read_text())
+    context = breadcrumb_browser.new_context(
+        viewport={"width": 360, "height": 800},
+        permissions=["clipboard-read", "clipboard-write"],
+        service_workers="block",
+    )
+    try:
+        context.route(
+            "**/*",
+            lambda route: route.continue_()
+            if route.request.url.startswith(breadcrumb_site + "/")
+            else route.abort(),
+        )
+        page = context.new_page()
+        requests = []
+        page.on("request", lambda request: requests.append(request.url))
+        page.goto(f"{breadcrumb_site}/{ROUTES[0]}#share")
+        kit = page.locator("#share")
+        assert not any(url.endswith("/bundle.json") for url in requests)
+        kit.get_by_text("Preview and copy posts", exact=True).click()
+        expect(kit.locator(".social-drafts details")).to_have_count(5)
+        kit.locator(".social-drafts summary").filter(has_text="X ·").click()
+        kit.get_by_role("button", name="Copy X post").click()
+        expect(kit.get_by_text("Copied", exact=True)).to_be_visible()
+        assert page.evaluate("navigator.clipboard.readText()") == bundle["social"]["platforms"]["x"]
+        kit.get_by_text("Images and alt text", exact=True).click()
+        button = kit.get_by_role("button", name="Copy alt text for cover.webp")
+        button.click()
+        expect(kit.locator(".social-drafts details").last.locator("button").first).to_have_text("Copied")
+        alt = bundle["social"]["alt_text"][bundle["media"]["cover"]["path"]]
+        assert page.evaluate("navigator.clipboard.readText()") == alt
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+    finally:
+        context.close()

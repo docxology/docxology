@@ -25,6 +25,7 @@ from docxology_tools.paper_media import (  # noqa: E402
     HIGHLIGHT_MAX_EDGE,
     MEDIA_MAX_BYTES,
     PAPER_MEDIA_SCHEMA_VERSION,
+    _source_page,
     build_paper_media,
     check_paper_media,
 )
@@ -231,6 +232,10 @@ def test_no_pdf_falls_back_to_work_cover_and_figure_thumbs(tmp_path):
                         "thumbs": [
                             {
                                 "path": "assets/work-figures/Friedman2020Fallback001-1.webp",
+                                "source": "papers/2020_Fallback/images/cover.webp",
+                            },
+                            {
+                                "path": "assets/work-figures/Friedman2020Fallback001-1.webp",
                                 "source": "papers/2020_Fallback/images/page7_img1.png",
                             }
                         ],
@@ -310,3 +315,8 @@ def test_check_detects_image_drift_and_exits_one(tmp_path):
     with pytest.raises(SystemExit) as excinfo:
         builder.main(["--check"], repo_root=root)
     assert excinfo.value.code == 1
+
+
+def test_figure_number_does_not_identify_a_manuscript_page():
+    assert _source_page("Figure1_agent.png") is None
+    assert _source_page("page_7_figure3.png") == 7

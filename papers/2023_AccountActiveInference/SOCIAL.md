@@ -18,13 +18,69 @@ Implication: The author argues Active Inference's breadth rests on a first-princ
 Paper: https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html
 ```
 
+## Platform drafts
+
+### Bluesky · 219 characters
+
+~~~text
+An Account of Active Inference Modeling
+
+This report provides a single-page account of Active Inference modeling.
+
+https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html
+
+#ActiveInference
+~~~
+
+### Mastodon · 329 characters
+
+~~~text
+An Account of Active Inference Modeling
+
+This report provides a single-page account of Active Inference modeling. This report was written entirely by hand without any synthetic computational-linguistic intelligences.
+
+Paper: https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html
+
+#ActiveInference
+~~~
+
+### LinkedIn · 647 characters
+
+~~~text
+An Account of Active Inference Modeling
+
+This report provides a single-page account of Active Inference modeling. This report was written entirely by hand without any synthetic computational-linguistic intelligences. Thank you to the learners, interns, and participants of the Active Inference Institute to whom I've mostly learned from.
+
+Implication: The author argues Active Inference's breadth rests on a first-principles scale-free approach rather than a scheme specific to cognitive systems: it can say more because it says less.
+
+Paper: https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html
+
+#ActiveInference
+~~~
+
+### X · 219 characters
+
+~~~text
+An Account of Active Inference Modeling
+
+This report provides a single-page account of Active Inference modeling.
+
+https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html
+
+#ActiveInference
+~~~
+
+## Suggested hashtags
+
+#ActiveInference
+
 ## Alt text
 
 - `papers/2023_AccountActiveInference/images/cover.webp` — Cover page of An Account of Active Inference Modeling
 
 ## Images
 
-- `papers/2023_AccountActiveInference/images/cover.webp` — Cover page
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_AccountActiveInference/images/cover.webp) — cover.webp
 
 ## Structured
 

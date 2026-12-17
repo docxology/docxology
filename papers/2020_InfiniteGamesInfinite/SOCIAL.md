@@ -18,17 +18,67 @@ Implication: Introduces the term Instantaneous Remote Teams (IRT) for rapidly fo
 Paper: https://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html
 ```
 
+## Platform drafts
+
+### Bluesky · 202 characters
+
+~~~text
+Infinite Games for Infinite Teams
+
+https://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html
+
+#CognitiveSecurity #InfiniteGames #InstantaneousRemoteTeams #ComplexAdaptiveSystems
+~~~
+
+### Mastodon · 431 characters
+
+~~~text
+Infinite Games for Infinite Teams
+
+Infinite Games for Infinite Teams was published by and in response to the DARPA Polyplexus Citizen Incubator: “Inventing a Remote Culture to Deal with Pandemics”, and was done so with the intent of discussing the questions outlined below. How are global online narratives constructed and received in 2020?
+
+Paper: https://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html
+~~~
+
+### LinkedIn · 855 characters
+
+~~~text
+Infinite Games for Infinite Teams
+
+Infinite Games for Infinite Teams was published by and in response to the DARPA Polyplexus Citizen Incubator: “Inventing a Remote Culture to Deal with Pandemics”, and was done so with the intent of discussing the questions outlined below. How are global online narratives constructed and received in 2020? Why are the processes of narrative design and culture production so important for security and governance? What is possible now or soon that was not possible before?
+
+Implication: Introduces the term Instantaneous Remote Teams (IRT) for rapidly formed online-native teams, described as essential for institutional function and resilience.
+
+Paper: https://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html
+
+#CognitiveSecurity #InfiniteGames #InstantaneousRemoteTeams #ComplexAdaptiveSystems
+~~~
+
+### X · 202 characters
+
+~~~text
+Infinite Games for Infinite Teams
+
+https://danielarifriedman.com/works/Friedman2020InfiniteGamesInfiniteTeams149.html
+
+#CognitiveSecurity #InfiniteGames #InstantaneousRemoteTeams #ComplexAdaptiveSystems
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #InfiniteGames #InstantaneousRemoteTeams #ComplexAdaptiveSystems
+
 ## Alt text
 
 - `papers/2020_InfiniteGamesInfinite/images/cover.webp` — Cover page of Infinite Games for Infinite Teams
-- `papers/2020_InfiniteGamesInfinite/images/highlight-1.webp` — Figure from Infinite Games for Infinite Teams, page 14
-- `papers/2020_InfiniteGamesInfinite/images/highlight-2.webp` — Figure from Infinite Games for Infinite Teams, page 14
+- `papers/2020_InfiniteGamesInfinite/images/highlight-1.webp` — Figure from Infinite Games for Infinite Teams, page 14 (image 1 of 2)
+- `papers/2020_InfiniteGamesInfinite/images/highlight-2.webp` — Figure from Infinite Games for Infinite Teams, page 14 (image 2 of 2)
 
 ## Images
 
-- `papers/2020_InfiniteGamesInfinite/images/cover.webp` — Cover page
-- `papers/2020_InfiniteGamesInfinite/images/highlight-1.webp` — Highlight figure · page 14
-- `papers/2020_InfiniteGamesInfinite/images/highlight-2.webp` — Highlight figure · page 14
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_InfiniteGamesInfinite/images/cover.webp) — cover.webp
+- [Highlight figure · page 14](https://github.com/docxology/docxology/blob/main/papers/2020_InfiniteGamesInfinite/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 14](https://github.com/docxology/docxology/blob/main/papers/2020_InfiniteGamesInfinite/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

@@ -18,19 +18,65 @@ Implication: The museum record identifies The Cranial Letter 70(4), dated Novemb
 Paper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html
 ```
 
+## Platform drafts
+
+### Bluesky · 297 characters
+
+~~~text
+Osteopathy and the Variable Variability of Health
+
+A 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.
+
+https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html
+~~~
+
+### Mastodon · 370 characters
+
+~~~text
+Osteopathy and the Variable Variability of Health
+
+A 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.
+
+Paper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html
+
+#GeneticsBiomedical #Osteopathy #CranialField #HealthVariability
+~~~
+
+### LinkedIn · 520 characters
+
+~~~text
+Osteopathy and the Variable Variability of Health
+
+A 2017 article listed in The Cranial Letter Volume 70, Number 4, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.
+
+Implication: The museum record identifies The Cranial Letter 70(4), dated November 2017, 23 pages, and published by the Osteopathic Cranial Academy.
+
+Paper: https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html
+
+#GeneticsBiomedical #Osteopathy #CranialField #HealthVariability
+~~~
+
+### X · 208 characters
+
+~~~text
+Osteopathy and the Variable Variability of Health
+
+https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html
+
+#GeneticsBiomedical #Osteopathy #CranialField #HealthVariability
+~~~
+
+## Suggested hashtags
+
+#GeneticsBiomedical #Osteopathy #CranialField #HealthVariability
+
 ## Alt text
 
 - `papers/2017_OsteopathyVariableVariability/images/cover.webp` — Cover page of Osteopathy and the Variable Variability of Health
-- `papers/2017_OsteopathyVariableVariability/images/highlight-1.webp` — Figure from Osteopathy and the Variable Variability of Health
-- `papers/2017_OsteopathyVariableVariability/images/highlight-2.webp` — Figure from Osteopathy and the Variable Variability of Health
-- `papers/2017_OsteopathyVariableVariability/images/highlight-3.webp` — Figure from Osteopathy and the Variable Variability of Health
 
 ## Images
 
-- `papers/2017_OsteopathyVariableVariability/images/cover.webp` — Cover page
-- `papers/2017_OsteopathyVariableVariability/images/highlight-1.webp` — Highlight figure
-- `papers/2017_OsteopathyVariableVariability/images/highlight-2.webp` — Highlight figure
-- `papers/2017_OsteopathyVariableVariability/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2017_OsteopathyVariableVariability/images/cover.webp) — cover.webp
 
 ## Structured
 

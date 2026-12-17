@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026IronLineComparingRecorded
 Code: https://github.com/docxology/iron_line
 ```
 
+## Platform drafts
+
+### Bluesky · 270 characters
+
+~~~text
+The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets
+
+A reviewer of a recovery exercise needs to see which recorded outcomes meet the targets for a named disruption.
+
+https://danielarifriedman.com/works/Friedman2026IronLineComparingRecorded256.html
+~~~
+
+### Mastodon · 484 characters
+
+~~~text
+The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets
+
+A reviewer of a recovery exercise needs to see which recorded outcomes meet the targets for a named disruption. Iron takes a scenario, the exercise records, and an explicit review date.
+
+Paper: https://danielarifriedman.com/works/Friedman2026IronLineComparingRecorded256.html
+
+Code: https://github.com/docxology/iron_line
+
+#Computational #DocumentedRecovery #ScenarioBoundExercises #RecordedTargetComparisons
+~~~
+
+### LinkedIn · 1053 characters
+
+~~~text
+The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets
+
+A reviewer of a recovery exercise needs to see which recorded outcomes meet the targets for a named disruption. Iron takes a scenario, the exercise records, and an explicit review date. Its Python command compares the declared procedure and environment, measured restoration time, recovery-point gap and required outcomes for each episode. It produces a JSON report that preserves every episode and the reasons for findings, including misses, incomplete material, and expired or mismatched records.
+
+Implication: In the synthetic teaching declaration, an earlier episode restoring in 2,400 s against a 1,800 s limit (+600 s) is a target miss, while a later 1,200 s restoration (-600 s) with a 600 s recovery-point gap (-300 s) is within declared targets.
+
+Paper: https://danielarifriedman.com/works/Friedman2026IronLineComparingRecorded256.html
+
+Code: https://github.com/docxology/iron_line
+
+#Computational #DocumentedRecovery #ScenarioBoundExercises #RecordedTargetComparisons
+~~~
+
+### X · 270 characters
+
+~~~text
+The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets
+
+A reviewer of a recovery exercise needs to see which recorded outcomes meet the targets for a named disruption.
+
+https://danielarifriedman.com/works/Friedman2026IronLineComparingRecorded256.html
+~~~
+
+## Suggested hashtags
+
+#Computational #DocumentedRecovery #ScenarioBoundExercises #RecordedTargetComparisons
+
 ## Alt text
 
 - `papers/2026_IronLine/images/cover.webp` — Cover page of The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets
@@ -28,9 +84,9 @@ Code: https://github.com/docxology/iron_line
 
 ## Images
 
-- `papers/2026_IronLine/images/cover.webp` — Cover page
-- `papers/2026_IronLine/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_IronLine/images/highlight-2.webp` — Highlight figure · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_IronLine/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_IronLine/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_IronLine/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

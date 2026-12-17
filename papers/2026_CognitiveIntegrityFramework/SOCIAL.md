@@ -18,6 +18,52 @@ Implication: Ablation identified the Invariants module as the highest-marginal-c
 Paper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html
 ```
 
+## Platform drafts
+
+### Bluesky · 254 characters
+
+~~~text
+Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)
+
+https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html
+~~~
+
+### Mastodon · 437 characters
+
+~~~text
+Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)
+
+This paper presents the computational validation of the Cognitive Integrity Framework (CIF) whose formal foundations are established in Part 1 (DOI: 10.5281/zenodo.18364119).
+
+Paper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html
+~~~
+
+### LinkedIn · 1305 characters
+
+~~~text
+Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)
+
+This paper presents the computational validation of the Cognitive Integrity Framework (CIF) whose formal foundations are established in Part 1 (DOI: 10.5281/zenodo.18364119). We implement the CIF defense suite --- cognitive firewalls, belief sandboxes, tripwires, drift and anomaly scoring, trust calculus with bounded delegation, provenance tracking, and Byzantine-tolerant consensus --- and evaluate it on an integrated 1,475-item attack corpus spanning fifteen categories, together with a 120-item benign corpus whose harder half carries attack-adjacent vocabulary. Multi-tier evaluation. Real pipeline evaluation across 30 seeds yields a mean detection rate of 86.3% (95% CI 85.5%-87.1%) at an 18.5% false-positive rate on the Claude Code architecture, measured on an injection-only 100-sample-per-seed arm.
+
+Implication: Ablation identified the Invariants module as the highest-marginal-contribution component (delta TPR = -0.650 when removed, 73% of pipeline detection).
+
+Paper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html
+
+#CognitiveSecurity #MultiagentSystems #AISafety #PromptInjection
+~~~
+
+### X · 254 characters
+
+~~~text
+Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)
+
+https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkComputational213.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #MultiagentSystems #AISafety #PromptInjection
+
 ## Alt text
 
 - `papers/2026_CognitiveIntegrityFramework/images/cover.webp` — Cover page of Cognitive Integrity Framework: Computational Validation and Empirical Analysis (Part 2 of 3: Implementation, Empirical Analysis, and Adversarial Evaluation)
@@ -28,11 +74,11 @@ Paper: https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFramewo
 
 ## Images
 
-- `papers/2026_CognitiveIntegrityFramework/images/cover.webp` — Cover page
-- `papers/2026_CognitiveIntegrityFramework/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_CognitiveIntegrityFramework/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2026_CognitiveIntegrityFramework/images/highlight-3.webp` — Page screenshot · page 70
-- `papers/2026_CognitiveIntegrityFramework/images/highlight-4.webp` — Page screenshot · page 140
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrityFramework/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrityFramework/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrityFramework/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 70](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrityFramework/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 140](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveIntegrityFramework/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

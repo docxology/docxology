@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery2
 Code: https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery
 ```
 
+## Platform drafts
+
+### Bluesky · 291 characters
+
+~~~text
+Experimental identification under incomplete compliance and confounding
+
+Two simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a treatment effect.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html
+~~~
+
+### Mastodon · 460 characters
+
+~~~text
+Experimental identification under incomplete compliance and confounding
+
+Two simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a treatment effect.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### LinkedIn · 643 characters
+
+~~~text
+Experimental identification under incomplete compliance and confounding
+
+Two simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a treatment effect.
+
+Implication: Under stress the audit increased estimated graph classification loss by 0.01758 (paired standard error 0.01691). A more accurate audit reversed the estimated direction.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### X · 226 characters
+
+~~~text
+Experimental identification under incomplete compliance and confounding
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html
+
+https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+
 ## Alt text
 
 - `papers/2026_GNNDomainCausalDiscovery/images/cover.webp` — Cover page of Experimental identification under incomplete compliance and confounding
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery
 
 ## Images
 
-- `papers/2026_GNNDomainCausalDiscovery/images/cover.webp` — Cover page
-- `papers/2026_GNNDomainCausalDiscovery/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNDomainCausalDiscovery/images/highlight-2.webp` — Page screenshot · page 11
-- `papers/2026_GNNDomainCausalDiscovery/images/highlight-3.webp` — Page screenshot · page 22
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCausalDiscovery/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCausalDiscovery/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCausalDiscovery/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCausalDiscovery/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

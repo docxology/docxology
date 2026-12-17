@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger22
 Code: https://github.com/docxology/violet_line_public
 ```
 
+## Platform drafts
+
+### Bluesky · 284 characters
+
+~~~text
+Violet Line: Reviewing Records of Affected-Party Consent
+
+Violet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review.
+
+https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html
+~~~
+
+### Mastodon · 471 characters
+
+~~~text
+Violet Line: Reviewing Records of Affected-Party Consent
+
+Violet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day.
+
+Paper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html
+
+Code: https://github.com/docxology/violet_line_public
+
+#ActiveInference #Consent #AffectedParties #ResearchEthics
+~~~
+
+### LinkedIn · 794 characters
+
+~~~text
+Violet Line: Reviewing Records of Affected-Party Consent
+
+Violet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage.
+
+Implication: Removing party B’s statement leaves a gap in the declared roster and changes the worked example to UNACCOUNTED.
+
+Paper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html
+
+Code: https://github.com/docxology/violet_line_public
+
+#ActiveInference #Consent #AffectedParties #ResearchEthics
+~~~
+
+### X · 246 characters
+
+~~~text
+Violet Line: Reviewing Records of Affected-Party Consent
+
+https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html
+
+https://github.com/docxology/violet_line_public
+
+#ActiveInference #Consent #AffectedParties #ResearchEthics
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Consent #AffectedParties #ResearchEthics
+
 ## Alt text
 
 - `papers/2026_VioletLine/images/cover.webp` — Cover page of Violet Line: Reviewing Records of Affected-Party Consent
@@ -30,11 +88,11 @@ Code: https://github.com/docxology/violet_line_public
 
 ## Images
 
-- `papers/2026_VioletLine/images/cover.webp` — Cover page
-- `papers/2026_VioletLine/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_VioletLine/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2026_VioletLine/images/highlight-3.webp` — Page screenshot · page 6
-- `papers/2026_VioletLine/images/highlight-4.webp` — Page screenshot · page 12
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_VioletLine/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_VioletLine/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_VioletLine/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_VioletLine/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_VioletLine/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

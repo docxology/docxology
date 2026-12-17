@@ -20,21 +20,79 @@ Paper: https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGenerat
 Code: https://github.com/docxology/template_autopoiesis
 ```
 
+## Platform drafts
+
+### Bluesky · 242 characters
+
+~~~text
+Autopoietic Project Generation
+
+https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html
+
+https://github.com/docxology/template_autopoiesis
+
+#Computational #Autopoiesis #CombinatoricGrammar #DeterministicGeneration
+~~~
+
+### Mastodon · 441 characters
+
+~~~text
+Autopoietic Project Generation
+
+template_autopoiesis is a combinatoric grammar that deterministically generates whole runnable projects — not files or snippets, but complete, independently testable child repositories with their own kernel source, tests, analysis entry point, and manuscript.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html
+
+Code: https://github.com/docxology/template_autopoiesis
+~~~
+
+### LinkedIn · 1191 characters
+
+~~~text
+Autopoietic Project Generation
+
+template_autopoiesis is a combinatoric grammar that deterministically generates whole runnable projects — not files or snippets, but complete, independently testable child repositories with their own kernel source, tests, analysis entry point, and manuscript. A single integer seed plus a grammar of orthogonal slots (primitive domain, analytical track, section set, and three presentation/provenance slots) selects one child from a combinatoric product space of 360 nominal (45 content-distinct) configurations, via a SHA-256 digest of the seed and slot identity — with no random-number generator anywhere in the expansion path. Project generators routinely claim completeness, determinism, and traceability without making any of the three independently checkable.
+
+Implication: The grammar's nominal product space is 360 cells but only 45 are effective once the 3 presentation/sealing reserved slots are excluded; both are reported.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html
+
+Code: https://github.com/docxology/template_autopoiesis
+
+#Computational #Autopoiesis #CombinatoricGrammar #DeterministicGeneration
+~~~
+
+### X · 242 characters
+
+~~~text
+Autopoietic Project Generation
+
+https://danielarifriedman.com/works/Friedman2026AutopoieticProjectGeneration185.html
+
+https://github.com/docxology/template_autopoiesis
+
+#Computational #Autopoiesis #CombinatoricGrammar #DeterministicGeneration
+~~~
+
+## Suggested hashtags
+
+#Computational #Autopoiesis #CombinatoricGrammar #DeterministicGeneration
+
 ## Alt text
 
 - `papers/2026_AutopoieticProjectGeneration/images/cover.webp` — Cover page of Autopoietic Project Generation
 - `papers/2026_AutopoieticProjectGeneration/images/highlight-1.webp` — Figure from Autopoietic Project Generation, page 1
-- `papers/2026_AutopoieticProjectGeneration/images/highlight-2.webp` — Figure from Autopoietic Project Generation, page 9
-- `papers/2026_AutopoieticProjectGeneration/images/highlight-3.webp` — Figure from Autopoietic Project Generation, page 9
+- `papers/2026_AutopoieticProjectGeneration/images/highlight-2.webp` — Figure from Autopoietic Project Generation, page 9 (image 1 of 2)
+- `papers/2026_AutopoieticProjectGeneration/images/highlight-3.webp` — Figure from Autopoietic Project Generation, page 9 (image 2 of 2)
 - `papers/2026_AutopoieticProjectGeneration/images/highlight-4.webp` — Figure from Autopoietic Project Generation, page 10
 
 ## Images
 
-- `papers/2026_AutopoieticProjectGeneration/images/cover.webp` — Cover page
-- `papers/2026_AutopoieticProjectGeneration/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_AutopoieticProjectGeneration/images/highlight-2.webp` — Highlight figure · page 9
-- `papers/2026_AutopoieticProjectGeneration/images/highlight-3.webp` — Highlight figure · page 9
-- `papers/2026_AutopoieticProjectGeneration/images/highlight-4.webp` — Highlight figure · page 10
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_AutopoieticProjectGeneration/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_AutopoieticProjectGeneration/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_AutopoieticProjectGeneration/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_AutopoieticProjectGeneration/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2026_AutopoieticProjectGeneration/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

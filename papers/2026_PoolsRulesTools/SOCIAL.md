@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate19
 Code: https://github.com/docxology/template_pools_rules_tools
 ```
 
+## Platform drafts
+
+### Bluesky · 292 characters
+
+~~~text
+Pools, Rules, and Tools: A Template-Integrated Resource Architecture
+
+https://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate190.html
+
+https://github.com/docxology/template_pools_rules_tools
+
+#ActiveInference #ResearchSoftwareEngineering #MonorepoArchitecture #Reproducibility
+~~~
+
+### Mastodon · 292 characters
+
+~~~text
+Pools, Rules, and Tools: A Template-Integrated Resource Architecture
+
+https://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate190.html
+
+https://github.com/docxology/template_pools_rules_tools
+
+#ActiveInference #ResearchSoftwareEngineering #MonorepoArchitecture #Reproducibility
+~~~
+
+### LinkedIn · 1337 characters
+
+~~~text
+Pools, Rules, and Tools: A Template-Integrated Resource Architecture
+
+Research software repositories in monorepo configurations accumulate three categories of shared resources that individual projects must consume without re-implementing discovery logic: data pools (bibliographies, contacts, datasets), governance rules (style guides, coverage thresholds, citation schemas), and executable tools (code executors, validators, skill invocations). Without a canonical integration pattern, projects either duplicate discovery logic or silently ignore resources that fail to load — both outcomes degrade reproducibility and collaborative cohesion [Wilson et al 2014, Taschuk and Wilson, 2017]. This paper presents template_pools_rules_tools, a meta-project exemplar that demonstrates how a single project can programmatically discover, validate, and exercise all three resource categories with zero tight coupling to any specific resource instance.
+
+Implication: In a representative run, the integration demo loaded 3 fonds, validated 2 rule sets, discovered 3 tools and processed 8 bibliography entries.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate190.html
+
+Code: https://github.com/docxology/template_pools_rules_tools
+
+#ActiveInference #ResearchSoftwareEngineering #MonorepoArchitecture #Reproducibility
+~~~
+
+### X · 206 characters
+
+~~~text
+Pools, Rules, and Tools: A Template-Integrated Resource Architecture
+
+https://danielarifriedman.com/works/Friedman2026PoolsRulesToolsTemplate190.html
+
+https://github.com/docxology/template_pools_rules_tools
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #ResearchSoftwareEngineering #MonorepoArchitecture #Reproducibility
+
 ## Alt text
 
 - `papers/2026_PoolsRulesTools/images/cover.webp` — Cover page of Pools, Rules, and Tools: A Template-Integrated Resource Architecture
@@ -30,11 +86,11 @@ Code: https://github.com/docxology/template_pools_rules_tools
 
 ## Images
 
-- `papers/2026_PoolsRulesTools/images/cover.webp` — Cover page
-- `papers/2026_PoolsRulesTools/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_PoolsRulesTools/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2026_PoolsRulesTools/images/highlight-3.webp` — Highlight figure · page 8
-- `papers/2026_PoolsRulesTools/images/highlight-4.webp` — Highlight figure · page 11
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_PoolsRulesTools/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_PoolsRulesTools/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_PoolsRulesTools/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_PoolsRulesTools/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_PoolsRulesTools/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

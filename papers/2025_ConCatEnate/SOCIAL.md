@@ -11,12 +11,58 @@
 ```text
 Con-cat-enate: emulation of Cat Hippocampus
 
-Updated added a number of pages at the start (from page 2) that describes the entire system and whats missing apologies for not giving this overview of what would happen given those missing parts and the purpose of demo0.01 which substitute those parts to see whether the break down of the 10 miliscond to (longer period) with each handwritten sim, does stack chems as mentioned; and thus imply… Con-cat-enate: emulation of Cat Hippocampus is a Paper in the Computational domain.
-
 Implication: The authors state the document's purpose is only to justify the proposed flow, which is a posit testable only once its components exist.
 
 Paper: https://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html
 ```
+
+## Platform drafts
+
+### Bluesky · 194 characters
+
+~~~text
+Con-cat-enate: emulation of Cat Hippocampus
+
+https://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html
+
+#Computational #CatHippocampusEmulation #BehavioralCYCDrivers #ChemPool
+~~~
+
+### Mastodon · 194 characters
+
+~~~text
+Con-cat-enate: emulation of Cat Hippocampus
+
+https://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html
+
+#Computational #CatHippocampusEmulation #BehavioralCYCDrivers #ChemPool
+~~~
+
+### LinkedIn · 352 characters
+
+~~~text
+Con-cat-enate: emulation of Cat Hippocampus
+
+Implication: The authors state the document's purpose is only to justify the proposed flow, which is a posit testable only once its components exist.
+
+Paper: https://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html
+
+#Computational #CatHippocampusEmulation #BehavioralCYCDrivers #ChemPool
+~~~
+
+### X · 194 characters
+
+~~~text
+Con-cat-enate: emulation of Cat Hippocampus
+
+https://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.html
+
+#Computational #CatHippocampusEmulation #BehavioralCYCDrivers #ChemPool
+~~~
+
+## Suggested hashtags
+
+#Computational #CatHippocampusEmulation #BehavioralCYCDrivers #ChemPool
 
 ## Alt text
 
@@ -27,10 +73,10 @@ Paper: https://danielarifriedman.com/works/Friedman2025ConCatEnateEmulation129.h
 
 ## Images
 
-- `papers/2025_ConCatEnate/images/cover.webp` — Cover page
-- `papers/2025_ConCatEnate/images/highlight-1.webp` — Highlight figure · page 12
-- `papers/2025_ConCatEnate/images/highlight-2.webp` — Highlight figure · page 60
-- `papers/2025_ConCatEnate/images/highlight-3.webp` — Highlight figure · page 61
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_ConCatEnate/images/cover.webp) — cover.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2025_ConCatEnate/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 60](https://github.com/docxology/docxology/blob/main/papers/2025_ConCatEnate/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 61](https://github.com/docxology/docxology/blob/main/papers/2025_ConCatEnate/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -166,7 +166,8 @@ def load_bundles(bundle_path: Path | None = None) -> dict[str, Bundle]:
     if bundle_path:
         raise SocialError(f"bundle file not found: {path}")
     bundles: dict[str, Bundle] = {}
-    for candidate in sorted(PAPERS_DIR.glob("*/bundle.json")):
+    candidates = [*PAPERS_DIR.glob("*/bundle.json"), *PAPERS_DIR.glob("*/social/*.json")]
+    for candidate in sorted(candidates):
         merge_bundles(bundles, split_payload(read_json(candidate), candidate.resolve()))
     return bundles
 

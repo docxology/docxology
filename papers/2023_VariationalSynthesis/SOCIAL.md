@@ -18,6 +18,58 @@ Implication: The main result is a formulation of adaptive fitness as a path inte
 Paper: https://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html
 ```
 
+## Platform drafts
+
+### Bluesky · 248 characters
+
+~~~text
+A variational synthesis of evolutionary and developmental dynamics
+
+https://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html
+
+#ActiveInference #VariationalSynthesis #NaturalSelection #FreeEnergyPrinciple
+~~~
+
+### Mastodon · 473 characters
+
+~~~text
+A variational synthesis of evolutionary and developmental dynamics
+
+This paper introduces a variational formulation of natural selection, paying special atten tion to the nature of ‘things’ and the way that different ‘kinds’ of ‘things’ are individuated from and influence—each other.
+
+Paper: https://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html
+
+#ActiveInference #VariationalSynthesis #NaturalSelection #FreeEnergyPrinciple
+~~~
+
+### LinkedIn · 1059 characters
+
+~~~text
+A variational synthesis of evolutionary and developmental dynamics
+
+This paper introduces a variational formulation of natural selection, paying special atten tion to the nature of ‘things’ and the way that different ‘kinds’ of ‘things’ are individuated from and influence—each other. We use the Bayesian mechanics of particular partitions to understand how slow phylogenetic processes constrain —and are constrained by —fast, phenotypic processes. The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness. Paths of least action, at the phenotypic and phylogenetic scales, can then be read as inference and learning processes, respectively.
+
+Implication: The main result is a formulation of adaptive fitness as a path integral of phenotypic fitness, with least-action paths read as inference (phenotypic) and learning (phylogenetic).
+
+Paper: https://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html
+
+#ActiveInference #VariationalSynthesis #NaturalSelection #FreeEnergyPrinciple
+~~~
+
+### X · 248 characters
+
+~~~text
+A variational synthesis of evolutionary and developmental dynamics
+
+https://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html
+
+#ActiveInference #VariationalSynthesis #NaturalSelection #FreeEnergyPrinciple
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #VariationalSynthesis #NaturalSelection #FreeEnergyPrinciple
+
 ## Alt text
 
 - `papers/2023_VariationalSynthesis/images/cover.webp` — Cover page of A variational synthesis of evolutionary and developmental dynamics
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2023VariationalSynthesisEvolu
 
 ## Images
 
-- `papers/2023_VariationalSynthesis/images/cover.webp` — Cover page
-- `papers/2023_VariationalSynthesis/images/highlight-1.webp` — Highlight figure · page 6
-- `papers/2023_VariationalSynthesis/images/highlight-2.webp` — Highlight figure · page 9
-- `papers/2023_VariationalSynthesis/images/highlight-3.webp` — Highlight figure · page 17
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_VariationalSynthesis/images/cover.webp) — cover.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2023_VariationalSynthesis/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2023_VariationalSynthesis/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 17](https://github.com/docxology/docxology/blob/main/papers/2023_VariationalSynthesis/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

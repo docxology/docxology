@@ -11,28 +11,80 @@
 ```text
 Canonical neural networks perform active inference
 
-Canonical neural networks perform active inference is a Paper in the Active Inference domain. Transcript of a three-session series of discussions of the paper "Canonical neural networks perform active inference" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.
+Transcript of a three-session series of discussions of the paper "Canonical neural networks perform active inference" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.
 
 Implication: A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.
 
 Paper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html
 ```
 
+## Platform drafts
+
+### Bluesky · 233 characters
+
+~~~text
+Canonical neural networks perform active inference
+
+https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html
+
+#ActiveInference #CanonicalNeuralNetworks #VariationalBayesianInference #CompleteClassTheorem
+~~~
+
+### Mastodon · 414 characters
+
+~~~text
+Canonical neural networks perform active inference
+
+Transcript of a three-session series of discussions of the paper "Canonical neural networks perform active inference" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.
+
+Paper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html
+
+#ActiveInference #CanonicalNeuralNetworks #VariationalBayesianInference #CompleteClassTheorem
+~~~
+
+### LinkedIn · 594 characters
+
+~~~text
+Canonical neural networks perform active inference
+
+Transcript of a three-session series of discussions of the paper "Canonical neural networks perform active inference" by Takuya Isomura, Hideaki Shimazaki & Karl J Friston.
+
+Implication: A class of canonical rate-coding networks with sigmoid activation is shown to perform variational Bayesian inference under a particular but generic generative model.
+
+Paper: https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html
+
+#ActiveInference #CanonicalNeuralNetworks #VariationalBayesianInference #CompleteClassTheorem
+~~~
+
+### X · 233 characters
+
+~~~text
+Canonical neural networks perform active inference
+
+https://danielarifriedman.com/works/Friedman2022CanonicalNeuralNetworksPerform140.html
+
+#ActiveInference #CanonicalNeuralNetworks #VariationalBayesianInference #CompleteClassTheorem
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #CanonicalNeuralNetworks #VariationalBayesianInference #CompleteClassTheorem
+
 ## Alt text
 
 - `papers/2022_CanonicalNeuralNetworks/images/cover.webp` — Cover page of Canonical neural networks perform active inference
-- `papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp` — Figure from Canonical neural networks perform active inference, page 3
-- `papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp` — Figure from Canonical neural networks perform active inference, page 3
+- `papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp` — Figure from Canonical neural networks perform active inference, page 3 (image 1 of 2)
+- `papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp` — Figure from Canonical neural networks perform active inference, page 3 (image 2 of 2)
 - `papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp` — Figure from Canonical neural networks perform active inference, page 4
 - `papers/2022_CanonicalNeuralNetworks/images/highlight-4.webp` — Figure from Canonical neural networks perform active inference, page 8
 
 ## Images
 
-- `papers/2022_CanonicalNeuralNetworks/images/cover.webp` — Cover page
-- `papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp` — Highlight figure · page 3
-- `papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp` — Highlight figure · page 3
-- `papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp` — Highlight figure · page 4
-- `papers/2022_CanonicalNeuralNetworks/images/highlight-4.webp` — Highlight figure · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_CanonicalNeuralNetworks/images/cover.webp) — cover.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2022_CanonicalNeuralNetworks/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2022_CanonicalNeuralNetworks/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2022_CanonicalNeuralNetworks/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2022_CanonicalNeuralNetworks/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

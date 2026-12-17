@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.htm
 Code: https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy
 ```
 
+## Platform drafts
+
+### Bluesky · 297 characters
+
+~~~text
+Transient follow-up and population inference under selective observation
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html
+
+https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### Mastodon · 471 characters
+
+~~~text
+Transient follow-up and population inference under selective observation
+
+Two simulated astronomy studies compare exposure schedules and measure how selective spectroscopy affects estimates of the fraction of rapidly changing events.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### LinkedIn · 610 characters
+
+~~~text
+Transient follow-up and population inference under selective observation
+
+Two simulated astronomy studies compare exposure schedules and measure how selective spectroscopy affects estimates of the fraction of rapidly changing events.
+
+Implication: Under tight deadlines the two schedules tied in every simulated queue, including when observations became available earlier.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### X · 214 characters
+
+~~~text
+Transient follow-up and population inference under selective observation
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html
+
+https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+
 ## Alt text
 
 - `papers/2026_GNNDomainAstronomy/images/cover.webp` — Cover page of Transient follow-up and population inference under selective observation
@@ -29,10 +87,10 @@ Code: https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy
 
 ## Images
 
-- `papers/2026_GNNDomainAstronomy/images/cover.webp` — Cover page
-- `papers/2026_GNNDomainAstronomy/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNDomainAstronomy/images/highlight-2.webp` — Page screenshot · page 11
-- `papers/2026_GNNDomainAstronomy/images/highlight-3.webp` — Page screenshot · page 22
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAstronomy/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAstronomy/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAstronomy/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAstronomy/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

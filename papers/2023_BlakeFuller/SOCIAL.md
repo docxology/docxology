@@ -18,21 +18,73 @@ Implication: The author concludes there are complex similarities, divergences an
 Paper: https://danielarifriedman.com/works/Friedman2023WilliamBlakeBuckminsterFuller065.html
 ```
 
+## Platform drafts
+
+### Bluesky · 263 characters
+
+~~~text
+William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity)
+
+Slides for a presentation, initially for 52 Living Ideas on January 8th 2023 at 6pm PT.
+
+https://danielarifriedman.com/works/Friedman2023WilliamBlakeBuckminsterFuller065.html
+~~~
+
+### Mastodon · 418 characters
+
+~~~text
+William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity)
+
+Slides for a presentation, initially for 52 Living Ideas on January 8th 2023 at 6pm PT. This is a work in progress, presented for educational and collaborative reasons.
+
+Paper: https://danielarifriedman.com/works/Friedman2023WilliamBlakeBuckminsterFuller065.html
+
+#ArtSynergetics #WilliamBlake #BuckminsterFuller #Comprehensivity
+~~~
+
+### LinkedIn · 569 characters
+
+~~~text
+William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity)
+
+Slides for a presentation, initially for 52 Living Ideas on January 8th 2023 at 6pm PT. This is a work in progress, presented for educational and collaborative reasons.
+
+Implication: The author concludes there are complex similarities, divergences and resonances between Blake and Fuller, open to multiple perspectives.
+
+Paper: https://danielarifriedman.com/works/Friedman2023WilliamBlakeBuckminsterFuller065.html
+
+#ArtSynergetics #WilliamBlake #BuckminsterFuller #Comprehensivity
+~~~
+
+### X · 263 characters
+
+~~~text
+William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity)
+
+Slides for a presentation, initially for 52 Living Ideas on January 8th 2023 at 6pm PT.
+
+https://danielarifriedman.com/works/Friedman2023WilliamBlakeBuckminsterFuller065.html
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics #WilliamBlake #BuckminsterFuller #Comprehensivity
+
 ## Alt text
 
 - `papers/2023_BlakeFuller/images/cover.webp` — Cover page of William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity)
-- `papers/2023_BlakeFuller/images/highlight-1.webp` — Figure from William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity), page 1
-- `papers/2023_BlakeFuller/images/highlight-2.webp` — Figure from William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity), page 1
-- `papers/2023_BlakeFuller/images/highlight-3.webp` — Figure from William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity), page 3
-- `papers/2023_BlakeFuller/images/highlight-4.webp` — Figure from William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity), page 3
+- `papers/2023_BlakeFuller/images/highlight-1.webp` — Figure from William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity), page 1 (image 1 of 2)
+- `papers/2023_BlakeFuller/images/highlight-2.webp` — Figure from William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity), page 1 (image 2 of 2)
+- `papers/2023_BlakeFuller/images/highlight-3.webp` — Figure from William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity), page 3 (image 1 of 2)
+- `papers/2023_BlakeFuller/images/highlight-4.webp` — Figure from William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity), page 3 (image 2 of 2)
 
 ## Images
 
-- `papers/2023_BlakeFuller/images/cover.webp` — Cover page
-- `papers/2023_BlakeFuller/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2023_BlakeFuller/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2023_BlakeFuller/images/highlight-3.webp` — Highlight figure · page 3
-- `papers/2023_BlakeFuller/images/highlight-4.webp` — Highlight figure · page 3
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_BlakeFuller/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_BlakeFuller/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_BlakeFuller/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2023_BlakeFuller/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2023_BlakeFuller/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

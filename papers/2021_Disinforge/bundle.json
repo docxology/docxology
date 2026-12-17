@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -11,44 +11,19 @@
   },
   "media": {
     "attachments": [
-      "papers/2021_Disinforge/images/cover.webp",
-      "papers/2021_Disinforge/images/highlight-1.webp",
-      "papers/2021_Disinforge/images/highlight-2.webp",
-      "papers/2021_Disinforge/images/highlight-3.webp"
+      "papers/2021_Disinforge/images/cover.webp"
     ],
     "cover": {
       "alt": "Cover page of Disinforge",
       "caption": "Cover page",
       "path": "papers/2021_Disinforge/images/cover.webp"
     },
-    "highlights": [
-      {
-        "alt": "Figure from Disinforge",
-        "caption": "Highlight figure",
-        "path": "papers/2021_Disinforge/images/highlight-1.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from Disinforge",
-        "caption": "Highlight figure",
-        "path": "papers/2021_Disinforge/images/highlight-2.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from Disinforge",
-        "caption": "Highlight figure",
-        "path": "papers/2021_Disinforge/images/highlight-3.webp",
-        "source_page": null
-      }
-    ]
+    "highlights": []
   },
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2021_Disinforge/images/cover.webp": "Cover page of Disinforge",
-      "papers/2021_Disinforge/images/highlight-1.webp": "Figure from Disinforge",
-      "papers/2021_Disinforge/images/highlight-2.webp": "Figure from Disinforge",
-      "papers/2021_Disinforge/images/highlight-3.webp": "Figure from Disinforge"
+      "papers/2021_Disinforge/images/cover.webp": "Cover page of Disinforge"
     },
     "hashtags": [
       "#CognitiveSecurity",
@@ -58,18 +33,18 @@
     ],
     "implications": "Implication: The catalog title links to a containing Science feature, not to a standalone article DOI.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Disinforge%0A%0AA%20catalogued%20contribution%20title%20linked%20to%20the%20Science%20NextGen%20Voices%20feature%20%27Defining%20events%3A%202020%20in%20hindsight%27%3B%20no%20standalone%20article%20is%20recorded.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021Disinforge157.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Disinforge%0A%0AA%20catalogued%20contribution%20title%20linked%20to%20the%20Science%20NextGen%20Voices%20feature%20%27Defining%20events%3A%202020%20in%20hindsight%27%3B%20no%20standalone%20article%20is%20recorded.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021Disinforge157.html%0A%0A%23CognitiveSecurity%20%23Neologisms%20%23NextGenVoices%20%23ScienceCommunication",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021Disinforge157.html",
       "x": "https://twitter.com/intent/tweet?text=Disinforge%0A%0AA%20catalogued%20contribution%20title%20linked%20to%20the%20Science%20NextGen%20Voices%20feature%20%27Defining%20events%3A%202020%20in%20hindsight%27%3B%20no%20standalone%20article%20is%20recorded.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2021Disinforge157.html"
     },
     "platforms": {
-      "bluesky": "Disinforge\n\nA catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.\n\nhttps://danielarifriedman.com/works/Friedman2021Disinforge157.html",
-      "linkedin": "Disinforge\n\nA catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.\n\nImplication: The catalog title links to a containing Science feature, not to a standalone article DOI.\n\nPaper: https://danielarifriedman.com/works/Friedman2021Disinforge157.html",
-      "mastodon": "Disinforge\n\nA catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.\n\nPaper: https://danielarifriedman.com/works/Friedman2021Disinforge157.html",
+      "bluesky": "Disinforge\n\nA catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.\n\nhttps://danielarifriedman.com/works/Friedman2021Disinforge157.html\n\n#CognitiveSecurity #Neologisms #NextGenVoices #ScienceCommunication",
+      "linkedin": "Disinforge\n\nA catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.\n\nImplication: The catalog title links to a containing Science feature, not to a standalone article DOI.\n\nPaper: https://danielarifriedman.com/works/Friedman2021Disinforge157.html\n\n#CognitiveSecurity #Neologisms #NextGenVoices #ScienceCommunication",
+      "mastodon": "Disinforge\n\nA catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.\n\nPaper: https://danielarifriedman.com/works/Friedman2021Disinforge157.html\n\n#CognitiveSecurity #Neologisms #NextGenVoices #ScienceCommunication",
       "x": "Disinforge\n\nA catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.\n\nhttps://danielarifriedman.com/works/Friedman2021Disinforge157.html"
     },
     "post": "Disinforge\n\nA catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.\n\nImplication: The catalog title links to a containing Science feature, not to a standalone article DOI.\n\nPaper: https://danielarifriedman.com/works/Friedman2021Disinforge157.html",
-    "short_post": "Disinforge\n\nA catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.\n\nhttps://danielarifriedman.com/works/Friedman2021Disinforge157.html",
+    "short_post": "Disinforge\n\nA catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.\n\nhttps://danielarifriedman.com/works/Friedman2021Disinforge157.html\n\n#CognitiveSecurity #Neologisms #NextGenVoices #ScienceCommunication",
     "summary": "A catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded."
   },
   "structured": {

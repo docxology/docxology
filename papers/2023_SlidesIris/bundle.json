@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": "https://danielarifriedman.com/papers/2023_SlidesIris/full_text.md",
@@ -24,25 +24,25 @@
     },
     "highlights": [
       {
-        "alt": "Figure from Slides for Iris, page 3",
+        "alt": "Figure from Slides for Iris, page 3 (image 1 of 2)",
         "caption": "Highlight figure · page 3",
         "path": "papers/2023_SlidesIris/images/highlight-1.webp",
         "source_page": 3
       },
       {
-        "alt": "Figure from Slides for Iris, page 3",
+        "alt": "Figure from Slides for Iris, page 3 (image 2 of 2)",
         "caption": "Highlight figure · page 3",
         "path": "papers/2023_SlidesIris/images/highlight-2.webp",
         "source_page": 3
       },
       {
-        "alt": "Figure from Slides for Iris, page 4",
+        "alt": "Figure from Slides for Iris, page 4 (image 1 of 2)",
         "caption": "Highlight figure · page 4",
         "path": "papers/2023_SlidesIris/images/highlight-3.webp",
         "source_page": 4
       },
       {
-        "alt": "Figure from Slides for Iris, page 4",
+        "alt": "Figure from Slides for Iris, page 4 (image 2 of 2)",
         "caption": "Highlight figure · page 4",
         "path": "papers/2023_SlidesIris/images/highlight-4.webp",
         "source_page": 4
@@ -53,10 +53,10 @@
   "social": {
     "alt_text": {
       "papers/2023_SlidesIris/images/cover.webp": "Cover page of Slides for Iris",
-      "papers/2023_SlidesIris/images/highlight-1.webp": "Figure from Slides for Iris, page 3",
-      "papers/2023_SlidesIris/images/highlight-2.webp": "Figure from Slides for Iris, page 3",
-      "papers/2023_SlidesIris/images/highlight-3.webp": "Figure from Slides for Iris, page 4",
-      "papers/2023_SlidesIris/images/highlight-4.webp": "Figure from Slides for Iris, page 4"
+      "papers/2023_SlidesIris/images/highlight-1.webp": "Figure from Slides for Iris, page 3 (image 1 of 2)",
+      "papers/2023_SlidesIris/images/highlight-2.webp": "Figure from Slides for Iris, page 3 (image 2 of 2)",
+      "papers/2023_SlidesIris/images/highlight-3.webp": "Figure from Slides for Iris, page 4 (image 1 of 2)",
+      "papers/2023_SlidesIris/images/highlight-4.webp": "Figure from Slides for Iris, page 4 (image 2 of 2)"
     },
     "hashtags": [
       "#ActiveInference",
@@ -66,18 +66,18 @@
     ],
     "implications": "Implication: The slides identify that in the GPT framing the latent semantic state is not separated by speaker, so speakers are admixed and cannot be weighted or attended to differentially.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Slides%20for%20Iris%0A%0ASome%20initial%20slides%20from%20today.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023SlidesIris139.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Slides%20for%20Iris%0A%0ASome%20initial%20slides%20from%20today.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023SlidesIris139.html%0A%0A%23ActiveInference%20%23GenerativeModels%20%23LargeLanguageModels%20%23RenormalizationGroup",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023SlidesIris139.html",
-      "x": "https://twitter.com/intent/tweet?text=Slides%20for%20Iris%0A%0ASome%20initial%20slides%20from%20today.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023SlidesIris139.html"
+      "x": "https://twitter.com/intent/tweet?text=Slides%20for%20Iris%0A%0ASome%20initial%20slides%20from%20today.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2023SlidesIris139.html%0A%0A%23ActiveInference%20%23GenerativeModels%20%23LargeLanguageModels%20%23RenormalizationGroup"
     },
     "platforms": {
-      "bluesky": "Slides for Iris\n\nSome initial slides from today.\n\nhttps://danielarifriedman.com/works/Friedman2023SlidesIris139.html",
-      "linkedin": "Slides for Iris\n\nSome initial slides from today.\n\nImplication: The slides identify that in the GPT framing the latent semantic state is not separated by speaker, so speakers are admixed and cannot be weighted or attended to differentially.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SlidesIris139.html",
-      "mastodon": "Slides for Iris\n\nSome initial slides from today.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SlidesIris139.html",
-      "x": "Slides for Iris\n\nSome initial slides from today.\n\nhttps://danielarifriedman.com/works/Friedman2023SlidesIris139.html"
+      "bluesky": "Slides for Iris\n\nSome initial slides from today.\n\nhttps://danielarifriedman.com/works/Friedman2023SlidesIris139.html\n\n#ActiveInference #GenerativeModels #LargeLanguageModels #RenormalizationGroup",
+      "linkedin": "Slides for Iris\n\nSome initial slides from today.\n\nImplication: The slides identify that in the GPT framing the latent semantic state is not separated by speaker, so speakers are admixed and cannot be weighted or attended to differentially.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SlidesIris139.html\n\n#ActiveInference #GenerativeModels #LargeLanguageModels #RenormalizationGroup",
+      "mastodon": "Slides for Iris\n\nSome initial slides from today.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SlidesIris139.html\n\n#ActiveInference #GenerativeModels #LargeLanguageModels #RenormalizationGroup",
+      "x": "Slides for Iris\n\nSome initial slides from today.\n\nhttps://danielarifriedman.com/works/Friedman2023SlidesIris139.html\n\n#ActiveInference #GenerativeModels #LargeLanguageModels #RenormalizationGroup"
     },
     "post": "Slides for Iris\n\nSome initial slides from today.\n\nImplication: The slides identify that in the GPT framing the latent semantic state is not separated by speaker, so speakers are admixed and cannot be weighted or attended to differentially.\n\nPaper: https://danielarifriedman.com/works/Friedman2023SlidesIris139.html",
-    "short_post": "Slides for Iris\n\nSome initial slides from today.\n\nhttps://danielarifriedman.com/works/Friedman2023SlidesIris139.html",
+    "short_post": "Slides for Iris\n\nSome initial slides from today.\n\nhttps://danielarifriedman.com/works/Friedman2023SlidesIris139.html\n\n#ActiveInference #GenerativeModels #LargeLanguageModels #RenormalizationGroup",
     "summary": "Some initial slides from today."
   },
   "structured": {

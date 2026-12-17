@@ -20,21 +20,79 @@ Paper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproduci
 Code: https://github.com/docxology/template_template
 ```
 
+## Platform drafts
+
+### Bluesky · 275 characters
+
+~~~text
+A template/ approach to Reproducible Generative Research
+
+https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html
+
+https://github.com/docxology/template_template
+
+#Computational #ReproducibleResearch #InfrastructureAsCode #Steganography
+~~~
+
+### Mastodon · 475 characters
+
+~~~text
+A template/ approach to Reproducible Generative Research
+
+The reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html
+
+Code: https://github.com/docxology/template_template
+~~~
+
+### LinkedIn · 1196 characters
+
+~~~text
+A template/ approach to Reproducible Generative Research
+
+The reproducibility problem in computational research is partly structural: research artifacts are often distributed across editors, notebooks, scripts, and manual publication steps without a shared mechanism that keeps code, data, and manuscript synchronized. Existing tools address important parts of this lifecycle: workflow managers orchestrate computation, literate-programming systems render documents, and data-versioning tools track artifacts. template/ combines those concerns with test and provenance gates by applying Infrastructure as Code to the research lifecycle. Its Two-Layer Architecture separates 31 infrastructure subdirectories (28 importable Python packages, ~1393 modules, validated by ~13,198 tests) from self-contained project workspaces.
+
+Implication: The comparison table reports project structure. Measuring completion and elapsed time requires a fresh run on the target system.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html
+
+Code: https://github.com/docxology/template_template
+
+#Computational #ReproducibleResearch #InfrastructureAsCode #Steganography
+~~~
+
+### X · 275 characters
+
+~~~text
+A template/ approach to Reproducible Generative Research
+
+https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative123.html
+
+https://github.com/docxology/template_template
+
+#Computational #ReproducibleResearch #InfrastructureAsCode #Steganography
+~~~
+
+## Suggested hashtags
+
+#Computational #ReproducibleResearch #InfrastructureAsCode #Steganography
+
 ## Alt text
 
 - `papers/2026_TemplateApproachReproducible/images/cover.webp` — Cover page of A template/ approach to Reproducible Generative Research
-- `papers/2026_TemplateApproachReproducible/images/highlight-1.webp` — Figure from A template/ approach to Reproducible Generative Research, page 1
-- `papers/2026_TemplateApproachReproducible/images/highlight-2.webp` — Figure from A template/ approach to Reproducible Generative Research, page 1
-- `papers/2026_TemplateApproachReproducible/images/highlight-3.webp` — Figure from A template/ approach to Reproducible Generative Research, page 25
-- `papers/2026_TemplateApproachReproducible/images/highlight-4.webp` — Figure from A template/ approach to Reproducible Generative Research, page 25
+- `papers/2026_TemplateApproachReproducible/images/highlight-1.webp` — Figure from A template/ approach to Reproducible Generative Research, page 1 (image 1 of 2)
+- `papers/2026_TemplateApproachReproducible/images/highlight-2.webp` — Figure from A template/ approach to Reproducible Generative Research, page 1 (image 2 of 2)
+- `papers/2026_TemplateApproachReproducible/images/highlight-3.webp` — Figure from A template/ approach to Reproducible Generative Research, page 25 (image 1 of 2)
+- `papers/2026_TemplateApproachReproducible/images/highlight-4.webp` — Figure from A template/ approach to Reproducible Generative Research, page 25 (image 2 of 2)
 
 ## Images
 
-- `papers/2026_TemplateApproachReproducible/images/cover.webp` — Cover page
-- `papers/2026_TemplateApproachReproducible/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_TemplateApproachReproducible/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2026_TemplateApproachReproducible/images/highlight-3.webp` — Highlight figure · page 25
-- `papers/2026_TemplateApproachReproducible/images/highlight-4.webp` — Highlight figure · page 25
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateApproachReproducible/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateApproachReproducible/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateApproachReproducible/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 25](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateApproachReproducible/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 25](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateApproachReproducible/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

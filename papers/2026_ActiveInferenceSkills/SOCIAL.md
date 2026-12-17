@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.
 Code: https://github.com/ActiveInferenceInstitute/aii-active-inference-skills
 ```
 
+## Platform drafts
+
+### Bluesky · 286 characters
+
+~~~text
+Active Inference Skills
+
+Active Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them.
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html
+
+https://github.com/ActiveInferenceInstitute/aii-active-inference-skills
+~~~
+
+### Mastodon · 457 characters
+
+~~~text
+Active Inference Skills
+
+Active Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them. Worked examples let readers follow a model from its specification to a comparison of inferred probabilities, then examine which claims the evidence supports.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html
+
+Code: https://github.com/ActiveInferenceInstitute/aii-active-inference-skills
+~~~
+
+### LinkedIn · 600 characters
+
+~~~text
+Active Inference Skills
+
+Active Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them. Worked examples let readers follow a model from its specification to a comparison of inferred probabilities, then examine which claims the evidence supports.
+
+Implication: The four packs contain 43 skills and 56 reference modules.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html
+
+Code: https://github.com/ActiveInferenceInstitute/aii-active-inference-skills
+
+#ActiveInference #AgentSkills #ScientificReproducibility #ModelAudit
+~~~
+
+### X · 213 characters
+
+~~~text
+Active Inference Skills
+
+Active Inference Skills connects modeling tasks to the software, inputs, and checks required to perform them.
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #AgentSkills #ScientificReproducibility #ModelAudit
+
 ## Alt text
 
 - `papers/2026_ActiveInferenceSkills/images/cover.webp` — Cover page of Active Inference Skills
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/aii-active-inference-skills
 
 ## Images
 
-- `papers/2026_ActiveInferenceSkills/images/cover.webp` — Cover page
-- `papers/2026_ActiveInferenceSkills/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ActiveInferenceSkills/images/highlight-2.webp` — Page screenshot · page 14
-- `papers/2026_ActiveInferenceSkills/images/highlight-3.webp` — Page screenshot · page 28
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceSkills/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceSkills/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceSkills/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 28](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferenceSkills/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

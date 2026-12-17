@@ -18,19 +18,65 @@ Implication: The chapter frames cadCAD as a composable substrate for multiagent 
 Paper: https://danielarifriedman.com/works/Friedman2022ActiveBlockferenceCadCADActive159.html
 ```
 
+## Platform drafts
+
+### Bluesky · 235 characters
+
+~~~text
+Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling
+
+https://danielarifriedman.com/works/Friedman2022ActiveBlockferenceCadCADActive159.html
+
+#ActiveInference #CadCAD #CognitiveModeling #CyberPhysicalSystems
+~~~
+
+### Mastodon · 400 characters
+
+~~~text
+Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling
+
+A conference chapter introducing Active Blockference, a cadCAD-based approach to multiagent Active Inference simulations for complex cyber-physical systems.
+
+Paper: https://danielarifriedman.com/works/Friedman2022ActiveBlockferenceCadCADActive159.html
+
+#ActiveInference #CadCAD #CognitiveModeling #CyberPhysicalSystems
+~~~
+
+### LinkedIn · 511 characters
+
+~~~text
+Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling
+
+A conference chapter introducing Active Blockference, a cadCAD-based approach to multiagent Active Inference simulations for complex cyber-physical systems.
+
+Implication: The chapter frames cadCAD as a composable substrate for multiagent Active Inference simulations.
+
+Paper: https://danielarifriedman.com/works/Friedman2022ActiveBlockferenceCadCADActive159.html
+
+#ActiveInference #CadCAD #CognitiveModeling #CyberPhysicalSystems
+~~~
+
+### X · 235 characters
+
+~~~text
+Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling
+
+https://danielarifriedman.com/works/Friedman2022ActiveBlockferenceCadCADActive159.html
+
+#ActiveInference #CadCAD #CognitiveModeling #CyberPhysicalSystems
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #CadCAD #CognitiveModeling #CyberPhysicalSystems
+
 ## Alt text
 
 - `papers/2023_ActiveBlockference/images/cover.webp` — Cover page of Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling
-- `papers/2023_ActiveBlockference/images/highlight-1.webp` — Figure from Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling
-- `papers/2023_ActiveBlockference/images/highlight-2.webp` — Figure from Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling
-- `papers/2023_ActiveBlockference/images/highlight-3.webp` — Figure from Active Blockference: cadCAD with Active Inference for Cognitive Systems Modeling
 
 ## Images
 
-- `papers/2023_ActiveBlockference/images/cover.webp` — Cover page
-- `papers/2023_ActiveBlockference/images/highlight-1.webp` — Highlight figure
-- `papers/2023_ActiveBlockference/images/highlight-2.webp` — Highlight figure
-- `papers/2023_ActiveBlockference/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_ActiveBlockference/images/cover.webp) — cover.webp
 
 ## Structured
 

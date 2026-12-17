@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveSkillferenceValidat
 Code: https://github.com/ActiveInferenceInstitute/Active_Skillference
 ```
 
+## Platform drafts
+
+### Bluesky · 276 characters
+
+~~~text
+Active Skillference: A Validated Prerequisite Graph, Computational Claim Registry, and SkillTree Delivery Contract
+
+https://danielarifriedman.com/works/Friedman2026ActiveSkillferenceValidatedPrerequisite211.html
+
+https://github.com/ActiveInferenceInstitute/Active_Skillference
+~~~
+
+### Mastodon · 432 characters
+
+~~~text
+Active Skillference: A Validated Prerequisite Graph, Computational Claim Registry, and SkillTree Delivery Contract
+
+Active Inference and the Free Energy Principle (FEP) provide model-based accounts of belief updating, learning, and action under uncertainty.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveSkillferenceValidatedPrerequisite211.html
+
+Code: https://github.com/ActiveInferenceInstitute/Active_Skillference
+~~~
+
+### LinkedIn · 1604 characters
+
+~~~text
+Active Skillference: A Validated Prerequisite Graph, Computational Claim Registry, and SkillTree Delivery Contract
+
+Active Inference and the Free Energy Principle (FEP) provide model-based accounts of belief updating, learning, and action under uncertainty. We present Active Skillference, a provenance-bound curriculum-generation and SkillTree-export system for teaching those formal ideas. The paper evaluates structural validity, quantitative provenance, citation-role coverage, and artifact reproducibility; it does not evaluate learner outcomes, establish a new theory of Active Inference, or present an intelligent tutoring system. The curriculum is expressed as code: a typed, validated directed acyclic graph of 630 skills across 111 subjects spanning all 8 strata (mathematics -> probability -> information theory -> variational methods -> the FEP -> active inference -> computation -> applications), connected by 1199 prerequisite edges with a maximum dependency depth of 75 (of which the substantive concept chain accounts for 33; the remaining depth is per-stratum review and mastery sequencing rather than conceptual prerequisite, as the methodology details).
+
+Implication: The graph connects 630 skills in 111 subjects by 1199 prerequisite edges with maximum dependency depth 75, of which the substantive concept chain accounts for 33.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveSkillferenceValidatedPrerequisite211.html
+
+Code: https://github.com/ActiveInferenceInstitute/Active_Skillference
+
+#ActiveInference #FreeEnergyPrinciple #VariationalInference #BayesianInference
+~~~
+
+### X · 276 characters
+
+~~~text
+Active Skillference: A Validated Prerequisite Graph, Computational Claim Registry, and SkillTree Delivery Contract
+
+https://danielarifriedman.com/works/Friedman2026ActiveSkillferenceValidatedPrerequisite211.html
+
+https://github.com/ActiveInferenceInstitute/Active_Skillference
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FreeEnergyPrinciple #VariationalInference #BayesianInference
+
 ## Alt text
 
 - `papers/2026_ActiveSkillference/images/cover.webp` — Cover page of Active Skillference: A Validated Prerequisite Graph, Computational Claim Registry, and SkillTree Delivery Contract
@@ -29,10 +83,10 @@ Code: https://github.com/ActiveInferenceInstitute/Active_Skillference
 
 ## Images
 
-- `papers/2026_ActiveSkillference/images/cover.webp` — Cover page
-- `papers/2026_ActiveSkillference/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ActiveSkillference/images/highlight-2.webp` — Page screenshot · page 32
-- `papers/2026_ActiveSkillference/images/highlight-3.webp` — Page screenshot · page 63
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveSkillference/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveSkillference/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 32](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveSkillference/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 63](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveSkillference/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

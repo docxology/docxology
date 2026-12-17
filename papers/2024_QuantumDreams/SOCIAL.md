@@ -18,21 +18,73 @@ Implication: The authors argue that a gap in a framework can either be retained 
 Paper: https://danielarifriedman.com/works/Friedman2024FourFoldFieldsQuantum037.html
 ```
 
+## Platform drafts
+
+### Bluesky · 275 characters
+
+~~~text
+Four-fold Fields of Quantum Dreams
+
+A very human consideration about taking perspectives on frameworks, told through an adventure playing out in a moment at a Quantum Baseball Spring Training gym.
+
+https://danielarifriedman.com/works/Friedman2024FourFoldFieldsQuantum037.html
+~~~
+
+### Mastodon · 347 characters
+
+~~~text
+Four-fold Fields of Quantum Dreams
+
+A very human consideration about taking perspectives on frameworks, told through an adventure playing out in a moment at a Quantum Baseball Spring Training gym.
+
+Paper: https://danielarifriedman.com/works/Friedman2024FourFoldFieldsQuantum037.html
+
+#ArtSynergetics #ActiveInference #FreeEnergyPrinciple #Baseball
+~~~
+
+### LinkedIn · 490 characters
+
+~~~text
+Four-fold Fields of Quantum Dreams
+
+A very human consideration about taking perspectives on frameworks, told through an adventure playing out in a moment at a Quantum Baseball Spring Training gym.
+
+Implication: The authors argue that a gap in a framework can either be retained as-is (barrier-like) or filled, enabling different functions.
+
+Paper: https://danielarifriedman.com/works/Friedman2024FourFoldFieldsQuantum037.html
+
+#ArtSynergetics #ActiveInference #FreeEnergyPrinciple #Baseball
+~~~
+
+### X · 275 characters
+
+~~~text
+Four-fold Fields of Quantum Dreams
+
+A very human consideration about taking perspectives on frameworks, told through an adventure playing out in a moment at a Quantum Baseball Spring Training gym.
+
+https://danielarifriedman.com/works/Friedman2024FourFoldFieldsQuantum037.html
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics #ActiveInference #FreeEnergyPrinciple #Baseball
+
 ## Alt text
 
 - `papers/2024_QuantumDreams/images/cover.webp` — Cover page of Four-fold Fields of Quantum Dreams
-- `papers/2024_QuantumDreams/images/highlight-1.webp` — Figure from Four-fold Fields of Quantum Dreams, page 3
-- `papers/2024_QuantumDreams/images/highlight-2.webp` — Figure from Four-fold Fields of Quantum Dreams, page 3
+- `papers/2024_QuantumDreams/images/highlight-1.webp` — Figure from Four-fold Fields of Quantum Dreams, page 3 (image 1 of 2)
+- `papers/2024_QuantumDreams/images/highlight-2.webp` — Figure from Four-fold Fields of Quantum Dreams, page 3 (image 2 of 2)
 - `papers/2024_QuantumDreams/images/highlight-3.webp` — Figure from Four-fold Fields of Quantum Dreams, page 4
 - `papers/2024_QuantumDreams/images/highlight-4.webp` — Figure from Four-fold Fields of Quantum Dreams, page 5
 
 ## Images
 
-- `papers/2024_QuantumDreams/images/cover.webp` — Cover page
-- `papers/2024_QuantumDreams/images/highlight-1.webp` — Highlight figure · page 3
-- `papers/2024_QuantumDreams/images/highlight-2.webp` — Highlight figure · page 3
-- `papers/2024_QuantumDreams/images/highlight-3.webp` — Highlight figure · page 4
-- `papers/2024_QuantumDreams/images/highlight-4.webp` — Highlight figure · page 5
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_QuantumDreams/images/cover.webp) — cover.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2024_QuantumDreams/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2024_QuantumDreams/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2024_QuantumDreams/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2024_QuantumDreams/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

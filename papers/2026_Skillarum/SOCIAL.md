@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026SkillarumConditionallyRep
 Code: https://github.com/docxology/Skillarum
 ```
 
+## Platform drafts
+
+### Bluesky · 271 characters
+
+~~~text
+Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation
+
+https://danielarifriedman.com/works/Friedman2026SkillarumConditionallyReproducibleWebsite216.html
+
+https://github.com/docxology/Skillarum
+
+#Computational #WebsiteExtraction #AgentSkills #Provenance
+~~~
+
+### Mastodon · 449 characters
+
+~~~text
+Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation
+
+The selected Skillarum manuscript describes a five-stage pipeline that compiles selected server-rendered website pages into portable SKILL.md artifacts with provenance, resumability and explicit provider/fallback histories.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SkillarumConditionallyReproducibleWebsite216.html
+
+Code: https://github.com/docxology/Skillarum
+~~~
+
+### LinkedIn · 1031 characters
+
+~~~text
+Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation
+
+The selected Skillarum manuscript describes a five-stage pipeline that compiles selected server-rendered website pages into portable SKILL.md artifacts with provenance, resumability and explicit provider/fallback histories. Its current report summarizes 538 persisted observations from three source profiles and 535 target bundles. A reported 100% package-valid rate applies only to completed runs and is not an end-to-end success probability or population estimate. Human-review agreement is pending, and this catalog refresh does not rerun or independently validate those observations.
+
+Implication: The current manuscript reports 538 observations, three source profiles and 535 target bundles, superseding the older seven-observation summary.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SkillarumConditionallyReproducibleWebsite216.html
+
+Code: https://github.com/docxology/Skillarum
+
+#Computational #WebsiteExtraction #AgentSkills #Provenance
+~~~
+
+### X · 271 characters
+
+~~~text
+Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation
+
+https://danielarifriedman.com/works/Friedman2026SkillarumConditionallyReproducibleWebsite216.html
+
+https://github.com/docxology/Skillarum
+
+#Computational #WebsiteExtraction #AgentSkills #Provenance
+~~~
+
+## Suggested hashtags
+
+#Computational #WebsiteExtraction #AgentSkills #Provenance
+
 ## Alt text
 
 - `papers/2026_Skillarum/images/cover.webp` — Cover page of Skillarum: Conditionally Reproducible Website-to-Agent-Skill Compilation
@@ -30,11 +88,11 @@ Code: https://github.com/docxology/Skillarum
 
 ## Images
 
-- `papers/2026_Skillarum/images/cover.webp` — Cover page
-- `papers/2026_Skillarum/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_Skillarum/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2026_Skillarum/images/highlight-3.webp` — Highlight figure · page 7
-- `papers/2026_Skillarum/images/highlight-4.webp` — Highlight figure · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_Skillarum/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_Skillarum/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_Skillarum/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_Skillarum/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_Skillarum/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

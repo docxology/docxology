@@ -18,6 +18,58 @@ Implication: The authors conclude that despite many results on reproductive phys
 Paper: https://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html
 ```
 
+## Platform drafts
+
+### Bluesky · 210 characters
+
+~~~text
+Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior
+
+https://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html
+
+#Entomology #Ants #BehavioralGenetics #Genomics
+~~~
+
+### Mastodon · 386 characters
+
+~~~text
+Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior
+
+The behavioral repertoire and ecology of ant colonies emerge from the interactions among individuals, each with distinct genetic, epigenetic, and physiological states.
+
+Paper: https://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html
+
+#Entomology #Ants #BehavioralGenetics #Genomics
+~~~
+
+### LinkedIn · 559 characters
+
+~~~text
+Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior
+
+The behavioral repertoire and ecology of ant colonies emerge from the interactions among individuals, each with distinct genetic, epigenetic, and physiological states.
+
+Implication: The authors conclude that despite many results on reproductive physiology and morphology, few studies have investigated the genetics of ant behavior directly.
+
+Paper: https://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html
+
+#Entomology #Ants #BehavioralGenetics #Genomics
+~~~
+
+### X · 210 characters
+
+~~~text
+Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior
+
+https://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html
+
+#Entomology #Ants #BehavioralGenetics #Genomics
+~~~
+
+## Suggested hashtags
+
+#Entomology #Ants #BehavioralGenetics #Genomics
+
 ## Alt text
 
 - `papers/2016_AntGenetics/images/cover.webp` — Cover page of Ant Genetics: Reproductive Physiology, Worker Morphology, and Behavior
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePh
 
 ## Images
 
-- `papers/2016_AntGenetics/images/cover.webp` — Cover page
-- `papers/2016_AntGenetics/images/highlight-1.webp` — Highlight figure · page 2
-- `papers/2016_AntGenetics/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2016_AntGenetics/images/highlight-3.webp` — Page screenshot · page 8
-- `papers/2016_AntGenetics/images/highlight-4.webp` — Page screenshot · page 16
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2016_AntGenetics/images/cover.webp) — cover.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2016_AntGenetics/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2016_AntGenetics/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 8](https://github.com/docxology/docxology/blob/main/papers/2016_AntGenetics/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 16](https://github.com/docxology/docxology/blob/main/papers/2016_AntGenetics/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

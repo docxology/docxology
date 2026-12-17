@@ -18,6 +18,58 @@ Implication: The document provides a scaffolding: a tentative alignment of Activ
 Paper: https://danielarifriedman.com/works/Friedman2024AligningActiveInferenceOntology029.html
 ```
 
+## Platform drafts
+
+### Bluesky · 185 characters
+
+~~~text
+Aligning Active Inference Ontology to SUMO
+
+https://danielarifriedman.com/works/Friedman2024AligningActiveInferenceOntology029.html
+
+#AIIEcosystem #ActiveInferenceOntology #SUMOOntology
+~~~
+
+### Mastodon · 431 characters
+
+~~~text
+Aligning Active Inference Ontology to SUMO
+
+This document aims to act as a scaffolding, displaying a tentative alignment of Active Inference terms with SUMO entities, in order to facilitate the anticipated process of rigorously mapping Active Inference to the SUMO formal ontology.
+
+Paper: https://danielarifriedman.com/works/Friedman2024AligningActiveInferenceOntology029.html
+
+#AIIEcosystem #ActiveInferenceOntology #SUMOOntology
+~~~
+
+### LinkedIn · 624 characters
+
+~~~text
+Aligning Active Inference Ontology to SUMO
+
+This document aims to act as a scaffolding, displaying a tentative alignment of Active Inference terms with SUMO entities, in order to facilitate the anticipated process of rigorously mapping Active Inference to the SUMO formal ontology.
+
+Implication: The document provides a scaffolding: a tentative alignment of Active Inference terms with SUMO entities, intended to support a later rigorous mapping of Active Inference to SUMO.
+
+Paper: https://danielarifriedman.com/works/Friedman2024AligningActiveInferenceOntology029.html
+
+#AIIEcosystem #ActiveInferenceOntology #SUMOOntology
+~~~
+
+### X · 185 characters
+
+~~~text
+Aligning Active Inference Ontology to SUMO
+
+https://danielarifriedman.com/works/Friedman2024AligningActiveInferenceOntology029.html
+
+#AIIEcosystem #ActiveInferenceOntology #SUMOOntology
+~~~
+
+## Suggested hashtags
+
+#AIIEcosystem #ActiveInferenceOntology #SUMOOntology
+
 ## Alt text
 
 - `papers/2024_OntologySUMO/images/cover.webp` — Cover page of Aligning Active Inference Ontology to SUMO
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2024AligningActiveInferenceOn
 
 ## Images
 
-- `papers/2024_OntologySUMO/images/cover.webp` — Cover page
-- `papers/2024_OntologySUMO/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2024_OntologySUMO/images/highlight-2.webp` — Page screenshot · page 8
-- `papers/2024_OntologySUMO/images/highlight-3.webp` — Page screenshot · page 16
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_OntologySUMO/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2024_OntologySUMO/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 8](https://github.com/docxology/docxology/blob/main/papers/2024_OntologySUMO/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 16](https://github.com/docxology/docxology/blob/main/papers/2024_OntologySUMO/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

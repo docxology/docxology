@@ -12,7 +12,7 @@ if str(_DOCXOLOGY_SRC) not in sys.path:
     sys.path.append(str(_DOCXOLOGY_SRC))
 
 import docxology_tools  # noqa: E402,F401
-from build_work_years import archive_year_for, render_outputs, year_archive_paths  # noqa: E402
+from build_work_years import archive_year_for, render_outputs, work_href, year_archive_paths  # noqa: E402
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
 
 
@@ -67,11 +67,12 @@ def test_archives_are_crawlable_and_list_canonical_works_in_initial_date_order(t
     newer = '<a href="2026.html">2026</a>'
     older = '<a href="2024.html">2024</a>'
     assert index.index(newer) < index.index(older)
+    assert "1 work (2 records)" in index
 
     year_page = outputs[directory / "2026.html"]
     assert '<link rel="canonical" href="https://danielarifriedman.com/works/years/2026.html">' in year_page
     assert '<meta name="robots" content="index, follow">' in year_page
-    assert re.findall(r'<li class="mini-card"><a href="\.\./([^"]+)">', year_page) == [
+    assert re.findall(r'<div class="year-entry"><a href="\.\./([^"]+)">', year_page) == [
         "Exact.html", "MonthOnly.html", "YearOnly.html"
     ]
     assert re.findall(r'<time datetime="([^"]+)">', year_page) == ["2026-03-18", "2026-03", "2026"]
@@ -93,7 +94,10 @@ def test_archives_are_crawlable_and_list_canonical_works_in_initial_date_order(t
     assert item_list["numberOfItems"] == 3
     older_page = outputs[directory / "2024.html"]
     assert "Friedman2024CommentsNationalDigitalTwins033.html" in older_page
-    assert "Friedman2024CommentsSubmittedByBlockScience162.html" not in older_page
+    assert 'id="work-Friedman2024CommentsSubmittedByBlockScience162"' in older_page
+    assert 'href="../Friedman2024CommentsNationalDigitalTwins033.html#share-Friedman2024CommentsSubmittedByBlockScience162"' in older_page
+    assert older_page.count('class="year-entry"') == 1
+    assert '"numberOfItems":1' in older_page
     assert 'href="2026.html">Publications from 2026' in older_page
 
 
@@ -113,3 +117,31 @@ def test_archive_checks_source_drift_without_rewriting_pages(tmp_path, monkeypat
     page = tmp_path / "works" / "years" / "2026.html"
     assert stale_output_paths(render_outputs(repo_root=tmp_path), repo_root=tmp_path) == (page,)
     assert b"Initial title" in page.read_bytes()
+
+
+def test_every_live_work_is_reachable_by_year_with_a_version_specific_kit():
+    root = Path(__file__).resolve().parents[2]
+    works = json.loads((root / "data/works.json").read_text())["works"]
+    pages = render_outputs(works, repo_root=root)
+    directory = root / "works/years"
+    index = (root / "works/index.html").read_text()
+    for work in works:
+        year = archive_year_for(work)
+        key = work["citation_key"]
+        page = pages[directory / f"{year}.html"]
+        assert page.count(f'id="work-{key}"') == 1
+        href = work_href(key)
+        kit = work_href(key, "share")
+        assert f'href="../{href}"' in page
+        assert f'href="../{kit}"' in page
+        filename, anchor = kit.split("#")
+        canonical = (root / "works" / filename).read_text()
+        assert f'id="{anchor}" data-work-key="{key}"' in canonical
+        assert f'id="{work_href(key, "citation").split("#")[1]}"' in canonical
+        citation = pages[directory / f"{work['year']}.html"]
+        assert f'href="../{href}"' in citation
+        assert f'href="{href}"' in index
+        assert f'https://danielarifriedman.com/works/{href}' in index
+        work_page = (root / f"works/{key}.html").read_text()
+        assert f'href="years/{year}.html#work-{key}"' in work_page
+        assert f'id="share" data-work-key="{key}"' in work_page

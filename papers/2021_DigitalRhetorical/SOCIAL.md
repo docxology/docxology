@@ -18,6 +18,56 @@ Implication: The authors argue that a rhetorical approach, emphasizing message f
 Paper: https://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html
 ```
 
+## Platform drafts
+
+### Bluesky · 217 characters
+
+~~~text
+Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse
+
+https://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html
+
+#CognitiveSecurity #Rhetoric #Ecology #Memes
+~~~
+
+### Mastodon · 471 characters
+
+~~~text
+Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse
+
+This paper makes a case for integrating frameworks from two different knowledge domains, rhetorical studies and ecological studies, to catalog, monitor, and study digital image meme data, in order to support a more robust understanding of how memes produce and disseminate online narratives.
+
+Paper: https://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html
+~~~
+
+### LinkedIn · 1287 characters
+
+~~~text
+Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse
+
+This paper makes a case for integrating frameworks from two different knowledge domains, rhetorical studies and ecological studies, to catalog, monitor, and study digital image meme data, in order to support a more robust understanding of how memes produce and disseminate online narratives. In the digital public sphere, the primacy of image-based communication motivates an over-reliance on the image meme for public argumentation. Despite its ubiquity, the image meme format is currently understudied in large scale digital data analyses, relative to text -based formats such as natural language and hashtags. We argue that using a rhetorical approach (which emphasizes message form and audience) in large-scale analyses of multimedia and other digital artifacts can enhance analytic tools for categorizing, indexing, searching, and modeling online discourse.
+
+Implication: The authors argue that a rhetorical approach, emphasizing message form and audience, can improve large-scale tools for categorizing, indexing, searching, and modeling online discourse.
+
+Paper: https://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html
+
+#CognitiveSecurity #Rhetoric #Ecology #Memes
+~~~
+
+### X · 217 characters
+
+~~~text
+Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse
+
+https://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosystemAnalysis077.html
+
+#CognitiveSecurity #Rhetoric #Ecology #Memes
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #Rhetoric #Ecology #Memes
+
 ## Alt text
 
 - `papers/2021_DigitalRhetorical/images/cover.webp` — Cover page of Digital Rhetorical Ecosystem Analysis: Sensemaking of Digital Memetic Discourse
@@ -28,11 +78,11 @@ Paper: https://danielarifriedman.com/works/Friedman2021DigitalRhetoricalEcosyste
 
 ## Images
 
-- `papers/2021_DigitalRhetorical/images/cover.webp` — Cover page
-- `papers/2021_DigitalRhetorical/images/highlight-1.webp` — Highlight figure · page 8
-- `papers/2021_DigitalRhetorical/images/highlight-2.webp` — Highlight figure · page 10
-- `papers/2021_DigitalRhetorical/images/highlight-3.webp` — Highlight figure · page 13
-- `papers/2021_DigitalRhetorical/images/highlight-4.webp` — Highlight figure · page 15
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2021_DigitalRhetorical/images/cover.webp) — cover.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2021_DigitalRhetorical/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2021_DigitalRhetorical/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 13](https://github.com/docxology/docxology/blob/main/papers/2021_DigitalRhetorical/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 15](https://github.com/docxology/docxology/blob/main/papers/2021_DigitalRhetorical/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -18,6 +18,58 @@ Implication: The method achieved detection limits of 1 nM dopamine, 2 nM seroton
 Paper: https://danielarifriedman.com/works/Friedman2020MeasurementNaturalVariationNeurotransmitter088.html
 ```
 
+## Platform drafts
+
+### Bluesky · 274 characters
+
+~~~text
+Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies
+
+https://danielarifriedman.com/works/Friedman2020MeasurementNaturalVariationNeurotransmitter088.html
+
+#Entomology #Neurotransmitters #Dopamine #Serotonin
+~~~
+
+### Mastodon · 392 characters
+
+~~~text
+Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies
+
+Colonies of the red harvester ant regulate foraging activity based on food availability and local conditions.
+
+Paper: https://danielarifriedman.com/works/Friedman2020MeasurementNaturalVariationNeurotransmitter088.html
+
+#Entomology #Neurotransmitters #Dopamine #Serotonin
+~~~
+
+### LinkedIn · 513 characters
+
+~~~text
+Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies
+
+Colonies of the red harvester ant regulate foraging activity based on food availability and local conditions.
+
+Implication: The method achieved detection limits of 1 nM dopamine, 2 nM serotonin, 5 nM octopamine, and 4 nM tyramine.
+
+Paper: https://danielarifriedman.com/works/Friedman2020MeasurementNaturalVariationNeurotransmitter088.html
+
+#Entomology #Neurotransmitters #Dopamine #Serotonin
+~~~
+
+### X · 274 characters
+
+~~~text
+Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies
+
+https://danielarifriedman.com/works/Friedman2020MeasurementNaturalVariationNeurotransmitter088.html
+
+#Entomology #Neurotransmitters #Dopamine #Serotonin
+~~~
+
+## Suggested hashtags
+
+#Entomology #Neurotransmitters #Dopamine #Serotonin
+
 ## Alt text
 
 - `papers/2020_NeurotransmitterVariation/images/cover.webp` — Cover page of Measurement of natural variation of neurotransmitter tissue content in red harvester ant brains among different colonies
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2020MeasurementNaturalVariati
 
 ## Images
 
-- `papers/2020_NeurotransmitterVariation/images/cover.webp` — Cover page
-- `papers/2020_NeurotransmitterVariation/images/highlight-1.webp` — Highlight figure · page 3
-- `papers/2020_NeurotransmitterVariation/images/highlight-2.webp` — Highlight figure · page 4
-- `papers/2020_NeurotransmitterVariation/images/highlight-3.webp` — Highlight figure · page 5
-- `papers/2020_NeurotransmitterVariation/images/highlight-4.webp` — Highlight figure · page 6
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_NeurotransmitterVariation/images/cover.webp) — cover.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2020_NeurotransmitterVariation/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2020_NeurotransmitterVariation/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2020_NeurotransmitterVariation/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2020_NeurotransmitterVariation/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

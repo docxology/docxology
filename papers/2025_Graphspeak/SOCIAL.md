@@ -11,28 +11,74 @@
 ```text
 Graphspeak: of language and handshake
 
-An experiment on decomposing language onto initially established graph-theory representation applied then onto some pre-selected transformations (commonly used context/tool related transmutes) (t1,t2,t3) then upon some layers of decomposition finding out the shared context / what we label as a handshake; for the purpose of education / others… Graphspeak: of language and handshake is a Paper in the Active Inference domain.
-
 Implication: Defines graphspeak as an experimental communication method whose medium is permutative graphs requiring a pre-handshake selection of sampling nodes.
 
 Paper: https://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html
 ```
 
+## Platform drafts
+
+### Bluesky · 183 characters
+
+~~~text
+Graphspeak: of language and handshake
+
+https://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html
+
+#ActiveInference #GraphTheory #PermutativeGraphs #Handshake
+~~~
+
+### Mastodon · 183 characters
+
+~~~text
+Graphspeak: of language and handshake
+
+https://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html
+
+#ActiveInference #GraphTheory #PermutativeGraphs #Handshake
+~~~
+
+### LinkedIn · 353 characters
+
+~~~text
+Graphspeak: of language and handshake
+
+Implication: Defines graphspeak as an experimental communication method whose medium is permutative graphs requiring a pre-handshake selection of sampling nodes.
+
+Paper: https://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html
+
+#ActiveInference #GraphTheory #PermutativeGraphs #Handshake
+~~~
+
+### X · 183 characters
+
+~~~text
+Graphspeak: of language and handshake
+
+https://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html
+
+#ActiveInference #GraphTheory #PermutativeGraphs #Handshake
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GraphTheory #PermutativeGraphs #Handshake
+
 ## Alt text
 
 - `papers/2025_Graphspeak/images/cover.webp` — Cover page of Graphspeak: of language and handshake
-- `papers/2025_Graphspeak/images/highlight-1.webp` — Figure from Graphspeak: of language and handshake, page 2
-- `papers/2025_Graphspeak/images/highlight-2.webp` — Figure from Graphspeak: of language and handshake, page 2
+- `papers/2025_Graphspeak/images/highlight-1.webp` — Figure from Graphspeak: of language and handshake, page 2 (image 1 of 2)
+- `papers/2025_Graphspeak/images/highlight-2.webp` — Figure from Graphspeak: of language and handshake, page 2 (image 2 of 2)
 - `papers/2025_Graphspeak/images/highlight-3.webp` — Figure from Graphspeak: of language and handshake, page 9
 - `papers/2025_Graphspeak/images/highlight-4.webp` — Figure from Graphspeak: of language and handshake, page 10
 
 ## Images
 
-- `papers/2025_Graphspeak/images/cover.webp` — Cover page
-- `papers/2025_Graphspeak/images/highlight-1.webp` — Highlight figure · page 2
-- `papers/2025_Graphspeak/images/highlight-2.webp` — Highlight figure · page 2
-- `papers/2025_Graphspeak/images/highlight-3.webp` — Highlight figure · page 9
-- `papers/2025_Graphspeak/images/highlight-4.webp` — Highlight figure · page 10
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_Graphspeak/images/cover.webp) — cover.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_Graphspeak/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_Graphspeak/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2025_Graphspeak/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2025_Graphspeak/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

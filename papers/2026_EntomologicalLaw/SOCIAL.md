@@ -20,21 +20,77 @@ Paper: https://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap1
 Code: https://github.com/docxology/EntoLaw
 ```
 
+## Platform drafts
+
+### Bluesky · 266 characters
+
+~~~text
+Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon
+
+There is no statute, treatise, or law-school casebook titled "Entomological Law."
+
+https://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap183.html
+~~~
+
+### Mastodon · 388 characters
+
+~~~text
+Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon
+
+There is no statute, treatise, or law-school casebook titled "Entomological Law."
+
+Paper: https://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap183.html
+
+Code: https://github.com/docxology/EntoLaw
+
+#Computational #EntomologicalLaw #LegalEntomology #ForensicEntomology
+~~~
+
+### LinkedIn · 796 characters
+
+~~~text
+Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon
+
+There is no statute, treatise, or law-school casebook titled "Entomological Law." The phrase names a synthetic field — the convergence zone where the six-legged world repeatedly forces the legal system to answer questions it was not designed for: Can a fly testify? Who owns a swarm? Is a bumblebee a fish?
+
+Implication: Alongside its roles, cases and statutes, the registries encode 24 insect taxa, 13 institutions, 44 historical milestones spanning 3676 years, and 5 cross-domain themes.
+
+Paper: https://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap183.html
+
+Code: https://github.com/docxology/EntoLaw
+
+#Computational #EntomologicalLaw #LegalEntomology #ForensicEntomology
+~~~
+
+### X · 266 characters
+
+~~~text
+Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon
+
+There is no statute, treatise, or law-school casebook titled "Entomological Law."
+
+https://danielarifriedman.com/works/Friedman2026EntomologicalLawFieldMap183.html
+~~~
+
+## Suggested hashtags
+
+#Computational #EntomologicalLaw #LegalEntomology #ForensicEntomology
+
 ## Alt text
 
 - `papers/2026_EntomologicalLaw/images/cover.webp` — Cover page of Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon
-- `papers/2026_EntomologicalLaw/images/highlight-1.webp` — Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 1
-- `papers/2026_EntomologicalLaw/images/highlight-2.webp` — Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 1
+- `papers/2026_EntomologicalLaw/images/highlight-1.webp` — Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 1 (image 1 of 2)
+- `papers/2026_EntomologicalLaw/images/highlight-2.webp` — Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 1 (image 2 of 2)
 - `papers/2026_EntomologicalLaw/images/highlight-3.webp` — Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 2
 - `papers/2026_EntomologicalLaw/images/highlight-4.webp` — Figure from Entomological Law: A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon, page 7
 
 ## Images
 
-- `papers/2026_EntomologicalLaw/images/cover.webp` — Cover page
-- `papers/2026_EntomologicalLaw/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_EntomologicalLaw/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2026_EntomologicalLaw/images/highlight-3.webp` — Highlight figure · page 2
-- `papers/2026_EntomologicalLaw/images/highlight-4.webp` — Highlight figure · page 7
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_EntomologicalLaw/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_EntomologicalLaw/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_EntomologicalLaw/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_EntomologicalLaw/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_EntomologicalLaw/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

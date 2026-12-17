@@ -253,7 +253,7 @@ def test_first_and_latest_dates_preserve_precision_and_the_selected_citation():
     page = bwp.render_work_page(work)
     assert 'First published <time datetime="2025-11">2025-11</time>' in page
     assert 'Latest documented update <time datetime="2026-02-22">2026-02-22</time>' in page
-    assert 'href="years/2025.html">2025 publication archive</a>' in page
+    assert 'href="years/2025.html#work-Friedman2026Example001">2025 publication archive</a>' in page
     assert 'href="../software/docxology--example.html">Example software page</a>' in page
     assert '<meta name="citation_publication_date" content="2026">' in page
     schema = json.loads(bwp.json_ld(work))

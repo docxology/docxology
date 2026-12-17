@@ -18,21 +18,73 @@ Implication: The prototype work revealed that numerous communities maintain patt
 Paper: https://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html
 ```
 
+## Platform drafts
+
+### Bluesky · 244 characters
+
+~~~text
+ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management
+
+https://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html
+
+#CognitiveSecurity #ATLAS #PatternLanguages #KnowledgeManagement
+~~~
+
+### Mastodon · 443 characters
+
+~~~text
+ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management
+
+The ATLAS system, evolving since the late 1990s, stands as a dynamic and comprehensive knowledge management tool that intends to address the complexities of modern information supply chains.
+
+Paper: https://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html
+
+#CognitiveSecurity #ATLAS #PatternLanguages #KnowledgeManagement
+~~~
+
+### LinkedIn · 1136 characters
+
+~~~text
+ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management
+
+The ATLAS system, evolving since the late 1990s, stands as a dynamic and comprehensive knowledge management tool that intends to address the complexities of modern information supply chains. The antecedent to ATLAS was the Atlas of Risk, an informal assemblage of various risks associated with digital interactions. Here we provide an initial specification for digital prototypes and paper-and-pencil implementations of a matured ATLAS architecture which integrates pattern language approaches with question-oriented procedures to manage and interpret meaning and context. The ATLAS system facilitates the management and communication of nuanced data sets and knowledge bases with an eye towards interoperability without the need for fully shared standards.
+
+Implication: The prototype work revealed that numerous communities maintain pattern languages with limited interoperability.
+
+Paper: https://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html
+
+#CognitiveSecurity #ATLAS #PatternLanguages #KnowledgeManagement
+~~~
+
+### X · 244 characters
+
+~~~text
+ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management
+
+https://danielarifriedman.com/works/Friedman2023ATLASQuestionOrientedApproach136.html
+
+#CognitiveSecurity #ATLAS #PatternLanguages #KnowledgeManagement
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #ATLAS #PatternLanguages #KnowledgeManagement
+
 ## Alt text
 
 - `papers/2023_ATLAS2/images/cover.webp` — Cover page of ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management
 - `papers/2023_ATLAS2/images/highlight-1.webp` — Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 6
-- `papers/2023_ATLAS2/images/highlight-2.webp` — Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 7
-- `papers/2023_ATLAS2/images/highlight-3.webp` — Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 7
+- `papers/2023_ATLAS2/images/highlight-2.webp` — Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 7 (image 1 of 2)
+- `papers/2023_ATLAS2/images/highlight-3.webp` — Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 7 (image 2 of 2)
 - `papers/2023_ATLAS2/images/highlight-4.webp` — Figure from ATLAS: A Question Oriented Approach to the Use of Pattern Languages in Knowledge Management, page 8
 
 ## Images
 
-- `papers/2023_ATLAS2/images/cover.webp` — Cover page
-- `papers/2023_ATLAS2/images/highlight-1.webp` — Highlight figure · page 6
-- `papers/2023_ATLAS2/images/highlight-2.webp` — Highlight figure · page 7
-- `papers/2023_ATLAS2/images/highlight-3.webp` — Highlight figure · page 7
-- `papers/2023_ATLAS2/images/highlight-4.webp` — Highlight figure · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_ATLAS2/images/cover.webp) — cover.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2023_ATLAS2/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2023_ATLAS2/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2023_ATLAS2/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2023_ATLAS2/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

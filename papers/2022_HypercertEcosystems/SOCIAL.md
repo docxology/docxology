@@ -18,6 +18,58 @@ Implication: The proposal identifies limitations in DeSci systems design, includ
 Paper: https://danielarifriedman.com/works/Friedman2022SystemsModelingCognitiveAudits072.html
 ```
 
+## Platform drafts
+
+### Bluesky · 269 characters
+
+~~~text
+Systems Modeling and Cognitive Audits for Hypercert Ecosystems
+
+This document is a grant application to Protocol Labs, from Active Inference Institute (Active Blockference project).
+
+https://danielarifriedman.com/works/Friedman2022SystemsModelingCognitiveAudits072.html
+~~~
+
+### Mastodon · 405 characters
+
+~~~text
+Systems Modeling and Cognitive Audits for Hypercert Ecosystems
+
+This document is a grant application to Protocol Labs, from Active Inference Institute (Active Blockference project). The grant was submitted in October 2022 and was not funded.
+
+Paper: https://danielarifriedman.com/works/Friedman2022SystemsModelingCognitiveAudits072.html
+
+#CognitiveSecurity #ActiveInference #Hypercerts #ActiveBlockference
+~~~
+
+### LinkedIn · 576 characters
+
+~~~text
+Systems Modeling and Cognitive Audits for Hypercert Ecosystems
+
+This document is a grant application to Protocol Labs, from Active Inference Institute (Active Blockference project). The grant was submitted in October 2022 and was not funded.
+
+Implication: The proposal identifies limitations in DeSci systems design, including ad hoc flowcharts with informal ontologies and a lack of engineering-grade standards.
+
+Paper: https://danielarifriedman.com/works/Friedman2022SystemsModelingCognitiveAudits072.html
+
+#CognitiveSecurity #ActiveInference #Hypercerts #ActiveBlockference
+~~~
+
+### X · 269 characters
+
+~~~text
+Systems Modeling and Cognitive Audits for Hypercert Ecosystems
+
+This document is a grant application to Protocol Labs, from Active Inference Institute (Active Blockference project).
+
+https://danielarifriedman.com/works/Friedman2022SystemsModelingCognitiveAudits072.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #ActiveInference #Hypercerts #ActiveBlockference
+
 ## Alt text
 
 - `papers/2022_HypercertEcosystems/images/cover.webp` — Cover page of Systems Modeling and Cognitive Audits for Hypercert Ecosystems
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2022SystemsModelingCognitiveA
 
 ## Images
 
-- `papers/2022_HypercertEcosystems/images/cover.webp` — Cover page
-- `papers/2022_HypercertEcosystems/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2022_HypercertEcosystems/images/highlight-2.webp` — Page screenshot · page 3
-- `papers/2022_HypercertEcosystems/images/highlight-3.webp` — Page screenshot · page 5
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_HypercertEcosystems/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2022_HypercertEcosystems/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 3](https://github.com/docxology/docxology/blob/main/papers/2022_HypercertEcosystems/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 5](https://github.com/docxology/docxology/blob/main/papers/2022_HypercertEcosystems/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

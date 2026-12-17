@@ -18,6 +18,58 @@ Implication: From the larger FEP/ActInf citation corpus, the analysis focused on
 Paper: https://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html
 ```
 
+## Platform drafts
+
+### Bluesky · 238 characters
+
+~~~text
+The Free Energy Principle & Active Inference: a Systematic Literature Analysis
+
+https://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html
+
+#ActiveInference #FreeEnergyPrinciple #LiteratureAnalysis #HistoryOfScience
+~~~
+
+### Mastodon · 440 characters
+
+~~~text
+The Free Energy Principle & Active Inference: a Systematic Literature Analysis
+
+Here we perform a literature analysis of publications in scientific literature using the term “Free Energy Principle” or “Active Inference”, with an emphasis on works written by Karl J Friston.
+
+Paper: https://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html
+
+#ActiveInference #FreeEnergyPrinciple #LiteratureAnalysis #HistoryOfScience
+~~~
+
+### LinkedIn · 1526 characters
+
+~~~text
+The Free Energy Principle & Active Inference: a Systematic Literature Analysis
+
+Here we perform a literature analysis of publications in scientific literature using the term “Free Energy Principle” or “Active Inference”, with an emphasis on works written by Karl J Friston. For a subset of papers with accessible full texts, we performed manual annotation (related to structural, visual, and mathematical features) and automated analyses (related to the terms in the Active Inference Institute’s Active Inference Ontology). The initial analysis here, at the scale of thousands of citations and hundreds of annotated papers, is presented as a first step towards the development of systems which could: Encompass increased scope of relevant works, including non-textual Integrate multiple forms of annotation and participation Facilitate integration of manual and artificial contributions Feature richer interfaces for use in learning & research Address field-specific local questions and provide transferable approaches Speak to broader questions in the history and philosophy of science This project is maintained by the Active Inference Institute. This project has an interactive Coda site and a Github repository.
+
+Implication: From the larger FEP/ActInf citation corpus, the analysis focused on an initial set of 237 open-access papers obtained via PubMed.
+
+Paper: https://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html
+
+#ActiveInference #FreeEnergyPrinciple #LiteratureAnalysis #HistoryOfScience
+~~~
+
+### X · 238 characters
+
+~~~text
+The Free Energy Principle & Active Inference: a Systematic Literature Analysis
+
+https://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive073.html
+
+#ActiveInference #FreeEnergyPrinciple #LiteratureAnalysis #HistoryOfScience
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FreeEnergyPrinciple #LiteratureAnalysis #HistoryOfScience
+
 ## Alt text
 
 - `papers/2022_SystematicLiteratureAnalysis/images/cover.webp` — Cover page of The Free Energy Principle & Active Inference: a Systematic Literature Analysis
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2022FreeEnergyPrincipleActive
 
 ## Images
 
-- `papers/2022_SystematicLiteratureAnalysis/images/cover.webp` — Cover page
-- `papers/2022_SystematicLiteratureAnalysis/images/highlight-1.webp` — Highlight figure · page 4
-- `papers/2022_SystematicLiteratureAnalysis/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2022_SystematicLiteratureAnalysis/images/highlight-3.webp` — Highlight figure · page 8
-- `papers/2022_SystematicLiteratureAnalysis/images/highlight-4.webp` — Highlight figure · page 9
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_SystematicLiteratureAnalysis/images/cover.webp) — cover.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2022_SystematicLiteratureAnalysis/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2022_SystematicLiteratureAnalysis/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2022_SystematicLiteratureAnalysis/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2022_SystematicLiteratureAnalysis/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

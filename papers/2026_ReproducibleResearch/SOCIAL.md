@@ -20,21 +20,81 @@ Paper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproduci
 Code: https://github.com/docxology/template
 ```
 
+## Platform drafts
+
+### Bluesky · 275 characters
+
+~~~text
+A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication
+
+https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html
+
+https://github.com/docxology/template
+
+#Computational
+~~~
+
+### Mastodon · 431 characters
+
+~~~text
+A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication
+
+The reproducibility crisis in computational research is fundamentally structural: research artifacts are scattered across disconnected tools.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html
+
+Code: https://github.com/docxology/template
+
+#Computational
+~~~
+
+### LinkedIn · 779 characters
+
+~~~text
+A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication
+
+The reproducibility crisis in computational research is fundamentally structural: research artifacts are scattered across disconnected tools. template/ applies Infrastructure as Code to the research lifecycle, making the manuscript, test suite, and provenance chain version-controlled, deterministically buildable, and independently verifiable.
+
+Implication: All three exemplar projects (39, 505 and 65 tests) completed the pipeline, a reported 100% success rate with zero mock violations.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html
+
+Code: https://github.com/docxology/template
+
+#Computational
+~~~
+
+### X · 275 characters
+
+~~~text
+A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication
+
+https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html
+
+https://github.com/docxology/template
+
+#Computational
+~~~
+
+## Suggested hashtags
+
+#Computational
+
 ## Alt text
 
 - `papers/2026_ReproducibleResearch/images/cover.webp` — Cover page of A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication
 - `papers/2026_ReproducibleResearch/images/highlight-1.webp` — Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 21
-- `papers/2026_ReproducibleResearch/images/highlight-2.webp` — Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 22
-- `papers/2026_ReproducibleResearch/images/highlight-3.webp` — Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 22
+- `papers/2026_ReproducibleResearch/images/highlight-2.webp` — Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 22 (image 1 of 2)
+- `papers/2026_ReproducibleResearch/images/highlight-3.webp` — Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 22 (image 2 of 2)
 - `papers/2026_ReproducibleResearch/images/highlight-4.webp` — Figure from A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication, page 23
 
 ## Images
 
-- `papers/2026_ReproducibleResearch/images/cover.webp` — Cover page
-- `papers/2026_ReproducibleResearch/images/highlight-1.webp` — Highlight figure · page 21
-- `papers/2026_ReproducibleResearch/images/highlight-2.webp` — Highlight figure · page 22
-- `papers/2026_ReproducibleResearch/images/highlight-3.webp` — Highlight figure · page 22
-- `papers/2026_ReproducibleResearch/images/highlight-4.webp` — Highlight figure · page 23
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ReproducibleResearch/images/cover.webp) — cover.webp
+- [Highlight figure · page 21](https://github.com/docxology/docxology/blob/main/papers/2026_ReproducibleResearch/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_ReproducibleResearch/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_ReproducibleResearch/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 23](https://github.com/docxology/docxology/blob/main/papers/2026_ReproducibleResearch/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

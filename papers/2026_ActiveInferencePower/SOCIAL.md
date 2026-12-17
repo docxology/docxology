@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferencePowerSuite
 Code: https://github.com/ActiveInferenceInstitute/active_inference_power
 ```
 
+## Platform drafts
+
+### Bluesky · 278 characters
+
+~~~text
+Active Inference Power Suite: Conditional Statistical Power under Controlled Generative Settings
+
+Statistical power is an investigator-facing operating characteristic of an adaptive-study design.
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferencePowerSuite199.html
+~~~
+
+### Mastodon · 493 characters
+
+~~~text
+Active Inference Power Suite: Conditional Statistical Power under Controlled Generative Settings
+
+Statistical power is an investigator-facing operating characteristic of an adaptive-study design. Before simulation, the investigator fixes an agent-side model, evaluator-side process, testing setting, policy, and replication plan.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferencePowerSuite199.html
+
+Code: https://github.com/ActiveInferenceInstitute/active_inference_power
+~~~
+
+### LinkedIn · 924 characters
+
+~~~text
+Active Inference Power Suite: Conditional Statistical Power under Controlled Generative Settings
+
+Statistical power is an investigator-facing operating characteristic of an adaptive-study design. Before simulation, the investigator fixes an agent-side model, evaluator-side process, testing setting, policy, and replication plan. Each embedded agent acts only on visible history; simulated hidden truth is retained for scoring. active_inference_power makes that conditional estimand inspectable.
+
+Implication: In the configured design, FWER-oriented procedures reached power 0.315–0.321 while FDR-oriented procedures reached 0.430–0.749, framed as the expected trade-off, not dominance.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveInferencePowerSuite199.html
+
+Code: https://github.com/ActiveInferenceInstitute/active_inference_power
+
+#ActiveInference #MultipleTesting #FalseDiscoveryRate #BenjaminiHochberg
+~~~
+
+### X · 278 characters
+
+~~~text
+Active Inference Power Suite: Conditional Statistical Power under Controlled Generative Settings
+
+Statistical power is an investigator-facing operating characteristic of an adaptive-study design.
+
+https://danielarifriedman.com/works/Friedman2026ActiveInferencePowerSuite199.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #MultipleTesting #FalseDiscoveryRate #BenjaminiHochberg
+
 ## Alt text
 
 - `papers/2026_ActiveInferencePower/images/cover.webp` — Cover page of Active Inference Power Suite: Conditional Statistical Power under Controlled Generative Settings
@@ -29,10 +83,10 @@ Code: https://github.com/ActiveInferenceInstitute/active_inference_power
 
 ## Images
 
-- `papers/2026_ActiveInferencePower/images/cover.webp` — Cover page
-- `papers/2026_ActiveInferencePower/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ActiveInferencePower/images/highlight-2.webp` — Page screenshot · page 25
-- `papers/2026_ActiveInferencePower/images/highlight-3.webp` — Page screenshot · page 49
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferencePower/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferencePower/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 25](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferencePower/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 49](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveInferencePower/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

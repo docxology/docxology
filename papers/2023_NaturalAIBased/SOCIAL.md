@@ -18,6 +18,58 @@ Implication: The letter argues that current LLMs and Transformer models are 'cor
 Paper: https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html
 ```
 
+## Platform drafts
+
+### Bluesky · 243 characters
+
+~~~text
+A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance
+
+https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html
+
+#Computational #ActiveInference #AI #Natural
+~~~
+
+### Mastodon · 418 characters
+
+~~~text
+A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance
+
+Letter on: "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance". v1 released on December 12, 2023.
+
+Paper: https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html
+
+#Computational #ActiveInference #AI #Natural
+~~~
+
+### LinkedIn · 593 characters
+
+~~~text
+A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance
+
+Letter on: "A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance". v1 released on December 12, 2023.
+
+Implication: The letter argues that current LLMs and Transformer models are 'corpus bound', with parameter-setting criteria hidden in an undecipherable stochastic black box.
+
+Paper: https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html
+
+#Computational #ActiveInference #AI #Natural
+~~~
+
+### X · 243 characters
+
+~~~text
+A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance
+
+https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html
+
+#Computational #ActiveInference #AI #Natural
+~~~
+
+## Suggested hashtags
+
+#Computational #ActiveInference #AI #Natural
+
 ## Alt text
 
 - `papers/2023_NaturalAIBased/images/cover.webp` — Cover page of A Natural AI Based on The Science of Computational Physics, Biology and Neuroscience: Policy and Societal Significance
@@ -26,9 +78,9 @@ Paper: https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.
 
 ## Images
 
-- `papers/2023_NaturalAIBased/images/cover.webp` — Cover page
-- `papers/2023_NaturalAIBased/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2023_NaturalAIBased/images/highlight-2.webp` — Page screenshot · page 4
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_NaturalAIBased/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2023_NaturalAIBased/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 4](https://github.com/docxology/docxology/blob/main/papers/2023_NaturalAIBased/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

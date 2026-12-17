@@ -1,8 +1,8 @@
 """Compose deterministic social posting bundles for every cataloged work.
 
 Each work with a paper folder gets a :class:`PaperBundle.v1` document beside
-its folder (or below ``social/`` when a folder is shared), a human-readable
-``SOCIAL.md`` plus ``post.txt`` for its canonical work, and a row in the
+its folder (or below social/ when a folder is shared), a human-readable
+posting guide, a plain-text post and a row in the
 site-wide ``social/README.md`` index.  The aggregate ``data/social-bundles.json``
 also carries works without a folder, whose only bundle representation is that
 aggregate.
@@ -43,6 +43,7 @@ from docxology_tools.paper_artifacts import (
 from docxology_tools.paper_gallery import WORK_FIGURES_MANIFEST
 from docxology_tools.report_paths import generated_timestamp
 from docxology_tools.software_project_pages import software_project_path
+from docxology_tools.site_nav import canonical_work_key
 from docxology_tools.work_visuals import COVERS_MANIFEST
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -265,6 +266,26 @@ def _canonical_keys(works: list[dict]) -> dict[str, str]:
         if key:
             canonical[folder] = key
     return canonical
+
+
+def bundle_paths(works: list[dict]) -> dict[str, tuple[Path, Path, Path]]:
+    """Locate each record's JSON, Markdown and text, even for targeted runs."""
+    primary = _canonical_keys(works)
+    paths = {}
+    for work in works:
+        folder = _clean_docs_path(work.get("docs_path"))
+        key = _work_key(work.get("citation_key"))
+        if not folder or not key:
+            continue
+        if not folder.startswith("papers/") or _repo_relative_path(folder) != folder:
+            raise ValueError(f"Invalid paper folder for {key}")
+        directory = Path(folder)
+        if primary[folder] == key:
+            paths[key] = (directory / BUNDLE_NAME, directory / SOCIAL_MARKDOWN, directory / POST_TEXT)
+        else:
+            social = directory / "social"
+            paths[key] = (social / f"{key}.json", social / f"{key}.md", social / f"{key}.txt")
+    return paths
 
 
 def normalize_folder_filter(value: str) -> str:
@@ -805,6 +826,16 @@ def _truncate(text: str, limit: int) -> str:
     return candidate + "…"
 
 
+def _post_sentences(title: str, summary: str) -> list[str]:
+    """Omit a repeated catalog title from the draft, retaining the stored summary."""
+    lead = _clean_title(title).casefold().rstrip(".")
+    return [
+        sentence for sentence in _split_sentences(summary, 4)
+        if sentence.casefold().rstrip(".") != lead
+        and not sentence.endswith("…")
+    ]
+
+
 def compose_post(
     title: str,
     summary: str,
@@ -818,7 +849,8 @@ def compose_post(
         f"Paper: {page_url}",
         f"Code: {codebase_url}" if codebase_url else "",
     )
-    sentences = _split_sentences(summary, 4)
+    sentences = _post_sentences(title, summary)
+    summary = " ".join(sentences)
     for count in range(len(sentences), 0, -1):
         text = _join_blocks(title, " ".join(sentences[:count]), implications, tail)
         if len(text) <= limit:
@@ -857,15 +889,21 @@ def compose_short_post(
 
     The codebase link is appended only when the complete post still fits.
     """
-    sentence = " ".join(_split_sentences(summary, 1))
+    sentences = _post_sentences(title, summary)
+    sentence = sentences[0] if sentences else ""
     head = _join_blocks(title, sentence)
+    short_title = title.partition(": ")[0] if ": " in title else ""
     tail = page_url
     tails = [_join_blocks(page_url, codebase_url)] if codebase_url else []
     tails.append(tail)
-    for candidate_tail in tails:
-        candidate = _join_blocks(head, candidate_tail)
-        if len(candidate) <= limit:
-            return candidate
+    # Prefer a complete title or opening sentence to a clipped abstract.
+    for lead in (head, title, sentence, short_title):
+        if not lead:
+            continue
+        for candidate_tail in tails:
+            candidate = _join_blocks(lead, candidate_tail)
+            if len(candidate) <= limit:
+                return candidate
     budget = limit - len(tail) - 2
     if budget > 0:
         candidate = _join_blocks(_truncate(head, budget), tail)
@@ -886,18 +924,12 @@ def compose_medium_post(
         f"Paper: {page_url}",
         f"Code: {codebase_url}" if codebase_url else "",
     )
-    sentences = _split_sentences(summary, 2)
+    sentences = _post_sentences(title, summary)[:2]
     for count in range(len(sentences), 0, -1):
         text = _join_blocks(title, " ".join(sentences[:count]), tail)
         if len(text) <= limit:
             return text
-    headroom = limit - len(tail) - 2
-    if headroom > 0:
-        head = _truncate(_join_blocks(title, summary), headroom)
-        candidate = _join_blocks(head, tail)
-        if len(candidate) <= limit:
-            return candidate
-    return _truncate(tail, limit)
+    return compose_short_post(title, summary, page_url, codebase_url, limit)
 
 
 def _repo_relative_path(value: object) -> str | None:
@@ -1022,9 +1054,8 @@ def resolve_media(
 ) -> tuple[dict | None, list[dict], list[str], dict[str, str]]:
     """Prefer the folder's PaperMedia.v1 manifest, else generated manifests.
 
-    A manifest names one citation key.  A different work sharing that folder
-    falls back to the generated manifests so its alt text cannot claim the
-    canonical work's images as its own.
+    A registered version of the same work may reuse the primary record's
+    images. Unrelated works in a shared folder need independent provenance.
     """
     title = _one_line(work.get("title"))
     docs_path = _clean_docs_path(work.get("docs_path"))
@@ -1038,6 +1069,7 @@ def resolve_media(
         not isinstance(manifest_key, str)
         or not manifest_key
         or manifest_key == work.get("citation_key")
+        or manifest_key == canonical_work_key(str(work.get("citation_key", "")))
     )
     if usable_manifest:
         cover, highlights = _manifest_media(manifest, title)
@@ -1130,13 +1162,26 @@ def compose_bundle_body(
         work=work,
     )
     implications = build_implications(enrichment, metadata)
-    post = compose_post(title, summary, implications, work_page, codebase)
-    short_post = compose_short_post(title, summary, work_page, codebase)
-    mastodon = compose_medium_post(title, summary, work_page, codebase)
-    x_post = compose_short_post(title, summary, work_page, codebase, X_LIMIT)
+    # The stored summary may include a generated catalog sentence after an
+    # incomplete excerpt. Do not present that boilerplate as an author's claim.
+    draft_summary = summary.replace(_neutral_sentence(title, work_type, domain_name), "").strip()
+    finding = implications if implications.startswith("Implication: ") else ""
+    post = compose_post(title, draft_summary, finding, work_page, codebase)
+    short_post = compose_short_post(title, draft_summary, work_page, codebase)
+    mastodon = compose_medium_post(title, draft_summary, work_page, codebase)
+    x_post = compose_short_post(title, draft_summary, work_page, codebase, X_LIMIT)
     linkedin = compose_post(
-        title, summary, implications, work_page, codebase, LINKEDIN_LIMIT
+        title, draft_summary, finding, work_page, codebase, LINKEDIN_LIMIT
     )
+    tags = build_hashtags(domain_name, keywords)
+
+    def tagged(text: str, limit: int) -> str:
+        line = " ".join(tag for tag in tags if tag not in text)
+        candidate = _join_blocks(text, line)
+        return candidate if len(candidate) <= limit else text
+
+    short_post = tagged(short_post, BLUESKY_LIMIT)
+    x_post = tagged(x_post, X_LIMIT)
     return {
         "schema_version": SCHEMA_VERSION,
         "work": {
@@ -1175,12 +1220,12 @@ def compose_bundle_body(
             "implications": implications,
             "post": post,
             "short_post": short_post,
-            "hashtags": build_hashtags(domain_name, keywords),
+            "hashtags": tags,
             "alt_text": alt_text,
             "platforms": {
                 "bluesky": short_post,
-                "mastodon": mastodon,
-                "linkedin": linkedin,
+                "mastodon": tagged(mastodon, MASTODON_LIMIT),
+                "linkedin": tagged(linkedin, LINKEDIN_LIMIT),
                 "x": x_post,
             },
             "intents": {
@@ -1189,7 +1234,7 @@ def compose_bundle_body(
                 "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url="
                 + quote(work_page, safe=""),
                 "x": "https://twitter.com/intent/tweet?text="
-                + quote(short_post, safe=""),
+                + quote(x_post, safe=""),
             },
         },
         "structured": compose_structured(work, enrichment, metadata),
@@ -1288,9 +1333,13 @@ def render_social_markdown(bundle: dict) -> str:
         social.get("post") or "",
         "```",
         "",
-        "## Alt text",
+        "## Platform drafts",
         "",
     ]
+    for platform, label in (("bluesky", "Bluesky"), ("mastodon", "Mastodon"), ("linkedin", "LinkedIn"), ("x", "X")):
+        text = social["platforms"][platform]
+        lines.extend([f"### {label} · {len(text)} characters", "", "~~~text", text, "~~~", ""])
+    lines.extend(["## Suggested hashtags", "", " ".join(social["hashtags"]), "", "## Alt text", ""])
     alt_text = social.get("alt_text") or {}
     if alt_text:
         lines.extend(f"- `{path}` — {alt}" for path, alt in sorted(alt_text.items()))
@@ -1306,7 +1355,9 @@ def render_social_markdown(bundle: dict) -> str:
         for item in media.get("highlights") or []
     )
     if images:
-        lines.extend(f"- `{path}` — {caption}" for path, caption in images)
+        for path, caption in images:
+            url = "https://github.com/docxology/docxology/blob/main/" + quote(path)
+            lines.append(f"- {_md_link(caption, url)} — {Path(path).name}")
     else:
         lines.append("- (no images recorded)")
     lines.extend(
@@ -1330,7 +1381,7 @@ def render_social_markdown(bundle: dict) -> str:
     return "\n".join(lines)
 
 
-def render_social_index(bundles: dict[str, dict]) -> str:
+def render_social_index(bundles: dict[str, dict], paths: dict[str, tuple[Path, Path, Path]]) -> str:
     """Render the site-wide index of every work's bundle."""
     lines = [
         "<!-- generated by code/orchestrators/build_paper_bundles.py; do not edit by hand -->",
@@ -1350,13 +1401,12 @@ def render_social_index(bundles: dict[str, dict]) -> str:
     for bundle in ordered:
         work = bundle["work"]
         links = bundle["links"]
-        docs_path = _clean_docs_path(
-            (links.get("paper_folder") or "").removeprefix(GITHUB_TREE)
-        )
-        if docs_path:
-            bundle_link = _md_link(
-                "SOCIAL.md",
-                f"../{docs_path}/{SOCIAL_MARKDOWN}",
+        files = paths.get(work["citation_key"])
+        if files:
+            document, guide, _ = files
+            bundle_link = (
+                _md_link("Posts", f"../{guide.as_posix()}") + " · "
+                + _md_link("JSON", f"../{document.as_posix()}")
             )
         else:
             bundle_link = "aggregate-only"
@@ -1367,9 +1417,8 @@ def render_social_index(bundles: dict[str, dict]) -> str:
             + " | ".join(
                 [
                     _md_link(
-                        str(
-                            work.get("title") or work.get("citation_key") or "Untitled"
-                        ),
+                        f"#{work['num']} {work['title']}" if files and files[0].name != BUNDLE_NAME
+                        else str(work.get("title") or work.get("citation_key") or "Untitled"),
                         links.get("work_page"),
                     ),
                     str(work.get("year") or "—"),
@@ -1428,7 +1477,7 @@ def compose_outputs(
     catalogs = load_catalogs(root)
     selected = _select_works(catalog_works, folders, works)
     targeted = bool(folders or works)
-    canonical = _canonical_keys(catalog_works)
+    paths = bundle_paths(catalog_works)
     visible = source_paths(root)
     resource_cache: dict[str, PaperResources] = {}
     files: dict[Path, str] = {}
@@ -1450,19 +1499,12 @@ def compose_outputs(
             resources = PaperResources(root)
         body = compose_bundle_body(root, work, resources, catalogs)
         if docs_path:
-            if canonical.get(docs_path) == key:
-                target = root / docs_path / BUNDLE_NAME
-            else:
-                target = root / docs_path / "social" / f"{key}.json"
+            bundle, guide, post = paths[key]
+            target = root / bundle
             document = _document(root, target, body, fallback=run_timestamp)
             files[target] = _json_text(document)
-            if canonical.get(docs_path) == key:
-                files[root / docs_path / SOCIAL_MARKDOWN] = render_social_markdown(
-                    document
-                )
-                files[root / docs_path / POST_TEXT] = (
-                    str(document["social"]["post"]) + "\n"
-                )
+            files[root / guide] = render_social_markdown(document)
+            files[root / post] = str(document["social"]["post"]) + "\n"
         else:
             document = _aggregate_bundle_document(
                 root, key, body, fallback=run_timestamp
@@ -1482,7 +1524,7 @@ def compose_outputs(
             fallback=run_timestamp,
         )
         files[aggregate_target] = _json_text(aggregate)
-        files[root / SOCIAL_INDEX] = render_social_index(bundles)
+        files[root / SOCIAL_INDEX] = render_social_index(bundles, paths)
 
     for path in files:
         safe_generated_output_path(root, path)

@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfO
 Code: https://github.com/docxology/template_autoscientists
 ```
 
+## Platform drafts
+
+### Bluesky · 292 characters
+
+~~~text
+A Deterministic Testbed for Self-Organizing Agent-Team Coordination
+
+https://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html
+
+https://github.com/docxology/template_autoscientists
+
+#Computational #AgentCoordination #ScientificDiscovery #NoiseBandConfirmation
+~~~
+
+### Mastodon · 292 characters
+
+~~~text
+A Deterministic Testbed for Self-Organizing Agent-Team Coordination
+
+https://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html
+
+https://github.com/docxology/template_autoscientists
+
+#Computational #AgentCoordination #ScientificDiscovery #NoiseBandConfirmation
+~~~
+
+### LinkedIn · 1416 characters
+
+~~~text
+A Deterministic Testbed for Self-Organizing Agent-Team Coordination
+
+Recent work on AutoScientists coordinates self-organizing teams of language-model agents through a small set of shared mechanisms: a champion-and-experiment-log shared state, a registry of retired dead-end directions, effect-size ranking of candidate directions, noise-band confirmation of claimed improvements, and stagnation-driven reorganization of teams. This exemplar provides a deterministic, standalone reference implementation of those mechanisms and studies them honestly as a testbed rather than as a performance claim. We make the comparison fair by holding the total number of objective evaluations fixed: coordinated teams partition a single sequential experiment budget rather than adding parallel compute. Under that matched budget, coordination cannot — and in our results does not — beat a single-thread baseline on the final champion metric; we report the actual numbers and claim no speedup.
+
+Implication: Under the matched budget, coordinated teams and the baseline reach the same clean optimum (advantage 0.0000); coordination was slightly slower to first reach it (16 vs 12 experiments).
+
+Paper: https://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html
+
+Code: https://github.com/docxology/template_autoscientists
+
+#Computational #AgentCoordination #ScientificDiscovery #NoiseBandConfirmation
+~~~
+
+### X · 213 characters
+
+~~~text
+A Deterministic Testbed for Self-Organizing Agent-Team Coordination
+
+https://danielarifriedman.com/works/Friedman2026DeterministicTestbedSelfOrganizing151.html
+
+https://github.com/docxology/template_autoscientists
+~~~
+
+## Suggested hashtags
+
+#Computational #AgentCoordination #ScientificDiscovery #NoiseBandConfirmation
+
 ## Alt text
 
 - `papers/2026_DeterministicTestbedSelf/images/cover.webp` — Cover page of A Deterministic Testbed for Self-Organizing Agent-Team Coordination
@@ -29,10 +85,10 @@ Code: https://github.com/docxology/template_autoscientists
 
 ## Images
 
-- `papers/2026_DeterministicTestbedSelf/images/cover.webp` — Cover page
-- `papers/2026_DeterministicTestbedSelf/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2026_DeterministicTestbedSelf/images/highlight-2.webp` — Highlight figure · page 8
-- `papers/2026_DeterministicTestbedSelf/images/highlight-3.webp` — Highlight figure · page 9
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_DeterministicTestbedSelf/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_DeterministicTestbedSelf/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_DeterministicTestbedSelf/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_DeterministicTestbedSelf/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

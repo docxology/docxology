@@ -20,19 +20,75 @@ Paper: https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive25
 Code: https://github.com/docxology/docxology-art
 ```
 
+## Platform drafts
+
+### Bluesky · 252 characters
+
+~~~text
+A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis
+
+https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html
+
+https://github.com/docxology/docxology-art
+~~~
+
+### Mastodon · 434 characters
+
+~~~text
+A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis
+
+docxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel Ari Friedman (2009-2026).
+
+Paper: https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html
+
+Code: https://github.com/docxology/docxology-art
+
+#Computational #PenAndInkArt #ScienceArt #VisualArchive
+~~~
+
+### LinkedIn · 1288 characters
+
+~~~text
+A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis
+
+docxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel Ari Friedman (2009-2026). It combines enriched Flickr metadata, six curated collections, 2,090 tags, high-resolution image renditions, local thumbnails, and a dependency-free HTML/CSS/JavaScript gallery, embedding map, and analysis dashboard. The accompanying data descriptor documents the archive and an optional on-device visual-analysis layer built from Apple Vision FeaturePrint revision 2 vectors: 768-dimensional unit embeddings, PCA and t-SNE projections, 12 k-means clusters, cosine nearest neighbours, and image metrics. This Zenodo record provides the data descriptor and a reproducible release bundle; the public GitHub repository carries the full image payload, code, and documentation.
+
+Implication: The version 1.0.0 manifest is complete: 943 high-resolution images, 943 thumbnails and no failures, with the high-resolution tree at 3.04 GB and thumbnails at 103 MB.
+
+Paper: https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html
+
+Code: https://github.com/docxology/docxology-art
+
+#Computational #PenAndInkArt #ScienceArt #VisualArchive
+~~~
+
+### X · 252 characters
+
+~~~text
+A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis
+
+https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html
+
+https://github.com/docxology/docxology-art
+~~~
+
+## Suggested hashtags
+
+#Computational #PenAndInkArt #ScienceArt #VisualArchive
+
 ## Alt text
 
 - `papers/2026_LocalFirstVisual/images/cover.webp` — Cover page of A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis
-- `papers/2026_LocalFirstVisual/images/highlight-1.webp` — Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 7
-- `papers/2026_LocalFirstVisual/images/highlight-2.webp` — Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 7
+- `papers/2026_LocalFirstVisual/images/highlight-1.webp` — Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 7 (image 1 of 2)
+- `papers/2026_LocalFirstVisual/images/highlight-2.webp` — Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 7 (image 2 of 2)
 - `papers/2026_LocalFirstVisual/images/highlight-3.webp` — Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 11
 
 ## Images
 
-- `papers/2026_LocalFirstVisual/images/cover.webp` — Cover page
-- `papers/2026_LocalFirstVisual/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2026_LocalFirstVisual/images/highlight-2.webp` — Highlight figure · page 7
-- `papers/2026_LocalFirstVisual/images/highlight-3.webp` — Highlight figure · page 11
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_LocalFirstVisual/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_LocalFirstVisual/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_LocalFirstVisual/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_LocalFirstVisual/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -20,21 +20,77 @@ Paper: https://danielarifriedman.com/works/Friedman2025CEREBRUMCaseEnabledReason
 Code: https://github.com/ActiveInferenceInstitute/CEREBRUM
 ```
 
+## Platform drafts
+
+### Bluesky · 292 characters
+
+~~~text
+CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling
+
+This paper introduces Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling (CEREBRUM).
+
+https://danielarifriedman.com/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html
+~~~
+
+### Mastodon · 427 characters
+
+~~~text
+CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling
+
+This paper introduces Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling (CEREBRUM).
+
+Paper: https://danielarifriedman.com/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html
+
+Code: https://github.com/ActiveInferenceInstitute/CEREBRUM
+
+#ActiveInference #CEREBRUM #LinguisticCaseSystems #ModelDeclension
+~~~
+
+### LinkedIn · 1210 characters
+
+~~~text
+CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling
+
+This paper introduces Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling (CEREBRUM). CEREBRUM is a synthetic intelligence framework that integrates linguistic case systems with cognitive scientific principles to describe, design, and deploy generative models in an expressive fashion. By treating models as case-bearing entities that can play multiple contextual roles (e.g like declinable nouns), CEREBRUM establishes a formal linguistic-type calculus for cognitive model use, relationships, and transformations. The CEREBRUM framework uses structures from category theory and modeling techniques related to the Free Energy Principle, in describing and utilizing models across contexts.
+
+Implication: Introduces CEREBRUM, which treats models as case-bearing entities, like declinable nouns, to give a formal linguistic-type calculus for model use and transformation.
+
+Paper: https://danielarifriedman.com/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html
+
+Code: https://github.com/ActiveInferenceInstitute/CEREBRUM
+
+#ActiveInference #CEREBRUM #LinguisticCaseSystems #ModelDeclension
+~~~
+
+### X · 230 characters
+
+~~~text
+CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling
+
+https://danielarifriedman.com/works/Friedman2025CEREBRUMCaseEnabledReasoning010.html
+
+https://github.com/ActiveInferenceInstitute/CEREBRUM
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #CEREBRUM #LinguisticCaseSystems #ModelDeclension
+
 ## Alt text
 
 - `papers/2025_CEREBRUM/images/cover.webp` — Cover page of CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling
 - `papers/2025_CEREBRUM/images/highlight-1.webp` — Figure from CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling, page 6
-- `papers/2025_CEREBRUM/images/highlight-2.webp` — Figure from CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling, page 8
-- `papers/2025_CEREBRUM/images/highlight-3.webp` — Figure from CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling, page 8
+- `papers/2025_CEREBRUM/images/highlight-2.webp` — Figure from CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling, page 8 (image 1 of 2)
+- `papers/2025_CEREBRUM/images/highlight-3.webp` — Figure from CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling, page 8 (image 2 of 2)
 - `papers/2025_CEREBRUM/images/highlight-4.webp` — Figure from CEREBRUM: Case-Enabled Reasoning Engine with Bayesian Representations for Unified Modeling, page 10
 
 ## Images
 
-- `papers/2025_CEREBRUM/images/cover.webp` — Cover page
-- `papers/2025_CEREBRUM/images/highlight-1.webp` — Highlight figure · page 6
-- `papers/2025_CEREBRUM/images/highlight-2.webp` — Highlight figure · page 8
-- `papers/2025_CEREBRUM/images/highlight-3.webp` — Highlight figure · page 8
-- `papers/2025_CEREBRUM/images/highlight-4.webp` — Highlight figure · page 10
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_CEREBRUM/images/cover.webp) — cover.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2025_CEREBRUM/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2025_CEREBRUM/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2025_CEREBRUM/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2025_CEREBRUM/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

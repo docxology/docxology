@@ -18,19 +18,69 @@ Implication: In the deposited main grid, persistence-linked preferences at kappa
 Paper: https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html
 ```
 
+## Platform drafts
+
+### Bluesky · 254 characters
+
+~~~text
+Persistence-linkage model: code and results
+
+Code and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences.
+
+https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html
+~~~
+
+### Mastodon · 388 characters
+
+~~~text
+Persistence-linkage model: code and results
+
+Code and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S L Macrine and D A Friedman.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html
+
+#ActiveInference #FreeEnergy #ArtificialLife #Agency
+~~~
+
+### LinkedIn · 799 characters
+
+~~~text
+Persistence-linkage model: code and results
+
+Code and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S L Macrine and D A Friedman. The README explains each file and how to rerun every result. Version 1.1 corrects and extends version 1.0 after an independent audit of the code.
+
+Implication: In the deposited main grid, persistence-linked preferences at kappa 1.0 with placement=boundary reached a mean lifetime of 96.982 steps (95.0% of runs reaching the 100-step horizon, n=500), versus 81.232 for specified and 71.614 for flat preferences.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html
+
+#ActiveInference #FreeEnergy #ArtificialLife #Agency
+~~~
+
+### X · 254 characters
+
+~~~text
+Persistence-linkage model: code and results
+
+Code and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences.
+
+https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #FreeEnergy #ArtificialLife #Agency
+
 ## Alt text
 
 - `papers/2026_PersistenceLinkageModel/images/cover.webp` — Cover page of Persistence-linkage model: code and results
-- `papers/2026_PersistenceLinkageModel/images/highlight-1.webp` — Figure from Persistence-linkage model: code and results
-- `papers/2026_PersistenceLinkageModel/images/highlight-2.webp` — Figure from Persistence-linkage model: code and results, page 1
-- `papers/2026_PersistenceLinkageModel/images/highlight-3.webp` — Figure from Persistence-linkage model: code and results, page 2
+- `papers/2026_PersistenceLinkageModel/images/highlight-1.webp` — Figure from Persistence-linkage model: code and results (image 1 of 2)
+- `papers/2026_PersistenceLinkageModel/images/highlight-2.webp` — Figure from Persistence-linkage model: code and results (image 2 of 2)
 
 ## Images
 
-- `papers/2026_PersistenceLinkageModel/images/cover.webp` — Cover page
-- `papers/2026_PersistenceLinkageModel/images/highlight-1.webp` — Highlight figure
-- `papers/2026_PersistenceLinkageModel/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2026_PersistenceLinkageModel/images/highlight-3.webp` — Highlight figure · page 2
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_PersistenceLinkageModel/images/cover.webp) — cover.webp
+- [Highlight figure](https://github.com/docxology/docxology/blob/main/papers/2026_PersistenceLinkageModel/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure](https://github.com/docxology/docxology/blob/main/papers/2026_PersistenceLinkageModel/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

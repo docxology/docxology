@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/docxology/template_madlib",
     "full_text": "https://danielarifriedman.com/papers/2026_TemplateMadlib/full_text.md",
@@ -36,13 +36,13 @@
         "source_page": 14
       },
       {
-        "alt": "Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 17",
+        "alt": "Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 17 (image 1 of 2)",
         "caption": "Highlight figure · page 17",
         "path": "papers/2026_TemplateMadlib/images/highlight-3.webp",
         "source_page": 17
       },
       {
-        "alt": "Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 17",
+        "alt": "Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 17 (image 2 of 2)",
         "caption": "Highlight figure · page 17",
         "path": "papers/2026_TemplateMadlib/images/highlight-4.webp",
         "source_page": 17
@@ -55,8 +55,8 @@
       "papers/2026_TemplateMadlib/images/cover.webp": "Cover page of Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts",
       "papers/2026_TemplateMadlib/images/highlight-1.webp": "Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 1",
       "papers/2026_TemplateMadlib/images/highlight-2.webp": "Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 14",
-      "papers/2026_TemplateMadlib/images/highlight-3.webp": "Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 17",
-      "papers/2026_TemplateMadlib/images/highlight-4.webp": "Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 17"
+      "papers/2026_TemplateMadlib/images/highlight-3.webp": "Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 17 (image 1 of 2)",
+      "papers/2026_TemplateMadlib/images/highlight-4.webp": "Figure from Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts, page 17 (image 2 of 2)"
     },
     "hashtags": [
       "#Computational",
@@ -66,18 +66,18 @@
     ],
     "implications": "Implication: With seed 431, the schema expands 22 slot rules into 40 token choices across 10 lexicon categories.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Template%20Madlib%3A%20Deterministic%20Token%20Injection%20for%20Conditional%20IMRAD%20Manuscripts%0A%0AThis%20exemplar%20asks%20whether%20a%20reviewable%20pipeline%20can%20hydrate%20a%20complete%20IMRAD%20manuscript%20from%20configuration-owned%20lexical%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateMadlibDeterministicToken172.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Template%20Madlib%3A%20Deterministic%20Token%20Injection%20for%20Conditional%20IMRAD%20Manuscripts%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateMadlibDeterministicToken172.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ftemplate_madlib%0A%0A%23Computational%20%23MadlibGeneration%20%23TokenInjection%20%23ConditionalManuscripts",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateMadlibDeterministicToken172.html",
-      "x": "https://twitter.com/intent/tweet?text=Template%20Madlib%3A%20Deterministic%20Token%20Injection%20for%20Conditional%20IMRAD%20Manuscripts%0A%0AThis%20exemplar%20asks%20whether%20a%20reviewable%20pipeline%20can%20hydrate%20a%20complete%20IMRAD%20manuscript%20from%20configuration-owned%20lexical%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateMadlibDeterministicToken172.html"
+      "x": "https://twitter.com/intent/tweet?text=Template%20Madlib%3A%20Deterministic%20Token%20Injection%20for%20Conditional%20IMRAD%20Manuscripts%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TemplateMadlibDeterministicToken172.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Ftemplate_madlib"
     },
     "platforms": {
-      "bluesky": "Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts\n\nThis exemplar asks whether a reviewable pipeline can hydrate a complete IMRAD manuscript from configuration-owned lexical…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html",
-      "linkedin": "Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts\n\nThis exemplar asks whether a reviewable pipeline can hydrate a complete IMRAD manuscript from configuration-owned lexical data while preserving an audit trail that remains readable before and after rendering. The project deliberately keeps playful Mad Lib mechanics inside a serious reproducibility contract: the manuscript shell names large placeholders, the config declares allowable language, and the source code decides what text is emitted. The committed seed is 431 and the current schema expands 22 slot rule(s) into 40 token choice(s) across 10 lexicon categories. The configured narrative moves are state the manuscript-generation problem, name the deterministic intervention, and summarize the audit surface.\n\nImplication: With seed 431, the schema expands 22 slot rules into 40 token choices across 10 lexicon categories.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html\n\nCode: https://github.com/docxology/template_madlib",
+      "bluesky": "Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html\n\nhttps://github.com/docxology/template_madlib\n\n#Computational #MadlibGeneration #TokenInjection #ConditionalManuscripts",
+      "linkedin": "Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts\n\nThis exemplar asks whether a reviewable pipeline can hydrate a complete IMRAD manuscript from configuration-owned lexical data while preserving an audit trail that remains readable before and after rendering. The project deliberately keeps playful Mad Lib mechanics inside a serious reproducibility contract: the manuscript shell names large placeholders, the config declares allowable language, and the source code decides what text is emitted. The committed seed is 431 and the current schema expands 22 slot rule(s) into 40 token choice(s) across 10 lexicon categories. The configured narrative moves are state the manuscript-generation problem, name the deterministic intervention, and summarize the audit surface.\n\nImplication: With seed 431, the schema expands 22 slot rules into 40 token choices across 10 lexicon categories.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html\n\nCode: https://github.com/docxology/template_madlib\n\n#Computational #MadlibGeneration #TokenInjection #ConditionalManuscripts",
       "mastodon": "Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts\n\nThis exemplar asks whether a reviewable pipeline can hydrate a complete IMRAD manuscript from configuration-owned lexical data while preserving an audit trail that remains readable before and after rendering.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html\n\nCode: https://github.com/docxology/template_madlib",
-      "x": "Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts\n\nThis exemplar asks whether a reviewable pipeline can hydrate a complete IMRAD manuscript from…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html"
+      "x": "Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html\n\nhttps://github.com/docxology/template_madlib"
     },
     "post": "Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts\n\nThis exemplar asks whether a reviewable pipeline can hydrate a complete IMRAD manuscript from configuration-owned lexical data while preserving an audit trail that remains readable before and after rendering. The project deliberately keeps playful Mad Lib mechanics inside a serious reproducibility contract: the manuscript shell names large placeholders, the config declares allowable language, and the source code decides what text is emitted. The committed seed is 431 and the current schema expands 22 slot rule(s) into 40 token choice(s) across 10 lexicon categories. The configured narrative moves are state the manuscript-generation problem, name the deterministic intervention, and summarize the audit surface.\n\nImplication: With seed 431, the schema expands 22 slot rules into 40 token choices across 10 lexicon categories.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html\n\nCode: https://github.com/docxology/template_madlib",
-    "short_post": "Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts\n\nThis exemplar asks whether a reviewable pipeline can hydrate a complete IMRAD manuscript from configuration-owned lexical…\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html",
+    "short_post": "Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts\n\nhttps://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html\n\nhttps://github.com/docxology/template_madlib\n\n#Computational #MadlibGeneration #TokenInjection #ConditionalManuscripts",
     "summary": "This exemplar asks whether a reviewable pipeline can hydrate a complete IMRAD manuscript from configuration-owned lexical data while preserving an audit trail that remains readable before and after rendering. The project deliberately keeps playful Mad Lib mechanics inside a serious reproducibility contract: the manuscript shell names large placeholders, the config declares allowable language, and the source code decides what text is emitted. The committed seed is 431 and the current schema expands 22 slot rule(s) into 40 token choice(s) across 10 lexicon categories. The configured narrative moves are state the manuscript-generation problem, name the deterministic intervention, and summarize the audit surface."
   },
   "structured": {

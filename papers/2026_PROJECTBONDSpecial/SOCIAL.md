@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent20
 Code: https://github.com/docxology/bond
 ```
 
+## Platform drafts
+
+### Bluesky · 236 characters
+
+~~~text
+PROJECT BOND — The Special-Agent Operations Compendium
+
+https://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html
+
+https://github.com/docxology/bond
+
+#Computational #SoftwareSuite #SpecialAgentOperations #JamesBond
+~~~
+
+### Mastodon · 469 characters
+
+~~~text
+PROJECT BOND — The Special-Agent Operations Compendium
+
+PROJECT BOND is a fleet of 33 independent software packages — 27 film packages, one per James Bond motion picture, plus 6 mission-infrastructure packages (a Q-branch utilities layer, a frozen mission protocol, mission control, an orchestrator, a front-door CLI, and fleet operations).
+
+Paper: https://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html
+
+Code: https://github.com/docxology/bond
+~~~
+
+### LinkedIn · 1155 characters
+
+~~~text
+PROJECT BOND — The Special-Agent Operations Compendium
+
+PROJECT BOND is a fleet of 33 independent software packages — 27 film packages, one per James Bond motion picture, plus 6 mission-infrastructure packages (a Q-branch utilities layer, a frozen mission protocol, mission control, an orchestrator, a front-door CLI, and fleet operations). Each film package implements, as real tested algorithms, the concepts of its film: radiation forensics for Dr No, gold-market cornering for Goldfinger, orbital-EMP modeling for GoldenEye, DNA-targeted bioweapon countermeasure modeling for No Time to Die. The public source repository for the suite and this manuscript is. The repository will carry the source history, reproducibility instructions, generated release artifacts, and the cross-linked Zenodo record for this publication.
+
+Implication: The aggregate gate ran pytest with a 90% coverage floor over the fleet and the compendium: 33 rows measured, all passing.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html
+
+Code: https://github.com/docxology/bond
+
+#Computational #SoftwareSuite #SpecialAgentOperations #JamesBond
+~~~
+
+### X · 236 characters
+
+~~~text
+PROJECT BOND — The Special-Agent Operations Compendium
+
+https://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html
+
+https://github.com/docxology/bond
+
+#Computational #SoftwareSuite #SpecialAgentOperations #JamesBond
+~~~
+
+## Suggested hashtags
+
+#Computational #SoftwareSuite #SpecialAgentOperations #JamesBond
+
 ## Alt text
 
 - `papers/2026_PROJECTBONDSpecial/images/cover.webp` — Cover page of PROJECT BOND — The Special-Agent Operations Compendium
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/bond
 
 ## Images
 
-- `papers/2026_PROJECTBONDSpecial/images/cover.webp` — Cover page
-- `papers/2026_PROJECTBONDSpecial/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_PROJECTBONDSpecial/images/highlight-2.webp` — Page screenshot · page 181
-- `papers/2026_PROJECTBONDSpecial/images/highlight-3.webp` — Page screenshot · page 362
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_PROJECTBONDSpecial/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_PROJECTBONDSpecial/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 181](https://github.com/docxology/docxology/blob/main/papers/2026_PROJECTBONDSpecial/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 362](https://github.com/docxology/docxology/blob/main/papers/2026_PROJECTBONDSpecial/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

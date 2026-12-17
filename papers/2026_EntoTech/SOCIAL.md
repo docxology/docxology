@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoT
 Code: https://github.com/docxology/EntoTech
 ```
 
+## Platform drafts
+
+### Bluesky · 289 characters
+
+~~~text
+Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework
+
+A cross-sector report on entomology technology.
+
+https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html
+
+https://github.com/docxology/EntoTech
+~~~
+
+### Mastodon · 491 characters
+
+~~~text
+Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework
+
+A cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.
+
+Paper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html
+
+Code: https://github.com/docxology/EntoTech
+
+#Entomology #Technology #MarketScenarios #FermiEstimation
+~~~
+
+### LinkedIn · 705 characters
+
+~~~text
+Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework
+
+A cross-sector report on entomology technology. It organizes applications by sector and combines a technology tree, Fermi estimates and market scenarios with business diligence.
+
+Implication: The corpus covers 12 sectors (one frontier) with a 2024 aggregate market of $21.7B gross ($21.1B net of overlaps), projecting to $98.5B in 2035 on uncapped CAGR versus $82.6B under a TAM-capped lens.
+
+Paper: https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html
+
+Code: https://github.com/docxology/EntoTech
+
+#Entomology #Technology #MarketScenarios #FermiEstimation
+~~~
+
+### X · 250 characters
+
+~~~text
+Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework
+
+A cross-sector report on entomology technology.
+
+https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html
+~~~
+
+## Suggested hashtags
+
+#Entomology #Technology #MarketScenarios #FermiEstimation
+
 ## Alt text
 
 - `papers/2026_EntoTech/images/cover.webp` — Cover page of Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework
@@ -30,11 +88,11 @@ Code: https://github.com/docxology/EntoTech
 
 ## Images
 
-- `papers/2026_EntoTech/images/cover.webp` — Cover page
-- `papers/2026_EntoTech/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_EntoTech/images/highlight-2.webp` — Highlight figure · page 2
-- `papers/2026_EntoTech/images/highlight-3.webp` — Highlight figure · page 3
-- `papers/2026_EntoTech/images/highlight-4.webp` — Highlight figure · page 4
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_EntoTech/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_EntoTech/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_EntoTech/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2026_EntoTech/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2026_EntoTech/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

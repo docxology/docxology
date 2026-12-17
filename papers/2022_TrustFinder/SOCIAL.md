@@ -18,6 +18,58 @@ Implication: The report recommends TrustFinder, a sociotechnical system combinin
 Paper: https://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html
 ```
 
+## Platform drafts
+
+### Bluesky · 276 characters
+
+~~~text
+TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims
+
+https://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html
+
+#CognitiveSecurity #Sensemaking #MechanismDesign #SystemSpecification
+~~~
+
+### Mastodon · 467 characters
+
+~~~text
+TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims
+
+There is a broadly recognized need for better situational awareness within the information environment. Each year, millions of articles, books, documents, and datasets are published.
+
+Paper: https://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html
+
+#CognitiveSecurity #Sensemaking #MechanismDesign #SystemSpecification
+~~~
+
+### LinkedIn · 1140 characters
+
+~~~text
+TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims
+
+There is a broadly recognized need for better situational awareness within the information environment. Each year, millions of articles, books, documents, and datasets are published. Amidst this flood of information, even those with significant experience and expertise in the knowledge economy are struggling to evaluate and vet claims. This document builds on the feedback of dozens of experts across myriad fields submitted to the University of Washington Applied Physics Lab’s Verified Information Exchange Environments Program, to present recommendations for a sociotechnical system, “TrustFinder”, for collaborative management of the information supply chain.
+
+Implication: The report recommends TrustFinder, a sociotechnical system combining annotation, argument representation and crowdsourcing so users can find trusted sources and assess claims.
+
+Paper: https://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html
+
+#CognitiveSecurity #Sensemaking #MechanismDesign #SystemSpecification
+~~~
+
+### X · 276 characters
+
+~~~text
+TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims
+
+https://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html
+
+#CognitiveSecurity #Sensemaking #MechanismDesign #SystemSpecification
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #Sensemaking #MechanismDesign #SystemSpecification
+
 ## Alt text
 
 - `papers/2022_TrustFinder/images/cover.webp` — Cover page of TrustFinder: Recommendations for a Community-Based System for Finding Trusted Sources and Evaluating Claims
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2022TrustFinderRecommendation
 
 ## Images
 
-- `papers/2022_TrustFinder/images/cover.webp` — Cover page
-- `papers/2022_TrustFinder/images/highlight-1.webp` — Highlight figure · page 2
-- `papers/2022_TrustFinder/images/highlight-2.webp` — Highlight figure · page 8
-- `papers/2022_TrustFinder/images/highlight-3.webp` — Highlight figure · page 9
-- `papers/2022_TrustFinder/images/highlight-4.webp` — Highlight figure · page 11
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_TrustFinder/images/cover.webp) — cover.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2022_TrustFinder/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2022_TrustFinder/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2022_TrustFinder/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2022_TrustFinder/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

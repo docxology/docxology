@@ -18,13 +18,67 @@ Implication: The article collects contributor-defined terms for shared experienc
 Paper: https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html
 ```
 
+## Platform drafts
+
+### Bluesky · 286 characters
+
+~~~text
+Defining events: 2020 in hindsight
+
+A multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020.
+
+https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html
+
+#CognitiveSecurity #COVID19 #Neologisms #Tourism
+~~~
+
+### Mastodon · 415 characters
+
+~~~text
+Defining events: 2020 in hindsight
+
+A multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.
+
+Paper: https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html
+
+#CognitiveSecurity #COVID19 #Neologisms #Tourism
+~~~
+
+### LinkedIn · 508 characters
+
+~~~text
+Defining events: 2020 in hindsight
+
+A multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020. The linked UNSW accepted manuscript preserves one contributor's entry, 'tourbivalence,' rather than the complete article.
+
+Implication: The article collects contributor-defined terms for shared experiences of 2020.
+
+Paper: https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html
+
+#CognitiveSecurity #COVID19 #Neologisms #Tourism
+~~~
+
+### X · 236 characters
+
+~~~text
+Defining events: 2020 in hindsight
+
+A multi-author Science feature collecting short definitions of terms that captured distinctive experiences of 2020.
+
+https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #COVID19 #Neologisms #Tourism
+
 ## Alt text
 
 - `papers/2021_DefiningEvents/images/cover.webp` — Cover page of Defining events: 2020 in hindsight
 
 ## Images
 
-- `papers/2021_DefiningEvents/images/cover.webp` — Cover page
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2021_DefiningEvents/images/cover.webp) — cover.webp
 
 ## Structured
 

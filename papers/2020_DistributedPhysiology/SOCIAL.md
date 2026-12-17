@@ -18,19 +18,71 @@ Implication: The authors argue the Reproductive Groundplan / toolkit idea is tru
 Paper: https://danielarifriedman.com/works/Friedman2020DistributedPhysiologyMolecularBasis084.html
 ```
 
+## Platform drafts
+
+### Bluesky · 245 characters
+
+~~~text
+Distributed physiology and the molecular basis of social life in eusocial insects
+
+https://danielarifriedman.com/works/Friedman2020DistributedPhysiologyMolecularBasis084.html
+
+#Entomology #DistributedPhysiology #Superorganism #CollectiveBehavior
+~~~
+
+### Mastodon · 433 characters
+
+~~~text
+Distributed physiology and the molecular basis of social life in eusocial insects
+
+Ant colonies regulate collective behavior through interactions among individual workers, creating colony-level physiological processes that are distributed across all individuals.
+
+Paper: https://danielarifriedman.com/works/Friedman2020DistributedPhysiologyMolecularBasis084.html
+
+#Entomology #DistributedPhysiology #Superorganism #CollectiveBehavior
+~~~
+
+### LinkedIn · 616 characters
+
+~~~text
+Distributed physiology and the molecular basis of social life in eusocial insects
+
+Ant colonies regulate collective behavior through interactions among individual workers, creating colony-level physiological processes that are distributed across all individuals.
+
+Implication: The authors argue the Reproductive Groundplan / toolkit idea is true to a degree but insufficient as a complete explanation for evolution of superorganismal complexity.
+
+Paper: https://danielarifriedman.com/works/Friedman2020DistributedPhysiologyMolecularBasis084.html
+
+#Entomology #DistributedPhysiology #Superorganism #CollectiveBehavior
+~~~
+
+### X · 245 characters
+
+~~~text
+Distributed physiology and the molecular basis of social life in eusocial insects
+
+https://danielarifriedman.com/works/Friedman2020DistributedPhysiologyMolecularBasis084.html
+
+#Entomology #DistributedPhysiology #Superorganism #CollectiveBehavior
+~~~
+
+## Suggested hashtags
+
+#Entomology #DistributedPhysiology #Superorganism #CollectiveBehavior
+
 ## Alt text
 
 - `papers/2020_DistributedPhysiology/images/cover.webp` — Cover page of Distributed physiology and the molecular basis of social life in eusocial insects
-- `papers/2020_DistributedPhysiology/images/highlight-1.webp` — Figure from Distributed physiology and the molecular basis of social life in eusocial insects, page 1
-- `papers/2020_DistributedPhysiology/images/highlight-2.webp` — Figure from Distributed physiology and the molecular basis of social life in eusocial insects, page 1
+- `papers/2020_DistributedPhysiology/images/highlight-1.webp` — Figure from Distributed physiology and the molecular basis of social life in eusocial insects, page 1 (image 1 of 2)
+- `papers/2020_DistributedPhysiology/images/highlight-2.webp` — Figure from Distributed physiology and the molecular basis of social life in eusocial insects, page 1 (image 2 of 2)
 - `papers/2020_DistributedPhysiology/images/highlight-3.webp` — Figure from Distributed physiology and the molecular basis of social life in eusocial insects, page 2
 
 ## Images
 
-- `papers/2020_DistributedPhysiology/images/cover.webp` — Cover page
-- `papers/2020_DistributedPhysiology/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2020_DistributedPhysiology/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2020_DistributedPhysiology/images/highlight-3.webp` — Highlight figure · page 2
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_DistributedPhysiology/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2020_DistributedPhysiology/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2020_DistributedPhysiology/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2020_DistributedPhysiology/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

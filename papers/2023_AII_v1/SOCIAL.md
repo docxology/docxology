@@ -18,6 +18,58 @@ Implication: The Institute traces its origin to a 2020 co-founder collaboration,
 Paper: https://danielarifriedman.com/works/Friedman2023ActiveInferenceInstituteActive061.html
 ```
 
+## Platform drafts
+
+### Bluesky · 300 characters
+
+~~~text
+The Active Inference Institute and Active Inference Ecosystem
+
+This document briefly surveys the current state of the Active Inference Institute and Active Inference Ecosystem, and outlines our future directions.
+
+https://danielarifriedman.com/works/Friedman2023ActiveInferenceInstituteActive061.html
+~~~
+
+### Mastodon · 391 characters
+
+~~~text
+The Active Inference Institute and Active Inference Ecosystem
+
+This document briefly surveys the current state of the Active Inference Institute and Active Inference Ecosystem, and outlines our future directions.
+
+Paper: https://danielarifriedman.com/works/Friedman2023ActiveInferenceInstituteActive061.html
+
+#AIIEcosystem #ActiveInference #ActiveInferenceEcosystem #ActiveInferenceInstitute
+~~~
+
+### LinkedIn · 752 characters
+
+~~~text
+The Active Inference Institute and Active Inference Ecosystem
+
+This document briefly surveys the current state of the Active Inference Institute and Active Inference Ecosystem, and outlines our future directions. It will be versioned as a living representation (both cyclic and updating) of ecosystems both general and local, describing the past, present, and future actions of the Active Inference Institute.
+
+Implication: The Institute traces its origin to a 2020 co-founder collaboration, the ActInfLab formed in 2021, and its 2022 transition into a Delaware non-profit.
+
+Paper: https://danielarifriedman.com/works/Friedman2023ActiveInferenceInstituteActive061.html
+
+#AIIEcosystem #ActiveInference #ActiveInferenceEcosystem #ActiveInferenceInstitute
+~~~
+
+### X · 233 characters
+
+~~~text
+The Active Inference Institute and Active Inference Ecosystem
+
+https://danielarifriedman.com/works/Friedman2023ActiveInferenceInstituteActive061.html
+
+#AIIEcosystem #ActiveInference #ActiveInferenceEcosystem #ActiveInferenceInstitute
+~~~
+
+## Suggested hashtags
+
+#AIIEcosystem #ActiveInference #ActiveInferenceEcosystem #ActiveInferenceInstitute
+
 ## Alt text
 
 - `papers/2023_AII_v1/images/cover.webp` — Cover page of The Active Inference Institute and Active Inference Ecosystem
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2023ActiveInferenceInstituteA
 
 ## Images
 
-- `papers/2023_AII_v1/images/cover.webp` — Cover page
-- `papers/2023_AII_v1/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2023_AII_v1/images/highlight-2.webp` — Highlight figure · page 2
-- `papers/2023_AII_v1/images/highlight-3.webp` — Highlight figure · page 5
-- `papers/2023_AII_v1/images/highlight-4.webp` — Highlight figure · page 6
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_AII_v1/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_AII_v1/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2023_AII_v1/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2023_AII_v1/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2023_AII_v1/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

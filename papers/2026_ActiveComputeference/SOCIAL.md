@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.h
 Code: https://github.com/ActiveInferenceInstitute/active-computeference
 ```
 
+## Platform drafts
+
+### Bluesky · 295 characters
+
+~~~text
+Active Computeference: Bayesian Generative Models of the Computer Stack
+
+https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html
+
+https://github.com/ActiveInferenceInstitute/active-computeference
+
+#Computational #ActiveInference #GeneralizedNotationNotation #ComputerSystems
+~~~
+
+### Mastodon · 452 characters
+
+~~~text
+Active Computeference: Bayesian Generative Models of the Computer Stack
+
+Active Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html
+
+Code: https://github.com/ActiveInferenceInstitute/active-computeference
+~~~
+
+### LinkedIn · 724 characters
+
+~~~text
+Active Computeference: Bayesian Generative Models of the Computer Stack
+
+Active Computeference links interface-level observation contracts to executable Generalized Notation Notation models across 30 computing-stack bundles spanning hardware, operating systems, runtimes, storage, and services.
+
+Implication: The witness checked 5,071 scalar entries across 496 calls (393 completed, 103 expected refusals), and every executable source passed the comparisons for its declared valid cases.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html
+
+Code: https://github.com/ActiveInferenceInstitute/active-computeference
+
+#Computational #ActiveInference #GeneralizedNotationNotation #ComputerSystems
+~~~
+
+### X · 216 characters
+
+~~~text
+Active Computeference: Bayesian Generative Models of the Computer Stack
+
+https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html
+
+https://github.com/ActiveInferenceInstitute/active-computeference
+~~~
+
+## Suggested hashtags
+
+#Computational #ActiveInference #GeneralizedNotationNotation #ComputerSystems
+
 ## Alt text
 
 - `papers/2026_ActiveComputeference/images/cover.webp` — Cover page of Active Computeference: Bayesian Generative Models of the Computer Stack
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/active-computeference
 
 ## Images
 
-- `papers/2026_ActiveComputeference/images/cover.webp` — Cover page
-- `papers/2026_ActiveComputeference/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ActiveComputeference/images/highlight-2.webp` — Page screenshot · page 76
-- `papers/2026_ActiveComputeference/images/highlight-3.webp` — Page screenshot · page 151
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveComputeference/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveComputeference/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 76](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveComputeference/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 151](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveComputeference/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

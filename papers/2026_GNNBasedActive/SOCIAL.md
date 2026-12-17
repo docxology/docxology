@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference23
 Code: https://github.com/ActiveInferenceInstitute/active_inference_battleship
 ```
 
+## Platform drafts
+
+### Bluesky · 269 characters
+
+~~~text
+GNN-based active inference for Battleship
+
+https://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html
+
+https://github.com/ActiveInferenceInstitute/active_inference_battleship
+
+#Computational #ActiveInference #Battleship #GeneralizedNotationNotation
+~~~
+
+### Mastodon · 483 characters
+
+~~~text
+GNN-based active inference for Battleship
+
+The selected 0.5.0 Battleship manuscript describes exact categorical Bayesian inference conditional on a reproducibly sampled finite fleet catalog and a one-step preference-and-information objective.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html
+
+Code: https://github.com/ActiveInferenceInstitute/active_inference_battleship
+
+#Computational #ActiveInference #Battleship #GeneralizedNotationNotation
+~~~
+
+### LinkedIn · 1013 characters
+
+~~~text
+GNN-based active inference for Battleship
+
+The selected 0.5.0 Battleship manuscript describes exact categorical Bayesian inference conditional on a reproducibly sampled finite fleet catalog and a one-step preference-and-information objective. It reports a prospectively specified 1280-search follow-up across 256 paired units and five strategies, with strategy comparisons limited to the declared generator and objectives. The text explicitly disclaims an unrestricted Battleship solver, a new inference principle or a validated educational intervention. This catalog refresh does not reproduce its seeded analyses or statistical results.
+
+Implication: The reported comparisons are scoped to the declared generator and objectives rather than a generally superior strategy.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html
+
+Code: https://github.com/ActiveInferenceInstitute/active_inference_battleship
+
+#Computational #ActiveInference #Battleship #GeneralizedNotationNotation
+~~~
+
+### X · 269 characters
+
+~~~text
+GNN-based active inference for Battleship
+
+https://danielarifriedman.com/works/Friedman2026GNNBasedActiveInference232.html
+
+https://github.com/ActiveInferenceInstitute/active_inference_battleship
+
+#Computational #ActiveInference #Battleship #GeneralizedNotationNotation
+~~~
+
+## Suggested hashtags
+
+#Computational #ActiveInference #Battleship #GeneralizedNotationNotation
+
 ## Alt text
 
 - `papers/2026_GNNBasedActive/images/cover.webp` — Cover page of GNN-based active inference for Battleship
@@ -29,10 +89,10 @@ Code: https://github.com/ActiveInferenceInstitute/active_inference_battleship
 
 ## Images
 
-- `papers/2026_GNNBasedActive/images/cover.webp` — Cover page
-- `papers/2026_GNNBasedActive/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNBasedActive/images/highlight-2.webp` — Page screenshot · page 12
-- `papers/2026_GNNBasedActive/images/highlight-3.webp` — Page screenshot · page 24
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBasedActive/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBasedActive/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBasedActive/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 24](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBasedActive/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

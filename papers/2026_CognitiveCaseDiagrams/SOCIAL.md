@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewin
 Code: https://github.com/docxology/cognitive_case_diagrams
 ```
 
+## Platform drafts
+
+### Bluesky · 292 characters
+
+~~~text
+Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case
+
+The deposited 2.7.0 manuscript reviews categorical approaches to linguistic case using deliberately small executable examples.
+
+https://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html
+~~~
+
+### Mastodon · 447 characters
+
+~~~text
+Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case
+
+The deposited 2.7.0 manuscript reviews categorical approaches to linguistic case using deliberately small executable examples.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html
+
+Code: https://github.com/docxology/cognitive_case_diagrams
+
+#ActiveInference #LinguisticCase #CategoryTheory #CompositionalDistributionalSemantics
+~~~
+
+### LinkedIn · 1056 characters
+
+~~~text
+Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case
+
+The deposited 2.7.0 manuscript reviews categorical approaches to linguistic case using deliberately small executable examples. It distinguishes generated derivations, finite score distributions, presentation statistics and model-unit prediction errors from stronger mathematical or physiological claims. It reports 1883 tests across 94 files and 33 source-generated figures, while all numerical illustrations use synthetic inputs. No corpus study, participant experiment, EEG fit, quantum-hardware run or deployed-agent security evaluation is reported; this catalog refresh does not reproduce the reported software results.
+
+Implication: A common diagrammatic vocabulary is not presented as proof that the constructions are equivalent.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html
+
+Code: https://github.com/docxology/cognitive_case_diagrams
+
+#ActiveInference #LinguisticCase #CategoryTheory #CompositionalDistributionalSemantics
+~~~
+
+### X · 218 characters
+
+~~~text
+Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case
+
+https://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html
+
+https://github.com/docxology/cognitive_case_diagrams
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #LinguisticCase #CategoryTheory #CompositionalDistributionalSemantics
+
 ## Alt text
 
 - `papers/2026_CognitiveCaseDiagrams/images/cover.webp` — Cover page of Cognitive Diagrams: Reviewing Categorical Accounts of Linguistic Case
@@ -30,11 +86,11 @@ Code: https://github.com/docxology/cognitive_case_diagrams
 
 ## Images
 
-- `papers/2026_CognitiveCaseDiagrams/images/cover.webp` — Cover page
-- `papers/2026_CognitiveCaseDiagrams/images/highlight-1.webp` — Highlight figure · page 8
-- `papers/2026_CognitiveCaseDiagrams/images/highlight-2.webp` — Highlight figure · page 16
-- `papers/2026_CognitiveCaseDiagrams/images/highlight-3.webp` — Highlight figure · page 18
-- `papers/2026_CognitiveCaseDiagrams/images/highlight-4.webp` — Highlight figure · page 19
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveCaseDiagrams/images/cover.webp) — cover.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveCaseDiagrams/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveCaseDiagrams/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 18](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveCaseDiagrams/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 19](https://github.com/docxology/docxology/blob/main/papers/2026_CognitiveCaseDiagrams/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

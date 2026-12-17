@@ -11,12 +11,58 @@
 ```text
 Con-cat-enate: pilot overview
 
-Short overview of the concatenate amateur cat Combined with Beacons Bevcyc and demo 0.01 plan… Con-cat-enate: pilot overview is a Paper in the Genetics & Biomedical domain.
-
 Implication: The authors summarize the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.
 
 Paper: https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html
 ```
+
+## Platform drafts
+
+### Bluesky · 151 characters
+
+~~~text
+Con-cat-enate: pilot overview
+
+https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html
+
+#GeneticsBiomedical #CatAgent #BEACONS #BEVCYC
+~~~
+
+### Mastodon · 151 characters
+
+~~~text
+Con-cat-enate: pilot overview
+
+https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html
+
+#GeneticsBiomedical #CatAgent #BEACONS #BEVCYC
+~~~
+
+### LinkedIn · 313 characters
+
+~~~text
+Con-cat-enate: pilot overview
+
+Implication: The authors summarize the pipeline as: get vision input, label/tag/process, combine with CYC, form a SIM, learn the SIM outcome, and update.
+
+Paper: https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html
+
+#GeneticsBiomedical #CatAgent #BEACONS #BEVCYC
+~~~
+
+### X · 151 characters
+
+~~~text
+Con-cat-enate: pilot overview
+
+https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html
+
+#GeneticsBiomedical #CatAgent #BEACONS #BEVCYC
+~~~
+
+## Suggested hashtags
+
+#GeneticsBiomedical #CatAgent #BEACONS #BEVCYC
 
 ## Alt text
 
@@ -28,11 +74,11 @@ Paper: https://danielarifriedman.com/works/Friedman2025ConCatEnatePilot133.html
 
 ## Images
 
-- `papers/2025_ConCatEnate2/images/cover.webp` — Cover page
-- `papers/2025_ConCatEnate2/images/highlight-1.webp` — Highlight figure · page 3
-- `papers/2025_ConCatEnate2/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2025_ConCatEnate2/images/highlight-3.webp` — Page screenshot · page 17
-- `papers/2025_ConCatEnate2/images/highlight-4.webp` — Page screenshot · page 33
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_ConCatEnate2/images/cover.webp) — cover.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2025_ConCatEnate2/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_ConCatEnate2/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 17](https://github.com/docxology/docxology/blob/main/papers/2025_ConCatEnate2/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 33](https://github.com/docxology/docxology/blob/main/papers/2025_ConCatEnate2/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

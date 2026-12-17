@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": "https://danielarifriedman.com/papers/2025_Graphspeak/full_text.md",
@@ -24,13 +24,13 @@
     },
     "highlights": [
       {
-        "alt": "Figure from Graphspeak: of language and handshake, page 2",
+        "alt": "Figure from Graphspeak: of language and handshake, page 2 (image 1 of 2)",
         "caption": "Highlight figure · page 2",
         "path": "papers/2025_Graphspeak/images/highlight-1.webp",
         "source_page": 2
       },
       {
-        "alt": "Figure from Graphspeak: of language and handshake, page 2",
+        "alt": "Figure from Graphspeak: of language and handshake, page 2 (image 2 of 2)",
         "caption": "Highlight figure · page 2",
         "path": "papers/2025_Graphspeak/images/highlight-2.webp",
         "source_page": 2
@@ -53,8 +53,8 @@
   "social": {
     "alt_text": {
       "papers/2025_Graphspeak/images/cover.webp": "Cover page of Graphspeak: of language and handshake",
-      "papers/2025_Graphspeak/images/highlight-1.webp": "Figure from Graphspeak: of language and handshake, page 2",
-      "papers/2025_Graphspeak/images/highlight-2.webp": "Figure from Graphspeak: of language and handshake, page 2",
+      "papers/2025_Graphspeak/images/highlight-1.webp": "Figure from Graphspeak: of language and handshake, page 2 (image 1 of 2)",
+      "papers/2025_Graphspeak/images/highlight-2.webp": "Figure from Graphspeak: of language and handshake, page 2 (image 2 of 2)",
       "papers/2025_Graphspeak/images/highlight-3.webp": "Figure from Graphspeak: of language and handshake, page 9",
       "papers/2025_Graphspeak/images/highlight-4.webp": "Figure from Graphspeak: of language and handshake, page 10"
     },
@@ -66,18 +66,18 @@
     ],
     "implications": "Implication: Defines graphspeak as an experimental communication method whose medium is permutative graphs requiring a pre-handshake selection of sampling nodes.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Graphspeak%3A%20of%20language%20and%20handshake%0A%0AAn%20experiment%20on%20decomposing%20language%20onto%20initially%20established%20graph-theory%20representation%20applied%20then%20onto%20some%20pre-selected%20transformations%20%28commonly%20used%20context%2Ftool%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025GraphspeakLanguageHandshake130.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Graphspeak%3A%20of%20language%20and%20handshake%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025GraphspeakLanguageHandshake130.html%0A%0A%23ActiveInference%20%23GraphTheory%20%23PermutativeGraphs%20%23Handshake",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025GraphspeakLanguageHandshake130.html",
-      "x": "https://twitter.com/intent/tweet?text=Graphspeak%3A%20of%20language%20and%20handshake%0A%0AAn%20experiment%20on%20decomposing%20language%20onto%20initially%20established%20graph-theory%20representation%20applied%20then%20onto%20some%20pre-selected%20transformations%20%28commonly%20used%20context%2Ftool%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025GraphspeakLanguageHandshake130.html"
+      "x": "https://twitter.com/intent/tweet?text=Graphspeak%3A%20of%20language%20and%20handshake%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025GraphspeakLanguageHandshake130.html%0A%0A%23ActiveInference%20%23GraphTheory%20%23PermutativeGraphs%20%23Handshake"
     },
     "platforms": {
-      "bluesky": "Graphspeak: of language and handshake\n\nAn experiment on decomposing language onto initially established graph-theory representation applied then onto some pre-selected transformations (commonly used context/tool…\n\nhttps://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html",
-      "linkedin": "Graphspeak: of language and handshake\n\nAn experiment on decomposing language onto initially established graph-theory representation applied then onto some pre-selected transformations (commonly used context/tool related transmutes) (t1,t2,t3) then upon some layers of decomposition finding out the shared context / what we label as a handshake; for the purpose of education / others… Graphspeak: of language and handshake is a Paper in the Active Inference domain.\n\nImplication: Defines graphspeak as an experimental communication method whose medium is permutative graphs requiring a pre-handshake selection of sampling nodes.\n\nPaper: https://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html",
-      "mastodon": "Graphspeak: of language and handshake\n\nAn experiment on decomposing language onto initially established graph-theory representation applied then onto some pre-selected transformations (commonly used context/tool related transmutes) (t1,t2,t3) then upon some layers of decomposition finding out the shared context / what we label as a handshake; for the purpose of education / others… Graphspeak: of…\n\nPaper: https://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html",
-      "x": "Graphspeak: of language and handshake\n\nAn experiment on decomposing language onto initially established graph-theory representation applied then onto some pre-selected transformations…\n\nhttps://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html"
+      "bluesky": "Graphspeak: of language and handshake\n\nhttps://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html\n\n#ActiveInference #GraphTheory #PermutativeGraphs #Handshake",
+      "linkedin": "Graphspeak: of language and handshake\n\nImplication: Defines graphspeak as an experimental communication method whose medium is permutative graphs requiring a pre-handshake selection of sampling nodes.\n\nPaper: https://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html\n\n#ActiveInference #GraphTheory #PermutativeGraphs #Handshake",
+      "mastodon": "Graphspeak: of language and handshake\n\nhttps://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html\n\n#ActiveInference #GraphTheory #PermutativeGraphs #Handshake",
+      "x": "Graphspeak: of language and handshake\n\nhttps://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html\n\n#ActiveInference #GraphTheory #PermutativeGraphs #Handshake"
     },
-    "post": "Graphspeak: of language and handshake\n\nAn experiment on decomposing language onto initially established graph-theory representation applied then onto some pre-selected transformations (commonly used context/tool related transmutes) (t1,t2,t3) then upon some layers of decomposition finding out the shared context / what we label as a handshake; for the purpose of education / others… Graphspeak: of language and handshake is a Paper in the Active Inference domain.\n\nImplication: Defines graphspeak as an experimental communication method whose medium is permutative graphs requiring a pre-handshake selection of sampling nodes.\n\nPaper: https://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html",
-    "short_post": "Graphspeak: of language and handshake\n\nAn experiment on decomposing language onto initially established graph-theory representation applied then onto some pre-selected transformations (commonly used context/tool…\n\nhttps://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html",
+    "post": "Graphspeak: of language and handshake\n\nImplication: Defines graphspeak as an experimental communication method whose medium is permutative graphs requiring a pre-handshake selection of sampling nodes.\n\nPaper: https://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html",
+    "short_post": "Graphspeak: of language and handshake\n\nhttps://danielarifriedman.com/works/Friedman2025GraphspeakLanguageHandshake130.html\n\n#ActiveInference #GraphTheory #PermutativeGraphs #Handshake",
     "summary": "An experiment on decomposing language onto initially established graph-theory representation applied then onto some pre-selected transformations (commonly used context/tool related transmutes) (t1,t2,t3) then upon some layers of decomposition finding out the shared context / what we label as a handshake; for the purpose of education / others… Graphspeak: of language and handshake is a Paper in the Active Inference domain."
   },
   "structured": {

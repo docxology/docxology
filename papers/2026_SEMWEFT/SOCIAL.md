@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingM
 Code: https://github.com/docxology/SEMWEFT
 ```
 
+## Platform drafts
+
+### Bluesky · 244 characters
+
+~~~text
+SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms
+
+https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html
+
+https://github.com/docxology/SEMWEFT
+
+#Computational #Interpretability #LanguageModels #WordSenses
+~~~
+
+### Mastodon · 485 characters
+
+~~~text
+SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms
+
+For the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the decoder at a later answer cue chose the designated topic word for 9 of them.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html
+
+Code: https://github.com/docxology/SEMWEFT
+
+#Computational #Interpretability #LanguageModels #WordSenses
+~~~
+
+### LinkedIn · 1068 characters
+
+~~~text
+SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms
+
+For the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the decoder at a later answer cue chose the designated topic word for 9 of them. SEMWEFT (Semantic Embedding Maps With Explicit Fiber Terms) measures such discrepancies. It maps contextual states on calibration-fitted axes. The fiber over a point of the chart holds every hidden state with those displayed coordinates; changing the part of a state outside the chart moves it within its fiber.
+
+Implication: On bank, a 2D Qwen3-0.6B chart classified 16 of 16 held-out word uses by sense while the downstream decoder selected the topic word for only 9 of 16; on bat, an off-chart fiber contribution of -2.57 nats reversed a +0.21 nat chart preference to -2.36 nats.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html
+
+Code: https://github.com/docxology/SEMWEFT
+
+#Computational #Interpretability #LanguageModels #WordSenses
+~~~
+
+### X · 244 characters
+
+~~~text
+SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms
+
+https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html
+
+https://github.com/docxology/SEMWEFT
+
+#Computational #Interpretability #LanguageModels #WordSenses
+~~~
+
+## Suggested hashtags
+
+#Computational #Interpretability #LanguageModels #WordSenses
+
 ## Alt text
 
 - `papers/2026_SEMWEFT/images/cover.webp` — Cover page of SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms
@@ -29,10 +89,10 @@ Code: https://github.com/docxology/SEMWEFT
 
 ## Images
 
-- `papers/2026_SEMWEFT/images/cover.webp` — Cover page
-- `papers/2026_SEMWEFT/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_SEMWEFT/images/highlight-2.webp` — Page screenshot · page 48
-- `papers/2026_SEMWEFT/images/highlight-3.webp` — Page screenshot · page 95
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_SEMWEFT/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_SEMWEFT/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 48](https://github.com/docxology/docxology/blob/main/papers/2026_SEMWEFT/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 95](https://github.com/docxology/docxology/blob/main/papers/2026_SEMWEFT/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

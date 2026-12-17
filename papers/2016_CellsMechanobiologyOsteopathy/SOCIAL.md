@@ -18,19 +18,65 @@ Implication: The museum record identifies The Cranial Letter 69(1), dated Februa
 Paper: https://danielarifriedman.com/works/Friedman2016CellsMechanobiologyOsteopathy164.html
 ```
 
+## Platform drafts
+
+### Bluesky · 279 characters
+
+~~~text
+Cells, Mechanobiology, and Osteopathy
+
+A 2016 article listed in The Cranial Letter Volume 69, Number 1, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.
+
+https://danielarifriedman.com/works/Friedman2016CellsMechanobiologyOsteopathy164.html
+~~~
+
+### Mastodon · 342 characters
+
+~~~text
+Cells, Mechanobiology, and Osteopathy
+
+A 2016 article listed in The Cranial Letter Volume 69, Number 1, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.
+
+Paper: https://danielarifriedman.com/works/Friedman2016CellsMechanobiologyOsteopathy164.html
+
+#GeneticsBiomedical #Osteopathy #Mechanobiology #Cells
+~~~
+
+### LinkedIn · 492 characters
+
+~~~text
+Cells, Mechanobiology, and Osteopathy
+
+A 2016 article listed in The Cranial Letter Volume 69, Number 1, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.
+
+Implication: The museum record identifies The Cranial Letter 69(1), dated February 2016, 16 pages, and published by the Osteopathic Cranial Academy.
+
+Paper: https://danielarifriedman.com/works/Friedman2016CellsMechanobiologyOsteopathy164.html
+
+#GeneticsBiomedical #Osteopathy #Mechanobiology #Cells
+~~~
+
+### X · 279 characters
+
+~~~text
+Cells, Mechanobiology, and Osteopathy
+
+A 2016 article listed in The Cranial Letter Volume 69, Number 1, an Osteopathic Cranial Academy journal issue held by the Museum of Osteopathic Medicine.
+
+https://danielarifriedman.com/works/Friedman2016CellsMechanobiologyOsteopathy164.html
+~~~
+
+## Suggested hashtags
+
+#GeneticsBiomedical #Osteopathy #Mechanobiology #Cells
+
 ## Alt text
 
 - `papers/2016_CellsMechanobiologyOsteopathy/images/cover.webp` — Cover page of Cells, Mechanobiology, and Osteopathy
-- `papers/2016_CellsMechanobiologyOsteopathy/images/highlight-1.webp` — Figure from Cells, Mechanobiology, and Osteopathy
-- `papers/2016_CellsMechanobiologyOsteopathy/images/highlight-2.webp` — Figure from Cells, Mechanobiology, and Osteopathy
-- `papers/2016_CellsMechanobiologyOsteopathy/images/highlight-3.webp` — Figure from Cells, Mechanobiology, and Osteopathy
 
 ## Images
 
-- `papers/2016_CellsMechanobiologyOsteopathy/images/cover.webp` — Cover page
-- `papers/2016_CellsMechanobiologyOsteopathy/images/highlight-1.webp` — Highlight figure
-- `papers/2016_CellsMechanobiologyOsteopathy/images/highlight-2.webp` — Highlight figure
-- `papers/2016_CellsMechanobiologyOsteopathy/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2016_CellsMechanobiologyOsteopathy/images/cover.webp) — cover.webp
 
 ## Structured
 

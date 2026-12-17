@@ -20,6 +20,70 @@ Paper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments
 Code: https://github.com/docxology/line_set
 ```
 
+## Platform drafts
+
+### Bluesky · 280 characters
+
+~~~text
+The Line Set: The Collected Volume
+
+The selected 248-page manuscript collects nine works.
+
+https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html
+
+https://github.com/docxology/line_set
+
+#Computational #Modularity #InformationHiding #SeparationOfConcerns
+~~~
+
+### Mastodon · 408 characters
+
+~~~text
+The Line Set: The Collected Volume
+
+The selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions.
+
+Paper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html
+
+Code: https://github.com/docxology/line_set
+
+#Computational #Modularity #InformationHiding #SeparationOfConcerns
+~~~
+
+### LinkedIn · 644 characters
+
+~~~text
+The Line Set: The Collected Volume
+
+The selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose.
+
+Implication: The current opening work describes eight sibling instruments and treats the Line Set as a ninth work with no instrument of its own.
+
+Paper: https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html
+
+Code: https://github.com/docxology/line_set
+
+#Computational #Modularity #InformationHiding #SeparationOfConcerns
+~~~
+
+### X · 280 characters
+
+~~~text
+The Line Set: The Collected Volume
+
+The selected 248-page manuscript collects nine works.
+
+https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html
+
+https://github.com/docxology/line_set
+
+#Computational #Modularity #InformationHiding #SeparationOfConcerns
+~~~
+
+## Suggested hashtags
+
+#Computational #Modularity #InformationHiding #SeparationOfConcerns
+
 ## Alt text
 
 - `papers/2026_LineSet/images/cover.webp` — Cover page of The Line Set: The Collected Volume
@@ -29,10 +93,10 @@ Code: https://github.com/docxology/line_set
 
 ## Images
 
-- `papers/2026_LineSet/images/cover.webp` — Cover page
-- `papers/2026_LineSet/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_LineSet/images/highlight-2.webp` — Page screenshot · page 124
-- `papers/2026_LineSet/images/highlight-3.webp` — Page screenshot · page 248
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_LineSet/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_LineSet/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 124](https://github.com/docxology/docxology/blob/main/papers/2026_LineSet/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 248](https://github.com/docxology/docxology/blob/main/papers/2026_LineSet/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 
