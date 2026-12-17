@@ -126,6 +126,23 @@ def test_publication_date_and_update_sort_preserve_precision(publication_site):
         browser.close()
 
 
+def test_blake_pathway_is_a_single_research_route_without_javascript(real_site):
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page(java_script_enabled=False, viewport={"width": 320, "height": 800})
+        page.goto(real_site + "/publications.html")
+        pathway = 'a[href="blake-pathway.html"]'
+        assert page.locator(pathway).count() == 1
+        routes = page.get_by_role("region", name="Research Routes and Topic Clusters")
+        card = routes.locator(f".cards > {pathway}.card")
+        assert card.get_by_role("heading", name="William Blake", exact=True).is_visible()
+        card.press("Enter")
+        assert page.get_by_role("heading", name="William Blake publication pathway").is_visible()
+        browser.close()
+
+
 def test_year_and_project_pages_are_linked_without_javascript(real_site):
     from playwright.sync_api import sync_playwright
 
