@@ -5,3 +5,5 @@ We present a computational model showing that a single pheromone accounts for em
 Implication: The main reported observations of Dussutour et al can be explained by a one-pheromone model.
 
 Paper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html
+
+Code: https://github.com/docxology/ant-pheromone

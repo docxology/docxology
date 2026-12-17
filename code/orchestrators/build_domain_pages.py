@@ -17,6 +17,7 @@ import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code
 REPO_ROOT = Path(__file__).resolve().parents[2]
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
 from docxology_tools.build_stamp import footer_build_stamp_html  # noqa: E402
+from docxology_tools.research_questions import topic_links  # noqa: E402
 from docxology_tools.site_nav import (  # noqa: E402
     BREADCRUMB_CSS,
     HEAD_EXTRAS,
@@ -427,6 +428,7 @@ def page_footer() -> str:
         <div class="footer-links">
             <a href="publications.html">Publications</a>
             <a href="software.html">Software</a>
+            <a href="questions.html">Questions</a>
             <a href="search.html">Search</a>
             <a href="discovery.html">Discovery</a>
             <a href="cite-verify.html">Cite &amp; Verify</a>
@@ -525,6 +527,19 @@ def art_topic_cards() -> list[str]:
     ]
 
 
+def collection_list(canonical: str, section: str, title: str, paths: list[str]) -> dict:
+    """Describe the displayed order of local entries, not the entire domain."""
+    return {
+        "@type": "ItemList",
+        "@id": f"{SITE_ORIGIN}{canonical}#{section}",
+        "name": title,
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "url": SITE_ORIGIN + path}
+            for i, path in enumerate(paths, start=1)
+        ],
+    }
+
+
 def render_domain_page(
     config: DomainConfig,
     works: list[dict],
@@ -559,6 +574,7 @@ def render_domain_page(
     domain_img_count = sum(1 for w in domain_works if w.get("has_images"))
 
     works_rows = []
+    work_paths = []
     for w in selected:
         ckey = w.get("citation_key", "")
         canon_key = canonical_work_key(ckey)
@@ -583,9 +599,10 @@ def render_domain_page(
             meta_links.append(
                 f'<a href="{h(w["docs_path"].rstrip("/"))}/">Paper Folder</a>'
             )
-        if w.get("citation_key"):
+        if canon_key:
+            work_paths.append(f"works/{canon_key}.html")
             meta_links.append(
-                f'<a href="works/{h(canon_key)}.html">Full Work Page &amp; Citation</a>'
+                f'<a href="works/{h(canon_key)}.html#citation">Cite this work</a>'
             )
 
         meta_links_html = (
@@ -617,10 +634,14 @@ def render_domain_page(
     works_html = "\n".join(works_rows)
 
     repos_rows = []
+    project_paths = []
     for r in domain_repos:
         fragment = software_catalog_fragment(r["url"])
         title_href = f"software.html#{fragment}" if fragment else r["url"]
         repo_links = [f'<a href="{h(r["url"])}">GitHub Repo</a>']
+        if project_path := software_project_path(r["url"]):
+            project_paths.append(project_path)
+            repo_links.insert(0, f'<a href="{h(project_path)}">{h(r["name"])} project page</a>')
         if r.get("paper_path"):
             path = r["paper_path"].rstrip("/")
             companion_href = canonical_by_paper_path.get(path, f"{path}/")
@@ -664,6 +685,14 @@ def render_domain_page(
         "isPartOf": {"@id": "https://danielarifriedman.com/#website"},
         "dateModified": generated_date(),
         "about": {"@type": "DefinedTerm", "name": config.short_title},
+        "mainEntity": [
+            collection_list(canonical, section, label, paths)
+            for section, label, paths in (
+                ("selected-works", "Selected Works", work_paths),
+                ("related-software", "Related Software", project_paths),
+            )
+            if paths
+        ],
     }
     return (
         page_head(
@@ -679,6 +708,7 @@ def render_domain_page(
     <header class="domain-hero">
         <h1>{h(config.title)}</h1>
         <p>{h(config.description)}</p>
+        <p><a href="#selected-works">Selected works</a> · <a href="#related-software">Related software</a> · <a href="#learning-path">Learning path</a> · <a href="#discovery-endpoints">Public APIs</a></p>
     </header>
     <main id="main" class="main">
 {art_topics}        <section class="section">
@@ -689,7 +719,8 @@ def render_domain_page(
                 <div class="mini-card"><h2>Collaborator Context</h2><p>{collaborators_html}</p></div>
             </div>
         </section>
-        <section class="section section-alt">
+{topic_links(canonical)}
+        <section class="section section-alt" id="selected-works">
             <div class="section-header">
                 <h2>Selected Works</h2>
                 <p>Selected works with abstracts and full-text links where available.</p>
@@ -701,7 +732,7 @@ def render_domain_page(
             <p class="text-center mt-2"><a href="publications.html" class="btn btn-gold">Open full bibliography</a></p>
         </section>
 {recent_works_html}
-        <section class="section">
+        <section class="section" id="related-software">
             <div class="section-header">
                 <h2>Related Software</h2>
                 <p>Repository entry points for implementation, companion papers, data, and teaching work.</p>
@@ -711,7 +742,7 @@ def render_domain_page(
 {repos_html}
             </div>
         </section>
-        <section class="section section-alt">
+        <section class="section section-alt" id="learning-path">
             <div class="section-header">
                 <h2>Learning Path</h2>
                 <p>A structured, cross-linked route through tutorials, pillar guides, foundational papers, and software repositories.</p>
@@ -719,7 +750,7 @@ def render_domain_page(
             </div>
             <div class="mini-card"><ul>{learning_html}</ul></div>
         </section>
-        <section class="section">
+        <section class="section" id="discovery-endpoints">
             <div class="section-header">
                 <h2>Public APIs &amp; Discovery Endpoints</h2>
                 <p>Machine-readable endpoints for querying research metadata and persistent identifiers.</p>
@@ -774,7 +805,7 @@ def render_synergetics_page(works: list[dict], repos: list[dict]) -> str:
                 if (c := covers.get(canonical_work_key(work.get("citation_key", "")))) and c.get("path")
                 else ""
             )
-            + f'<span><a href="{h(work_link(work))}">{h(work["title"])}</a>'
+            + f'<span><a href="{h(work_link(work))}">{h(work["title"])}</a></span></li>'
         )
         for work in selected
     )
@@ -815,15 +846,16 @@ def render_synergetics_page(works: list[dict], repos: list[dict]) -> str:
         <p>{h(description)}</p>
     </header>
     <main id="main" class="main">
+{topic_links(SYNERGETICS_PAGE)}
         <section class="section">
             <div class="mini-grid">
-                <article class="mini-card">
+                <article class="mini-card" id="selected-works">
                     <h2>Publications</h2>
                     <ul>
 {work_rows}
                     </ul>
                 </article>
-                <article class="mini-card">
+                <article class="mini-card" id="related-software">
                     <h2>Software and demonstrations</h2>
                     <ul>
 {repo_rows}
@@ -880,7 +912,7 @@ def render_domains_index(works: list[dict], repos: list[dict]) -> str:
         + f"""
     <header class="domain-hero">
         <h1>Research Domains</h1>
-        <p>Entry points through the bibliography, software catalog, collaborator network, and learning pathways.</p>
+        <p>Browse research by field or start with <a href="questions.html">questions and answers</a> drawn from the papers and software.</p>
     </header>
     <main id="main" class="main">
         <section class="section">

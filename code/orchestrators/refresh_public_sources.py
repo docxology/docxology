@@ -51,7 +51,7 @@ TRANSIENT_ERRORS = (
     ssl.SSLError,
 )
 # Gateway-level HTTP statuses that signal a momentary upstream hiccup, not a verdict.
-# 429 is handled alongside them; every other 4xx/5xx status is raised on the first call.
+# 429 is handled alongside them. EBI search can also report an outage as HTTP 500.
 RETRYABLE_HTTP_STATUS = frozenset({429, 502, 503, 504})
 SELECTED_AII_REPOS = (
     "ActiveInferenceJournal",
@@ -123,7 +123,8 @@ def fetch_json(
         subclasses such as SSLEOFError), including mid-read;
       * HTTP 429, 502, 503 and 504 (`RETRYABLE_HTTP_STATUS`): rate limiting and
         gateway/proxy hiccups.
-    Never retried: any other HTTP status (a 403 or 404 is a verdict, not a flaky
+    Europe PMC also retries HTTP 500 within that budget. Other HTTP errors
+    are final (a 403 or 404 is a verdict, not a flaky
     link). A provider can use an equivalent request for the final connection or
     gateway retry within this budget. Rate limits keep the original request.
     The last error is re-raised once the budget is spent.
@@ -144,7 +145,10 @@ def fetch_json(
                 return json.loads(response.read().decode("utf-8"))
         except urllib.error.HTTPError as exc:
             # Listed before TRANSIENT_ERRORS on purpose: a 403/404 is a verdict, not a flaky connection.
-            if exc.code not in RETRYABLE_HTTP_STATUS or attempt >= retries:
+            ebi_search_outage = exc.code == 500 and req.full_url.partition("?")[0] in {
+                europe_pmc.SEARCH, europe_pmc.SEARCH + "POST"
+            }
+            if attempt >= retries or (exc.code not in RETRYABLE_HTTP_STATUS and not ebi_search_outage):
                 raise
             retry_after = (
                 exc.headers.get("Retry-After") if exc.headers is not None else None

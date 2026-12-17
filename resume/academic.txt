@@ -14,7 +14,7 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: academic
-Generated: 2026-12-16T23:14:36Z
+Generated: 2026-12-17T03:20:34Z
 
 Current public metrics: 273 curated works; 264 cataloged software repositories (190 owned + 74 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 203 docxology + 78 AII public repositories (271 primary, 10 forks).
 
@@ -413,7 +413,7 @@ WORKS AND PUBLICATIONS (273)
 [276] 2026 | Paper | The value of demand reports and substitution in inventory control | Zenodo (preprint) | 10.5281/zenodo.25247895
 [277] 2026 | Paper | Transfer protection and headway regulation in stochastic transit networks | Zenodo (preprint) | 10.5281/zenodo.25247928
 
-SOFTWARE (158)
+SOFTWARE (159)
 --------------
 docxology/inference-coop-study | Python | https://github.com/docxology/inference-coop-study | Compare prices and performance for the same open-weight models across Inference Cooperative and OpenRouter. · Citation DOI · Release v2026.12.14 | paper: papers/2026_InferenceCooperative/ | zenodo: https://doi.org/10.5281/zenodo.25219739
 docxology/fourcast | Python | https://github.com/docxology/fourcast | FourCast lets OBS Studio users plan a show, rehearse in a browser, cue scenes, and keep a chapter log locally. · Citation DOI · Manuscript version 0.7.0 | paper: papers/2026_FourCast/ | zenodo: https://doi.org/10.5281/zenodo.25259002
@@ -452,6 +452,7 @@ docxology/SynthOBS | Python | https://github.com/docxology/SynthOBS | Golden-rat
 docxology/template_newspaper | Python | https://github.com/docxology/template_newspaper | The Triplicate data-driven large-format newspaper layout engine · Citation DOI · Software archive v1.0.3 · Site · Release v1.0.3 · Software artifact v1.0.3 | paper: papers/2026_Triplicate/ | zenodo: https://doi.org/10.5281/zenodo.20533675
 docxology/ntqr_llm | Python | https://github.com/docxology/ntqr_llm | Algebraic NTQR evaluation study recovering LLM-persona accuracies from unlabeled votes · Zenodo · GitHub release v1.0.0 | paper: papers/2026_RecoveringLLMPersona/ | zenodo: https://doi.org/10.5281/zenodo.20498699
 docxology/template_madlib | Python | https://github.com/docxology/template_madlib | Deterministic token-injection exemplar for conditional IMRAD manuscripts — reproducible madlib-style variable substitution for scientific writing · Citation DOI · Site · GitHub release v0.1.1 | paper: papers/2026_TemplateMadlib/ | zenodo: https://doi.org/10.5281/zenodo.20786638
+docxology/ant-pheromone | Python | https://github.com/docxology/ant-pheromone | Computational simulation of ant pheromone trail dynamics and stigmergic communication | paper: papers/2023_SinglePheromone/
 docxology/ant_stack | Python | https://github.com/docxology/ant_stack | The Ant Stack — layered computational model of collective ant-colony intelligence · GitHub release v2.0.0 | paper: papers/2025_AntStack/
 docxology/cohereants | Python | https://github.com/docxology/cohereants | Computational research on insect infrared sensing and olfaction modeling · Zenodo · Zenodo · GitHub release v1.0.0 | paper: papers/2026_WhenDoBugs/ | zenodo: https://doi.org/10.5281/zenodo.20450970
 docxology/ento_linguistics | Python | https://github.com/docxology/ento_linguistics | Ento-Linguistics corpus pipeline — term extraction, terminology networks, semantic entropy, CACE scoring · Citation DOI · Manuscript version 1.3.1 · GitHub release v1.3.1 | paper: papers/2026_EntoLinguistics/ | zenodo: https://doi.org/10.5281/zenodo.19574117

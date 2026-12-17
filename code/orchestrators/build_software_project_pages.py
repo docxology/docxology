@@ -26,6 +26,7 @@ from docxology_tools.generated_outputs import (  # noqa: E402
     stale_output_paths,
     write_output_texts,
 )
+from docxology_tools.research_questions import term_url, topic_links  # noqa: E402
 from docxology_tools.site_nav import (  # noqa: E402
     HEAD_EXTRAS,
     INTERACTIVE_SCRIPTS,
@@ -190,9 +191,9 @@ def related_works(
     return list(unique.values())
 
 
-def section(title: str, content: str) -> str:
+def section(anchor: str, title: str, content: str) -> str:
     return (
-        '<section class="section">'
+        f'<section class="section" id="{h(anchor)}">'
         f'<div class="section-header"><h2>{h(title)}</h2><div class="section-divider"></div></div>'
         f"{content}</section>"
     )
@@ -205,8 +206,8 @@ def link_list(links: list[tuple[str, str]]) -> str:
     return f'<div class="work-detail"><ul>{items}</ul></div>' if items else ""
 
 
-def list_section(title: str, links: list[tuple[str, str]]) -> str:
-    return section(title, link_list(links)) if links else ""
+def list_section(anchor: str, title: str, links: list[tuple[str, str]]) -> str:
+    return section(anchor, title, link_list(links)) if links else ""
 
 
 def figures_section(figures: list[dict]) -> str:
@@ -231,6 +232,7 @@ def figures_section(figures: list[dict]) -> str:
             f"{version}</figcaption></figure>"
         )
     return section(
+        "figures",
         "Screenshots and figures",
         '<div class="work-summary-grid">'
         + "".join(markup)
@@ -268,14 +270,19 @@ def facts_section(row: SoftwareRow, repository: dict, release: dict) -> str:
             )
         )
     if topics := repository.get("topics"):
-        facts.append(("GitHub topics", ", ".join(h(topic) for topic in topics)))
+        # GitHub uses hyphens for word separators. Keep the exact topic label.
+        labels = []
+        for topic in topics:
+            path = term_url(topic) or term_url(topic.replace("-", " "))
+            labels.append(f'<a href="../{h(path)}">{h(topic)}</a>' if path else h(topic))
+        facts.append(("GitHub topics", ", ".join(labels)))
     cards = "".join(
         f'<div class="meta-card"><dt><strong>{label}</strong></dt><dd>{value}</dd></div>'
         for label, value in facts
         if value
     )
     return (
-        section("Repository details", f'<dl class="meta-grid">{cards}</dl>')
+        section("repository-details", "Repository details", f'<dl class="meta-grid">{cards}</dl>')
         if cards
         else ""
     )
@@ -340,6 +347,8 @@ def render_page(
         "codeRepository": row.url,
         "mainEntityOfPage": {"@id": canonical},
     }
+    if topics := repository.get("topics"):
+        software["keywords"] = topics
     if row.language:
         software["programmingLanguage"] = row.language
     if release:
@@ -385,9 +394,10 @@ def render_page(
             for index, (label, url) in enumerate(actions)
         ),
         "FIGURES": figures_section(figures),
-        "RELATED_WORKS": list_section("Related publications", work_links),
+        "RELATED_WORKS": list_section("publications", "Related publications", work_links)
+        + topic_links(path, prefix="../"),
         "RESOURCES": list_section(
-            "Documentation and archives", list(dict.fromkeys(resources))
+            "resources", "Documentation and archives", list(dict.fromkeys(resources))
         ),
         "DETAILS": facts_section(row, repository, release),
         "INTERACTIVE_SCRIPTS": INTERACTIVE_SCRIPTS,

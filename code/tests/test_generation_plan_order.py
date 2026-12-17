@@ -92,6 +92,7 @@ OUTPUTS: dict[str, tuple[str, ...]] = {
         "insect-cognition.html",
         "active-inference.html",
         "neurosymbolic-ai.html",
+        "questions.html",
     ),
     "paper-documents": (
         "papers/*/README.md",

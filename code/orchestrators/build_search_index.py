@@ -68,6 +68,8 @@ def _latest_subdir_url(prefix: str, filename: str, _fallback: str) -> str:
 
 
 def static_pages() -> list[tuple[str, str, str, str, str, list[str]]]:
+    from docxology_tools.research_questions import DESCRIPTION, QUESTIONS, TOPICS
+
     reconciliation = _latest_url(
         "reconciliation_*.md", "/reports/reconciliation_2026-05-15.md"
     )
@@ -280,6 +282,15 @@ def static_pages() -> list[tuple[str, str, str, str, str, list[str]]]:
                 "generative ai",
                 "knowledge graphs",
             ],
+        ),
+        (
+            "questions", "page", "Research Questions", "/questions.html",
+            DESCRIPTION, ["answers", "research questions", "papers", "code"],
+        ),
+        *(
+            (f"question-{q.slug}", "page", q.title, "/" + q.href, q.answer,
+             [TOPICS[q.topic][0], *q.terms, q.key, *([q.repo] if q.repo else [])])
+            for q in QUESTIONS
         ),
         (
             "cite-verify",
