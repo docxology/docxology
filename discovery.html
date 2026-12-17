@@ -83,7 +83,7 @@
                 { "@type": "ListItem", "position": 23, "name": "Repository inventory", "url": "https://danielarifriedman.com/repositories.html" },
                 { "@type": "ListItem", "position": 24, "name": "GitHub repositories JSON", "url": "https://danielarifriedman.com/data/github-repositories.json" },
                 { "@type": "ListItem", "position": 25, "name": "Public-source inventory", "url": "https://danielarifriedman.com/reports/public_source_inventory_2026-12-16.json" },
-                { "@type": "ListItem", "position": 26, "name": "Static accessibility report", "url": "https://danielarifriedman.com/reports/accessibility_static_2026-12-16.json" },
+                { "@type": "ListItem", "position": 26, "name": "Static accessibility report", "url": "https://danielarifriedman.com/reports/accessibility_static_2026-12-17.json" },
                 { "@type": "ListItem", "position": 27, "name": "Visual QA manifest", "url": "https://danielarifriedman.com/reports/visual-qa/2026-10-05/manifest.json" }
             ]
         }
@@ -178,7 +178,7 @@
             <div class="stat"><div class="num">10</div><div class="lbl">Europe PMC results</div></div>
             <div class="stat"><div class="num">15</div><div class="lbl">Crossref DOI records</div></div>
             <div class="stat"><div class="num">158/248</div><div class="lbl">Zenodo exact / ORCID</div></div>
-            <div class="stat"><div class="num">359</div><div class="lbl">GitHub repos</div></div>
+            <div class="stat"><div class="num">281</div><div class="lbl">GitHub repos</div></div>
         </div>
     </div>
 
@@ -211,21 +211,22 @@
         <section class="section">
             <div class="section-header">
                 <h2>Paper PDF Media Plane</h2>
-                <p>Canonical paper PDFs are split to a separate deployment; the main artifact carries the catalog, HTML, and Scholar aliases.</p>
+                <p>Existing PDF links on the media site remain valid. The main site hosts new local PDFs, extracted text and Scholar aliases. A work may also link to its publisher or an archived copy.</p>
                 <div class="section-divider"></div>
             </div>
             <div class="discovery-table-wrap">
                 <table>
                     <thead><tr><th>Surface</th><th>Link</th><th>Use</th></tr></thead>
                     <tbody>
-                        <tr><td>Media plane</td><td><a href="https://docxology.github.io/media/">docxology.github.io/media</a></td><td>Base URL for canonical paper PDFs; mirrors the <code>papers/</code> path layout. Current set: 250 PDFs.</td></tr>
-                        <tr><td>Media plane config</td><td><a href="data/media-plane.json">data/media-plane.json</a></td><td>Declares the base URL, paper prefix, and split policy; generated PDF links resolve through this file.</td></tr>
+                        <tr><td>Media plane</td><td><a href="https://docxology.github.io/media/">docxology.github.io/media</a></td><td>Hosts reserved PDFs at their original paths. The manifest below lists each file.</td></tr>
+                        <tr><td>Media plane config</td><td><a href="data/media-plane.json">data/media-plane.json</a></td><td>Lists the base URL and reserved media paths.</td></tr>
                         <tr><td>Media plane manifest</td><td><a href="data/pages-artifact-manifest.json">data/pages-artifact-manifest.json</a></td><td>Per-file path, byte count, and SHA-256 under <code>media_plane</code>; authoritative current count.</td></tr>
                         <tr><td>Media plane runbook</td><td><a href="docs/operations/pdf-media-plane.md">docs/operations/pdf-media-plane.md</a></td><td>Deployment boundary, verification, and deferred improvements.</td></tr>
                     </tbody>
                 </table>
             </div>
-            <p><strong>Resolution order:</strong> start from the work page <code>works/{citation_key}.html</code> (or the work record in <a href="data/agent-index.json">data/agent-index.json</a> → <code>datasets.works</code> / <a href="data/works.json">data/works.json</a>), then follow the work's <code>citation_pdf_url</code> or download link to the media path mirroring the work PDF (<code>https://docxology.github.io/media/</code> plus the paper-relative path). Scholar alias PDFs under <code>works/</code> remain on the main site.</p>
+            <p><strong>Finding a PDF</strong></p>
+            <p>Open <code>works/{citation_key}.html</code> or find the work through <a href="data/agent-index.json">data/agent-index.json</a> and <a href="data/works.json">data/works.json</a>. Follow the download link or the work page’s <code>citation_pdf_url</code> for the edition you need. Only reserved paths use the <code>https://docxology.github.io/media/</code> base URL.</p>
         </section>
 
         <section class="section">
@@ -297,8 +298,8 @@
                         <tr><td>External-link report</td><td><a href="reports/external_links_2026-12-16.json">reports/external_links_2026-12-16.json</a></td><td>Cached scoped network check for site-critical outbound links.</td></tr>
                         <tr><td>External-link triage</td><td><a href="reports/external_links_triage_2026-12-16.md">reports/external_links_triage_2026-12-16.md</a></td><td>Categorized warning report for scoped external links.</td></tr>
                         <tr><td>Live-site verification</td><td><a href="reports/live_site_verification_2026-12-14.json">reports/live_site_verification_2026-12-14.json</a></td><td>Deployed-site checks for expected markers, JSON contracts/counts, cache headers, deployment metadata, and GitHub Pages status.</td></tr>
-                        <tr><td>Asset-size audit</td><td><a href="reports/asset_size_2026-12-16.json">reports/asset_size_2026-12-16.json</a></td><td>Size budget report for public assets and generated exports.</td></tr>
-                        <tr><td>Static accessibility report</td><td><a href="reports/accessibility_static_2026-12-16.json">reports/accessibility_static_2026-12-16.json</a></td><td>Static accessibility checks for root HTML pages.</td></tr>
+                        <tr><td>Asset-size audit</td><td><a href="reports/asset_size_2026-12-17.json">reports/asset_size_2026-12-17.json</a></td><td>Size budget report for public assets and generated exports.</td></tr>
+                        <tr><td>Static accessibility report</td><td><a href="reports/accessibility_static_2026-12-17.json">reports/accessibility_static_2026-12-17.json</a></td><td>Static accessibility checks for root HTML pages.</td></tr>
                         <tr><td>Browser smoke</td><td><a href="reports/browser-smoke/2026-10-05/manifest.json">reports/browser-smoke/2026-10-05/manifest.json</a></td><td>Browser-rendered smoke screenshots for high-priority pages.</td></tr>
                         <tr><td>Visual QA</td><td><a href="reports/visual-qa/2026-10-05/manifest.json">reports/visual-qa/2026-10-05/manifest.json</a></td><td>Playwright screenshot manifest for key pages and mobile/desktop viewports.</td></tr>
                         <tr><td>Citation exports</td><td><a href="bibliography.bib">BibTeX</a> · <a href="bibliography.csl.json">CSL JSON</a> · <a href="bibliography.ris">RIS</a></td><td>Citation-manager exports generated from the unified bibliography.</td></tr>
@@ -319,7 +320,7 @@
                 <table>
                     <thead><tr><th>Release</th><th>Link</th><th>Notes</th></tr></thead>
                     <tbody>
-                        <tr><td>GeneralizedNotationNotation (GNN)</td><td><a href="https://doi.org/10.5281/zenodo.19600217">10.5281/zenodo.19600217</a></td><td>Zenodo software record found in exact-name creator search; kept distinct from the GNN paper row.</td></tr>
+                        <tr><td>GeneralizedNotationNotation (GNN)</td><td><a href="https://doi.org/10.5281/zenodo.19600217">10.5281/zenodo.19600217</a></td><td>GNN software archive from April 16, 2026. The current software edition and its included manuscript are listed under work 168.</td></tr>
                         <tr><td>Journal-Utilities v0.1.0</td><td><a href="https://doi.org/10.5281/zenodo.18686966">10.5281/zenodo.18686966</a></td><td>AII video-processing software release; authors include Active Inference Institute and Daniel Ari Friedman.</td></tr>
                         <tr><td>docxology/template v3.1.0</td><td><a href="https://doi.org/10.5281/zenodo.20469500">10.5281/zenodo.20469500</a></td><td>Zenodo software/version metadata for the research template repository; kept distinct from bibliography work rows.</td></tr>
                     </tbody>
