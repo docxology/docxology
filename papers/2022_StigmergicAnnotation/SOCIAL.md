@@ -18,6 +18,54 @@ Implication: The authors argue that centralized platforms are a main source of e
 Paper: https://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html
 ```
 
+## Platform drafts
+
+### Bluesky · 284 characters
+
+~~~text
+From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking
+
+https://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html
+
+#CognitiveSecurity #StigmergicAnnotation #OpenSourceAttention #CollectiveSensemaking
+~~~
+
+### Mastodon · 284 characters
+
+~~~text
+From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking
+
+https://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html
+
+#CognitiveSecurity #StigmergicAnnotation #OpenSourceAttention #CollectiveSensemaking
+~~~
+
+### LinkedIn · 928 characters
+
+~~~text
+From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking
+
+We argue that centralized platforms are a main source of epistemic pollution online, and propose Open Source Attention—a socio-technical framework for freeing human attention from platform control through a decentralized ecosystem for creating, storing, and querying stigmergic markers: the digital traces of human attention. We frame social annotation as a collective sensemaking tool that can restore epistemic health to online environments.
+
+Implication: The authors argue that centralized platforms are a main source of epistemic pollution and that healthier environments require redesigning how attention is collectively governed.
+
+Paper: https://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html
+
+#CognitiveSecurity #StigmergicAnnotation #OpenSourceAttention #CollectiveSensemaking
+~~~
+
+### X · 198 characters
+
+~~~text
+From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking
+
+https://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #StigmergicAnnotation #OpenSourceAttention #CollectiveSensemaking
+
 ## Alt text
 
 - `papers/2022_StigmergicAnnotation/images/cover.webp` — Cover page of From Users to (Sense)Makers: On the Pivotal Role of Stigmergic Social Annotation in the Quest for Collective Sensemaking
@@ -27,10 +75,10 @@ Paper: https://danielarifriedman.com/works/Friedman2022FromUsersSenseMakers068.h
 
 ## Images
 
-- `papers/2022_StigmergicAnnotation/images/cover.webp` — Cover page
-- `papers/2022_StigmergicAnnotation/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2022_StigmergicAnnotation/images/highlight-2.webp` — Page screenshot · page 3
-- `papers/2022_StigmergicAnnotation/images/highlight-3.webp` — Page screenshot · page 5
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_StigmergicAnnotation/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2022_StigmergicAnnotation/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 3](https://github.com/docxology/docxology/blob/main/papers/2022_StigmergicAnnotation/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 5](https://github.com/docxology/docxology/blob/main/papers/2022_StigmergicAnnotation/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

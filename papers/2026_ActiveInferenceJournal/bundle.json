@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:14:27Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": null,
@@ -11,44 +11,19 @@
   },
   "media": {
     "attachments": [
-      "papers/2026_ActiveInferenceJournal/images/cover.webp",
-      "papers/2026_ActiveInferenceJournal/images/highlight-1.webp",
-      "papers/2026_ActiveInferenceJournal/images/highlight-2.webp",
-      "papers/2026_ActiveInferenceJournal/images/highlight-3.webp"
+      "papers/2026_ActiveInferenceJournal/images/cover.webp"
     ],
     "cover": {
       "alt": "Cover page of Active Inference Journal — 500+ videos on Active Inference with transcripts",
       "caption": "Cover page",
       "path": "papers/2026_ActiveInferenceJournal/images/cover.webp"
     },
-    "highlights": [
-      {
-        "alt": "Figure from Active Inference Journal — 500+ videos on Active Inference with transcripts",
-        "caption": "Highlight figure",
-        "path": "papers/2026_ActiveInferenceJournal/images/highlight-1.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from Active Inference Journal — 500+ videos on Active Inference with transcripts",
-        "caption": "Highlight figure",
-        "path": "papers/2026_ActiveInferenceJournal/images/highlight-2.webp",
-        "source_page": null
-      },
-      {
-        "alt": "Figure from Active Inference Journal — 500+ videos on Active Inference with transcripts",
-        "caption": "Highlight figure",
-        "path": "papers/2026_ActiveInferenceJournal/images/highlight-3.webp",
-        "source_page": null
-      }
-    ]
+    "highlights": []
   },
   "schema_version": "PaperBundle.v1",
   "social": {
     "alt_text": {
-      "papers/2026_ActiveInferenceJournal/images/cover.webp": "Cover page of Active Inference Journal — 500+ videos on Active Inference with transcripts",
-      "papers/2026_ActiveInferenceJournal/images/highlight-1.webp": "Figure from Active Inference Journal — 500+ videos on Active Inference with transcripts",
-      "papers/2026_ActiveInferenceJournal/images/highlight-2.webp": "Figure from Active Inference Journal — 500+ videos on Active Inference with transcripts",
-      "papers/2026_ActiveInferenceJournal/images/highlight-3.webp": "Figure from Active Inference Journal — 500+ videos on Active Inference with transcripts"
+      "papers/2026_ActiveInferenceJournal/images/cover.webp": "Cover page of Active Inference Journal — 500+ videos on Active Inference with transcripts"
     },
     "hashtags": [
       "#MediaTeaching",
@@ -64,8 +39,8 @@
     },
     "platforms": {
       "bluesky": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html",
-      "linkedin": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.\n\nImplication: The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html",
-      "mastodon": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html",
+      "linkedin": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.\n\nImplication: The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html\n\n#MediaTeaching #ActiveInference #FreeEnergyPrinciple #Livestreams",
+      "mastodon": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html\n\n#MediaTeaching #ActiveInference #FreeEnergyPrinciple #Livestreams",
       "x": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman.\n\nhttps://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html"
     },
     "post": "Active Inference Journal — 500+ videos on Active Inference with transcripts\n\nThe Active Inference Institute's primary educational output, hosted and produced by Friedman. Includes livestreams, study groups, guest lectures, textbook groups, and symposium recordings.\n\nImplication: The catalog establishes the Journal as a multi-format educational program—livestreams, guest and model streams, textbook cohorts, math/art streams, and symposium recordings—rather than a single course.\n\nPaper: https://danielarifriedman.com/works/Friedman2026ActiveInferenceJournal500002.html",

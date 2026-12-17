@@ -20,21 +20,79 @@ Paper: https://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitra
 Code: https://github.com/docxology/entofile
 ```
 
+## Platform drafts
+
+### Bluesky · 279 characters
+
+~~~text
+ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data
+
+https://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html
+
+https://github.com/docxology/entofile
+
+#Computational #ResearchDataFormats #AuthenticatedEncryption #AES256GCM
+~~~
+
+### Mastodon · 458 characters
+
+~~~text
+ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data
+
+ENTO (ENcrypted, Typed, Omnitrack) is a flat ZIP container format and reference implementation for bundling heterogeneous research artifacts — time series, genomics slices, spectrograms, provenance proofs — into a single verifiable file.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html
+
+Code: https://github.com/docxology/entofile
+~~~
+
+### LinkedIn · 1017 characters
+
+~~~text
+ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data
+
+ENTO (ENcrypted, Typed, Omnitrack) is a flat ZIP container format and reference implementation for bundling heterogeneous research artifacts — time series, genomics slices, spectrograms, provenance proofs — into a single verifiable file. Each track is sealed under per-track AES-256-GCM authenticated encryption with format+track associated-data binding and PADMÉ length padding. The default wire format is 0.4.0; formats 0.2.0, 0.3.0, and 0.3.1 remain read/write compatibility profiles. Graded observability levels control how much manifest metadata a recipient sees, and an optional hash-chained proof export provides tamper-evident lineage.
+
+Implication: Tamper detection succeeded on all 2400 benchmark rows (rate 1.0).
+
+Paper: https://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html
+
+Code: https://github.com/docxology/entofile
+
+#Computational #ResearchDataFormats #AuthenticatedEncryption #AES256GCM
+~~~
+
+### X · 279 characters
+
+~~~text
+ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data
+
+https://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html
+
+https://github.com/docxology/entofile
+
+#Computational #ResearchDataFormats #AuthenticatedEncryption #AES256GCM
+~~~
+
+## Suggested hashtags
+
+#Computational #ResearchDataFormats #AuthenticatedEncryption #AES256GCM
+
 ## Alt text
 
 - `papers/2026_ENTO/images/cover.webp` — Cover page of ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data
-- `papers/2026_ENTO/images/highlight-1.webp` — Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 1
-- `papers/2026_ENTO/images/highlight-2.webp` — Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 1
-- `papers/2026_ENTO/images/highlight-3.webp` — Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 9
-- `papers/2026_ENTO/images/highlight-4.webp` — Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 9
+- `papers/2026_ENTO/images/highlight-1.webp` — Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 1 (image 1 of 2)
+- `papers/2026_ENTO/images/highlight-2.webp` — Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 1 (image 2 of 2)
+- `papers/2026_ENTO/images/highlight-3.webp` — Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 9 (image 1 of 2)
+- `papers/2026_ENTO/images/highlight-4.webp` — Figure from ENTO: an ENcrypted, Typed, Omnitrack container format for multimodal research data, page 9 (image 2 of 2)
 
 ## Images
 
-- `papers/2026_ENTO/images/cover.webp` — Cover page
-- `papers/2026_ENTO/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_ENTO/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2026_ENTO/images/highlight-3.webp` — Highlight figure · page 9
-- `papers/2026_ENTO/images/highlight-4.webp` — Highlight figure · page 9
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ENTO/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_ENTO/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_ENTO/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_ENTO/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2026_ENTO/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

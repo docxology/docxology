@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLe
 Code: https://github.com/docxology/millennium_audit
 ```
 
+## Platform drafts
+
+### Bluesky · 259 characters
+
+~~~text
+Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)
+
+This deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems.
+
+https://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html
+~~~
+
+### Mastodon · 379 characters
+
+~~~text
+Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)
+
+This deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html
+
+Code: https://github.com/docxology/millennium_audit
+
+#Other #Lean4 #FormalVerification #MillenniumPrizeProblems
+~~~
+
+### LinkedIn · 952 characters
+
+~~~text
+Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)
+
+This deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems. It reports a pinned-toolchain examination of eleven files and fourteen itemized findings, distinguishing kernel acceptance from whether a theorem states and resolves the intended mathematical problem. The author's reported verdict is that none of the six problems is resolved by that package. This catalog refresh checks the deposited text and provenance; it does not independently rerun Lean or recertify either the package or the audit.
+
+Implication: The report distinguishes reproduced kernel-hygiene outputs from the mathematical content of the claimed final theorems.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html
+
+Code: https://github.com/docxology/millennium_audit
+
+#Other #Lean4 #FormalVerification #MillenniumPrizeProblems
+~~~
+
+### X · 259 characters
+
+~~~text
+Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)
+
+This deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems.
+
+https://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html
+~~~
+
+## Suggested hashtags
+
+#Other #Lean4 #FormalVerification #MillenniumPrizeProblems
+
 ## Alt text
 
 - `papers/2026_MillenniumAudit/images/cover.webp` — Cover page of Forensic Audit of the MillenniumLean Clay-Proof Package (AIX Global)
@@ -29,10 +85,10 @@ Code: https://github.com/docxology/millennium_audit
 
 ## Images
 
-- `papers/2026_MillenniumAudit/images/cover.webp` — Cover page
-- `papers/2026_MillenniumAudit/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_MillenniumAudit/images/highlight-2.webp` — Page screenshot · page 6
-- `papers/2026_MillenniumAudit/images/highlight-3.webp` — Page screenshot · page 12
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_MillenniumAudit/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_MillenniumAudit/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 6](https://github.com/docxology/docxology/blob/main/papers/2026_MillenniumAudit/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_MillenniumAudit/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -18,21 +18,73 @@ Implication: The Facilitator’s Catechism is a compact operations-order format 
 Paper: https://danielarifriedman.com/works/Friedman2021FacilitatorSCatechismPlaybook081.html
 ```
 
+## Platform drafts
+
+### Bluesky · 181 characters
+
+~~~text
+The Facilitator's Catechism Playbook
+
+https://danielarifriedman.com/works/Friedman2021FacilitatorSCatechismPlaybook081.html
+
+#MediaTeaching #OperationsOrders #RemoteTeams #Catechism
+~~~
+
+### Mastodon · 370 characters
+
+~~~text
+The Facilitator's Catechism Playbook
+
+A 35-page playbook that adapts the five-paragraph operations order and DARPA's Heilmeier Catechism into a reusable, question-and-answer project brief for remote and emergent teams.
+
+Paper: https://danielarifriedman.com/works/Friedman2021FacilitatorSCatechismPlaybook081.html
+
+#MediaTeaching #OperationsOrders #RemoteTeams #Catechism
+~~~
+
+### LinkedIn · 480 characters
+
+~~~text
+The Facilitator's Catechism Playbook
+
+A 35-page playbook that adapts the five-paragraph operations order and DARPA's Heilmeier Catechism into a reusable, question-and-answer project brief for remote and emergent teams.
+
+Implication: The Facilitator’s Catechism is a compact operations-order format for remote and emergent teams.
+
+Paper: https://danielarifriedman.com/works/Friedman2021FacilitatorSCatechismPlaybook081.html
+
+#MediaTeaching #OperationsOrders #RemoteTeams #Catechism
+~~~
+
+### X · 181 characters
+
+~~~text
+The Facilitator's Catechism Playbook
+
+https://danielarifriedman.com/works/Friedman2021FacilitatorSCatechismPlaybook081.html
+
+#MediaTeaching #OperationsOrders #RemoteTeams #Catechism
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching #OperationsOrders #RemoteTeams #Catechism
+
 ## Alt text
 
 - `papers/2021_FacilitatorsCatechismPlaybook/images/cover.webp` — Cover page of The Facilitator's Catechism Playbook
-- `papers/2021_FacilitatorsCatechismPlaybook/images/highlight-1.webp` — Figure from The Facilitator's Catechism Playbook, page 1
-- `papers/2021_FacilitatorsCatechismPlaybook/images/highlight-2.webp` — Figure from The Facilitator's Catechism Playbook, page 1
+- `papers/2021_FacilitatorsCatechismPlaybook/images/highlight-1.webp` — Figure from The Facilitator's Catechism Playbook, page 1 (image 1 of 2)
+- `papers/2021_FacilitatorsCatechismPlaybook/images/highlight-2.webp` — Figure from The Facilitator's Catechism Playbook, page 1 (image 2 of 2)
 - `papers/2021_FacilitatorsCatechismPlaybook/images/highlight-3.webp` — Figure from The Facilitator's Catechism Playbook, page 2
 - `papers/2021_FacilitatorsCatechismPlaybook/images/highlight-4.webp` — Figure from The Facilitator's Catechism Playbook, page 7
 
 ## Images
 
-- `papers/2021_FacilitatorsCatechismPlaybook/images/cover.webp` — Cover page
-- `papers/2021_FacilitatorsCatechismPlaybook/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2021_FacilitatorsCatechismPlaybook/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2021_FacilitatorsCatechismPlaybook/images/highlight-3.webp` — Highlight figure · page 2
-- `papers/2021_FacilitatorsCatechismPlaybook/images/highlight-4.webp` — Highlight figure · page 7
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2021_FacilitatorsCatechismPlaybook/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2021_FacilitatorsCatechismPlaybook/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2021_FacilitatorsCatechismPlaybook/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2021_FacilitatorsCatechismPlaybook/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2021_FacilitatorsCatechismPlaybook/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

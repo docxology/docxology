@@ -18,21 +18,73 @@ Implication: The authors conclude PPPiP shares all five characteristics hypothes
 Paper: https://danielarifriedman.com/works/Friedman2018PartnerPenPlayParallel099.html
 ```
 
+## Platform drafts
+
+### Bluesky · 259 characters
+
+~~~text
+Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement
+
+Healthy romantic relationships contribute to human physical health and emotional well-being.
+
+https://danielarifriedman.com/works/Friedman2018PartnerPenPlayParallel099.html
+~~~
+
+### Mastodon · 317 characters
+
+~~~text
+Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement
+
+Healthy romantic relationships contribute to human physical health and emotional well-being.
+
+Paper: https://danielarifriedman.com/works/Friedman2018PartnerPenPlayParallel099.html
+
+#ArtSynergetics #PPPiP #ArtTherapy #Improvisation
+~~~
+
+### LinkedIn · 454 characters
+
+~~~text
+Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement
+
+Healthy romantic relationships contribute to human physical health and emotional well-being.
+
+Implication: The authors conclude PPPiP shares all five characteristics hypothesized to make art therapy effective in marital contexts.
+
+Paper: https://danielarifriedman.com/works/Friedman2018PartnerPenPlayParallel099.html
+
+#ArtSynergetics #PPPiP #ArtTherapy #Improvisation
+~~~
+
+### X · 259 characters
+
+~~~text
+Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement
+
+Healthy romantic relationships contribute to human physical health and emotional well-being.
+
+https://danielarifriedman.com/works/Friedman2018PartnerPenPlayParallel099.html
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics #PPPiP #ArtTherapy #Improvisation
+
 ## Alt text
 
 - `papers/2018_PPPiP/images/cover.webp` — Cover page of Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement
-- `papers/2018_PPPiP/images/highlight-1.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 1
-- `papers/2018_PPPiP/images/highlight-2.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 1
+- `papers/2018_PPPiP/images/highlight-1.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 1 (image 1 of 2)
+- `papers/2018_PPPiP/images/highlight-2.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 1 (image 2 of 2)
 - `papers/2018_PPPiP/images/highlight-3.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 7
 - `papers/2018_PPPiP/images/highlight-4.webp` — Figure from Partner Pen Play in Parallel (PPPiP): A New PPPiParadigm for Relationship Improvement, page 8
 
 ## Images
 
-- `papers/2018_PPPiP/images/cover.webp` — Cover page
-- `papers/2018_PPPiP/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2018_PPPiP/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2018_PPPiP/images/highlight-3.webp` — Highlight figure · page 7
-- `papers/2018_PPPiP/images/highlight-4.webp` — Highlight figure · page 8
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2018_PPPiP/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2018_PPPiP/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2018_PPPiP/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2018_PPPiP/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2018_PPPiP/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

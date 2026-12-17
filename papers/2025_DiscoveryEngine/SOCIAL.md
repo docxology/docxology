@@ -18,21 +18,71 @@ Implication: Introduces the Discovery Engine as a methodology and conceptual pla
 Paper: https://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html
 ```
 
+## Platform drafts
+
+### Bluesky · 274 characters
+
+~~~text
+The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes
+
+https://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html
+
+#Computational #DiscoveryEngine #ScientificKnowledgeSynthesis #LLMDrivenDistillation
+~~~
+
+### Mastodon · 469 characters
+
+~~~text
+The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes
+
+The paper proposes LLM-driven distillation of scientific publications into source-linked knowledge artifacts, encoding them in a Conceptual Tensor and exposing graph or semantic-space views for AI-assisted exploration, gap identification, and hypothesis/design generation.
+
+Paper: https://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html
+~~~
+
+### LinkedIn · 737 characters
+
+~~~text
+The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes
+
+The paper proposes LLM-driven distillation of scientific publications into source-linked knowledge artifacts, encoding them in a Conceptual Tensor and exposing graph or semantic-space views for AI-assisted exploration, gap identification, and hypothesis/design generation.
+
+Implication: Introduces the Discovery Engine as a methodology and conceptual platform for moving from document-centric literature to synthesized, structured knowledge repositories.
+
+Paper: https://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html
+
+#Computational #DiscoveryEngine #ScientificKnowledgeSynthesis #LLMDrivenDistillation
+~~~
+
+### X · 274 characters
+
+~~~text
+The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes
+
+https://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html
+
+#Computational #DiscoveryEngine #ScientificKnowledgeSynthesis #LLMDrivenDistillation
+~~~
+
+## Suggested hashtags
+
+#Computational #DiscoveryEngine #ScientificKnowledgeSynthesis #LLMDrivenDistillation
+
 ## Alt text
 
 - `papers/2025_DiscoveryEngine/images/cover.webp` — Cover page of The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes
-- `papers/2025_DiscoveryEngine/images/highlight-1.webp` — Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 6
-- `papers/2025_DiscoveryEngine/images/highlight-2.webp` — Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 6
+- `papers/2025_DiscoveryEngine/images/highlight-1.webp` — Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 6 (image 1 of 2)
+- `papers/2025_DiscoveryEngine/images/highlight-2.webp` — Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 6 (image 2 of 2)
 - `papers/2025_DiscoveryEngine/images/highlight-3.webp` — Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 8
 - `papers/2025_DiscoveryEngine/images/highlight-4.webp` — Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 28
 
 ## Images
 
-- `papers/2025_DiscoveryEngine/images/cover.webp` — Cover page
-- `papers/2025_DiscoveryEngine/images/highlight-1.webp` — Highlight figure · page 6
-- `papers/2025_DiscoveryEngine/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2025_DiscoveryEngine/images/highlight-3.webp` — Highlight figure · page 8
-- `papers/2025_DiscoveryEngine/images/highlight-4.webp` — Highlight figure · page 28
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_DiscoveryEngine/images/cover.webp) — cover.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2025_DiscoveryEngine/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2025_DiscoveryEngine/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2025_DiscoveryEngine/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 28](https://github.com/docxology/docxology/blob/main/papers/2025_DiscoveryEngine/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026ObserversWhoReadTheir230.
 Code: https://github.com/FloatingPragma/observer-patch-holography
 ```
 
+## Platform drafts
+
+### Bluesky · 249 characters
+
+~~~text
+Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics
+
+https://danielarifriedman.com/works/Friedman2026ObserversWhoReadTheir230.html
+
+https://github.com/FloatingPragma/observer-patch-holography
+~~~
+
+### Mastodon · 473 characters
+
+~~~text
+Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics
+
+The authors propose Observer Patch Holography as a self-referential account in which observers recover and realize their world's rules. Finite comparisons and repairs establish shared records within the model.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ObserversWhoReadTheir230.html
+
+Code: https://github.com/FloatingPragma/observer-patch-holography
+~~~
+
+### LinkedIn · 1086 characters
+
+~~~text
+Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics
+
+The authors propose Observer Patch Holography as a self-referential account in which observers recover and realize their world's rules. Finite comparisons and repairs establish shared records within the model. The abstract reports a finite consensus theorem, a three-direction slow response for a specified twelve-port carrier, and conditional links to gauge structure, quantum measurements, interacting finite energy levels, field theory and gravitational response. These results depend on stated mathematical structures and premises.
+
+Implication: The paper presents finite consensus and selected mathematical constructions within its proposed observer framework; catalog intake does not independently verify those results (r2061 abstract).
+
+Paper: https://danielarifriedman.com/works/Friedman2026ObserversWhoReadTheir230.html
+
+Code: https://github.com/FloatingPragma/observer-patch-holography
+
+#Computational #FoundationsOfPhysics #ObserverPatchHolography #FiniteConsensus
+~~~
+
+### X · 249 characters
+
+~~~text
+Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics
+
+https://danielarifriedman.com/works/Friedman2026ObserversWhoReadTheir230.html
+
+https://github.com/FloatingPragma/observer-patch-holography
+~~~
+
+## Suggested hashtags
+
+#Computational #FoundationsOfPhysics #ObserverPatchHolography #FiniteConsensus
+
 ## Alt text
 
 - `papers/2026_ObserversReadUniverse/images/cover.webp` — Cover page of Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics
@@ -29,10 +83,10 @@ Code: https://github.com/FloatingPragma/observer-patch-holography
 
 ## Images
 
-- `papers/2026_ObserversReadUniverse/images/cover.webp` — Cover page
-- `papers/2026_ObserversReadUniverse/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ObserversReadUniverse/images/highlight-2.webp` — Page screenshot · page 23
-- `papers/2026_ObserversReadUniverse/images/highlight-3.webp` — Page screenshot · page 46
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ObserversReadUniverse/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ObserversReadUniverse/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 23](https://github.com/docxology/docxology/blob/main/papers/2026_ObserversReadUniverse/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 46](https://github.com/docxology/docxology/blob/main/papers/2026_ObserversReadUniverse/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

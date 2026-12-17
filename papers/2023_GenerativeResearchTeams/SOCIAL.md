@@ -18,6 +18,56 @@ Implication: The authors found it preferable to split browsing/gathering and cur
 Paper: https://danielarifriedman.com/works/Friedman2023GenerativeResearchTeamsActive057.html
 ```
 
+## Platform drafts
+
+### Bluesky · 251 characters
+
+~~~text
+Generative Research Teams: Active Inference Compositions for Research and Meta-Science
+
+https://danielarifriedman.com/works/Friedman2023GenerativeResearchTeamsActive057.html
+
+#ActiveInference #GenerativeModel #GenerativeResearchTeam #CognitiveModeling
+~~~
+
+### Mastodon · 492 characters
+
+~~~text
+Generative Research Teams: Active Inference Compositions for Research and Meta-Science
+
+The Generative Research Team (GRT) is a synthesis of human, computational, and informational entities that employs Active Inference, systems engineering, and cognitive security to explore research topics. Roles within the GRT are modular and composable, allowing for flexible resource and attention allocation.
+
+Paper: https://danielarifriedman.com/works/Friedman2023GenerativeResearchTeamsActive057.html
+~~~
+
+### LinkedIn · 1163 characters
+
+~~~text
+Generative Research Teams: Active Inference Compositions for Research and Meta-Science
+
+The Generative Research Team (GRT) is a synthesis of human, computational, and informational entities that employs Active Inference, systems engineering, and cognitive security to explore research topics. Roles within the GRT are modular and composable, allowing for flexible resource and attention allocation. The GRT can be designed to address various areas of concern such as Research, Peer Review, Funding, Communication, Cryptography, and more, using implementations that blend human and computational capacities. Tools like Active Blockference and cadCAD, along with Cognitive Security concepts like Narrative Information Management (NIM) and Verifiable Information Ecosystem (VIE), ensure situational awareness and reliability in research trajectories.
+
+Implication: The authors found it preferable to split browsing/gathering and curation across two agents rather than one agent doing all tasks.
+
+Paper: https://danielarifriedman.com/works/Friedman2023GenerativeResearchTeamsActive057.html
+
+#ActiveInference #GenerativeModel #GenerativeResearchTeam #CognitiveModeling
+~~~
+
+### X · 251 characters
+
+~~~text
+Generative Research Teams: Active Inference Compositions for Research and Meta-Science
+
+https://danielarifriedman.com/works/Friedman2023GenerativeResearchTeamsActive057.html
+
+#ActiveInference #GenerativeModel #GenerativeResearchTeam #CognitiveModeling
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GenerativeModel #GenerativeResearchTeam #CognitiveModeling
+
 ## Alt text
 
 - `papers/2023_GenerativeResearchTeams/images/cover.webp` — Cover page of Generative Research Teams: Active Inference Compositions for Research and Meta-Science
@@ -28,11 +78,11 @@ Paper: https://danielarifriedman.com/works/Friedman2023GenerativeResearchTeamsAc
 
 ## Images
 
-- `papers/2023_GenerativeResearchTeams/images/cover.webp` — Cover page
-- `papers/2023_GenerativeResearchTeams/images/highlight-1.webp` — Highlight figure · page 11
-- `papers/2023_GenerativeResearchTeams/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2023_GenerativeResearchTeams/images/highlight-3.webp` — Page screenshot · page 12
-- `papers/2023_GenerativeResearchTeams/images/highlight-4.webp` — Page screenshot · page 23
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_GenerativeResearchTeams/images/cover.webp) — cover.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2023_GenerativeResearchTeams/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2023_GenerativeResearchTeams/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 12](https://github.com/docxology/docxology/blob/main/papers/2023_GenerativeResearchTeams/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 23](https://github.com/docxology/docxology/blob/main/papers/2023_GenerativeResearchTeams/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

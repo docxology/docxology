@@ -18,6 +18,58 @@ Implication: The editors suggest focusing on shared context and meaning as a key
 Paper: https://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html
 ```
 
+## Platform drafts
+
+### Bluesky · 272 characters
+
+~~~text
+Structuring the Information Commons: Open Standards and Cognitive Security
+
+An edited volume examining open standards and cognitive security for structuring the information commons.
+
+https://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html
+~~~
+
+### Mastodon · 341 characters
+
+~~~text
+Structuring the Information Commons: Open Standards and Cognitive Security
+
+An edited volume examining open standards and cognitive security for structuring the information commons.
+
+Paper: https://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html
+
+#CognitiveSecurity #InformationCommons #OpenStandards #Trust
+~~~
+
+### LinkedIn · 531 characters
+
+~~~text
+Structuring the Information Commons: Open Standards and Cognitive Security
+
+An edited volume examining open standards and cognitive security for structuring the information commons.
+
+Implication: The editors suggest focusing on shared context and meaning as a key element of co-managing the information commons, broadening attention from data security to context sharing.
+
+Paper: https://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html
+
+#CognitiveSecurity #InformationCommons #OpenStandards #Trust
+~~~
+
+### X · 272 characters
+
+~~~text
+Structuring the Information Commons: Open Standards and Cognitive Security
+
+An edited volume examining open standards and cognitive security for structuring the information commons.
+
+https://danielarifriedman.com/works/Friedman2022StructuringInformationCommonsOpen071.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #InformationCommons #OpenStandards #Trust
+
 ## Alt text
 
 - `papers/2022_InformationCommons/images/cover.webp` — Cover page of Structuring the Information Commons: Open Standards and Cognitive Security
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2022StructuringInformationCom
 
 ## Images
 
-- `papers/2022_InformationCommons/images/cover.webp` — Cover page
-- `papers/2022_InformationCommons/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2022_InformationCommons/images/highlight-2.webp` — Highlight figure · page 2
-- `papers/2022_InformationCommons/images/highlight-3.webp` — Highlight figure · page 68
-- `papers/2022_InformationCommons/images/highlight-4.webp` — Highlight figure · page 69
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_InformationCommons/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2022_InformationCommons/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2022_InformationCommons/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 68](https://github.com/docxology/docxology/blob/main/papers/2022_InformationCommons/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 69](https://github.com/docxology/docxology/blob/main/papers/2022_InformationCommons/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

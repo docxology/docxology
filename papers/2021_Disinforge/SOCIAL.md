@@ -18,19 +18,67 @@ Implication: The catalog title links to a containing Science feature, not to a s
 Paper: https://danielarifriedman.com/works/Friedman2021Disinforge157.html
 ```
 
+## Platform drafts
+
+### Bluesky · 298 characters
+
+~~~text
+Disinforge
+
+A catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.
+
+https://danielarifriedman.com/works/Friedman2021Disinforge157.html
+
+#CognitiveSecurity #Neologisms #NextGenVoices #ScienceCommunication
+~~~
+
+### Mastodon · 305 characters
+
+~~~text
+Disinforge
+
+A catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.
+
+Paper: https://danielarifriedman.com/works/Friedman2021Disinforge157.html
+
+#CognitiveSecurity #Neologisms #NextGenVoices #ScienceCommunication
+~~~
+
+### LinkedIn · 409 characters
+
+~~~text
+Disinforge
+
+A catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.
+
+Implication: The catalog title links to a containing Science feature, not to a standalone article DOI.
+
+Paper: https://danielarifriedman.com/works/Friedman2021Disinforge157.html
+
+#CognitiveSecurity #Neologisms #NextGenVoices #ScienceCommunication
+~~~
+
+### X · 229 characters
+
+~~~text
+Disinforge
+
+A catalogued contribution title linked to the Science NextGen Voices feature 'Defining events: 2020 in hindsight'; no standalone article is recorded.
+
+https://danielarifriedman.com/works/Friedman2021Disinforge157.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #Neologisms #NextGenVoices #ScienceCommunication
+
 ## Alt text
 
 - `papers/2021_Disinforge/images/cover.webp` — Cover page of Disinforge
-- `papers/2021_Disinforge/images/highlight-1.webp` — Figure from Disinforge
-- `papers/2021_Disinforge/images/highlight-2.webp` — Figure from Disinforge
-- `papers/2021_Disinforge/images/highlight-3.webp` — Figure from Disinforge
 
 ## Images
 
-- `papers/2021_Disinforge/images/cover.webp` — Cover page
-- `papers/2021_Disinforge/images/highlight-1.webp` — Highlight figure
-- `papers/2021_Disinforge/images/highlight-2.webp` — Highlight figure
-- `papers/2021_Disinforge/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2021_Disinforge/images/cover.webp) — cover.webp
 
 ## Structured
 

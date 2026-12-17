@@ -18,19 +18,65 @@ Implication: The archive establishes a durable public record of long-form person
 Paper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html
 ```
 
+## Platform drafts
+
+### Bluesky · 219 characters
+
+~~~text
+Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions
+
+https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html
+
+#MediaTeaching #Livestreams #Synergetics #PenDrawings
+~~~
+
+### Mastodon · 377 characters
+
+~~~text
+Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions
+
+Long-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html
+
+#MediaTeaching #Livestreams #Synergetics #PenDrawings
+~~~
+
+### LinkedIn · 538 characters
+
+~~~text
+Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions
+
+Long-form creative and intellectual livestreams including pen drawings, Synergetics explorations, paper read-throughs, and collaborative discussions.
+
+Implication: The archive establishes a durable public record of long-form personal livestreams spanning art, geometry, field entomology, and research software.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html
+
+#MediaTeaching #Livestreams #Synergetics #PenDrawings
+~~~
+
+### X · 219 characters
+
+~~~text
+Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions
+
+https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html
+
+#MediaTeaching #Livestreams #Synergetics #PenDrawings
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching #Livestreams #Synergetics #PenDrawings
+
 ## Alt text
 
 - `papers/2026_PersonalYouTube/images/cover.webp` — Cover page of Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions
-- `papers/2026_PersonalYouTube/images/highlight-1.webp` — Figure from Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions
-- `papers/2026_PersonalYouTube/images/highlight-2.webp` — Figure from Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions
-- `papers/2026_PersonalYouTube/images/highlight-3.webp` — Figure from Personal YouTube — 200+ livestreams: drawings, Synergetics, paper discussions
 
 ## Images
 
-- `papers/2026_PersonalYouTube/images/cover.webp` — Cover page
-- `papers/2026_PersonalYouTube/images/highlight-1.webp` — Highlight figure
-- `papers/2026_PersonalYouTube/images/highlight-2.webp` — Highlight figure
-- `papers/2026_PersonalYouTube/images/highlight-3.webp` — Highlight figure
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_PersonalYouTube/images/cover.webp) — cover.webp
 
 ## Structured
 

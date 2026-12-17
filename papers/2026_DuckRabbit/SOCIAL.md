@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodal
 Code: https://github.com/docxology/DuckRabbit
 ```
 
+## Platform drafts
+
+### Bluesky · 255 characters
+
+~~~text
+DuckRabbit: Typed Multimodal Illusion Generator
+
+https://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html
+
+https://github.com/docxology/DuckRabbit
+
+#Computational #PerceptualIllusions #CognitiveTaxonomy #AudioVisualStimuli
+~~~
+
+### Mastodon · 466 characters
+
+~~~text
+DuckRabbit: Typed Multimodal Illusion Generator
+
+DuckRabbit is typed, deterministic research software by Daniel Ari Friedman (Active Inference Institute) for constructing reproducible visual, auditory temporal, and audiovisual stimulus families.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html
+
+Code: https://github.com/docxology/DuckRabbit
+
+#Computational #PerceptualIllusions #CognitiveTaxonomy #AudioVisualStimuli
+~~~
+
+### LinkedIn · 1009 characters
+
+~~~text
+DuckRabbit: Typed Multimodal Illusion Generator
+
+DuckRabbit is typed, deterministic research software by Daniel Ari Friedman (Active Inference Institute) for constructing reproducible visual, auditory temporal, and audiovisual stimulus families. The intended public release will be available at the following repository DuckRabbit is released under the MIT License. Its basic unit is an immutable request containing an illusion identifier validated parameters, a seed, and an encoding specification. The request yields a canonical artifact, objective media measurements, and a versioned provenance manifest before any delivery codec is selected.
+
+Implication: Version 0.5.0 contains 17 implemented generators and 18 catalog entries, supported by 36 source records and 18 evidence records.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html
+
+Code: https://github.com/docxology/DuckRabbit
+
+#Computational #PerceptualIllusions #CognitiveTaxonomy #AudioVisualStimuli
+~~~
+
+### X · 255 characters
+
+~~~text
+DuckRabbit: Typed Multimodal Illusion Generator
+
+https://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html
+
+https://github.com/docxology/DuckRabbit
+
+#Computational #PerceptualIllusions #CognitiveTaxonomy #AudioVisualStimuli
+~~~
+
+## Suggested hashtags
+
+#Computational #PerceptualIllusions #CognitiveTaxonomy #AudioVisualStimuli
+
 ## Alt text
 
 - `papers/2026_DuckRabbit/images/cover.webp` — Cover page of DuckRabbit: Typed Multimodal Illusion Generator
@@ -29,10 +89,10 @@ Code: https://github.com/docxology/DuckRabbit
 
 ## Images
 
-- `papers/2026_DuckRabbit/images/cover.webp` — Cover page
-- `papers/2026_DuckRabbit/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_DuckRabbit/images/highlight-2.webp` — Page screenshot · page 27
-- `papers/2026_DuckRabbit/images/highlight-3.webp` — Page screenshot · page 54
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_DuckRabbit/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_DuckRabbit/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_DuckRabbit/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 54](https://github.com/docxology/docxology/blob/main/papers/2026_DuckRabbit/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

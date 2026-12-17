@@ -18,6 +18,58 @@ Implication: Homozygous Orco loss-of-function ants of both species showed simila
 Paper: https://danielarifriedman.com/works/Friedman2017MutAntsAreHere101.html
 ```
 
+## Platform drafts
+
+### Bluesky · 277 characters
+
+~~~text
+The MutAnts are here
+
+The development of CRISPR/Cas9-mediated gene knockout in two ant species opens a new window into exploring how social insects use olfactory cues to organize their collective behavior.
+
+https://danielarifriedman.com/works/Friedman2017MutAntsAreHere101.html
+~~~
+
+### Mastodon · 338 characters
+
+~~~text
+The MutAnts are here
+
+The development of CRISPR/Cas9-mediated gene knockout in two ant species opens a new window into exploring how social insects use olfactory cues to organize their collective behavior.
+
+Paper: https://danielarifriedman.com/works/Friedman2017MutAntsAreHere101.html
+
+#Entomology #CRISPRCas9 #OrcoGene #OlfactoryReceptor
+~~~
+
+### LinkedIn · 525 characters
+
+~~~text
+The MutAnts are here
+
+The development of CRISPR/Cas9-mediated gene knockout in two ant species opens a new window into exploring how social insects use olfactory cues to organize their collective behavior.
+
+Implication: Homozygous Orco loss-of-function ants of both species showed similar altered behavior and reduced reproductive performance, supporting Orco's central role in ant olfaction.
+
+Paper: https://danielarifriedman.com/works/Friedman2017MutAntsAreHere101.html
+
+#Entomology #CRISPRCas9 #OrcoGene #OlfactoryReceptor
+~~~
+
+### X · 277 characters
+
+~~~text
+The MutAnts are here
+
+The development of CRISPR/Cas9-mediated gene knockout in two ant species opens a new window into exploring how social insects use olfactory cues to organize their collective behavior.
+
+https://danielarifriedman.com/works/Friedman2017MutAntsAreHere101.html
+~~~
+
+## Suggested hashtags
+
+#Entomology #CRISPRCas9 #OrcoGene #OlfactoryReceptor
+
 ## Alt text
 
 - `papers/2017_MutAnts/images/cover.webp` — Cover page of The MutAnts are here
@@ -25,8 +77,8 @@ Paper: https://danielarifriedman.com/works/Friedman2017MutAntsAreHere101.html
 
 ## Images
 
-- `papers/2017_MutAnts/images/cover.webp` — Cover page
-- `papers/2017_MutAnts/images/highlight-1.webp` — Highlight figure · page 2
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2017_MutAnts/images/cover.webp) — cover.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2017_MutAnts/images/highlight-1.webp) — highlight-1.webp
 
 ## Structured
 

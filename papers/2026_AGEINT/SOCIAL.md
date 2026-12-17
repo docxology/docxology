@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence
 Code: https://github.com/docxology/AGEINT
 ```
 
+## Platform drafts
+
+### Bluesky · 203 characters
+
+~~~text
+AGEINT: Agentic Intelligence
+
+https://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence170.html
+
+https://github.com/docxology/AGEINT
+
+#Computational #AgenticIntelligence #AGEINT #AIAgents
+~~~
+
+### Mastodon · 470 characters
+
+~~~text
+AGEINT: Agentic Intelligence
+
+Synthetic Analytic Tradecraft (AGEINT, or Agentic Intelligence), is a local curriculum-and-assurance atlas for teaching bounded AI-agent support inside intelligence education by making the machinery of Synthetic Analytic Tradecraft visible on the page.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence170.html
+
+Code: https://github.com/docxology/AGEINT
+
+#Computational #AgenticIntelligence #AGEINT #AIAgents
+~~~
+
+### LinkedIn · 1478 characters
+
+~~~text
+AGEINT: Agentic Intelligence
+
+Synthetic Analytic Tradecraft (AGEINT, or Agentic Intelligence), is a local curriculum-and-assurance atlas for teaching bounded AI-agent support inside intelligence education by making the machinery of Synthetic Analytic Tradecraft visible on the page. It converts SIST Guide TOC and Bibliography into 16 parts, 51 modules, 9 methods appendices, 20 named AGEINT patterns, and 312 parsed source-guide references without renumbering inherited source identities, then asks the reader to inspect the same things an instructor or assurance reviewer would inspect: the part map that frames the domain, the module overview that names the learner task, the source spine that separates official, standards, scholarly, public-domain, practitioner, vendor, and provenance-only support while separating source quality from narrative fluency, the evidence packet that a student would retain, the reviewer challenge that should break a weak claim, and the validators that prevent a polished artifact from masquerading as a verified one. A learner does not enter through a slogan.
+
+Implication: AGEINT presents itself as a versioned curriculum-and-assurance framework, explicitly not a new agent architecture, cognitive theory, attack benchmark, or measured learning outcome.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence170.html
+
+Code: https://github.com/docxology/AGEINT
+
+#Computational #AgenticIntelligence #AGEINT #AIAgents
+~~~
+
+### X · 203 characters
+
+~~~text
+AGEINT: Agentic Intelligence
+
+https://danielarifriedman.com/works/Friedman2026AGEINTAgenticIntelligence170.html
+
+https://github.com/docxology/AGEINT
+
+#Computational #AgenticIntelligence #AGEINT #AIAgents
+~~~
+
+## Suggested hashtags
+
+#Computational #AgenticIntelligence #AGEINT #AIAgents
+
 ## Alt text
 
 - `papers/2026_AGEINT/images/cover.webp` — Cover page of AGEINT: Agentic Intelligence
@@ -30,11 +90,11 @@ Code: https://github.com/docxology/AGEINT
 
 ## Images
 
-- `papers/2026_AGEINT/images/cover.webp` — Cover page
-- `papers/2026_AGEINT/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_AGEINT/images/highlight-2.webp` — Highlight figure · page 2
-- `papers/2026_AGEINT/images/highlight-3.webp` — Highlight figure · page 10
-- `papers/2026_AGEINT/images/highlight-4.webp` — Highlight figure · page 12
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_AGEINT/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_AGEINT/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_AGEINT/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2026_AGEINT/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_AGEINT/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

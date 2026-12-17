@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html
 Code: https://github.com/ActiveInferenceInstitute/gnn-domain-transit
 ```
 
+## Platform drafts
+
+### Bluesky · 267 characters
+
+~~~text
+Transfer protection and headway regulation in stochastic transit networks
+
+Simulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html
+~~~
+
+### Mastodon · 427 characters
+
+~~~text
+Transfer protection and headway regulation in stochastic transit networks
+
+Simulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-transit
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### LinkedIn · 606 characters
+
+~~~text
+Transfer protection and headway regulation in stochastic transit networks
+
+Simulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.
+
+Implication: Under stress, forecast-based transfer protection saved 4.336 passenger-seconds per interchange (paired standard error 1.164). The policies tied in 493 of 512 pairs.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-transit
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### X · 267 characters
+
+~~~text
+Transfer protection and headway regulation in stochastic transit networks
+
+Simulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+
 ## Alt text
 
 - `papers/2026_GNNDomainTransit/images/cover.webp` — Cover page of Transfer protection and headway regulation in stochastic transit networks
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/gnn-domain-transit
 
 ## Images
 
-- `papers/2026_GNNDomainTransit/images/cover.webp` — Cover page
-- `papers/2026_GNNDomainTransit/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNDomainTransit/images/highlight-2.webp` — Page screenshot · page 14
-- `papers/2026_GNNDomainTransit/images/highlight-3.webp` — Page screenshot · page 28
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainTransit/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainTransit/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainTransit/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 28](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainTransit/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

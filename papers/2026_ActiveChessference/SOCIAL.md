@@ -20,6 +20,68 @@ Paper: https://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels24
 Code: https://github.com/ActiveInferenceInstitute/Active_Chessference
 ```
 
+## Platform drafts
+
+### Bluesky · 300 characters
+
+~~~text
+Chess as Generative Models
+
+Orthodox chess is a deterministic, perfect-information game.
+
+https://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html
+
+https://github.com/ActiveInferenceInstitute/Active_Chessference
+
+#ActiveInference #Chess #GeneralizedNotationNotation #Kriegspiel
+~~~
+
+### Mastodon · 384 characters
+
+~~~text
+Chess as Generative Models
+
+Orthodox chess is a deterministic, perfect-information game. A fixed Markov opponent policy yields a single-agent decision process.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html
+
+Code: https://github.com/ActiveInferenceInstitute/Active_Chessference
+
+#ActiveInference #Chess #GeneralizedNotationNotation #Kriegspiel
+~~~
+
+### LinkedIn · 863 characters
+
+~~~text
+Chess as Generative Models
+
+Orthodox chess is a deterministic, perfect-information game. A fixed Markov opponent policy yields a single-agent decision process. A hidden opponent type, a noisy board reading, and an unseen piece in Kriegspiel introduce distinct inference problems. This work specifies a family of generative models in Generalized Notation Notation, from Hexapawn and tablebase endgames to full-board search and noisy observations.
+
+Implication: Differential checks recorded 0 mismatches across 74,843 plies and 20 perft suites, while exact KPK, KRK, and KQK planners matched tablebase outcomes (2,000/2,000 KPK agreements).
+
+Paper: https://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html
+
+Code: https://github.com/ActiveInferenceInstitute/Active_Chessference
+
+#ActiveInference #Chess #GeneralizedNotationNotation #Kriegspiel
+~~~
+
+### X · 234 characters
+
+~~~text
+Chess as Generative Models
+
+Orthodox chess is a deterministic, perfect-information game.
+
+https://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html
+
+https://github.com/ActiveInferenceInstitute/Active_Chessference
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Chess #GeneralizedNotationNotation #Kriegspiel
+
 ## Alt text
 
 - `papers/2026_ActiveChessference/images/cover.webp` — Cover page of Chess as Generative Models
@@ -29,10 +91,10 @@ Code: https://github.com/ActiveInferenceInstitute/Active_Chessference
 
 ## Images
 
-- `papers/2026_ActiveChessference/images/cover.webp` — Cover page
-- `papers/2026_ActiveChessference/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ActiveChessference/images/highlight-2.webp` — Page screenshot · page 34
-- `papers/2026_ActiveChessference/images/highlight-3.webp` — Page screenshot · page 68
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveChessference/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveChessference/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 34](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveChessference/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 68](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveChessference/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

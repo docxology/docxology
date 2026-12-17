@@ -18,6 +18,58 @@ Implication: The paper defines Narrative Information Management as the design, u
 Paper: https://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html
 ```
 
+## Platform drafts
+
+### Bluesky · 169 characters
+
+~~~text
+Narrative Information Management
+
+https://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html
+
+#CognitiveSecurity #Sensemaking #NIM #Narrative
+~~~
+
+### Mastodon · 499 characters
+
+~~~text
+Narrative Information Management
+
+There are many areas of research defined by their interest in information dynamics related to facilitating organizational sensemaking, such as knowledge management, information management, and library science, and many more areas of research, disciplines, and even hobbies which are facing information-related challenges.
+
+Paper: https://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html
+
+#CognitiveSecurity #Sensemaking #NIM #Narrative
+~~~
+
+### LinkedIn · 1182 characters
+
+~~~text
+Narrative Information Management
+
+There are many areas of research defined by their interest in information dynamics related to facilitating organizational sensemaking, such as knowledge management, information management, and library science, and many more areas of research, disciplines, and even hobbies which are facing information-related challenges. While all may be concerned with very similar challenges, lack of information exchange and common ontology between these areas may be causing silos, missed opportunities, and potentially even friction among areas. In this paper, we address the need for synthesis and exchange of knowledge, tools, and approaches among various fields by proposing Narrative Information Management (NIM) as a unifying term and framework for the fundamental features and challenges of facilitating collective sensemaking.
+
+Implication: The paper defines Narrative Information Management as the design, use, implementation and study of systems that manage information to facilitate narrative sensemaking.
+
+Paper: https://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html
+
+#CognitiveSecurity #Sensemaking #NIM #Narrative
+~~~
+
+### X · 169 characters
+
+~~~text
+Narrative Information Management
+
+https://danielarifriedman.com/works/Friedman2021NarrativeInformationManagement080.html
+
+#CognitiveSecurity #Sensemaking #NIM #Narrative
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #Sensemaking #NIM #Narrative
+
 ## Alt text
 
 - `papers/2021_NarrativeInformationMgmt/images/cover.webp` — Cover page of Narrative Information Management
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2021NarrativeInformationManag
 
 ## Images
 
-- `papers/2021_NarrativeInformationMgmt/images/cover.webp` — Cover page
-- `papers/2021_NarrativeInformationMgmt/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2021_NarrativeInformationMgmt/images/highlight-2.webp` — Page screenshot · page 36
-- `papers/2021_NarrativeInformationMgmt/images/highlight-3.webp` — Page screenshot · page 71
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2021_NarrativeInformationMgmt/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2021_NarrativeInformationMgmt/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 36](https://github.com/docxology/docxology/blob/main/papers/2021_NarrativeInformationMgmt/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 71](https://github.com/docxology/docxology/blob/main/papers/2021_NarrativeInformationMgmt/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

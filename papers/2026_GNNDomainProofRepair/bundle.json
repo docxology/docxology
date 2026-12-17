@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:57:26Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair",
     "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainProofRepair/full_text.md",
@@ -64,8 +64,8 @@
     },
     "platforms": {
       "bluesky": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html",
-      "linkedin": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nImplication: Under stress, checking diagnostic scope gained 0.3668 audited repair units per task (paired standard error 0.01143).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair",
-      "mastodon": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair",
+      "linkedin": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nImplication: Under stress, checking diagnostic scope gained 0.3668 audited repair units per task (paired standard error 0.01143).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair\n\n#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies",
+      "mastodon": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair\n\n#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies",
       "x": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html"
     },
     "post": "Stale diagnostics and dependency-aware maintenance of Lean proofs\n\nLean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.\n\nImplication: Under stress, checking diagnostic scope gained 0.3668 audited repair units per task (paired standard error 0.01143).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair",

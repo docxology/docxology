@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.h
 Code: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair
 ```
 
+## Platform drafts
+
+### Bluesky · 265 characters
+
+~~~text
+Stale diagnostics and dependency-aware maintenance of Lean proofs
+
+Lean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html
+~~~
+
+### Mastodon · 430 characters
+
+~~~text
+Stale diagnostics and dependency-aware maintenance of Lean proofs
+
+Lean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### LinkedIn · 561 characters
+
+~~~text
+Stale diagnostics and dependency-aware maintenance of Lean proofs
+
+Lean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.
+
+Implication: Under stress, checking diagnostic scope gained 0.3668 audited repair units per task (paired standard error 0.01143).
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### X · 265 characters
+
+~~~text
+Stale diagnostics and dependency-aware maintenance of Lean proofs
+
+Lean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+
 ## Alt text
 
 - `papers/2026_GNNDomainProofRepair/images/cover.webp` — Cover page of Stale diagnostics and dependency-aware maintenance of Lean proofs
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair
 
 ## Images
 
-- `papers/2026_GNNDomainProofRepair/images/cover.webp` — Cover page
-- `papers/2026_GNNDomainProofRepair/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNDomainProofRepair/images/highlight-2.webp` — Page screenshot · page 13
-- `papers/2026_GNNDomainProofRepair/images/highlight-3.webp` — Page screenshot · page 26
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainProofRepair/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainProofRepair/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 13](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainProofRepair/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 26](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainProofRepair/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -18,6 +18,56 @@ Implication: Chapter I proposes Narrative Information Management (NIM) as a unif
 Paper: https://danielarifriedman.com/works/Friedman2021NarrativeInformationEcosystemsConflict079.html
 ```
 
+## Platform drafts
+
+### Bluesky · 243 characters
+
+~~~text
+Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier
+
+https://danielarifriedman.com/works/Friedman2021NarrativeInformationEcosystemsConflict079.html
+
+#CognitiveSecurity #NarrativeEcosystems #ActiveInference #RemoteTeams
+~~~
+
+### Mastodon · 445 characters
+
+~~~text
+Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier
+
+Edited 2021 COGSEC volume collecting research outputs of the Narrative Information Management (NIM-21) initiative: Narrative Information Management; Digital Rhetorical Ecosystem Analysis; Knowledge Management Archipelago; and Active Inference in Modeling Conflict.
+
+Paper: https://danielarifriedman.com/works/Friedman2021NarrativeInformationEcosystemsConflict079.html
+~~~
+
+### LinkedIn · 682 characters
+
+~~~text
+Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier
+
+Edited 2021 COGSEC volume collecting research outputs of the Narrative Information Management (NIM-21) initiative: Narrative Information Management; Digital Rhetorical Ecosystem Analysis; Knowledge Management Archipelago; and Active Inference in Modeling Conflict.
+
+Implication: Chapter I proposes Narrative Information Management (NIM) as a unifying term and framework for features of systems that support collective sensemaking.
+
+Paper: https://danielarifriedman.com/works/Friedman2021NarrativeInformationEcosystemsConflict079.html
+
+#CognitiveSecurity #NarrativeEcosystems #ActiveInference #RemoteTeams
+~~~
+
+### X · 243 characters
+
+~~~text
+Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier
+
+https://danielarifriedman.com/works/Friedman2021NarrativeInformationEcosystemsConflict079.html
+
+#CognitiveSecurity #NarrativeEcosystems #ActiveInference #RemoteTeams
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #NarrativeEcosystems #ActiveInference #RemoteTeams
+
 ## Alt text
 
 - `papers/2021_NarrativeEcosystems/images/cover.webp` — Cover page of Narrative Information Ecosystems: Conflict and Trust on the Endless Frontier
@@ -28,11 +78,11 @@ Paper: https://danielarifriedman.com/works/Friedman2021NarrativeInformationEcosy
 
 ## Images
 
-- `papers/2021_NarrativeEcosystems/images/cover.webp` — Cover page
-- `papers/2021_NarrativeEcosystems/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2021_NarrativeEcosystems/images/highlight-2.webp` — Highlight figure · page 2
-- `papers/2021_NarrativeEcosystems/images/highlight-3.webp` — Highlight figure · page 92
-- `papers/2021_NarrativeEcosystems/images/highlight-4.webp` — Highlight figure · page 94
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2021_NarrativeEcosystems/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2021_NarrativeEcosystems/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2021_NarrativeEcosystems/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 92](https://github.com/docxology/docxology/blob/main/papers/2021_NarrativeEcosystems/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 94](https://github.com/docxology/docxology/blob/main/papers/2021_NarrativeEcosystems/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

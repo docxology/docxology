@@ -18,21 +18,73 @@ Implication: The review describes the linear DNA strand over several Mbp as a fr
 Paper: https://danielarifriedman.com/works/Friedman2016InfluenceNuclearStructureFormation105.html
 ```
 
+## Platform drafts
+
+### Bluesky · 243 characters
+
+~~~text
+Influence of nuclear structure on the formation of radiation-induced lethal lesions
+
+https://danielarifriedman.com/works/Friedman2016InfluenceNuclearStructureFormation105.html
+
+#GeneticsBiomedical #HiC #ChromosomeConformation #RadiationBiology
+~~~
+
+### Mastodon · 411 characters
+
+~~~text
+Influence of nuclear structure on the formation of radiation-induced lethal lesions
+
+Ionizing radiation causes DNA double-strand breaks and disrupts chromatin architecture, potentially leading to chromosomal aberrations and genomic instability.
+
+Paper: https://danielarifriedman.com/works/Friedman2016InfluenceNuclearStructureFormation105.html
+
+#GeneticsBiomedical #HiC #ChromosomeConformation #RadiationBiology
+~~~
+
+### LinkedIn · 586 characters
+
+~~~text
+Influence of nuclear structure on the formation of radiation-induced lethal lesions
+
+Ionizing radiation causes DNA double-strand breaks and disrupts chromatin architecture, potentially leading to chromosomal aberrations and genomic instability.
+
+Implication: The review describes the linear DNA strand over several Mbp as a fractal globule whose multiple contact sites may facilitate deletions or inversions if damaged.
+
+Paper: https://danielarifriedman.com/works/Friedman2016InfluenceNuclearStructureFormation105.html
+
+#GeneticsBiomedical #HiC #ChromosomeConformation #RadiationBiology
+~~~
+
+### X · 243 characters
+
+~~~text
+Influence of nuclear structure on the formation of radiation-induced lethal lesions
+
+https://danielarifriedman.com/works/Friedman2016InfluenceNuclearStructureFormation105.html
+
+#GeneticsBiomedical #HiC #ChromosomeConformation #RadiationBiology
+~~~
+
+## Suggested hashtags
+
+#GeneticsBiomedical #HiC #ChromosomeConformation #RadiationBiology
+
 ## Alt text
 
 - `papers/2016_NuclearStructure/images/cover.webp` — Cover page of Influence of nuclear structure on the formation of radiation-induced lethal lesions
-- `papers/2016_NuclearStructure/images/highlight-1.webp` — Figure from Influence of nuclear structure on the formation of radiation-induced lethal lesions, page 1
-- `papers/2016_NuclearStructure/images/highlight-2.webp` — Figure from Influence of nuclear structure on the formation of radiation-induced lethal lesions, page 1
-- `papers/2016_NuclearStructure/images/highlight-3.webp` — Figure from Influence of nuclear structure on the formation of radiation-induced lethal lesions, page 1
-- `papers/2016_NuclearStructure/images/highlight-4.webp` — Figure from Influence of nuclear structure on the formation of radiation-induced lethal lesions, page 1
+- `papers/2016_NuclearStructure/images/highlight-1.webp` — Figure from Influence of nuclear structure on the formation of radiation-induced lethal lesions, page 1 (image 1 of 4)
+- `papers/2016_NuclearStructure/images/highlight-2.webp` — Figure from Influence of nuclear structure on the formation of radiation-induced lethal lesions, page 1 (image 2 of 4)
+- `papers/2016_NuclearStructure/images/highlight-3.webp` — Figure from Influence of nuclear structure on the formation of radiation-induced lethal lesions, page 1 (image 3 of 4)
+- `papers/2016_NuclearStructure/images/highlight-4.webp` — Figure from Influence of nuclear structure on the formation of radiation-induced lethal lesions, page 1 (image 4 of 4)
 
 ## Images
 
-- `papers/2016_NuclearStructure/images/cover.webp` — Cover page
-- `papers/2016_NuclearStructure/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2016_NuclearStructure/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2016_NuclearStructure/images/highlight-3.webp` — Highlight figure · page 1
-- `papers/2016_NuclearStructure/images/highlight-4.webp` — Highlight figure · page 1
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2016_NuclearStructure/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2016_NuclearStructure/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2016_NuclearStructure/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2016_NuclearStructure/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2016_NuclearStructure/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

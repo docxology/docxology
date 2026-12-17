@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html
 Code: https://github.com/docxology/Frontier_Studio
 ```
 
+## Platform drafts
+
+### Bluesky · 253 characters
+
+~~~text
+Frontier Studio
+
+The architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic.
+
+https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html
+
+https://github.com/docxology/Frontier_Studio
+~~~
+
+### Mastodon · 478 characters
+
+~~~text
+Frontier Studio
+
+The architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic. It documents the shared model, the presentation interfaces, and the consequences of using a single simulation across the browser games.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html
+
+Code: https://github.com/docxology/Frontier_Studio
+
+#Computational #BrowserGames #SimulationArchitecture #InteractiveNarrative
+~~~
+
+### LinkedIn · 640 characters
+
+~~~text
+Frontier Studio
+
+The architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic. It documents the shared model, the presentation interfaces, and the consequences of using a single simulation across the browser games.
+
+Implication: Architecture contracts are stated as 49 explicit formal statements linked to enforcing source files, 12 diagrams, and a 17-check clean-export gate.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html
+
+Code: https://github.com/docxology/Frontier_Studio
+
+#Computational #BrowserGames #SimulationArchitecture #InteractiveNarrative
+~~~
+
+### X · 253 characters
+
+~~~text
+Frontier Studio
+
+The architecture paper describes how Frontier Studio uses one simulation to support three views and a reveal mechanic.
+
+https://danielarifriedman.com/works/Friedman2026FrontierStudio244.html
+
+https://github.com/docxology/Frontier_Studio
+~~~
+
+## Suggested hashtags
+
+#Computational #BrowserGames #SimulationArchitecture #InteractiveNarrative
+
 ## Alt text
 
 - `papers/2026_FrontierStudio/images/cover.webp` — Cover page of Frontier Studio
@@ -29,10 +89,10 @@ Code: https://github.com/docxology/Frontier_Studio
 
 ## Images
 
-- `papers/2026_FrontierStudio/images/cover.webp` — Cover page
-- `papers/2026_FrontierStudio/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_FrontierStudio/images/highlight-2.webp` — Page screenshot · page 25
-- `papers/2026_FrontierStudio/images/highlight-3.webp` — Page screenshot · page 49
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_FrontierStudio/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_FrontierStudio/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 25](https://github.com/docxology/docxology/blob/main/papers/2026_FrontierStudio/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 49](https://github.com/docxology/docxology/blob/main/papers/2026_FrontierStudio/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

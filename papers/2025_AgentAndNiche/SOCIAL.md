@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.ht
 Code: https://github.com/docxology/mhh
 ```
 
+## Platform drafts
+
+### Bluesky · 295 characters
+
+~~~text
+Synthesis of Agent and Niche
+
+This paper enacts a computational juxtaposition between William Blake's 1790 illuminated poem "The Marriage of Heaven and Hell", and a personal-poetic perspective on ecological psychology.
+
+https://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.html
+~~~
+
+### Mastodon · 499 characters
+
+~~~text
+Synthesis of Agent and Niche
+
+This paper enacts a computational juxtaposition between William Blake's 1790 illuminated poem "The Marriage of Heaven and Hell", and a personal-poetic perspective on ecological psychology. This paper is rendered as a dual-column PDF reflecting Blake's insight — "Without contraries is no progression" — in its very architecture.
+
+Paper: https://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.html
+
+Code: https://github.com/docxology/mhh
+
+#ArtSynergetics
+~~~
+
+### LinkedIn · 1356 characters
+
+~~~text
+Synthesis of Agent and Niche
+
+This paper enacts a computational juxtaposition between William Blake's 1790 illuminated poem "The Marriage of Heaven and Hell", and a personal-poetic perspective on ecological psychology. This paper is rendered as a dual-column PDF reflecting Blake's insight — "Without contraries is no progression" — in its very architecture. The left column ("Synthesis of Agent and Niche") transposes Blake's prophetic vision into the mathematical language of free energy principle, active inference, biosemiotics, and niche construction, revealing how poetic intuitions about Energy versus Reason, body versus soul, and heaven versus hell prefigure modern understandings of embodied cognition, self-organizing systems, and the thermodynamic imperatives driving bio-cultural evolution. The right column preserves Blake's original text, creating a stereoscopic, or duck-rabbit, minimum-2 effect where the 18th- and 21st-century perspectives textographically illuminate each other, rendering the other newly legible through their juxtaposition.
+
+Implication: The text reads Blake's 'without contraries is no progression' as opposition generating the potential landscape that enables directed motion.
+
+Paper: https://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.html
+
+Code: https://github.com/docxology/mhh
+
+#ArtSynergetics
+~~~
+
+### X · 156 characters
+
+~~~text
+Synthesis of Agent and Niche
+
+https://danielarifriedman.com/works/Friedman2025SynthesisAgentNiche021.html
+
+https://github.com/docxology/mhh
+
+#ArtSynergetics
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics
+
 ## Alt text
 
 - `papers/2025_AgentAndNiche/images/cover.webp` — Cover page of Synthesis of Agent and Niche
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/mhh
 
 ## Images
 
-- `papers/2025_AgentAndNiche/images/cover.webp` — Cover page
-- `papers/2025_AgentAndNiche/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2025_AgentAndNiche/images/highlight-2.webp` — Page screenshot · page 23
-- `papers/2025_AgentAndNiche/images/highlight-3.webp` — Page screenshot · page 46
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_AgentAndNiche/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_AgentAndNiche/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 23](https://github.com/docxology/docxology/blob/main/papers/2025_AgentAndNiche/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 46](https://github.com/docxology/docxology/blob/main/papers/2025_AgentAndNiche/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

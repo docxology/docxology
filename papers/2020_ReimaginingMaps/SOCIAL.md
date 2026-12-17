@@ -18,6 +18,62 @@ Implication: The authors conclude that across fields and history, mappers face s
 Paper: https://danielarifriedman.com/works/Friedman2020ReimaginingMaps148.html
 ```
 
+## Platform drafts
+
+### Bluesky · 268 characters
+
+~~~text
+Reimagining Maps
+
+Reimagining Maps was written after participation in a National Geospatial-Intelligence Agency Incubator hosted on Polyplexus.
+
+https://danielarifriedman.com/works/Friedman2020ReimaginingMaps148.html
+
+#CognitiveSecurity #Maps #Cartography #RemoteTeams
+~~~
+
+### Mastodon · 419 characters
+
+~~~text
+Reimagining Maps
+
+Reimagining Maps was written after participation in a National Geospatial-Intelligence Agency Incubator hosted on Polyplexus. The field of cartography sits at the intersection of applied mathematics, engineering, geology, geography, user experience, and graphic design.
+
+Paper: https://danielarifriedman.com/works/Friedman2020ReimaginingMaps148.html
+
+#CognitiveSecurity #Maps #Cartography #RemoteTeams
+~~~
+
+### LinkedIn · 1117 characters
+
+~~~text
+Reimagining Maps
+
+Reimagining Maps was written after participation in a National Geospatial-Intelligence Agency Incubator hosted on Polyplexus. The field of cartography sits at the intersection of applied mathematics, engineering, geology, geography, user experience, and graphic design. Methodologies and concepts from cartography have been creatively applied in a variety of fields, such as the application of spatial mapping techniques to information in knowledge management, or the use of itinerary visualization methods in non-spatial journeys such as learning maps in learning management systems. These fields have been subjected to their own forms of development and evolution leading to new methodologies and concepts somewhat removed from their origins.
+
+Implication: The authors conclude that across fields and history, mappers face similar challenges: integrating multimodal data, representing uncertainty, user customization, and designing for action rather than archiving.
+
+Paper: https://danielarifriedman.com/works/Friedman2020ReimaginingMaps148.html
+
+#CognitiveSecurity #Maps #Cartography #RemoteTeams
+~~~
+
+### X · 268 characters
+
+~~~text
+Reimagining Maps
+
+Reimagining Maps was written after participation in a National Geospatial-Intelligence Agency Incubator hosted on Polyplexus.
+
+https://danielarifriedman.com/works/Friedman2020ReimaginingMaps148.html
+
+#CognitiveSecurity #Maps #Cartography #RemoteTeams
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #Maps #Cartography #RemoteTeams
+
 ## Alt text
 
 - `papers/2020_ReimaginingMaps/images/cover.webp` — Cover page of Reimagining Maps
@@ -28,11 +84,11 @@ Paper: https://danielarifriedman.com/works/Friedman2020ReimaginingMaps148.html
 
 ## Images
 
-- `papers/2020_ReimaginingMaps/images/cover.webp` — Cover page
-- `papers/2020_ReimaginingMaps/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2020_ReimaginingMaps/images/highlight-2.webp` — Highlight figure · page 9
-- `papers/2020_ReimaginingMaps/images/highlight-3.webp` — Highlight figure · page 21
-- `papers/2020_ReimaginingMaps/images/highlight-4.webp` — Highlight figure · page 29
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_ReimaginingMaps/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2020_ReimaginingMaps/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2020_ReimaginingMaps/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 21](https://github.com/docxology/docxology/blob/main/papers/2020_ReimaginingMaps/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 29](https://github.com/docxology/docxology/blob/main/papers/2020_ReimaginingMaps/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

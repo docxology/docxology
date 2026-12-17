@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html
 Code: https://github.com/ActiveInferenceInstitute/gnn-benchmarks
 ```
 
+## Platform drafts
+
+### Bluesky · 298 characters
+
+~~~text
+Independent checks for generative models under changing observation laws
+
+An independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels affects predictions.
+
+https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html
+~~~
+
+### Mastodon · 454 characters
+
+~~~text
+Independent checks for generative models under changing observation laws
+
+An independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels affects predictions.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-benchmarks
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### LinkedIn · 572 characters
+
+~~~text
+Independent checks for generative models under changing observation laws
+
+An independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels affects predictions.
+
+Implication: Of 20,480 paired comparisons, 7,918 had equal scores. Recorded outputs differed in 2,340 of those ties.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-benchmarks
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+~~~
+
+### X · 203 characters
+
+~~~text
+Independent checks for generative models under changing observation laws
+
+https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html
+
+https://github.com/ActiveInferenceInstitute/gnn-benchmarks
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #GeneralizedNotationNotation #Reproducibility #SimulationStudies
+
 ## Alt text
 
 - `papers/2026_GNNBenchmarks/images/cover.webp` — Cover page of Independent checks for generative models under changing observation laws
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/gnn-benchmarks
 
 ## Images
 
-- `papers/2026_GNNBenchmarks/images/cover.webp` — Cover page
-- `papers/2026_GNNBenchmarks/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNBenchmarks/images/highlight-2.webp` — Page screenshot · page 11
-- `papers/2026_GNNBenchmarks/images/highlight-3.webp` — Page screenshot · page 22
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBenchmarks/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBenchmarks/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBenchmarks/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBenchmarks/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

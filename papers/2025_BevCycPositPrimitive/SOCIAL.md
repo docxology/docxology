@@ -18,6 +18,56 @@ Implication: The authors posit that state–action–state triplets can be treat
 Paper: https://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrivers131.html
 ```
 
+## Platform drafts
+
+### Bluesky · 204 characters
+
+~~~text
+BevCyc - posit on primitive drivers of creatures
+
+https://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrivers131.html
+
+#GeneticsBiomedical #BehavioralCycle #EpigeneticCycle #ActionSequence
+~~~
+
+### Mastodon · 204 characters
+
+~~~text
+BevCyc - posit on primitive drivers of creatures
+
+https://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrivers131.html
+
+#GeneticsBiomedical #BehavioralCycle #EpigeneticCycle #ActionSequence
+~~~
+
+### LinkedIn · 874 characters
+
+~~~text
+BevCyc - posit on primitive drivers of creatures
+
+BehavioralCycle / CYC / “ from epigenetic-sequence / epigenetic-cycle” transcribed onto ROS-like / gymnasium like Nodes-of-action-sequence; but in actual essence; is just an empty node-scaffold To fill with action-context-pairs that is designed so that they are decomposable Onto the lowest level (which is muscle tension %) “ BevCYC is a framework that implements a decomposable Chain of Node ( N – N – N ) Representing an Action Sequence / Concept Sequence That is based on the Epigenetic Cycle ideations.
+
+Implication: The authors posit that state–action–state triplets can be treated as state–state–state, deliberately blurring the state/action distinction.
+
+Paper: https://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrivers131.html
+
+#GeneticsBiomedical #BehavioralCycle #EpigeneticCycle #ActionSequence
+~~~
+
+### X · 204 characters
+
+~~~text
+BevCyc - posit on primitive drivers of creatures
+
+https://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrivers131.html
+
+#GeneticsBiomedical #BehavioralCycle #EpigeneticCycle #ActionSequence
+~~~
+
+## Suggested hashtags
+
+#GeneticsBiomedical #BehavioralCycle #EpigeneticCycle #ActionSequence
+
 ## Alt text
 
 - `papers/2025_BevCycPositPrimitive/images/cover.webp` — Cover page of BevCyc - posit on primitive drivers of creatures
@@ -28,11 +78,11 @@ Paper: https://danielarifriedman.com/works/Friedman2025BevCycPositPrimitiveDrive
 
 ## Images
 
-- `papers/2025_BevCycPositPrimitive/images/cover.webp` — Cover page
-- `papers/2025_BevCycPositPrimitive/images/highlight-1.webp` — Highlight figure · page 5
-- `papers/2025_BevCycPositPrimitive/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2025_BevCycPositPrimitive/images/highlight-3.webp` — Page screenshot · page 5
-- `papers/2025_BevCycPositPrimitive/images/highlight-4.webp` — Page screenshot · page 10
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_BevCycPositPrimitive/images/cover.webp) — cover.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2025_BevCycPositPrimitive/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2025_BevCycPositPrimitive/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 5](https://github.com/docxology/docxology/blob/main/papers/2025_BevCycPositPrimitive/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 10](https://github.com/docxology/docxology/blob/main/papers/2025_BevCycPositPrimitive/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

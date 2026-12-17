@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026CoordinatingFieldCaseEcos
 Code: https://github.com/ActiveInferenceInstitute/Working_Groups
 ```
 
+## Platform drafts
+
+### Bluesky · 280 characters
+
+~~~text
+Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference
+
+Active inference is approaching a critical developmental juncture.
+
+https://danielarifriedman.com/works/Friedman2026CoordinatingFieldCaseEcosystem224.html
+~~~
+
+### Mastodon · 429 characters
+
+~~~text
+Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference
+
+Active inference is approaching a critical developmental juncture.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CoordinatingFieldCaseEcosystem224.html
+
+Code: https://github.com/ActiveInferenceInstitute/Working_Groups
+
+#AIIEcosystem #ActiveInference #FreeEnergyPrinciple #TechnologyRoadmapping
+~~~
+
+### LinkedIn · 1113 characters
+
+~~~text
+Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference
+
+Active inference is approaching a critical developmental juncture. The theoretical framework has matured substantially over the past decade, and applications are emerging across domains from clinical medicine to autonomous systems. Implementations now exist in more than one language and institutional setting, and domain communities have begun to form. The field has not yet established a coordinated developmental infrastructure of the kind that has distinguished scaling fields from those that plateau.
+
+Implication: Across the reviewed historical record, independent convening, named objects of work, and public outputs are associated with durable coordination, whereas their absence is associated with fragmentation and expectation-reality gaps.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CoordinatingFieldCaseEcosystem224.html
+
+Code: https://github.com/ActiveInferenceInstitute/Working_Groups
+
+#AIIEcosystem #ActiveInference #FreeEnergyPrinciple #TechnologyRoadmapping
+~~~
+
+### X · 280 characters
+
+~~~text
+Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference
+
+Active inference is approaching a critical developmental juncture.
+
+https://danielarifriedman.com/works/Friedman2026CoordinatingFieldCaseEcosystem224.html
+~~~
+
+## Suggested hashtags
+
+#AIIEcosystem #ActiveInference #FreeEnergyPrinciple #TechnologyRoadmapping
+
 ## Alt text
 
 - `papers/2026_CoordinatingField/images/cover.webp` — Cover page of Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference
@@ -29,10 +85,10 @@ Code: https://github.com/ActiveInferenceInstitute/Working_Groups
 
 ## Images
 
-- `papers/2026_CoordinatingField/images/cover.webp` — Cover page
-- `papers/2026_CoordinatingField/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_CoordinatingField/images/highlight-2.webp` — Page screenshot · page 28
-- `papers/2026_CoordinatingField/images/highlight-3.webp` — Page screenshot · page 55
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_CoordinatingField/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_CoordinatingField/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 28](https://github.com/docxology/docxology/blob/main/papers/2026_CoordinatingField/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 55](https://github.com/docxology/docxology/blob/main/papers/2026_CoordinatingField/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

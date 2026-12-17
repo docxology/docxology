@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.
 Code: https://github.com/docxology/ntqr_allotment
 ```
 
+## Platform drafts
+
+### Bluesky · 269 characters
+
+~~~text
+Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation
+
+https://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html
+
+https://github.com/docxology/ntqr_allotment
+
+#Computational #Sortition #NTQR #UnlabeledEvaluation
+~~~
+
+### Mastodon · 448 characters
+
+~~~text
+Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation
+
+How should you choose the judges, jurors, or reviewers who form a panel — and does that upstream choice change how well you can evaluate them without an answer key?
+
+Paper: https://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html
+
+Code: https://github.com/docxology/ntqr_allotment
+
+#Computational #Sortition #NTQR #UnlabeledEvaluation
+~~~
+
+### LinkedIn · 1329 characters
+
+~~~text
+Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation
+
+How should you choose the judges, jurors, or reviewers who form a panel — and does that upstream choice change how well you can evaluate them without an answer key? A panel can be selected many ways — by competence, by a representative lottery (sortition), by ideological bloc, or at random — and, separately, its noisy judgments can be evaluated blind: given the agreement/disagreement pattern among three binary judges, the ntqr package's error-independent (EIE) evaluator returns logically consistent estimates of item prevalence and per-judge accuracy with no labels at all. But that evaluator takes the panel as given. We join the two questions and ask whether the rule that forms the panel changes the oracle-referenced error of the no-answer-key evaluation — how far the blind estimate lands from the answer-key result, lower being better.
+
+Implication: Formation rule, not panel size, was the dominant lever: competence-first selection had the lowest recovery error (0.037), while the other three strategies clustered around 0.147-0.148.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html
+
+Code: https://github.com/docxology/ntqr_allotment
+
+#Computational #Sortition #NTQR #UnlabeledEvaluation
+~~~
+
+### X · 269 characters
+
+~~~text
+Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation
+
+https://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html
+
+https://github.com/docxology/ntqr_allotment
+
+#Computational #Sortition #NTQR #UnlabeledEvaluation
+~~~
+
+## Suggested hashtags
+
+#Computational #Sortition #NTQR #UnlabeledEvaluation
+
 ## Alt text
 
 - `papers/2026_SortitionUpstreamNTQR/images/cover.webp` — Cover page of Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation
@@ -30,11 +90,11 @@ Code: https://github.com/docxology/ntqr_allotment
 
 ## Images
 
-- `papers/2026_SortitionUpstreamNTQR/images/cover.webp` — Cover page
-- `papers/2026_SortitionUpstreamNTQR/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_SortitionUpstreamNTQR/images/highlight-2.webp` — Highlight figure · page 7
-- `papers/2026_SortitionUpstreamNTQR/images/highlight-3.webp` — Highlight figure · page 15
-- `papers/2026_SortitionUpstreamNTQR/images/highlight-4.webp` — Highlight figure · page 16
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_SortitionUpstreamNTQR/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_SortitionUpstreamNTQR/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_SortitionUpstreamNTQR/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_SortitionUpstreamNTQR/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_SortitionUpstreamNTQR/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

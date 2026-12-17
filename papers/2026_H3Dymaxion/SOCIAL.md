@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator2
 Code: https://github.com/docxology/h3-dymaxion
 ```
 
+## Platform drafts
+
+### Bluesky · 280 characters
+
+~~~text
+Rendering H3 Cells on Mercator and Dymaxion Maps
+
+The preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net.
+
+https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html
+
+https://github.com/docxology/h3-dymaxion
+~~~
+
+### Mastodon · 464 characters
+
+~~~text
+Rendering H3 Cells on Mercator and Dymaxion Maps
+
+The preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net. It documents the coordinate and seam rules, checks point round trips and rendered edges, and distinguishes distortion from the completeness of a bounded viewport sampler.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html
+
+Code: https://github.com/docxology/h3-dymaxion
+~~~
+
+### LinkedIn · 713 characters
+
+~~~text
+Rendering H3 Cells on Mercator and Dymaxion Maps
+
+The preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net. It documents the coordinate and seam rules, checks point round trips and rendered edges, and distinguishes distortion from the completeness of a bounded viewport sampler.
+
+Implication: Deduplicated sampling across resolutions 0–15 sends at most 16 × 121 = 1,936 H3 IDs to the renderer; the Airocean grid maximum round-trip residual occurred at -30° latitude, 102.5° longitude.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html
+
+Code: https://github.com/docxology/h3-dymaxion
+
+#Computational #H3 #Cartography #Mercator
+~~~
+
+### X · 280 characters
+
+~~~text
+Rendering H3 Cells on Mercator and Dymaxion Maps
+
+The preprint compares how the same H3 cells are drawn on tiled Mercator maps and an unfolded Dymaxion net.
+
+https://danielarifriedman.com/works/Friedman2026RenderingH3CellsMercator246.html
+
+https://github.com/docxology/h3-dymaxion
+~~~
+
+## Suggested hashtags
+
+#Computational #H3 #Cartography #Mercator
+
 ## Alt text
 
 - `papers/2026_H3Dymaxion/images/cover.webp` — Cover page of Rendering H3 Cells on Mercator and Dymaxion Maps
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/h3-dymaxion
 
 ## Images
 
-- `papers/2026_H3Dymaxion/images/cover.webp` — Cover page
-- `papers/2026_H3Dymaxion/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_H3Dymaxion/images/highlight-2.webp` — Page screenshot · page 5
-- `papers/2026_H3Dymaxion/images/highlight-3.webp` — Page screenshot · page 10
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_H3Dymaxion/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_H3Dymaxion/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_H3Dymaxion/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 10](https://github.com/docxology/docxology/blob/main/papers/2026_H3Dymaxion/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

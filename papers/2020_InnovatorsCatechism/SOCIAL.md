@@ -18,6 +18,58 @@ Implication: Presents the Innovator's Catechism, a catechism-styled operations o
 Paper: https://danielarifriedman.com/works/Friedman2020InnovatorSCatechism090.html
 ```
 
+## Platform drafts
+
+### Bluesky · 300 characters
+
+~~~text
+The Innovator's Catechism
+
+Innovation teams formed in incubators, research accelerators, hackathon weekends, and within organizations need to quickly align on narrative, workflow, and objectives in order to achieve success.
+
+https://danielarifriedman.com/works/Friedman2020InnovatorSCatechism090.html
+~~~
+
+### Mastodon · 443 characters
+
+~~~text
+The Innovator's Catechism
+
+Innovation teams formed in incubators, research accelerators, hackathon weekends, and within organizations need to quickly align on narrative, workflow, and objectives in order to achieve success. Many of these teams disintegrate or fail to perform due to lack of alignment.
+
+Paper: https://danielarifriedman.com/works/Friedman2020InnovatorSCatechism090.html
+
+#CognitiveSecurity #Entrepreneurship #RemoteTeams #OPORD
+~~~
+
+### LinkedIn · 983 characters
+
+~~~text
+The Innovator's Catechism
+
+Innovation teams formed in incubators, research accelerators, hackathon weekends, and within organizations need to quickly align on narrative, workflow, and objectives in order to achieve success. Many of these teams disintegrate or fail to perform due to lack of alignment. Operations orders, such as those in use by the military, have demonstrable impact on organizational efficacy and success. This paper summarizes the history, development, and impact of military operations orders, discusses the history and development of their business counterparts, and presents the “The Innovator’s Catechism”, a catechism-styled operations order for use by early-stage innovation teams.
+
+Implication: Presents the Innovator's Catechism, a catechism-styled operations order for early-stage, market-facing innovation teams.
+
+Paper: https://danielarifriedman.com/works/Friedman2020InnovatorSCatechism090.html
+
+#CognitiveSecurity #Entrepreneurship #RemoteTeams #OPORD
+~~~
+
+### X · 160 characters
+
+~~~text
+The Innovator's Catechism
+
+https://danielarifriedman.com/works/Friedman2020InnovatorSCatechism090.html
+
+#CognitiveSecurity #Entrepreneurship #RemoteTeams #OPORD
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #Entrepreneurship #RemoteTeams #OPORD
+
 ## Alt text
 
 - `papers/2020_InnovatorsCatechism/images/cover.webp` — Cover page of The Innovator's Catechism
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2020InnovatorSCatechism090.ht
 
 ## Images
 
-- `papers/2020_InnovatorsCatechism/images/cover.webp` — Cover page
-- `papers/2020_InnovatorsCatechism/images/highlight-1.webp` — Highlight figure · page 5
-- `papers/2020_InnovatorsCatechism/images/highlight-2.webp` — Highlight figure · page 8
-- `papers/2020_InnovatorsCatechism/images/highlight-3.webp` — Highlight figure · page 9
-- `papers/2020_InnovatorsCatechism/images/highlight-4.webp` — Highlight figure · page 21
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_InnovatorsCatechism/images/cover.webp) — cover.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2020_InnovatorsCatechism/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2020_InnovatorsCatechism/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2020_InnovatorsCatechism/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 21](https://github.com/docxology/docxology/blob/main/papers/2020_InnovatorsCatechism/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

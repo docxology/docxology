@@ -18,21 +18,75 @@ Implication: The authors describe Curio Cards, launched May 9, 2017, as the firs
 Paper: https://danielarifriedman.com/works/Friedman2024WritingCurioCardsNFT044.html
 ```
 
+## Platform drafts
+
+### Bluesky · 289 characters
+
+~~~text
+Writing on Curio Cards for the "On NFTs" book
+
+Curio Cards is the first art NFT project on Ethereum, launched as a permanent online art show gallery on May 9, 2017.
+
+https://danielarifriedman.com/works/Friedman2024WritingCurioCardsNFT044.html
+
+#ArtSynergetics #CurioCards #Ethereum #NFTArt
+~~~
+
+### Mastodon · 398 characters
+
+~~~text
+Writing on Curio Cards for the "On NFTs" book
+
+Curio Cards is the first art NFT project on Ethereum, launched as a permanent online art show gallery on May 9, 2017. Curio Cards used Ethereum to establish a new model for the creation and ownership of digital artwork.
+
+Paper: https://danielarifriedman.com/works/Friedman2024WritingCurioCardsNFT044.html
+
+#ArtSynergetics #CurioCards #Ethereum #NFTArt
+~~~
+
+### LinkedIn · 858 characters
+
+~~~text
+Writing on Curio Cards for the "On NFTs" book
+
+Curio Cards is the first art NFT project on Ethereum, launched as a permanent online art show gallery on May 9, 2017. Curio Cards used Ethereum to establish a new model for the creation and ownership of digital artwork. The Curio Cards approach was to create a unique set of rare collectible art, with contributions from seven artists with different styles and backgrounds. In doing so, Curio Cards pioneered a new way for artists to receive value for their work, interact with collectors, and build a broader community.
+
+Implication: The authors describe Curio Cards, launched May 9, 2017, as the first art NFT project on Ethereum, framed as a permanent online art show gallery.
+
+Paper: https://danielarifriedman.com/works/Friedman2024WritingCurioCardsNFT044.html
+
+#ArtSynergetics #CurioCards #Ethereum #NFTArt
+~~~
+
+### X · 242 characters
+
+~~~text
+Writing on Curio Cards for the "On NFTs" book
+
+Curio Cards is the first art NFT project on Ethereum, launched as a permanent online art show gallery on May 9, 2017.
+
+https://danielarifriedman.com/works/Friedman2024WritingCurioCardsNFT044.html
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics #CurioCards #Ethereum #NFTArt
+
 ## Alt text
 
 - `papers/2024_CurioCards/images/cover.webp` — Cover page of Writing on Curio Cards for the "On NFTs" book
-- `papers/2024_CurioCards/images/highlight-1.webp` — Figure from Writing on Curio Cards for the "On NFTs" book, page 1
-- `papers/2024_CurioCards/images/highlight-2.webp` — Figure from Writing on Curio Cards for the "On NFTs" book, page 1
-- `papers/2024_CurioCards/images/highlight-3.webp` — Figure from Writing on Curio Cards for the "On NFTs" book, page 1
-- `papers/2024_CurioCards/images/highlight-4.webp` — Figure from Writing on Curio Cards for the "On NFTs" book, page 1
+- `papers/2024_CurioCards/images/highlight-1.webp` — Figure from Writing on Curio Cards for the "On NFTs" book, page 1 (image 1 of 4)
+- `papers/2024_CurioCards/images/highlight-2.webp` — Figure from Writing on Curio Cards for the "On NFTs" book, page 1 (image 2 of 4)
+- `papers/2024_CurioCards/images/highlight-3.webp` — Figure from Writing on Curio Cards for the "On NFTs" book, page 1 (image 3 of 4)
+- `papers/2024_CurioCards/images/highlight-4.webp` — Figure from Writing on Curio Cards for the "On NFTs" book, page 1 (image 4 of 4)
 
 ## Images
 
-- `papers/2024_CurioCards/images/cover.webp` — Cover page
-- `papers/2024_CurioCards/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2024_CurioCards/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2024_CurioCards/images/highlight-3.webp` — Highlight figure · page 1
-- `papers/2024_CurioCards/images/highlight-4.webp` — Highlight figure · page 1
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_CurioCards/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2024_CurioCards/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2024_CurioCards/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2024_CurioCards/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2024_CurioCards/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

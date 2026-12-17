@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/docxology/py-CIPro",
     "full_text": "https://danielarifriedman.com/papers/2026_PyCIPro/full_text.md",
@@ -64,7 +64,7 @@
     },
     "platforms": {
       "bluesky": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds\n\npy-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces.\n\nhttps://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html",
-      "linkedin": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds\n\npy-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces. This release includes an interactive audit of the Riemann–Roch index fixed divisor on ambient CICY3 divisor lattices. The archive contains the software wheel, manuscript, graphical abstract, vector figures, and record-level analysis data. Source code: (release v0.9.3).\n\nImplication: Finite-difference Riemann–Roch gcd invariants refine the 50 joint cubic/Chern signatures to 51 across 7,868 non-product CICY3 configurations, separating CIPro records 7626 (all even indices) and 7635 (index 5).\n\nPaper: https://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html\n\nCode: https://github.com/docxology/py-CIPro",
+      "linkedin": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds\n\npy-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces. This release includes an interactive audit of the Riemann–Roch index fixed divisor on ambient CICY3 divisor lattices. The archive contains the software wheel, manuscript, graphical abstract, vector figures, and record-level analysis data. Source code: (release v0.9.3).\n\nImplication: Finite-difference Riemann–Roch gcd invariants refine the 50 joint cubic/Chern signatures to 51 across 7,868 non-product CICY3 configurations, separating CIPro records 7626 (all even indices) and 7635 (index 5).\n\nPaper: https://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html\n\nCode: https://github.com/docxology/py-CIPro\n\n#Computational #CalabiYauThreefolds #CompleteIntersections #LineBundleCohomology",
       "mastodon": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds\n\npy-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces. This release includes an interactive audit of the Riemann–Roch index fixed divisor on ambient CICY3 divisor lattices.\n\nPaper: https://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html\n\nCode: https://github.com/docxology/py-CIPro",
       "x": "py-CIPro: Exact geometry of complete-intersection Calabi–Yau threefolds\n\npy-CIPro provides Python bindings and exact native calculations for complete intersections in products of projective spaces.\n\nhttps://danielarifriedman.com/works/Friedman2026PyCIProExactGeometry240.html"
     },

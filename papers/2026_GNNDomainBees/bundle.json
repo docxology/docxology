@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:57:26Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees",
     "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainBees/full_text.md",
@@ -64,8 +64,8 @@
     },
     "platforms": {
       "bluesky": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html",
-      "linkedin": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nImplication: Under stress, counting distinct inspections increased the fraction of timely quorums at the better site by 0.02563 (paired standard error 0.00703).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-bees",
-      "mastodon": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-bees",
+      "linkedin": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nImplication: Under stress, counting distinct inspections increased the fraction of timely quorums at the better site by 0.02563 (paired standard error 0.00703).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-bees\n\n#Entomology #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+      "mastodon": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-bees\n\n#Entomology #GeneralizedNotationNotation #ActiveInference #Reproducibility",
       "x": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nhttps://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html"
     },
     "post": "Social evidence in honeybee nest choice and adaptive foraging\n\nSimulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.\n\nImplication: Under stress, counting distinct inspections increased the fraction of timely quorums at the better site by 0.02563 (paired standard error 0.00703).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-bees",

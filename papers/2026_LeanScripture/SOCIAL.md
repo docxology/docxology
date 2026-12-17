@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262
 Code: https://github.com/docxology/Lean_Scripture
 ```
 
+## Platform drafts
+
+### Bluesky · 240 characters
+
+~~~text
+Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
+
+https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html
+
+https://github.com/docxology/Lean_Scripture
+~~~
+
+### Mastodon · 313 characters
+
+~~~text
+Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
+
+https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html
+
+https://github.com/docxology/Lean_Scripture
+
+#Computational #Lean4 #FormalVerification #ComparativePhilosophyOfLogic
+~~~
+
+### LinkedIn · 1532 characters
+
+~~~text
+Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
+
+We describe Lean_Scripture, a Lean 4 library that formalizes load-bearing structures of scriptural and philosophical-logical traditions: Biblical (Hebrew, Greek and Latin), Talmudic and Mishnaic, Islamic (Qurʾānic recitation, ḥadīth transmission, fiqh and Qurʾānic inheritance), Vedic (Pāṇinian grammar, Mīmāṃsā and the Upaniṣads), Navya-Nyāya, Buddhist (Pāli, Madhyamaka and Dignāga's logic), Jain, Chinese (Mohist, Yijing and the Confucian classics), Stoic logic as inherited by Patristic authors, Sikh (the Japji Sahib) and Latter-day Saint (the Book of Mormon) scripture, together with one oral-combinatorial corpus (Ifá). The library is organized as a strict five-layer dependency graph L0: canon-parametric corpora L1: grammars and recitation L2: transmission and critical-apparatus graphs L3: executable deontic, ritual and legal semantics L4: non-classical logics and doctrinal kernels. The design follows one rule. The kernel certifies derivability (Γ ⊢ φ), never the truth of Γ.
+
+Implication: The library compiles with no sorry and no custom axiom outside one registered Layer-4 premise: 90,248 lines of Mathlib-free Lean, 4,204 named theorems and 81 kernel-checked examples across 175 modules.
+
+Paper: https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html
+
+Code: https://github.com/docxology/Lean_Scripture
+
+#Computational #Lean4 #FormalVerification #ComparativePhilosophyOfLogic
+~~~
+
+### X · 240 characters
+
+~~~text
+Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
+
+https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html
+
+https://github.com/docxology/Lean_Scripture
+~~~
+
+## Suggested hashtags
+
+#Computational #Lean4 #FormalVerification #ComparativePhilosophyOfLogic
+
 ## Alt text
 
 - `papers/2026_LeanScripture/images/cover.webp` — Cover page of Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions
@@ -29,10 +83,10 @@ Code: https://github.com/docxology/Lean_Scripture
 
 ## Images
 
-- `papers/2026_LeanScripture/images/cover.webp` — Cover page
-- `papers/2026_LeanScripture/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_LeanScripture/images/highlight-2.webp` — Page screenshot · page 40
-- `papers/2026_LeanScripture/images/highlight-3.webp` — Page screenshot · page 79
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_LeanScripture/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_LeanScripture/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 40](https://github.com/docxology/docxology/blob/main/papers/2026_LeanScripture/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 79](https://github.com/docxology/docxology/blob/main/papers/2026_LeanScripture/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/docxology/active_inference",
     "full_text": "https://danielarifriedman.com/papers/2020_BehaviorEngineering/full_text.md",
@@ -36,13 +36,13 @@
         "source_page": 8
       },
       {
-        "alt": "Figure from Active Inference & Behavior Engineering for Teams, page 10",
+        "alt": "Figure from Active Inference & Behavior Engineering for Teams, page 10 (image 1 of 2)",
         "caption": "Highlight figure · page 10",
         "path": "papers/2020_BehaviorEngineering/images/highlight-3.webp",
         "source_page": 10
       },
       {
-        "alt": "Figure from Active Inference & Behavior Engineering for Teams, page 10",
+        "alt": "Figure from Active Inference & Behavior Engineering for Teams, page 10 (image 2 of 2)",
         "caption": "Highlight figure · page 10",
         "path": "papers/2020_BehaviorEngineering/images/highlight-4.webp",
         "source_page": 10
@@ -55,8 +55,8 @@
       "papers/2020_BehaviorEngineering/images/cover.webp": "Cover page of Active Inference & Behavior Engineering for Teams",
       "papers/2020_BehaviorEngineering/images/highlight-1.webp": "Figure from Active Inference & Behavior Engineering for Teams, page 7",
       "papers/2020_BehaviorEngineering/images/highlight-2.webp": "Figure from Active Inference & Behavior Engineering for Teams, page 8",
-      "papers/2020_BehaviorEngineering/images/highlight-3.webp": "Figure from Active Inference & Behavior Engineering for Teams, page 10",
-      "papers/2020_BehaviorEngineering/images/highlight-4.webp": "Figure from Active Inference & Behavior Engineering for Teams, page 10"
+      "papers/2020_BehaviorEngineering/images/highlight-3.webp": "Figure from Active Inference & Behavior Engineering for Teams, page 10 (image 1 of 2)",
+      "papers/2020_BehaviorEngineering/images/highlight-4.webp": "Figure from Active Inference & Behavior Engineering for Teams, page 10 (image 2 of 2)"
     },
     "hashtags": [
       "#ActiveInference",
@@ -66,18 +66,18 @@
     ],
     "implications": "Implication: The authors propose three classes of functional small teams by how members reduce uncertainty about each other: ontological, intimate-trust, and narrative alignment.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=Active%20Inference%20%26%20Behavior%20Engineering%20for%20Teams%0A%0AComprehensive%20frameworks%20for%20Teams%20should%20include%20various%20functionalities%20and%20structures%20in%20order%20to%20capture%20the%20broad%20range%20of%20affordances%20available%20for%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020ActiveInferenceBehaviorEngineering082.html",
+      "bluesky": "https://bsky.app/intent/compose?text=Active%20Inference%20%26%20Behavior%20Engineering%20for%20Teams%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020ActiveInferenceBehaviorEngineering082.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Factive_inference%0A%0A%23ActiveInference%20%23FreeEnergyPrinciple%20%23RemoteTeams%20%23Communication",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020ActiveInferenceBehaviorEngineering082.html",
-      "x": "https://twitter.com/intent/tweet?text=Active%20Inference%20%26%20Behavior%20Engineering%20for%20Teams%0A%0AComprehensive%20frameworks%20for%20Teams%20should%20include%20various%20functionalities%20and%20structures%20in%20order%20to%20capture%20the%20broad%20range%20of%20affordances%20available%20for%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020ActiveInferenceBehaviorEngineering082.html"
+      "x": "https://twitter.com/intent/tweet?text=Active%20Inference%20%26%20Behavior%20Engineering%20for%20Teams%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2020ActiveInferenceBehaviorEngineering082.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Factive_inference%0A%0A%23ActiveInference%20%23FreeEnergyPrinciple%20%23RemoteTeams%20%23Communication"
     },
     "platforms": {
-      "bluesky": "Active Inference & Behavior Engineering for Teams\n\nComprehensive frameworks for Teams should include various functionalities and structures in order to capture the broad range of affordances available for…\n\nhttps://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html",
-      "linkedin": "Active Inference & Behavior Engineering for Teams\n\nComprehensive frameworks for Teams should include various functionalities and structures in order to capture the broad range of affordances available for modern Remote Teams, including, but not limited to, synchronous & asynchronous communications, memes, geospatial maps, hardware/software use, and contact escalation. We suggest that Systems Engineering provides guidelines to define the functions of Ontologies, Narratives, Formal documents, and Tools (ONFT) within the context of the life cycle of any System of Interest. Following this ONFT assessment it is possible to break out to sub-systems levels and mechanistic analysis. In this paper we explore how a new generation of ONFT for Remote Teams could be based on Active Inference, a process theory related to the Free Energy Principle.\n\nImplication: The authors propose three classes of functional small teams by how members reduce uncertainty about each other: ontological, intimate-trust, and narrative alignment.\n\nPaper: https://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html\n\nCode: https://github.com/docxology/active_inference",
-      "mastodon": "Active Inference & Behavior Engineering for Teams\n\nComprehensive frameworks for Teams should include various functionalities and structures in order to capture the broad range of affordances available for modern Remote Teams, including, but not limited to, synchronous & asynchronous communications, memes, geospatial maps, hardware/software…\n\nPaper: https://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html\n\nCode: https://github.com/docxology/active_inference",
-      "x": "Active Inference & Behavior Engineering for Teams\n\nComprehensive frameworks for Teams should include various functionalities and structures in order to capture the broad range of…\n\nhttps://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html"
+      "bluesky": "Active Inference & Behavior Engineering for Teams\n\nhttps://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html\n\nhttps://github.com/docxology/active_inference\n\n#ActiveInference #FreeEnergyPrinciple #RemoteTeams #Communication",
+      "linkedin": "Active Inference & Behavior Engineering for Teams\n\nComprehensive frameworks for Teams should include various functionalities and structures in order to capture the broad range of affordances available for modern Remote Teams, including, but not limited to, synchronous & asynchronous communications, memes, geospatial maps, hardware/software use, and contact escalation. We suggest that Systems Engineering provides guidelines to define the functions of Ontologies, Narratives, Formal documents, and Tools (ONFT) within the context of the life cycle of any System of Interest. Following this ONFT assessment it is possible to break out to sub-systems levels and mechanistic analysis. In this paper we explore how a new generation of ONFT for Remote Teams could be based on Active Inference, a process theory related to the Free Energy Principle.\n\nImplication: The authors propose three classes of functional small teams by how members reduce uncertainty about each other: ontological, intimate-trust, and narrative alignment.\n\nPaper: https://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html\n\nCode: https://github.com/docxology/active_inference\n\n#ActiveInference #FreeEnergyPrinciple #RemoteTeams #Communication",
+      "mastodon": "Active Inference & Behavior Engineering for Teams\n\nComprehensive frameworks for Teams should include various functionalities and structures in order to capture the broad range of affordances available for modern Remote Teams, including, but not limited to, synchronous & asynchronous communications, memes, geospatial maps, hardware/software use, and contact escalation.\n\nhttps://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html",
+      "x": "Active Inference & Behavior Engineering for Teams\n\nhttps://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html\n\nhttps://github.com/docxology/active_inference\n\n#ActiveInference #FreeEnergyPrinciple #RemoteTeams #Communication"
     },
     "post": "Active Inference & Behavior Engineering for Teams\n\nComprehensive frameworks for Teams should include various functionalities and structures in order to capture the broad range of affordances available for modern Remote Teams, including, but not limited to, synchronous & asynchronous communications, memes, geospatial maps, hardware/software use, and contact escalation. We suggest that Systems Engineering provides guidelines to define the functions of Ontologies, Narratives, Formal documents, and Tools (ONFT) within the context of the life cycle of any System of Interest. Following this ONFT assessment it is possible to break out to sub-systems levels and mechanistic analysis. In this paper we explore how a new generation of ONFT for Remote Teams could be based on Active Inference, a process theory related to the Free Energy Principle.\n\nImplication: The authors propose three classes of functional small teams by how members reduce uncertainty about each other: ontological, intimate-trust, and narrative alignment.\n\nPaper: https://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html\n\nCode: https://github.com/docxology/active_inference",
-    "short_post": "Active Inference & Behavior Engineering for Teams\n\nComprehensive frameworks for Teams should include various functionalities and structures in order to capture the broad range of affordances available for…\n\nhttps://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html",
+    "short_post": "Active Inference & Behavior Engineering for Teams\n\nhttps://danielarifriedman.com/works/Friedman2020ActiveInferenceBehaviorEngineering082.html\n\nhttps://github.com/docxology/active_inference\n\n#ActiveInference #FreeEnergyPrinciple #RemoteTeams #Communication",
     "summary": "Comprehensive frameworks for Teams should include various functionalities and structures in order to capture the broad range of affordances available for modern Remote Teams, including, but not limited to, synchronous & asynchronous communications, memes, geospatial maps, hardware/software use, and contact escalation. We suggest that Systems Engineering provides guidelines to define the functions of Ontologies, Narratives, Formal documents, and Tools (ONFT) within the context of the life cycle of any System of Interest. Following this ONFT assessment it is possible to break out to sub-systems levels and mechanistic analysis. In this paper we explore how a new generation of ONFT for Remote Teams could be based on Active Inference, a process theory related to the Free Energy Principle."
   },
   "structured": {

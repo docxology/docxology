@@ -18,6 +18,58 @@ Implication: The authors argue the reviewed data are ambiguous for inferring Jew
 Paper: https://danielarifriedman.com/works/Friedman2015CommentaryPortugueseCryptoJews106.html
 ```
 
+## Platform drafts
+
+### Bluesky · 226 characters
+
+~~~text
+Commentary: Portuguese crypto-Jews: the genetic heritage of a complex history
+
+https://danielarifriedman.com/works/Friedman2015CommentaryPortugueseCryptoJews106.html
+
+#GeneticsBiomedical #JewishGenetics #Haplotypes #CryptoJews
+~~~
+
+### Mastodon · 467 characters
+
+~~~text
+Commentary: Portuguese crypto-Jews: the genetic heritage of a complex history
+
+This commentary critiques Nogueiro et al (2015), who used Y chromosome and mitochondrial DNA haplotype data from contemporary Iberian and non-Iberian populations to explore a diagnostic genetic signature of Portuguese "crypto-Jews".
+
+Paper: https://danielarifriedman.com/works/Friedman2015CommentaryPortugueseCryptoJews106.html
+
+#GeneticsBiomedical #JewishGenetics #Haplotypes #CryptoJews
+~~~
+
+### LinkedIn · 628 characters
+
+~~~text
+Commentary: Portuguese crypto-Jews: the genetic heritage of a complex history
+
+This commentary critiques Nogueiro et al (2015), who used Y chromosome and mitochondrial DNA haplotype data from contemporary Iberian and non-Iberian populations to explore a diagnostic genetic signature of Portuguese "crypto-Jews".
+
+Implication: The authors argue the reviewed data are ambiguous for inferring Jewish ancestry and do not identify diagnostic patrilineal or matrilineal markers.
+
+Paper: https://danielarifriedman.com/works/Friedman2015CommentaryPortugueseCryptoJews106.html
+
+#GeneticsBiomedical #JewishGenetics #Haplotypes #CryptoJews
+~~~
+
+### X · 226 characters
+
+~~~text
+Commentary: Portuguese crypto-Jews: the genetic heritage of a complex history
+
+https://danielarifriedman.com/works/Friedman2015CommentaryPortugueseCryptoJews106.html
+
+#GeneticsBiomedical #JewishGenetics #Haplotypes #CryptoJews
+~~~
+
+## Suggested hashtags
+
+#GeneticsBiomedical #JewishGenetics #Haplotypes #CryptoJews
+
 ## Alt text
 
 - `papers/2015_CryptoJews/images/cover.webp` — Cover page of Commentary: Portuguese crypto-Jews: the genetic heritage of a complex history
@@ -26,9 +78,9 @@ Paper: https://danielarifriedman.com/works/Friedman2015CommentaryPortugueseCrypt
 
 ## Images
 
-- `papers/2015_CryptoJews/images/cover.webp` — Cover page
-- `papers/2015_CryptoJews/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2015_CryptoJews/images/highlight-2.webp` — Page screenshot · page 3
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2015_CryptoJews/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2015_CryptoJews/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 3](https://github.com/docxology/docxology/blob/main/papers/2015_CryptoJews/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

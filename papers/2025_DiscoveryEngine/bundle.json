@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": "https://danielarifriedman.com/papers/2025_DiscoveryEngine/full_text.md",
@@ -24,13 +24,13 @@
     },
     "highlights": [
       {
-        "alt": "Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 6",
+        "alt": "Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 6 (image 1 of 2)",
         "caption": "Highlight figure · page 6",
         "path": "papers/2025_DiscoveryEngine/images/highlight-1.webp",
         "source_page": 6
       },
       {
-        "alt": "Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 6",
+        "alt": "Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 6 (image 2 of 2)",
         "caption": "Highlight figure · page 6",
         "path": "papers/2025_DiscoveryEngine/images/highlight-2.webp",
         "source_page": 6
@@ -53,8 +53,8 @@
   "social": {
     "alt_text": {
       "papers/2025_DiscoveryEngine/images/cover.webp": "Cover page of The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes",
-      "papers/2025_DiscoveryEngine/images/highlight-1.webp": "Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 6",
-      "papers/2025_DiscoveryEngine/images/highlight-2.webp": "Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 6",
+      "papers/2025_DiscoveryEngine/images/highlight-1.webp": "Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 6 (image 1 of 2)",
+      "papers/2025_DiscoveryEngine/images/highlight-2.webp": "Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 6 (image 2 of 2)",
       "papers/2025_DiscoveryEngine/images/highlight-3.webp": "Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 8",
       "papers/2025_DiscoveryEngine/images/highlight-4.webp": "Figure from The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes, page 28"
     },
@@ -66,18 +66,18 @@
     ],
     "implications": "Implication: Introduces the Discovery Engine as a methodology and conceptual platform for moving from document-centric literature to synthesized, structured knowledge repositories.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=The%20Discovery%20Engine%3A%20A%20Framework%20for%20AI-Driven%20Synthesis%20and%20Navigation%20of%20Scientific%20Knowledge%20Landscapes%0A%0AThe%20paper%20proposes%20LLM-driven%20distillation%20of%20scientific%20publications%20into%20source-linked%20knowledge%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025DiscoveryEngineAIDriven026.html",
+      "bluesky": "https://bsky.app/intent/compose?text=The%20Discovery%20Engine%3A%20A%20Framework%20for%20AI-Driven%20Synthesis%20and%20Navigation%20of%20Scientific%20Knowledge%20Landscapes%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025DiscoveryEngineAIDriven026.html%0A%0A%23Computational%20%23DiscoveryEngine%20%23ScientificKnowledgeSynthesis%20%23LLMDrivenDistillation",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025DiscoveryEngineAIDriven026.html",
-      "x": "https://twitter.com/intent/tweet?text=The%20Discovery%20Engine%3A%20A%20Framework%20for%20AI-Driven%20Synthesis%20and%20Navigation%20of%20Scientific%20Knowledge%20Landscapes%0A%0AThe%20paper%20proposes%20LLM-driven%20distillation%20of%20scientific%20publications%20into%20source-linked%20knowledge%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025DiscoveryEngineAIDriven026.html"
+      "x": "https://twitter.com/intent/tweet?text=The%20Discovery%20Engine%3A%20A%20Framework%20for%20AI-Driven%20Synthesis%20and%20Navigation%20of%20Scientific%20Knowledge%20Landscapes%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025DiscoveryEngineAIDriven026.html%0A%0A%23Computational%20%23DiscoveryEngine%20%23ScientificKnowledgeSynthesis%20%23LLMDrivenDistillation"
     },
     "platforms": {
-      "bluesky": "The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes\n\nThe paper proposes LLM-driven distillation of scientific publications into source-linked knowledge…\n\nhttps://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html",
-      "linkedin": "The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes\n\nThe paper proposes LLM-driven distillation of scientific publications into source-linked knowledge artifacts, encoding them in a Conceptual Tensor and exposing graph or semantic-space views for AI-assisted exploration, gap identification, and hypothesis/design generation.\n\nImplication: Introduces the Discovery Engine as a methodology and conceptual platform for moving from document-centric literature to synthesized, structured knowledge repositories.\n\nPaper: https://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html",
+      "bluesky": "The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes\n\nhttps://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html\n\n#Computational #DiscoveryEngine #ScientificKnowledgeSynthesis #LLMDrivenDistillation",
+      "linkedin": "The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes\n\nThe paper proposes LLM-driven distillation of scientific publications into source-linked knowledge artifacts, encoding them in a Conceptual Tensor and exposing graph or semantic-space views for AI-assisted exploration, gap identification, and hypothesis/design generation.\n\nImplication: Introduces the Discovery Engine as a methodology and conceptual platform for moving from document-centric literature to synthesized, structured knowledge repositories.\n\nPaper: https://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html\n\n#Computational #DiscoveryEngine #ScientificKnowledgeSynthesis #LLMDrivenDistillation",
       "mastodon": "The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes\n\nThe paper proposes LLM-driven distillation of scientific publications into source-linked knowledge artifacts, encoding them in a Conceptual Tensor and exposing graph or semantic-space views for AI-assisted exploration, gap identification, and hypothesis/design generation.\n\nPaper: https://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html",
-      "x": "The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes\n\nThe paper proposes LLM-driven distillation of scientific publications into…\n\nhttps://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html"
+      "x": "The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes\n\nhttps://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html\n\n#Computational #DiscoveryEngine #ScientificKnowledgeSynthesis #LLMDrivenDistillation"
     },
     "post": "The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes\n\nThe paper proposes LLM-driven distillation of scientific publications into source-linked knowledge artifacts, encoding them in a Conceptual Tensor and exposing graph or semantic-space views for AI-assisted exploration, gap identification, and hypothesis/design generation.\n\nImplication: Introduces the Discovery Engine as a methodology and conceptual platform for moving from document-centric literature to synthesized, structured knowledge repositories.\n\nPaper: https://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html",
-    "short_post": "The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes\n\nThe paper proposes LLM-driven distillation of scientific publications into source-linked knowledge…\n\nhttps://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html",
+    "short_post": "The Discovery Engine: A Framework for AI-Driven Synthesis and Navigation of Scientific Knowledge Landscapes\n\nhttps://danielarifriedman.com/works/Friedman2025DiscoveryEngineAIDriven026.html\n\n#Computational #DiscoveryEngine #ScientificKnowledgeSynthesis #LLMDrivenDistillation",
     "summary": "The paper proposes LLM-driven distillation of scientific publications into source-linked knowledge artifacts, encoding them in a Conceptual Tensor and exposing graph or semantic-space views for AI-assisted exploration, gap identification, and hypothesis/design generation."
   },
   "structured": {

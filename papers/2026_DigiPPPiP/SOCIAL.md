@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPe
 Code: https://github.com/docxology/Digi-PPPiP
 ```
 
+## Platform drafts
+
+### Bluesky · 256 characters
+
+~~~text
+DigiPPPiP: Digital Partner Pen Play in Parallel
+
+https://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html
+
+https://github.com/docxology/Digi-PPPiP
+
+#CognitiveSecurity #PartnerPenPlayInParallel #ActiveInference #InterBrainSynchrony
+~~~
+
+### Mastodon · 495 characters
+
+~~~text
+DigiPPPiP: Digital Partner Pen Play in Parallel
+
+DigiPPPiP extends Partner Pen Play in Parallel (PPPiP) from a co-present paper practice into a reproducible framework for cyberphysical, remote, semisynchronous, asynchronous, accessible, and place-responsive dyadic drawing.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html
+
+Code: https://github.com/docxology/Digi-PPPiP
+
+#CognitiveSecurity #PartnerPenPlayInParallel #ActiveInference #InterBrainSynchrony
+~~~
+
+### LinkedIn · 1498 characters
+
+~~~text
+DigiPPPiP: Digital Partner Pen Play in Parallel
+
+DigiPPPiP extends Partner Pen Play in Parallel (PPPiP) from a co-present paper practice into a reproducible framework for cyberphysical, remote, semisynchronous, asynchronous, accessible, and place-responsive dyadic drawing. The framework is positioned within collaborative-work studies of shared drawing surfaces, cyber-physical-social systems, mediated embodiment and presence, digital intimacy technologies, and cautious hyperscanning methodology. The manuscript translates the project brief into a modular research artifact: 9 temporal-spatial modalities, 13 evidence dimensions, 6 planned outcome measures, and 39 conceptual figures are generated or registered by the project code rather than hand-maintained prose. The computational layer is explicitly illustrative, not empirical: the active-inference, inter-brain-synchrony, Forman-Ricci, narrative-information, source-quality, accessibility, and neuroergonomic outputs are deterministic conceptual models designed to make theoretical commitments inspectable.
+
+Implication: The authors identify a modest irreducible design kernel: two partners, a shared mark field, perceptible agency traces, a temporal relation among contributions, and consentful persistence control.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html
+
+Code: https://github.com/docxology/Digi-PPPiP
+
+#CognitiveSecurity #PartnerPenPlayInParallel #ActiveInference #InterBrainSynchrony
+~~~
+
+### X · 256 characters
+
+~~~text
+DigiPPPiP: Digital Partner Pen Play in Parallel
+
+https://danielarifriedman.com/works/Friedman2026DigiPPPiPDigitalPartnerPen209.html
+
+https://github.com/docxology/Digi-PPPiP
+
+#CognitiveSecurity #PartnerPenPlayInParallel #ActiveInference #InterBrainSynchrony
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #PartnerPenPlayInParallel #ActiveInference #InterBrainSynchrony
+
 ## Alt text
 
 - `papers/2026_DigiPPPiP/images/cover.webp` — Cover page of DigiPPPiP: Digital Partner Pen Play in Parallel
@@ -29,10 +89,10 @@ Code: https://github.com/docxology/Digi-PPPiP
 
 ## Images
 
-- `papers/2026_DigiPPPiP/images/cover.webp` — Cover page
-- `papers/2026_DigiPPPiP/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_DigiPPPiP/images/highlight-2.webp` — Page screenshot · page 29
-- `papers/2026_DigiPPPiP/images/highlight-3.webp` — Page screenshot · page 58
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_DigiPPPiP/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_DigiPPPiP/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 29](https://github.com/docxology/docxology/blob/main/papers/2026_DigiPPPiP/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 58](https://github.com/docxology/docxology/blob/main/papers/2026_DigiPPPiP/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

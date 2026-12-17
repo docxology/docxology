@@ -18,13 +18,69 @@ Implication: Proposes that knowledge is learning in time from sequences of obser
 Paper: https://danielarifriedman.com/works/Friedman2025Time017.html
 ```
 
+## Platform drafts
+
+### Bluesky · 223 characters
+
+~~~text
+On Time
+
+This work explores the interplay between knowledge and wisdom as dynamic processes within the passage of time.
+
+https://danielarifriedman.com/works/Friedman2025Time017.html
+
+#ArtSynergetics #Knowledge #Wisdom #Time
+~~~
+
+### Mastodon · 376 characters
+
+~~~text
+On Time
+
+This work explores the interplay between knowledge and wisdom as dynamic processes within the passage of time. Knowledge is framed as learning in time—sequentially accumulating observations—and learning from time, discerning causal patterns and tendencies.
+
+Paper: https://danielarifriedman.com/works/Friedman2025Time017.html
+
+#ArtSynergetics #Knowledge #Wisdom #Time
+~~~
+
+### LinkedIn · 864 characters
+
+~~~text
+On Time
+
+This work explores the interplay between knowledge and wisdom as dynamic processes within the passage of time. Knowledge is framed as learning in time—sequentially accumulating observations—and learning from time, discerning causal patterns and tendencies. Wisdom, conversely, is presented as learning from time—metacognitive reflection on sequences of sequences—and learning in time, embracing the immediacy of perspective and timing. Together, these dualities form a tetralemma: a unified framework where knowledge and wisdom intersect across temporal dimensions.
+
+Implication: Proposes that knowledge is learning in time from sequences of observations, while wisdom is learning from time, from sequences of observed sequences as time passes.
+
+Paper: https://danielarifriedman.com/works/Friedman2025Time017.html
+
+#ArtSynergetics #Knowledge #Wisdom #Time
+~~~
+
+### X · 223 characters
+
+~~~text
+On Time
+
+This work explores the interplay between knowledge and wisdom as dynamic processes within the passage of time.
+
+https://danielarifriedman.com/works/Friedman2025Time017.html
+
+#ArtSynergetics #Knowledge #Wisdom #Time
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics #Knowledge #Wisdom #Time
+
 ## Alt text
 
 - `papers/2025_OnTime/images/cover.webp` — Cover page of On Time
 
 ## Images
 
-- `papers/2025_OnTime/images/cover.webp` — Cover page
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_OnTime/images/cover.webp) — cover.webp
 
 ## Structured
 

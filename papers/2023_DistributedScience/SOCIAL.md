@@ -18,21 +18,73 @@ Implication: The authors claim science can be described as a higher-level ensemb
 Paper: https://danielarifriedman.com/works/Friedman2023DistributedScienceScientificProcess053.html
 ```
 
+## Platform drafts
+
+### Bluesky · 280 characters
+
+~~~text
+Distributed Science - The Scientific Process as Multi-Scale Active Inference
+
+The scientific process plays out in a multi-scale system comprising subsystems, each with their own dynamics.
+
+https://danielarifriedman.com/works/Friedman2023DistributedScienceScientificProcess053.html
+~~~
+
+### Mastodon · 371 characters
+
+~~~text
+Distributed Science - The Scientific Process as Multi-Scale Active Inference
+
+The scientific process plays out in a multi-scale system comprising subsystems, each with their own dynamics.
+
+Paper: https://danielarifriedman.com/works/Friedman2023DistributedScienceScientificProcess053.html
+
+#ActiveInference #DistributedScience #MultiScaleActiveInference #ScientificProcess
+~~~
+
+### LinkedIn · 532 characters
+
+~~~text
+Distributed Science - The Scientific Process as Multi-Scale Active Inference
+
+The scientific process plays out in a multi-scale system comprising subsystems, each with their own dynamics.
+
+Implication: The authors claim science can be described as a higher-level ensemble of Markov-blanketed systems that constrains and is constrained by its parts.
+
+Paper: https://danielarifriedman.com/works/Friedman2023DistributedScienceScientificProcess053.html
+
+#ActiveInference #DistributedScience #MultiScaleActiveInference #ScientificProcess
+~~~
+
+### X · 280 characters
+
+~~~text
+Distributed Science - The Scientific Process as Multi-Scale Active Inference
+
+The scientific process plays out in a multi-scale system comprising subsystems, each with their own dynamics.
+
+https://danielarifriedman.com/works/Friedman2023DistributedScienceScientificProcess053.html
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #DistributedScience #MultiScaleActiveInference #ScientificProcess
+
 ## Alt text
 
 - `papers/2023_DistributedScience/images/cover.webp` — Cover page of Distributed Science - The Scientific Process as Multi-Scale Active Inference
-- `papers/2023_DistributedScience/images/highlight-1.webp` — Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1
-- `papers/2023_DistributedScience/images/highlight-2.webp` — Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1
-- `papers/2023_DistributedScience/images/highlight-3.webp` — Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1
-- `papers/2023_DistributedScience/images/highlight-4.webp` — Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1
+- `papers/2023_DistributedScience/images/highlight-1.webp` — Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1 (image 1 of 4)
+- `papers/2023_DistributedScience/images/highlight-2.webp` — Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1 (image 2 of 4)
+- `papers/2023_DistributedScience/images/highlight-3.webp` — Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1 (image 3 of 4)
+- `papers/2023_DistributedScience/images/highlight-4.webp` — Figure from Distributed Science - The Scientific Process as Multi-Scale Active Inference, page 1 (image 4 of 4)
 
 ## Images
 
-- `papers/2023_DistributedScience/images/cover.webp` — Cover page
-- `papers/2023_DistributedScience/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2023_DistributedScience/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2023_DistributedScience/images/highlight-3.webp` — Highlight figure · page 1
-- `papers/2023_DistributedScience/images/highlight-4.webp` — Highlight figure · page 1
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_DistributedScience/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_DistributedScience/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_DistributedScience/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_DistributedScience/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2023_DistributedScience/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

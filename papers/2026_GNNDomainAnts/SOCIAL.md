@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainAnts268.html
 Code: https://github.com/ActiveInferenceInstitute/gnn-domain-ants
 ```
 
+## Platform drafts
+
+### Bluesky · 290 characters
+
+~~~text
+Contact reliability and adaptive allocation in simulated ant colonies
+
+Two simulated ant colony tasks test when workers benefit from weighing contacts by reliability or inspecting a route after a trail becomes obsolete.
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainAnts268.html
+~~~
+
+### Mastodon · 440 characters
+
+~~~text
+Contact reliability and adaptive allocation in simulated ant colonies
+
+Two simulated ant colony tasks test when workers benefit from weighing contacts by reliability or inspecting a route after a trail becomes obsolete.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainAnts268.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-ants
+
+#Entomology #GeneralizedNotationNotation #ActiveInference #Reproducibility
+~~~
+
+### LinkedIn · 594 characters
+
+~~~text
+Contact reliability and adaptive allocation in simulated ant colonies
+
+Two simulated ant colony tasks test when workers benefit from weighing contacts by reliability or inspecting a route after a trail becomes obsolete.
+
+Implication: Under stress, weighting contact marks by reliability saved 0.06072 task and movement cost units on average (paired standard error 0.00752).
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNDomainAnts268.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-ants
+
+#Entomology #GeneralizedNotationNotation #ActiveInference #Reproducibility
+~~~
+
+### X · 277 characters
+
+~~~text
+Contact reliability and adaptive allocation in simulated ant colonies
+
+https://danielarifriedman.com/works/Friedman2026GNNDomainAnts268.html
+
+https://github.com/ActiveInferenceInstitute/gnn-domain-ants
+
+#Entomology #GeneralizedNotationNotation #ActiveInference #Reproducibility
+~~~
+
+## Suggested hashtags
+
+#Entomology #GeneralizedNotationNotation #ActiveInference #Reproducibility
+
 ## Alt text
 
 - `papers/2026_GNNDomainAnts/images/cover.webp` — Cover page of Contact reliability and adaptive allocation in simulated ant colonies
@@ -29,10 +87,10 @@ Code: https://github.com/ActiveInferenceInstitute/gnn-domain-ants
 
 ## Images
 
-- `papers/2026_GNNDomainAnts/images/cover.webp` — Cover page
-- `papers/2026_GNNDomainAnts/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_GNNDomainAnts/images/highlight-2.webp` — Page screenshot · page 11
-- `papers/2026_GNNDomainAnts/images/highlight-3.webp` — Page screenshot · page 22
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAnts/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAnts/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAnts/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAnts/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

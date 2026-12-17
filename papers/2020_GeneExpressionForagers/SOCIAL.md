@@ -18,6 +18,58 @@ Implication: Forager brain gene expression patterns were more similar among nest
 Paper: https://danielarifriedman.com/works/Friedman2020GeneExpressionVariationBrains086.html
 ```
 
+## Platform drafts
+
+### Bluesky · 238 characters
+
+~~~text
+Gene expression variation in the brains of harvester ant foragers is associated with collective behavior
+
+https://danielarifriedman.com/works/Friedman2020GeneExpressionVariationBrains086.html
+
+#Entomology #GeneExpression #Foragers #RNASeq
+~~~
+
+### Mastodon · 378 characters
+
+~~~text
+Gene expression variation in the brains of harvester ant foragers is associated with collective behavior
+
+Natural selection on collective behavior acts on variation among colonies in behavior that is associated with reproductive success.
+
+Paper: https://danielarifriedman.com/works/Friedman2020GeneExpressionVariationBrains086.html
+
+#Entomology #GeneExpression #Foragers #RNASeq
+~~~
+
+### LinkedIn · 1107 characters
+
+~~~text
+Gene expression variation in the brains of harvester ant foragers is associated with collective behavior
+
+Natural selection on collective behavior acts on variation among colonies in behavior that is associated with reproductive success. In the red harvester ant (Pogonomyrmex barbatus), variation among colonies in the collective regulation of foraging in response to humidity is associated with colony reproductive success. We used RNA-seq to examine gene expression in the brains of foragers in a natural setting. We find that colonies differ in the expression of neurophysiologically-relevant genes in forager brains, and a fraction of these gene expression differences are associated with two colony traits: sensitivity of foraging activity to humidity, and forager brain dopamine to serotonin ratio.
+
+Implication: Forager brain gene expression patterns were more similar among nestmates than non-nestmates, with substantial variability within colonies as well.
+
+Paper: https://danielarifriedman.com/works/Friedman2020GeneExpressionVariationBrains086.html
+
+#Entomology #GeneExpression #Foragers #RNASeq
+~~~
+
+### X · 238 characters
+
+~~~text
+Gene expression variation in the brains of harvester ant foragers is associated with collective behavior
+
+https://danielarifriedman.com/works/Friedman2020GeneExpressionVariationBrains086.html
+
+#Entomology #GeneExpression #Foragers #RNASeq
+~~~
+
+## Suggested hashtags
+
+#Entomology #GeneExpression #Foragers #RNASeq
+
 ## Alt text
 
 - `papers/2020_GeneExpressionForagers/images/cover.webp` — Cover page of Gene expression variation in the brains of harvester ant foragers is associated with collective behavior
@@ -26,9 +78,9 @@ Paper: https://danielarifriedman.com/works/Friedman2020GeneExpressionVariationBr
 
 ## Images
 
-- `papers/2020_GeneExpressionForagers/images/cover.webp` — Cover page
-- `papers/2020_GeneExpressionForagers/images/highlight-1.webp` — Highlight figure · page 3
-- `papers/2020_GeneExpressionForagers/images/highlight-2.webp` — Highlight figure · page 5
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_GeneExpressionForagers/images/cover.webp) — cover.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2020_GeneExpressionForagers/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 5](https://github.com/docxology/docxology/blob/main/papers/2020_GeneExpressionForagers/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

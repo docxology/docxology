@@ -18,6 +18,58 @@ Implication: The paper argues Blake's 'doors' correspond to statistical (Markov-
 Paper: https://danielarifriedman.com/works/Friedman2026DoorsPerceptionAreThreshold007.html
 ```
 
+## Platform drafts
+
+### Bluesky · 212 characters
+
+~~~text
+The Doors of Perception are the Threshold of Prediction: Active Inference and William Blake's Theory of Seeing
+
+https://danielarifriedman.com/works/Friedman2026DoorsPerceptionAreThreshold007.html
+
+#ArtSynergetics
+~~~
+
+### Mastodon · 458 characters
+
+~~~text
+The Doors of Perception are the Threshold of Prediction: Active Inference and William Blake's Theory of Seeing
+
+Looking at the sun, William Blake saw an innumerable company of the heavenly host where Newton's heirs saw only a golden coin. "If the doors of perception were cleansed," Blake wrote, "every thing would appear to man as it is: infinite."
+
+Paper: https://danielarifriedman.com/works/Friedman2026DoorsPerceptionAreThreshold007.html
+
+#ArtSynergetics
+~~~
+
+### LinkedIn · 1231 characters
+
+~~~text
+The Doors of Perception are the Threshold of Prediction: Active Inference and William Blake's Theory of Seeing
+
+Looking at the sun, William Blake saw an innumerable company of the heavenly host where Newton's heirs saw only a golden coin. "If the doors of perception were cleansed," Blake wrote, "every thing would appear to man as it is: infinite." This paper argues that Blake's prophetic vocabulary, far from being merely poetic, constitutes an anticipatory phenomenological insight into the cognitive architecture that Active Inference now formalizes mathematically. Blake's "doors" are statistical boundaries separating self from world; his "Newton's sleep" is the pathology of rigid priors crushing sensory evidence; his "fourfold vision" maps onto hierarchical precision-weighting across processing depths; his insistence that "Imagination is the Human Existence itself" anticipates the insight that selfhood is constituted by the generative model.
+
+Implication: The paper argues Blake's 'doors' correspond to statistical (Markov-blanket) boundaries and 'Newton's sleep' to rigid priors overriding sensory evidence.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DoorsPerceptionAreThreshold007.html
+
+#ArtSynergetics
+~~~
+
+### X · 212 characters
+
+~~~text
+The Doors of Perception are the Threshold of Prediction: Active Inference and William Blake's Theory of Seeing
+
+https://danielarifriedman.com/works/Friedman2026DoorsPerceptionAreThreshold007.html
+
+#ArtSynergetics
+~~~
+
+## Suggested hashtags
+
+#ArtSynergetics
+
 ## Alt text
 
 - `papers/2026_DoorsOfPerception/images/cover.webp` — Cover page of The Doors of Perception are the Threshold of Prediction: Active Inference and William Blake's Theory of Seeing
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2026DoorsPerceptionAreThresho
 
 ## Images
 
-- `papers/2026_DoorsOfPerception/images/cover.webp` — Cover page
-- `papers/2026_DoorsOfPerception/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_DoorsOfPerception/images/highlight-2.webp` — Highlight figure · page 19
-- `papers/2026_DoorsOfPerception/images/highlight-3.webp` — Highlight figure · page 23
-- `papers/2026_DoorsOfPerception/images/highlight-4.webp` — Highlight figure · page 26
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_DoorsOfPerception/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_DoorsOfPerception/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 19](https://github.com/docxology/docxology/blob/main/papers/2026_DoorsOfPerception/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 23](https://github.com/docxology/docxology/blob/main/papers/2026_DoorsOfPerception/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 26](https://github.com/docxology/docxology/blob/main/papers/2026_DoorsOfPerception/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

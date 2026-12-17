@@ -20,6 +20,64 @@ Paper: https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesC
 Code: https://github.com/docxology/CallSigner
 ```
 
+## Platform drafts
+
+### Bluesky · 231 characters
+
+~~~text
+Portable Record References with CallSigner
+
+https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html
+
+https://github.com/docxology/CallSigner
+
+#Computational #IdentityCodes #HMAC #RegistryIntegrity
+~~~
+
+### Mastodon · 495 characters
+
+~~~text
+Portable Record References with CallSigner
+
+CallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project snapshots. A code carries the scoped value and a public transcription checksum; decoding establishes canonical syntax and the public checksum only.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html
+
+Code: https://github.com/docxology/CallSigner
+~~~
+
+### LinkedIn · 1129 characters
+
+~~~text
+Portable Record References with CallSigner
+
+CallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project snapshots. A code carries the scoped value and a public transcription checksum; decoding establishes canonical syntax and the public checksum only. A registry checked against an expected SHA-256 digest maps the value back to a UUID and callsign, and a matching project graph adds the typed record and its outgoing links. A portfolio compares one ordered envelope set across several selected file pairs at a single instant and writes a byte-verifiable JSON and PNG export; standalone example projects and their replays ship with the package and its supplements.
+
+Implication: Table-driven lookup and two-symbol checksum validation cut envelope decoding latency from 13.9 us to 5.0 us with identical outputs and error behavior.
+
+Paper: https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html
+
+Code: https://github.com/docxology/CallSigner
+
+#Computational #IdentityCodes #HMAC #RegistryIntegrity
+~~~
+
+### X · 231 characters
+
+~~~text
+Portable Record References with CallSigner
+
+https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html
+
+https://github.com/docxology/CallSigner
+
+#Computational #IdentityCodes #HMAC #RegistryIntegrity
+~~~
+
+## Suggested hashtags
+
+#Computational #IdentityCodes #HMAC #RegistryIntegrity
+
 ## Alt text
 
 - `papers/2026_CallSigner/images/cover.webp` — Cover page of Portable Record References with CallSigner
@@ -29,10 +87,10 @@ Code: https://github.com/docxology/CallSigner
 
 ## Images
 
-- `papers/2026_CallSigner/images/cover.webp` — Cover page
-- `papers/2026_CallSigner/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_CallSigner/images/highlight-2.webp` — Page screenshot · page 32
-- `papers/2026_CallSigner/images/highlight-3.webp` — Page screenshot · page 64
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_CallSigner/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_CallSigner/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 32](https://github.com/docxology/docxology/blob/main/papers/2026_CallSigner/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 64](https://github.com/docxology/docxology/blob/main/papers/2026_CallSigner/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

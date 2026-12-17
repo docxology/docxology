@@ -2,6 +2,4 @@ SynthOBS & FractiSynth: A Golden-Ratio OBS Broadcast Console and Native Transduc
 
 A tested Python reference engine, native libobs plugin, and obspython bridge for a telemetry-driven broadcast console. Includes deterministic figures, a versioned live OBS evidence bundle, fail-closed telemetry contracts, and a research-grade technical design manuscript. 1217 tests passing, 96.09% coverage on src/synthobs. This version replaces the PDF with one that carries its own DOI on the cover/citation page (the v1 PDF referenced the DOI only externally).
 
-The paper's stated implications are documented in the linked work.
-
 Paper: https://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html

@@ -18,6 +18,58 @@ Implication: The authors conclude that ongoing feedback-driven recalibration, cl
 Paper: https://danielarifriedman.com/works/Friedman2020FacilitatorSCatechism114.html
 ```
 
+## Platform drafts
+
+### Bluesky · 273 characters
+
+~~~text
+The Facilitator's Catechism
+
+This paper discusses the origins and evolution of Operations Orders from antiquity to modern times and the impact of Operations Orders on organizational sensemaking.
+
+https://danielarifriedman.com/works/Friedman2020FacilitatorSCatechism114.html
+~~~
+
+### Mastodon · 342 characters
+
+~~~text
+The Facilitator's Catechism
+
+This paper discusses the origins and evolution of Operations Orders from antiquity to modern times and the impact of Operations Orders on organizational sensemaking.
+
+Paper: https://danielarifriedman.com/works/Friedman2020FacilitatorSCatechism114.html
+
+#CognitiveSecurity #OPORD #OperationsOrders #MilitaryHistory
+~~~
+
+### LinkedIn · 1055 characters
+
+~~~text
+The Facilitator's Catechism
+
+This paper discusses the origins and evolution of Operations Orders from antiquity to modern times and the impact of Operations Orders on organizational sensemaking. Perspectives from Complexity Science, Organizational Psychology, High Reliability Organizations, Memetics, Logistics, Knowledge Management Systems, and Active Inference frame historical, contemporary, and future requirements and constraints. Traditional military operations orders and civilian counterparts are compared in context; survivability, limitations of existing formats, and facilitator needs inform a proposed operations order format—the Facilitator's Catechism.
+
+Implication: The authors conclude that ongoing feedback-driven recalibration, clear alignment on values/narrative/goals/identity, and high-quality distributed sensemaking are critical to HRO success and enhanced by a well-formatted OPORD.
+
+Paper: https://danielarifriedman.com/works/Friedman2020FacilitatorSCatechism114.html
+
+#CognitiveSecurity #OPORD #OperationsOrders #MilitaryHistory
+~~~
+
+### X · 273 characters
+
+~~~text
+The Facilitator's Catechism
+
+This paper discusses the origins and evolution of Operations Orders from antiquity to modern times and the impact of Operations Orders on organizational sensemaking.
+
+https://danielarifriedman.com/works/Friedman2020FacilitatorSCatechism114.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #OPORD #OperationsOrders #MilitaryHistory
+
 ## Alt text
 
 - `papers/2020_FacilitatorsCatechism/images/cover.webp` — Cover page of The Facilitator's Catechism
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2020FacilitatorSCatechism114.
 
 ## Images
 
-- `papers/2020_FacilitatorsCatechism/images/cover.webp` — Cover page
-- `papers/2020_FacilitatorsCatechism/images/highlight-1.webp` — Highlight figure · page 4
-- `papers/2020_FacilitatorsCatechism/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2020_FacilitatorsCatechism/images/highlight-3.webp` — Highlight figure · page 8
-- `papers/2020_FacilitatorsCatechism/images/highlight-4.webp` — Highlight figure · page 9
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2020_FacilitatorsCatechism/images/cover.webp) — cover.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2020_FacilitatorsCatechism/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2020_FacilitatorsCatechism/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2020_FacilitatorsCatechism/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2020_FacilitatorsCatechism/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -20,21 +20,77 @@ Paper: https://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSyn
 Code: https://github.com/docxology/template_search_project
 ```
 
+## Platform drafts
+
+### Bluesky · 246 characters
+
+~~~text
+Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference
+
+https://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html
+
+https://github.com/docxology/template_search_project
+~~~
+
+### Mastodon · 453 characters
+
+~~~text
+Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference
+
+This paper documents template_search_project, the literature-search exemplar shipped with the Research Project Template.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html
+
+Code: https://github.com/docxology/template_search_project
+
+#Computational #LiteratureSearch #AutomatedReferenceManagement #BibTeX
+~~~
+
+### LinkedIn · 1278 characters
+
+~~~text
+Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference
+
+This paper documents template_search_project, the literature-search exemplar shipped with the Research Project Template. The project demonstrates two configurable, reproducible pipelines sharing the same configuration file and the same infrastructure/search/ + infrastructure/reference/ modules. The standard pipeline (scripts/run_search_pipeline.py) handles a single SearchQuery end-to-end. The deep-search pipeline (scripts/run_deep_search.py, see ) fans out across a list of keywords (each capped at 100 papers per keyword from deep_search.max_results_per_keyword in manuscript/config.yaml), fully enriches every paper with its abstract and PDF fulltext, and (optionally) uses the local LLM to write a multi-section reading note for every paper.
+
+Implication: In the reported run, the query "reproducible research optimization" against the local backend returned 6 deduplicated papers (4 with a DOI, 6 with an abstract) and no backend errors.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html
+
+Code: https://github.com/docxology/template_search_project
+
+#Computational #LiteratureSearch #AutomatedReferenceManagement #BibTeX
+~~~
+
+### X · 246 characters
+
+~~~text
+Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference
+
+https://danielarifriedman.com/works/Friedman2026ReproducibleLiteratureSynthesisInfrastructure187.html
+
+https://github.com/docxology/template_search_project
+~~~
+
+## Suggested hashtags
+
+#Computational #LiteratureSearch #AutomatedReferenceManagement #BibTeX
+
 ## Alt text
 
 - `papers/2026_ReproducibleLiteratureSynthesis/images/cover.webp` — Cover page of Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference
 - `papers/2026_ReproducibleLiteratureSynthesis/images/highlight-1.webp` — Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 7
-- `papers/2026_ReproducibleLiteratureSynthesis/images/highlight-2.webp` — Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 8
-- `papers/2026_ReproducibleLiteratureSynthesis/images/highlight-3.webp` — Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 8
+- `papers/2026_ReproducibleLiteratureSynthesis/images/highlight-2.webp` — Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 8 (image 1 of 2)
+- `papers/2026_ReproducibleLiteratureSynthesis/images/highlight-3.webp` — Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 8 (image 2 of 2)
 - `papers/2026_ReproducibleLiteratureSynthesis/images/highlight-4.webp` — Figure from Reproducible Literature Synthesis with infrastructure/search and infrastructure/reference, page 12
 
 ## Images
 
-- `papers/2026_ReproducibleLiteratureSynthesis/images/cover.webp` — Cover page
-- `papers/2026_ReproducibleLiteratureSynthesis/images/highlight-1.webp` — Highlight figure · page 7
-- `papers/2026_ReproducibleLiteratureSynthesis/images/highlight-2.webp` — Highlight figure · page 8
-- `papers/2026_ReproducibleLiteratureSynthesis/images/highlight-3.webp` — Highlight figure · page 8
-- `papers/2026_ReproducibleLiteratureSynthesis/images/highlight-4.webp` — Highlight figure · page 12
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ReproducibleLiteratureSynthesis/images/cover.webp) — cover.webp
+- [Highlight figure · page 7](https://github.com/docxology/docxology/blob/main/papers/2026_ReproducibleLiteratureSynthesis/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_ReproducibleLiteratureSynthesis/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2026_ReproducibleLiteratureSynthesis/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 12](https://github.com/docxology/docxology/blob/main/papers/2026_ReproducibleLiteratureSynthesis/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -63,7 +63,7 @@ WORK_COVERS_MANIFEST = "data/work-covers-manifest.json"
 WORK_FIGURES_MANIFEST = "data/work-figures-manifest.json"
 
 _PAGE_OR_FIGURE_RE = re.compile(r"(?:page|fig(?:ure)?)[\s_-]*\d+", re.I)
-_SOURCE_PAGE_RE = re.compile(r"(?:page|fig(?:ure)?)[\s_-]*(\d+)", re.I)
+_SOURCE_PAGE_RE = re.compile(r"page[\s_-]*(\d+)", re.I)
 _GENERATED_IMAGE_RE = re.compile(r"(?:cover|highlight-\d+)\.webp", re.I)
 
 
@@ -711,6 +711,9 @@ def _fallback_highlights(
             break
         if not isinstance(thumb, dict):
             continue
+        # A gallery thumbnail of our own output is not a source figure.
+        if _GENERATED_IMAGE_RE.fullmatch(Path(str(thumb.get("source", ""))).name):
+            continue
         relative = thumb.get("path")
         source = _repo_input_file(root, relative)
         if source is None:
@@ -796,6 +799,14 @@ def _manifest_bytes(
     pdf_rel: str | None,
     images: list[MediaImage],
 ) -> tuple[dict[str, object], bytes]:
+    # Distinguish several extracts from one page without assigning figure numbers.
+    by_alt: dict[str, list[MediaImage]] = {}
+    for image in images:
+        by_alt.setdefault(str(image.entry["alt"]), []).append(image)
+    for alt, group in by_alt.items():
+        if len(group) > 1:
+            for index, image in enumerate(group, 1):
+                image.entry["alt"] = f"{alt} (image {index} of {len(group)})"
     body: dict[str, object] = {
         "folder": paper_folder_rel(folder),
         "citation_key": citation_key,

@@ -18,6 +18,56 @@ Implication: The editorial highlights that Topitzhofer et al.'s pollen pipeline 
 Paper: https://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAgeVideo055.html
 ```
 
+## Platform drafts
+
+### Bluesky · 236 characters
+
+~~~text
+Experimental Entomology in the Age of Video
+
+Entomology, the science of insects, has developed over thousands of years of human–insect interactions.
+
+https://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAgeVideo055.html
+~~~
+
+### Mastodon · 445 characters
+
+~~~text
+Experimental Entomology in the Age of Video
+
+Entomology, the science of insects, has developed over thousands of years of human–insect interactions. As insects exist across essentially all terrestrial surfaces and play various critical ecological roles, theoretical and applied entomology are central research domains for the 21st century and beyond.
+
+Paper: https://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAgeVideo055.html
+~~~
+
+### LinkedIn · 1080 characters
+
+~~~text
+Experimental Entomology in the Age of Video
+
+Entomology, the science of insects, has developed over thousands of years of human–insect interactions. As insects exist across essentially all terrestrial surfaces and play various critical ecological roles, theoretical and applied entomology are central research domains for the 21st century and beyond. Recent technological developments, including international accessibility to transparent video creation, are transforming social processes of education, research, and governance. This editorial summarizes the protocols associated with modern entomology and aims to communicate recent methodological developments in entomology in order to facilitate their adoption.
+
+Implication: The editorial highlights that Topitzhofer et al.'s pollen pipeline relies on passive mesh collection and low-cost visual identification rather than electron microscopy or metabarcoding.
+
+Paper: https://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAgeVideo055.html
+
+#Entomology #ExperimentalEntomology #Protocols #LeafCuttingAntRearing
+~~~
+
+### X · 236 characters
+
+~~~text
+Experimental Entomology in the Age of Video
+
+Entomology, the science of insects, has developed over thousands of years of human–insect interactions.
+
+https://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAgeVideo055.html
+~~~
+
+## Suggested hashtags
+
+#Entomology #ExperimentalEntomology #Protocols #LeafCuttingAntRearing
+
 ## Alt text
 
 - `papers/2023_VideoEntomology/images/cover.webp` — Cover page of Experimental Entomology in the Age of Video
@@ -26,9 +76,9 @@ Paper: https://danielarifriedman.com/works/Friedman2023ExperimentalEntomologyAge
 
 ## Images
 
-- `papers/2023_VideoEntomology/images/cover.webp` — Cover page
-- `papers/2023_VideoEntomology/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2023_VideoEntomology/images/highlight-2.webp` — Page screenshot · page 4
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_VideoEntomology/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2023_VideoEntomology/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 4](https://github.com/docxology/docxology/blob/main/papers/2023_VideoEntomology/images/highlight-2.webp) — highlight-2.webp
 
 ## Structured
 

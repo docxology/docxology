@@ -18,6 +18,58 @@ Implication: The author reports a preliminary impression that attentional push m
 Paper: https://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence134.html
 ```
 
+## Platform drafts
+
+### Bluesky · 172 characters
+
+~~~text
+Push and Pull: A priming sequence
+
+https://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence134.html
+
+#ActiveInference #Attention #PushPull #EmbodiedCognition
+~~~
+
+### Mastodon · 414 characters
+
+~~~text
+Push and Pull: A priming sequence
+
+The primary objectives of this Push and Pull document are to explore the decoupling of cognitive ( covert, attentional) and bodily ( overt ) behaviors, and to provide a sequence of hands-on computer exercises for further exploration.
+
+Paper: https://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence134.html
+
+#ActiveInference #Attention #PushPull #EmbodiedCognition
+~~~
+
+### LinkedIn · 963 characters
+
+~~~text
+Push and Pull: A priming sequence
+
+The primary objectives of this Push and Pull document are to explore the decoupling of cognitive ( covert, attentional) and bodily ( overt ) behaviors, and to provide a sequence of hands-on computer exercises for further exploration. The priming sequence of exercises is presented to inform an individual’s understanding of how their attention interacts with computer use movements, such as controlling the on-screen cursor with mouse, touchpad, or eye movements. What is presented here is only an initial sequence to complement other and future development of “hand-I” uncouplings, in principle and in practice.
+
+Implication: The author reports a preliminary impression that attentional push movements are faster and carry lower cognitive burden than goal-oriented pull strategies.
+
+Paper: https://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence134.html
+
+#ActiveInference #Attention #PushPull #EmbodiedCognition
+~~~
+
+### X · 172 characters
+
+~~~text
+Push and Pull: A priming sequence
+
+https://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence134.html
+
+#ActiveInference #Attention #PushPull #EmbodiedCognition
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #Attention #PushPull #EmbodiedCognition
+
 ## Alt text
 
 - `papers/2024_PushPull/images/cover.webp` — Cover page of Push and Pull: A priming sequence
@@ -25,8 +77,8 @@ Paper: https://danielarifriedman.com/works/Friedman2024PushPullPrimingSequence13
 
 ## Images
 
-- `papers/2024_PushPull/images/cover.webp` — Cover page
-- `papers/2024_PushPull/images/highlight-1.webp` — Highlight figure · page 2
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_PushPull/images/cover.webp) — cover.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2024_PushPull/images/highlight-1.webp) — highlight-1.webp
 
 ## Structured
 

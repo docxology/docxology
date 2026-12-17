@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingS
 Code: https://github.com/docxology/agentic_os_security
 ```
 
+## Platform drafts
+
+### Bluesky · 264 characters
+
+~~~text
+Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security
+
+https://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html
+
+https://github.com/docxology/agentic_os_security
+~~~
+
+### Mastodon · 499 characters
+
+~~~text
+Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security
+
+AI agents now hold genuine system authority: they execute code, touch credentials, open network egress, parse hostile documents, and in many deployments initiate or approve changes to the very infrastructure they run on.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html
+
+Code: https://github.com/docxology/agentic_os_security
+~~~
+
+### LinkedIn · 1373 characters
+
+~~~text
+Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security
+
+AI agents now hold genuine system authority: they execute code, touch credentials, open network egress, parse hostile documents, and in many deployments initiate or approve changes to the very infrastructure they run on. This review, dated 2026-09-10, examines what that shift does to operating-system security. The primary scenario is a technically capable operator whose workstation faces both **exploitation** — an attacker compromising a browser, parser, dependency, or agent tool and then crossing a boundary — and **authorized misuse** — an attacker persuading an agent to use its existing, legitimate access to exfiltrate secrets or authorize consequential actions. The second path requires no kernel exploit at all, which reframes the evaluation: the axis of analysis is the authority a component already holds, not merely the difficulty of exploiting it.
+
+Implication: The review argues that delegated legitimate authority, not exploit difficulty, should be the primary evaluation axis for agent-bearing systems.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html
+
+Code: https://github.com/docxology/agentic_os_security
+
+#Computational #AgenticSecurity #OperatingSystems #Compartmentalization
+~~~
+
+### X · 264 characters
+
+~~~text
+Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security
+
+https://danielarifriedman.com/works/Friedman2026AgenticSecurityOperatingSystems218.html
+
+https://github.com/docxology/agentic_os_security
+~~~
+
+## Suggested hashtags
+
+#Computational #AgenticSecurity #OperatingSystems #Compartmentalization
+
 ## Alt text
 
 - `papers/2026_AgenticSecurityOperating/images/cover.webp` — Cover page of Agentic Security and Operating Systems: A Deep Review and Prospectus of OpSec, Cognitive Security, and Agentic Cyber Security
@@ -30,11 +84,11 @@ Code: https://github.com/docxology/agentic_os_security
 
 ## Images
 
-- `papers/2026_AgenticSecurityOperating/images/cover.webp` — Cover page
-- `papers/2026_AgenticSecurityOperating/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_AgenticSecurityOperating/images/highlight-2.webp` — Highlight figure · page 10
-- `papers/2026_AgenticSecurityOperating/images/highlight-3.webp` — Highlight figure · page 11
-- `papers/2026_AgenticSecurityOperating/images/highlight-4.webp` — Highlight figure · page 15
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_AgenticSecurityOperating/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_AgenticSecurityOperating/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 10](https://github.com/docxology/docxology/blob/main/papers/2026_AgenticSecurityOperating/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_AgenticSecurityOperating/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_AgenticSecurityOperating/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

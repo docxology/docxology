@@ -11,12 +11,64 @@
 ```text
 Transcript of Chris Fields, "Physics as Information Processing" course in 2023
 
-Transcript of Chris Fields, "Physics as Information Processing" course in 2023 is a Course in the Media & Teaching domain. Transcript compilation (Version 1.0, 2023-05-18; 167 pages) of Chris Fields's 2023 course "Physics as Information Processing" hosted by the Active Inference Institute, with course materials indexed in the Active Inference Journal repository.
+Transcript compilation (Version 1.0, 2023-05-18; 167 pages) of Chris Fields's 2023 course "Physics as Information Processing" hosted by the Active Inference Institute, with course materials indexed in the Active Inference Journal repository.
 
 Implication: The compilation captures 12 sessions across 167 pages covering Historical Perspective, Why Quantum Physics? Quantum Reference Frames, Communicating Observers, Spacetime, and Biology.
 
 Paper: https://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html
 ```
+
+## Platform drafts
+
+### Bluesky · 211 characters
+
+~~~text
+Transcript of Chris Fields, "Physics as Information Processing" course in 2023
+
+https://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html
+
+#MediaTeaching #Quantum #Information #Physics
+~~~
+
+### Mastodon · 461 characters
+
+~~~text
+Transcript of Chris Fields, "Physics as Information Processing" course in 2023
+
+Transcript compilation (Version 1.0, 2023-05-18; 167 pages) of Chris Fields's 2023 course "Physics as Information Processing" hosted by the Active Inference Institute, with course materials indexed in the Active Inference Journal repository.
+
+Paper: https://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html
+
+#MediaTeaching #Quantum #Information #Physics
+~~~
+
+### LinkedIn · 658 characters
+
+~~~text
+Transcript of Chris Fields, "Physics as Information Processing" course in 2023
+
+Transcript compilation (Version 1.0, 2023-05-18; 167 pages) of Chris Fields's 2023 course "Physics as Information Processing" hosted by the Active Inference Institute, with course materials indexed in the Active Inference Journal repository.
+
+Implication: The compilation captures 12 sessions across 167 pages covering Historical Perspective, Why Quantum Physics? Quantum Reference Frames, Communicating Observers, Spacetime, and Biology.
+
+Paper: https://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html
+
+#MediaTeaching #Quantum #Information #Physics
+~~~
+
+### X · 211 characters
+
+~~~text
+Transcript of Chris Fields, "Physics as Information Processing" course in 2023
+
+https://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html
+
+#MediaTeaching #Quantum #Information #Physics
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching #Quantum #Information #Physics
 
 ## Alt text
 
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhys
 
 ## Images
 
-- `papers/2023_TranscriptPhysicsInformationProcessing/images/cover.webp` — Cover page
-- `papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-1.webp` — Highlight figure · page 19
-- `papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-2.webp` — Highlight figure · page 129
-- `papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-3.webp` — Highlight figure · page 131
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_TranscriptPhysicsInformationProcessing/images/cover.webp) — cover.webp
+- [Highlight figure · page 19](https://github.com/docxology/docxology/blob/main/papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 129](https://github.com/docxology/docxology/blob/main/papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 131](https://github.com/docxology/docxology/blob/main/papers/2023_TranscriptPhysicsInformationProcessing/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -18,6 +18,56 @@ Implication: Argues that image memes function as quasi-arguments whose parsimoni
 Paper: https://danielarifriedman.com/works/Friedman2022TrackingPublicSensemakingThrough145.html
 ```
 
+## Platform drafts
+
+### Bluesky · 279 characters
+
+~~~text
+Tracking Public Sensemaking through Rhetorical Annotation of Image Memes
+
+Political polarization and declining trust in institutions are driving societal destabilization and radicalization.
+
+https://danielarifriedman.com/works/Friedman2022TrackingPublicSensemakingThrough145.html
+~~~
+
+### Mastodon · 448 characters
+
+~~~text
+Tracking Public Sensemaking through Rhetorical Annotation of Image Memes
+
+Political polarization and declining trust in institutions are driving societal destabilization and radicalization. Recently there has been increased interest in online misinformation intervention and deterrence, for example through the use of machine learning on language use.
+
+Paper: https://danielarifriedman.com/works/Friedman2022TrackingPublicSensemakingThrough145.html
+~~~
+
+### LinkedIn · 1135 characters
+
+~~~text
+Tracking Public Sensemaking through Rhetorical Annotation of Image Memes
+
+Political polarization and declining trust in institutions are driving societal destabilization and radicalization. Recently there has been increased interest in online misinformation intervention and deterrence, for example through the use of machine learning on language use. We argue that addressing crises in the information environment will require a sharper situational awareness and a deeper understanding of how beliefs emerge and crystallize, as well as greater connectivity in the work of teams and organizations in order to reduce the effects of bias and partisanship in collection and analysis. Image memes play an increasingly important role in public sensemaking and discourse and the emergence of public beliefs.
+
+Implication: Argues that image memes function as quasi-arguments whose parsimonious form hides warrants, so interventions should target spurious evidence and hidden warrants.
+
+Paper: https://danielarifriedman.com/works/Friedman2022TrackingPublicSensemakingThrough145.html
+
+#CognitiveSecurity #Sensemaking #Memes #KnowledgeManagement
+~~~
+
+### X · 279 characters
+
+~~~text
+Tracking Public Sensemaking through Rhetorical Annotation of Image Memes
+
+Political polarization and declining trust in institutions are driving societal destabilization and radicalization.
+
+https://danielarifriedman.com/works/Friedman2022TrackingPublicSensemakingThrough145.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #Sensemaking #Memes #KnowledgeManagement
+
 ## Alt text
 
 - `papers/2022_TrackingPublicSensemaking/images/cover.webp` — Cover page of Tracking Public Sensemaking through Rhetorical Annotation of Image Memes
@@ -28,11 +78,11 @@ Paper: https://danielarifriedman.com/works/Friedman2022TrackingPublicSensemaking
 
 ## Images
 
-- `papers/2022_TrackingPublicSensemaking/images/cover.webp` — Cover page
-- `papers/2022_TrackingPublicSensemaking/images/highlight-1.webp` — Highlight figure · page 3
-- `papers/2022_TrackingPublicSensemaking/images/highlight-2.webp` — Highlight figure · page 6
-- `papers/2022_TrackingPublicSensemaking/images/highlight-3.webp` — Highlight figure · page 8
-- `papers/2022_TrackingPublicSensemaking/images/highlight-4.webp` — Highlight figure · page 14
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2022_TrackingPublicSensemaking/images/cover.webp) — cover.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2022_TrackingPublicSensemaking/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 6](https://github.com/docxology/docxology/blob/main/papers/2022_TrackingPublicSensemaking/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 8](https://github.com/docxology/docxology/blob/main/papers/2022_TrackingPublicSensemaking/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 14](https://github.com/docxology/docxology/blob/main/papers/2022_TrackingPublicSensemaking/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

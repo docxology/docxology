@@ -18,6 +18,58 @@ Implication: The authors argue that consciousness and social complexity are both
 Paper: https://danielarifriedman.com/works/Friedman2025TowardsScienceConsciousnessSocial028.html
 ```
 
+## Platform drafts
+
+### Bluesky · 215 characters
+
+~~~text
+Towards a Science of Consciousness and Social Complexity... For Ants
+
+https://danielarifriedman.com/works/Friedman2025TowardsScienceConsciousnessSocial028.html
+
+#Entomology #Consciousness #AntColonies #AntColonyTest
+~~~
+
+### Mastodon · 386 characters
+
+~~~text
+Towards a Science of Consciousness and Social Complexity... For Ants
+
+Building on the Ant Colony Test (ACT) introduced in 2019, this paper further develops the case for using ant colonies as model systems for consciousness research.
+
+Paper: https://danielarifriedman.com/works/Friedman2025TowardsScienceConsciousnessSocial028.html
+
+#Entomology #Consciousness #AntColonies #AntColonyTest
+~~~
+
+### LinkedIn · 592 characters
+
+~~~text
+Towards a Science of Consciousness and Social Complexity... For Ants
+
+Building on the Ant Colony Test (ACT) introduced in 2019, this paper further develops the case for using ant colonies as model systems for consciousness research.
+
+Implication: The authors argue that consciousness and social complexity are both potentially scale-independent descriptors, and that Active Inference can operationalize their study separately and jointly.
+
+Paper: https://danielarifriedman.com/works/Friedman2025TowardsScienceConsciousnessSocial028.html
+
+#Entomology #Consciousness #AntColonies #AntColonyTest
+~~~
+
+### X · 215 characters
+
+~~~text
+Towards a Science of Consciousness and Social Complexity... For Ants
+
+https://danielarifriedman.com/works/Friedman2025TowardsScienceConsciousnessSocial028.html
+
+#Entomology #Consciousness #AntColonies #AntColonyTest
+~~~
+
+## Suggested hashtags
+
+#Entomology #Consciousness #AntColonies #AntColonyTest
+
 ## Alt text
 
 - `papers/2025_ConsciousnessAnts/images/cover.webp` — Cover page of Towards a Science of Consciousness and Social Complexity... For Ants
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2025TowardsScienceConsciousne
 
 ## Images
 
-- `papers/2025_ConsciousnessAnts/images/cover.webp` — Cover page
-- `papers/2025_ConsciousnessAnts/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2025_ConsciousnessAnts/images/highlight-2.webp` — Highlight figure · page 4
-- `papers/2025_ConsciousnessAnts/images/highlight-3.webp` — Highlight figure · page 122
-- `papers/2025_ConsciousnessAnts/images/highlight-4.webp` — Highlight figure · page 125
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_ConsciousnessAnts/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2025_ConsciousnessAnts/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2025_ConsciousnessAnts/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 122](https://github.com/docxology/docxology/blob/main/papers/2025_ConsciousnessAnts/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 125](https://github.com/docxology/docxology/blob/main/papers/2025_ConsciousnessAnts/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

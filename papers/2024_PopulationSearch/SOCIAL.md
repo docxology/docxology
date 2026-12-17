@@ -18,6 +18,58 @@ Implication: The Active Inference-enhanced ACO gave mean tour-length improvement
 Paper: https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html
 ```
 
+## Platform drafts
+
+### Bluesky · 291 characters
+
+~~~text
+Enhancing Population-based Search with Active Inference
+
+We propose integrating Active Inference into population-based metaheuristics to enhance performance through anticipatory environmental adaptation.
+
+https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html
+~~~
+
+### Mastodon · 362 characters
+
+~~~text
+Enhancing Population-based Search with Active Inference
+
+We propose integrating Active Inference into population-based metaheuristics to enhance performance through anticipatory environmental adaptation.
+
+Paper: https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html
+
+#ActiveInference #PopulationSearch #AntColonyOptimization #TSP
+~~~
+
+### LinkedIn · 526 characters
+
+~~~text
+Enhancing Population-based Search with Active Inference
+
+We propose integrating Active Inference into population-based metaheuristics to enhance performance through anticipatory environmental adaptation.
+
+Implication: The Active Inference-enhanced ACO gave mean tour-length improvements over basic ACO at every graph size tested, peaking at 8.81% for 100-node graphs.
+
+Paper: https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html
+
+#ActiveInference #PopulationSearch #AntColonyOptimization #TSP
+~~~
+
+### X · 207 characters
+
+~~~text
+Enhancing Population-based Search with Active Inference
+
+https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html
+
+#ActiveInference #PopulationSearch #AntColonyOptimization #TSP
+~~~
+
+## Suggested hashtags
+
+#ActiveInference #PopulationSearch #AntColonyOptimization #TSP
+
 ## Alt text
 
 - `papers/2024_PopulationSearch/images/cover.webp` — Cover page of Enhancing Population-based Search with Active Inference
@@ -28,11 +80,11 @@ Paper: https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedS
 
 ## Images
 
-- `papers/2024_PopulationSearch/images/cover.webp` — Cover page
-- `papers/2024_PopulationSearch/images/highlight-1.webp` — Highlight figure · page 9
-- `papers/2024_PopulationSearch/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2024_PopulationSearch/images/highlight-3.webp` — Page screenshot · page 11
-- `papers/2024_PopulationSearch/images/highlight-4.webp` — Page screenshot · page 21
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2024_PopulationSearch/images/cover.webp) — cover.webp
+- [Highlight figure · page 9](https://github.com/docxology/docxology/blob/main/papers/2024_PopulationSearch/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2024_PopulationSearch/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2024_PopulationSearch/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 21](https://github.com/docxology/docxology/blob/main/papers/2024_PopulationSearch/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

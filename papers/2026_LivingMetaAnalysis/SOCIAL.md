@@ -20,6 +20,62 @@ Paper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafin
 Code: https://github.com/docxology/template_literature_meta_analysis
 ```
 
+## Platform drafts
+
+### Bluesky · 275 characters
+
+~~~text
+A Living Meta-Analysis of the Modafinil Literature
+
+Manual synthesis cannot keep pace with a fast-growing research literature, and ad-hoc reviews bind no evidence to a reproducible pipeline.
+
+https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafinil176.html
+~~~
+
+### Mastodon · 414 characters
+
+~~~text
+A Living Meta-Analysis of the Modafinil Literature
+
+Manual synthesis cannot keep pace with a fast-growing research literature, and ad-hoc reviews bind no evidence to a reproducible pipeline.
+
+Paper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafinil176.html
+
+Code: https://github.com/docxology/template_literature_meta_analysis
+
+#Computational #Modafinil #MetaAnalysis #LiteratureRetrieval
+~~~
+
+### LinkedIn · 1170 characters
+
+~~~text
+A Living Meta-Analysis of the Modafinil Literature
+
+Manual synthesis cannot keep pace with a fast-growing research literature, and ad-hoc reviews bind no evidence to a reproducible pipeline. We present a configurable reproducible meta-analysis framework that takes a single search term and produces a complete quantitative portrait of its literature. For this instance the term is Modafinil. The pipeline dispatches across 7 literature engines (arXiv, OpenAlex, Semantic Scholar, Crossref, PubMed, SovietRxiv, and ChinaRxiv), each degrading gracefully to a skipped source when an API key or the network is unavailable, then merges and de-duplicates records by a canonical identifier hierarchy (DOI $>$ arXiv ID $>$ Semantic Scholar ID $>$ OpenAlex ID $>$ title digest) into a corpus of $N = 2302$ records spanning 2000--2026 (26 years).
+
+Implication: The live run retrieved and de-duplicated a corpus of 2302 modafinil records spanning 2000-2026.
+
+Paper: https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafinil176.html
+
+Code: https://github.com/docxology/template_literature_meta_analysis
+
+#Computational #Modafinil #MetaAnalysis #LiteratureRetrieval
+~~~
+
+### X · 275 characters
+
+~~~text
+A Living Meta-Analysis of the Modafinil Literature
+
+Manual synthesis cannot keep pace with a fast-growing research literature, and ad-hoc reviews bind no evidence to a reproducible pipeline.
+
+https://danielarifriedman.com/works/Friedman2026LivingMetaAnalysisModafinil176.html
+~~~
+
+## Suggested hashtags
+
+#Computational #Modafinil #MetaAnalysis #LiteratureRetrieval
+
 ## Alt text
 
 - `papers/2026_LivingMetaAnalysis/images/cover.webp` — Cover page of A Living Meta-Analysis of the Modafinil Literature
@@ -30,11 +86,11 @@ Code: https://github.com/docxology/template_literature_meta_analysis
 
 ## Images
 
-- `papers/2026_LivingMetaAnalysis/images/cover.webp` — Cover page
-- `papers/2026_LivingMetaAnalysis/images/highlight-1.webp` — Highlight figure · page 14
-- `papers/2026_LivingMetaAnalysis/images/highlight-2.webp` — Highlight figure · page 15
-- `papers/2026_LivingMetaAnalysis/images/highlight-3.webp` — Highlight figure · page 16
-- `papers/2026_LivingMetaAnalysis/images/highlight-4.webp` — Highlight figure · page 17
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_LivingMetaAnalysis/images/cover.webp) — cover.webp
+- [Highlight figure · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_LivingMetaAnalysis/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_LivingMetaAnalysis/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_LivingMetaAnalysis/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 17](https://github.com/docxology/docxology/blob/main/papers/2026_LivingMetaAnalysis/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

@@ -20,6 +20,60 @@ Paper: https://danielarifriedman.com/works/Friedman2026ActiveFractalRabbitSynthe
 Code: https://github.com/ActiveInferenceInstitute/active_fractal_rabbit
 ```
 
+## Platform drafts
+
+### Bluesky · 261 characters
+
+~~~text
+Active FractalRabbit: A Synthetic Benchmark for Belief Filtering Under Sparse Waypoint Observations
+
+https://danielarifriedman.com/works/Friedman2026ActiveFractalRabbitSyntheticBenchmark195.html
+
+https://github.com/ActiveInferenceInstitute/active_fractal_rabbit
+~~~
+
+### Mastodon · 474 characters
+
+~~~text
+Active FractalRabbit: A Synthetic Benchmark for Belief Filtering Under Sparse Waypoint Observations
+
+Sparse waypoint analysis is privacy-sensitive: it must separate movement from irregular reporting, missingness, spatial coarsening, and corruption while preserving uncertainty about hidden location.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveFractalRabbitSyntheticBenchmark195.html
+
+Code: https://github.com/ActiveInferenceInstitute/active_fractal_rabbit
+~~~
+
+### LinkedIn · 1576 characters
+
+~~~text
+Active FractalRabbit: A Synthetic Benchmark for Belief Filtering Under Sparse Waypoint Observations
+
+Sparse waypoint analysis is privacy-sensitive: it must separate movement from irregular reporting, missingness, spatial coarsening, and corruption while preserving uncertainty about hidden location. Active FractalRabbit provides a controlled, artifact-bound benchmark whose headline lane uses a deterministic project-local synthetic FractalRabbit-format fixture; a separately retained lane exercises pinned open-source software from the National Security Agency as an independent simulator surface. The benchmark converts sporadic reports into categorical evidence, fits explicit hidden-state generative models, and compares transparent temporal, Markov, sequence, state-space, neural, latent-state, and active inference predictors under matched information sets. Under noisy partial-observability, Active Inference is the lowest-loss implemented predictor: it clearly leads point-estimate and raw-observation families and sits in a statistical tie with the strongest non-AIF belief-preserving comparator.
+
+Implication: On the synthetic fixture, soft Bayesian marginalization beats a hard point estimate as emissions degrade: 0 nats at a clean channel to 0.739 nats at flip probability 0.400 on the primary draw, with a mean of 0.495 nats.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ActiveFractalRabbitSyntheticBenchmark195.html
+
+Code: https://github.com/ActiveInferenceInstitute/active_fractal_rabbit
+
+#CognitiveSecurity #ActiveInference #POMDP #BeliefFiltering
+~~~
+
+### X · 261 characters
+
+~~~text
+Active FractalRabbit: A Synthetic Benchmark for Belief Filtering Under Sparse Waypoint Observations
+
+https://danielarifriedman.com/works/Friedman2026ActiveFractalRabbitSyntheticBenchmark195.html
+
+https://github.com/ActiveInferenceInstitute/active_fractal_rabbit
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #ActiveInference #POMDP #BeliefFiltering
+
 ## Alt text
 
 - `papers/2026_ActiveFractalRabbit/images/cover.webp` — Cover page of Active FractalRabbit: A Synthetic Benchmark for Belief Filtering Under Sparse Waypoint Observations
@@ -29,10 +83,10 @@ Code: https://github.com/ActiveInferenceInstitute/active_fractal_rabbit
 
 ## Images
 
-- `papers/2026_ActiveFractalRabbit/images/cover.webp` — Cover page
-- `papers/2026_ActiveFractalRabbit/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2026_ActiveFractalRabbit/images/highlight-2.webp` — Page screenshot · page 29
-- `papers/2026_ActiveFractalRabbit/images/highlight-3.webp` — Page screenshot · page 58
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveFractalRabbit/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveFractalRabbit/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 29](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveFractalRabbit/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 58](https://github.com/docxology/docxology/blob/main/papers/2026_ActiveFractalRabbit/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

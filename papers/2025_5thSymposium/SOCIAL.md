@@ -11,28 +11,82 @@
 ```text
 Abstract book for: 5th Applied Active Inference Symposium
 
-Abstract book for: 5th Applied Active Inference Symposium is a Presentation in the Media & Teaching domain. This is the abstract for the Abstract Book for the 5th Applied Active Inference Symposium (Nov 12-14, 2025).
+This is the abstract for the Abstract Book for the 5th Applied Active Inference Symposium (Nov 12-14, 2025).
 
 Implication: Sabine's CRR abstract reports that coherence appears to increase as the variational free energy bound decreases, proposing coherence as a proxy for uncertainty reduction.
 
 Paper: https://danielarifriedman.com/works/Friedman20255thAppliedActiveInference008.html
 ```
 
+## Platform drafts
+
+### Bluesky · 283 characters
+
+~~~text
+Abstract book for: 5th Applied Active Inference Symposium
+
+This is the abstract for the Abstract Book for the 5th Applied Active Inference Symposium (Nov 12-14, 2025).
+
+https://danielarifriedman.com/works/Friedman20255thAppliedActiveInference008.html
+
+#MediaTeaching #ActiveInference
+~~~
+
+### Mastodon · 290 characters
+
+~~~text
+Abstract book for: 5th Applied Active Inference Symposium
+
+This is the abstract for the Abstract Book for the 5th Applied Active Inference Symposium (Nov 12-14, 2025).
+
+Paper: https://danielarifriedman.com/works/Friedman20255thAppliedActiveInference008.html
+
+#MediaTeaching #ActiveInference
+~~~
+
+### LinkedIn · 475 characters
+
+~~~text
+Abstract book for: 5th Applied Active Inference Symposium
+
+This is the abstract for the Abstract Book for the 5th Applied Active Inference Symposium (Nov 12-14, 2025).
+
+Implication: Sabine's CRR abstract reports that coherence appears to increase as the variational free energy bound decreases, proposing coherence as a proxy for uncertainty reduction.
+
+Paper: https://danielarifriedman.com/works/Friedman20255thAppliedActiveInference008.html
+
+#MediaTeaching #ActiveInference
+~~~
+
+### X · 250 characters
+
+~~~text
+Abstract book for: 5th Applied Active Inference Symposium
+
+This is the abstract for the Abstract Book for the 5th Applied Active Inference Symposium (Nov 12-14, 2025).
+
+https://danielarifriedman.com/works/Friedman20255thAppliedActiveInference008.html
+~~~
+
+## Suggested hashtags
+
+#MediaTeaching #ActiveInference
+
 ## Alt text
 
 - `papers/2025_5thSymposium/images/cover.webp` — Cover page of Abstract book for: 5th Applied Active Inference Symposium
-- `papers/2025_5thSymposium/images/highlight-1.webp` — Figure from Abstract book for: 5th Applied Active Inference Symposium, page 1
-- `papers/2025_5thSymposium/images/highlight-2.webp` — Figure from Abstract book for: 5th Applied Active Inference Symposium, page 1
+- `papers/2025_5thSymposium/images/highlight-1.webp` — Figure from Abstract book for: 5th Applied Active Inference Symposium, page 1 (image 1 of 2)
+- `papers/2025_5thSymposium/images/highlight-2.webp` — Figure from Abstract book for: 5th Applied Active Inference Symposium, page 1 (image 2 of 2)
 - `papers/2025_5thSymposium/images/highlight-3.webp` — Figure from Abstract book for: 5th Applied Active Inference Symposium, page 4
 - `papers/2025_5thSymposium/images/highlight-4.webp` — Figure from Abstract book for: 5th Applied Active Inference Symposium, page 54
 
 ## Images
 
-- `papers/2025_5thSymposium/images/cover.webp` — Cover page
-- `papers/2025_5thSymposium/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2025_5thSymposium/images/highlight-2.webp` — Highlight figure · page 1
-- `papers/2025_5thSymposium/images/highlight-3.webp` — Highlight figure · page 4
-- `papers/2025_5thSymposium/images/highlight-4.webp` — Highlight figure · page 54
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2025_5thSymposium/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2025_5thSymposium/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2025_5thSymposium/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2025_5thSymposium/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 54](https://github.com/docxology/docxology/blob/main/papers/2025_5thSymposium/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

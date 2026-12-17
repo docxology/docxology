@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": "https://github.com/docxology/docxology-art",
     "full_text": "https://danielarifriedman.com/papers/2026_LocalFirstVisual/full_text.md",
@@ -23,13 +23,13 @@
     },
     "highlights": [
       {
-        "alt": "Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 7",
+        "alt": "Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 7 (image 1 of 2)",
         "caption": "Highlight figure · page 7",
         "path": "papers/2026_LocalFirstVisual/images/highlight-1.webp",
         "source_page": 7
       },
       {
-        "alt": "Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 7",
+        "alt": "Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 7 (image 2 of 2)",
         "caption": "Highlight figure · page 7",
         "path": "papers/2026_LocalFirstVisual/images/highlight-2.webp",
         "source_page": 7
@@ -46,8 +46,8 @@
   "social": {
     "alt_text": {
       "papers/2026_LocalFirstVisual/images/cover.webp": "Cover page of A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-      "papers/2026_LocalFirstVisual/images/highlight-1.webp": "Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 7",
-      "papers/2026_LocalFirstVisual/images/highlight-2.webp": "Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 7",
+      "papers/2026_LocalFirstVisual/images/highlight-1.webp": "Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 7 (image 1 of 2)",
+      "papers/2026_LocalFirstVisual/images/highlight-2.webp": "Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 7 (image 2 of 2)",
       "papers/2026_LocalFirstVisual/images/highlight-3.webp": "Figure from A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis, page 11"
     },
     "hashtags": [
@@ -58,18 +58,18 @@
     ],
     "implications": "Implication: The version 1.0.0 manifest is complete: 943 high-resolution images, 943 thumbnails and no failures, with the high-resolution tree at 3.04 GB and thumbnails at 103 MB.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=A%20Local-First%20Visual%20Archive%20of%20Pen-and-Ink%20Science%20Art%3A%20Metadata%2C%20High-Resolution%20Renditions%2C%20and%20On-Device%20Embedding%20Analysis%0A%0Adocxology-art%20is%20a%20public%2C%20local-first%20archive%20of%20943%20pen-and-ink%20artworks%20by%20Daniel%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LocalFirstVisualArchive254.html",
+      "bluesky": "https://bsky.app/intent/compose?text=A%20Local-First%20Visual%20Archive%20of%20Pen-and-Ink%20Science%20Art%3A%20Metadata%2C%20High-Resolution%20Renditions%2C%20and%20On-Device%20Embedding%20Analysis%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LocalFirstVisualArchive254.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fdocxology-art",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LocalFirstVisualArchive254.html",
-      "x": "https://twitter.com/intent/tweet?text=A%20Local-First%20Visual%20Archive%20of%20Pen-and-Ink%20Science%20Art%3A%20Metadata%2C%20High-Resolution%20Renditions%2C%20and%20On-Device%20Embedding%20Analysis%0A%0Adocxology-art%20is%20a%20public%2C%20local-first%20archive%20of%20943%20pen-and-ink%20artworks%20by%20Daniel%E2%80%A6%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LocalFirstVisualArchive254.html"
+      "x": "https://twitter.com/intent/tweet?text=A%20Local-First%20Visual%20Archive%20of%20Pen-and-Ink%20Science%20Art%3A%20Metadata%2C%20High-Resolution%20Renditions%2C%20and%20On-Device%20Embedding%20Analysis%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026LocalFirstVisualArchive254.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fdocxology-art"
     },
     "platforms": {
-      "bluesky": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis\n\ndocxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel…\n\nhttps://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html",
-      "linkedin": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis\n\ndocxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel Ari Friedman (2009-2026). It combines enriched Flickr metadata, six curated collections, 2,090 tags, high-resolution image renditions, local thumbnails, and a dependency-free HTML/CSS/JavaScript gallery, embedding map, and analysis dashboard. The accompanying data descriptor documents the archive and an optional on-device visual-analysis layer built from Apple Vision FeaturePrint revision 2 vectors: 768-dimensional unit embeddings, PCA and t-SNE projections, 12 k-means clusters, cosine nearest neighbours, and image metrics. This Zenodo record provides the data descriptor and a reproducible release bundle; the public GitHub repository carries the full image payload, code, and documentation.\n\nImplication: The version 1.0.0 manifest is complete: 943 high-resolution images, 943 thumbnails and no failures, with the high-resolution tree at 3.04 GB and thumbnails at 103 MB.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html\n\nCode: https://github.com/docxology/docxology-art",
-      "mastodon": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis\n\ndocxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel Ari Friedman (2009-2026).\n\nPaper: https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html\n\nCode: https://github.com/docxology/docxology-art",
-      "x": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis\n\ndocxology-art is a public, local-first archive of 943 pen-and-ink…\n\nhttps://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html"
+      "bluesky": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis\n\nhttps://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html\n\nhttps://github.com/docxology/docxology-art",
+      "linkedin": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis\n\ndocxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel Ari Friedman (2009-2026). It combines enriched Flickr metadata, six curated collections, 2,090 tags, high-resolution image renditions, local thumbnails, and a dependency-free HTML/CSS/JavaScript gallery, embedding map, and analysis dashboard. The accompanying data descriptor documents the archive and an optional on-device visual-analysis layer built from Apple Vision FeaturePrint revision 2 vectors: 768-dimensional unit embeddings, PCA and t-SNE projections, 12 k-means clusters, cosine nearest neighbours, and image metrics. This Zenodo record provides the data descriptor and a reproducible release bundle; the public GitHub repository carries the full image payload, code, and documentation.\n\nImplication: The version 1.0.0 manifest is complete: 943 high-resolution images, 943 thumbnails and no failures, with the high-resolution tree at 3.04 GB and thumbnails at 103 MB.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html\n\nCode: https://github.com/docxology/docxology-art\n\n#Computational #PenAndInkArt #ScienceArt #VisualArchive",
+      "mastodon": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis\n\ndocxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel Ari Friedman (2009-2026).\n\nPaper: https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html\n\nCode: https://github.com/docxology/docxology-art\n\n#Computational #PenAndInkArt #ScienceArt #VisualArchive",
+      "x": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis\n\nhttps://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html\n\nhttps://github.com/docxology/docxology-art"
     },
     "post": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis\n\ndocxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel Ari Friedman (2009-2026). It combines enriched Flickr metadata, six curated collections, 2,090 tags, high-resolution image renditions, local thumbnails, and a dependency-free HTML/CSS/JavaScript gallery, embedding map, and analysis dashboard. The accompanying data descriptor documents the archive and an optional on-device visual-analysis layer built from Apple Vision FeaturePrint revision 2 vectors: 768-dimensional unit embeddings, PCA and t-SNE projections, 12 k-means clusters, cosine nearest neighbours, and image metrics.\n\nImplication: The version 1.0.0 manifest is complete: 943 high-resolution images, 943 thumbnails and no failures, with the high-resolution tree at 3.04 GB and thumbnails at 103 MB.\n\nPaper: https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html\n\nCode: https://github.com/docxology/docxology-art",
-    "short_post": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis\n\ndocxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel…\n\nhttps://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html",
+    "short_post": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis\n\nhttps://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html\n\nhttps://github.com/docxology/docxology-art",
     "summary": "docxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel Ari Friedman (2009-2026). It combines enriched Flickr metadata, six curated collections, 2,090 tags, high-resolution image renditions, local thumbnails, and a dependency-free HTML/CSS/JavaScript gallery, embedding map, and analysis dashboard. The accompanying data descriptor documents the archive and an optional on-device visual-analysis layer built from Apple Vision FeaturePrint revision 2 vectors: 768-dimensional unit embeddings, PCA and t-SNE projections, 12 k-means clusters, cosine nearest neighbours, and image metrics. This Zenodo record provides the data descriptor and a reproducible release bundle; the public GitHub repository carries the full image payload, code, and documentation."
   },
   "structured": {

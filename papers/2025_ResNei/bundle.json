@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:05:24Z",
+  "generated_at": "2026-12-17T19:07:16Z",
   "links": {
     "codebase": null,
     "full_text": "https://danielarifriedman.com/papers/2025_ResNei/full_text.md",
@@ -24,13 +24,13 @@
     },
     "highlights": [
       {
-        "alt": "Figure from ResNei: Solution Design Document, page 4",
+        "alt": "Figure from ResNei: Solution Design Document, page 4 (image 1 of 2)",
         "caption": "Highlight figure · page 4",
         "path": "papers/2025_ResNei/images/highlight-1.webp",
         "source_page": 4
       },
       {
-        "alt": "Figure from ResNei: Solution Design Document, page 4",
+        "alt": "Figure from ResNei: Solution Design Document, page 4 (image 2 of 2)",
         "caption": "Highlight figure · page 4",
         "path": "papers/2025_ResNei/images/highlight-2.webp",
         "source_page": 4
@@ -53,8 +53,8 @@
   "social": {
     "alt_text": {
       "papers/2025_ResNei/images/cover.webp": "Cover page of ResNei: Solution Design Document",
-      "papers/2025_ResNei/images/highlight-1.webp": "Figure from ResNei: Solution Design Document, page 4",
-      "papers/2025_ResNei/images/highlight-2.webp": "Figure from ResNei: Solution Design Document, page 4",
+      "papers/2025_ResNei/images/highlight-1.webp": "Figure from ResNei: Solution Design Document, page 4 (image 1 of 2)",
+      "papers/2025_ResNei/images/highlight-2.webp": "Figure from ResNei: Solution Design Document, page 4 (image 2 of 2)",
       "papers/2025_ResNei/images/highlight-3.webp": "Figure from ResNei: Solution Design Document, page 8",
       "papers/2025_ResNei/images/highlight-4.webp": "Figure from ResNei: Solution Design Document, page 10"
     },
@@ -63,18 +63,18 @@
     ],
     "implications": "Implication: The document presents ResNei as an AI-augmented research discovery and collaboration environment, and states the project is in early development with working prototypes.",
     "intents": {
-      "bluesky": "https://bsky.app/intent/compose?text=ResNei%3A%20Solution%20Design%20Document%0A%0AResNei%20%E2%80%94%20Research%20Neighbourhood%20%E2%80%93%20is%20an%20AI-augmented%20environment%20designed%20to%20transform%20how%20we%20discover%2C%20analyse%2C%20and%20connect%20ideas.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ResNeiSolutionDesignDocument019.html",
+      "bluesky": "https://bsky.app/intent/compose?text=ResNei%3A%20Solution%20Design%20Document%0A%0AResNei%20%E2%80%94%20Research%20Neighbourhood%20%E2%80%93%20is%20an%20AI-augmented%20environment%20designed%20to%20transform%20how%20we%20discover%2C%20analyse%2C%20and%20connect%20ideas.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ResNeiSolutionDesignDocument019.html%0A%0A%23Computational",
       "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ResNeiSolutionDesignDocument019.html",
-      "x": "https://twitter.com/intent/tweet?text=ResNei%3A%20Solution%20Design%20Document%0A%0AResNei%20%E2%80%94%20Research%20Neighbourhood%20%E2%80%93%20is%20an%20AI-augmented%20environment%20designed%20to%20transform%20how%20we%20discover%2C%20analyse%2C%20and%20connect%20ideas.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ResNeiSolutionDesignDocument019.html"
+      "x": "https://twitter.com/intent/tweet?text=ResNei%3A%20Solution%20Design%20Document%0A%0AResNei%20%E2%80%94%20Research%20Neighbourhood%20%E2%80%93%20is%20an%20AI-augmented%20environment%20designed%20to%20transform%20how%20we%20discover%2C%20analyse%2C%20and%20connect%20ideas.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2025ResNeiSolutionDesignDocument019.html%0A%0A%23Computational"
     },
     "platforms": {
-      "bluesky": "ResNei: Solution Design Document\n\nResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas.\n\nhttps://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html",
-      "linkedin": "ResNei: Solution Design Document\n\nResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas. At its core is the Research Discovery Engine, which constructs a living, responsive knowledge graph through the distillation of verified concepts and the dynamic linking of an evolving corpus of scientific knowledge. This graph is structured as a set of Conceptual Nexus Models (CNMs)—modular representations of connected ideas, designed to surface signals to support impactful inquiry and collaboration. Our UX design moves away from conventional passive, attention-driven systems toward a dynamic, action-intention model that centres collaboration, responsiveness, and contextual insight.\n\nImplication: The document presents ResNei as an AI-augmented research discovery and collaboration environment, and states the project is in early development with working prototypes.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html",
-      "mastodon": "ResNei: Solution Design Document\n\nResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas. At its core is the Research Discovery Engine, which constructs a living, responsive knowledge graph through the distillation of verified concepts and the dynamic linking of an evolving corpus of scientific knowledge.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html",
-      "x": "ResNei: Solution Design Document\n\nResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas.\n\nhttps://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html"
+      "bluesky": "ResNei: Solution Design Document\n\nResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas.\n\nhttps://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html\n\n#Computational",
+      "linkedin": "ResNei: Solution Design Document\n\nResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas. At its core is the Research Discovery Engine, which constructs a living, responsive knowledge graph through the distillation of verified concepts and the dynamic linking of an evolving corpus of scientific knowledge. This graph is structured as a set of Conceptual Nexus Models (CNMs)—modular representations of connected ideas, designed to surface signals to support impactful inquiry and collaboration. Our UX design moves away from conventional passive, attention-driven systems toward a dynamic, action-intention model that centres collaboration, responsiveness, and contextual insight.\n\nImplication: The document presents ResNei as an AI-augmented research discovery and collaboration environment, and states the project is in early development with working prototypes.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html\n\n#Computational",
+      "mastodon": "ResNei: Solution Design Document\n\nResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas. At its core is the Research Discovery Engine, which constructs a living, responsive knowledge graph through the distillation of verified concepts and the dynamic linking of an evolving corpus of scientific knowledge.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html\n\n#Computational",
+      "x": "ResNei: Solution Design Document\n\nResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas.\n\nhttps://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html\n\n#Computational"
     },
     "post": "ResNei: Solution Design Document\n\nResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas. At its core is the Research Discovery Engine, which constructs a living, responsive knowledge graph through the distillation of verified concepts and the dynamic linking of an evolving corpus of scientific knowledge. This graph is structured as a set of Conceptual Nexus Models (CNMs)—modular representations of connected ideas, designed to surface signals to support impactful inquiry and collaboration. Our UX design moves away from conventional passive, attention-driven systems toward a dynamic, action-intention model that centres collaboration, responsiveness, and contextual insight.\n\nImplication: The document presents ResNei as an AI-augmented research discovery and collaboration environment, and states the project is in early development with working prototypes.\n\nPaper: https://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html",
-    "short_post": "ResNei: Solution Design Document\n\nResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas.\n\nhttps://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html",
+    "short_post": "ResNei: Solution Design Document\n\nResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas.\n\nhttps://danielarifriedman.com/works/Friedman2025ResNeiSolutionDesignDocument019.html\n\n#Computational",
     "summary": "ResNei — Research Neighbourhood – is an AI-augmented environment designed to transform how we discover, analyse, and connect ideas. At its core is the Research Discovery Engine, which constructs a living, responsive knowledge graph through the distillation of verified concepts and the dynamic linking of an evolving corpus of scientific knowledge. This graph is structured as a set of Conceptual Nexus Models (CNMs)—modular representations of connected ideas, designed to surface signals to support impactful inquiry and collaboration. Our UX design moves away from conventional passive, attention-driven systems toward a dynamic, action-intention model that centres collaboration, responsiveness, and contextual insight."
   },
   "structured": {

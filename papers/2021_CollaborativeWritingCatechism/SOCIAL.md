@@ -18,6 +18,60 @@ Implication: Sets out procedures, protocols and etiquette for asynchronous, remo
 Paper: https://danielarifriedman.com/works/Friedman2021CollaborativeWritingCatechismBased147.html
 ```
 
+## Platform drafts
+
+### Bluesky · 299 characters
+
+~~~text
+Collaborative Writing for Catechism-Based Teams
+
+Asynchronous and remote collaborative written projects (research, field guides, code, etc.)
+
+https://danielarifriedman.com/works/Friedman2021CollaborativeWritingCatechismBased147.html
+
+#CognitiveSecurity #RemoteTeams #CollaborativeWriting #Catechisms
+~~~
+
+### Mastodon · 398 characters
+
+~~~text
+Collaborative Writing for Catechism-Based Teams
+
+Asynchronous and remote collaborative written projects (research, field guides, code, etc.) in emergent, interdisciplinary teams can be an incredibly productive and enjoyable pursuit.
+
+Paper: https://danielarifriedman.com/works/Friedman2021CollaborativeWritingCatechismBased147.html
+
+#CognitiveSecurity #RemoteTeams #CollaborativeWriting #Catechisms
+~~~
+
+### LinkedIn · 952 characters
+
+~~~text
+Collaborative Writing for Catechism-Based Teams
+
+Asynchronous and remote collaborative written projects (research, field guides, code, etc.) in emergent, interdisciplinary teams can be an incredibly productive and enjoyable pursuit. The convergence of diverse perspectives, personalities, and expertise in the rapid production of written deliverables can provide immense value and insight, not just to the situation, problem, or opportunity space the team was formed to address, but also to the disciplines each author brought to the table. Yet, asynchronous and remote collaborative writing can also be rather perilous.
+
+Implication: Sets out procedures, protocols and etiquette for asynchronous, remote catechism-based writing teams, organized by before, during and after the project.
+
+Paper: https://danielarifriedman.com/works/Friedman2021CollaborativeWritingCatechismBased147.html
+
+#CognitiveSecurity #RemoteTeams #CollaborativeWriting #Catechisms
+~~~
+
+### X · 232 characters
+
+~~~text
+Collaborative Writing for Catechism-Based Teams
+
+Asynchronous and remote collaborative written projects (research, field guides, code, etc.)
+
+https://danielarifriedman.com/works/Friedman2021CollaborativeWritingCatechismBased147.html
+~~~
+
+## Suggested hashtags
+
+#CognitiveSecurity #RemoteTeams #CollaborativeWriting #Catechisms
+
 ## Alt text
 
 - `papers/2021_CollaborativeWritingCatechism/images/cover.webp` — Cover page of Collaborative Writing for Catechism-Based Teams
@@ -27,10 +81,10 @@ Paper: https://danielarifriedman.com/works/Friedman2021CollaborativeWritingCatec
 
 ## Images
 
-- `papers/2021_CollaborativeWritingCatechism/images/cover.webp` — Cover page
-- `papers/2021_CollaborativeWritingCatechism/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2021_CollaborativeWritingCatechism/images/highlight-2.webp` — Page screenshot · page 3
-- `papers/2021_CollaborativeWritingCatechism/images/highlight-3.webp` — Page screenshot · page 5
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2021_CollaborativeWritingCatechism/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2021_CollaborativeWritingCatechism/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 3](https://github.com/docxology/docxology/blob/main/papers/2021_CollaborativeWritingCatechism/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 5](https://github.com/docxology/docxology/blob/main/papers/2021_CollaborativeWritingCatechism/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html
 Code: https://github.com/docxology/template_textbook
 ```
 
+## Platform drafts
+
+### Bluesky · 209 characters
+
+~~~text
+The Template Textbook
+
+https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html
+
+https://github.com/docxology/template_textbook
+
+#Computational #TextbookTemplate #ReproduciblePublishing #Pandoc
+~~~
+
+### Mastodon · 462 characters
+
+~~~text
+The Template Textbook
+
+A modular, fillable scaffold for book-length technical works: a data-driven manuscript (parts/chapters/labs/questions), a tested computational backbone, deterministic figures and Mermaid diagrams, and a content scaffold/validation engine.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html
+
+Code: https://github.com/docxology/template_textbook
+
+#Computational #TextbookTemplate #ReproduciblePublishing #Pandoc
+~~~
+
+### LinkedIn · 622 characters
+
+~~~text
+The Template Textbook
+
+A modular, fillable scaffold for book-length technical works: a data-driven manuscript (parts/chapters/labs/questions), a tested computational backbone, deterministic figures and Mermaid diagrams, and a content scaffold/validation engine.
+
+Implication: The book is explicitly a scaffold rather than a finished work: every structural element is present and author-specific passages are marked stubs.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html
+
+Code: https://github.com/docxology/template_textbook
+
+#Computational #TextbookTemplate #ReproduciblePublishing #Pandoc
+~~~
+
+### X · 209 characters
+
+~~~text
+The Template Textbook
+
+https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html
+
+https://github.com/docxology/template_textbook
+
+#Computational #TextbookTemplate #ReproduciblePublishing #Pandoc
+~~~
+
+## Suggested hashtags
+
+#Computational #TextbookTemplate #ReproduciblePublishing #Pandoc
+
 ## Alt text
 
 - `papers/2026_TemplateTextbook/images/cover.webp` — Cover page of The Template Textbook
@@ -30,11 +90,11 @@ Code: https://github.com/docxology/template_textbook
 
 ## Images
 
-- `papers/2026_TemplateTextbook/images/cover.webp` — Cover page
-- `papers/2026_TemplateTextbook/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_TemplateTextbook/images/highlight-2.webp` — Highlight figure · page 15
-- `papers/2026_TemplateTextbook/images/highlight-3.webp` — Highlight figure · page 17
-- `papers/2026_TemplateTextbook/images/highlight-4.webp` — Highlight figure · page 18
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateTextbook/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateTextbook/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateTextbook/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 17](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateTextbook/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 18](https://github.com/docxology/docxology/blob/main/papers/2026_TemplateTextbook/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

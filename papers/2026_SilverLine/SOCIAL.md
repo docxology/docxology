@@ -20,6 +20,66 @@ Paper: https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccessio
 Code: https://github.com/docxology/silver_line
 ```
 
+## Platform drafts
+
+### Bluesky · 293 characters
+
+~~~text
+The Silver Line: A Memory-and-Succession Instrument
+
+A memory-and-succession instrument in the docxology line set.
+
+https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html
+
+https://github.com/docxology/silver_line
+
+#Computational #Memory #Succession #ActiveInference
+~~~
+
+### Mastodon · 460 characters
+
+~~~text
+The Silver Line: A Memory-and-Succession Instrument
+
+A memory-and-succession instrument in the docxology line set. It reads a declared succession picture — what is preserved, what is entrusted to whom, what is allowed to lapse — and returns a verdict about declared provision and review gaps, pinned to a registry digest.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html
+
+Code: https://github.com/docxology/silver_line
+~~~
+
+### LinkedIn · 907 characters
+
+~~~text
+The Silver Line: A Memory-and-Succession Instrument
+
+A memory-and-succession instrument in the docxology line set. It reads a declared succession picture — what is preserved, what is entrusted to whom, what is allowed to lapse — and returns a verdict about declared provision and review gaps, pinned to a registry digest. A KEPT verdict describes declared custody at a review date; it is never permission and never a promise that anything survives. Subtitle: What is preserved, what is entrusted to whom, what is allowed to lapse Code is MIT licensed; see LICENSE in the repository.
+
+Implication: On the worked lab-archive example, the reading returns NEEDS_PROVISION, while the empty-registry control fails closed.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html
+
+Code: https://github.com/docxology/silver_line
+
+#Computational #Memory #Succession #ActiveInference
+~~~
+
+### X · 240 characters
+
+~~~text
+The Silver Line: A Memory-and-Succession Instrument
+
+A memory-and-succession instrument in the docxology line set.
+
+https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html
+
+https://github.com/docxology/silver_line
+~~~
+
+## Suggested hashtags
+
+#Computational #Memory #Succession #ActiveInference
+
 ## Alt text
 
 - `papers/2026_SilverLine/images/cover.webp` — Cover page of The Silver Line: A Memory-and-Succession Instrument
@@ -30,11 +90,11 @@ Code: https://github.com/docxology/silver_line
 
 ## Images
 
-- `papers/2026_SilverLine/images/cover.webp` — Cover page
-- `papers/2026_SilverLine/images/highlight-1.webp` — Highlight figure · page 1
-- `papers/2026_SilverLine/images/highlight-2.webp` — Page screenshot · page 2
-- `papers/2026_SilverLine/images/highlight-3.webp` — Page screenshot · page 5
-- `papers/2026_SilverLine/images/highlight-4.webp` — Page screenshot · page 10
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_SilverLine/images/cover.webp) — cover.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_SilverLine/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_SilverLine/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 5](https://github.com/docxology/docxology/blob/main/papers/2026_SilverLine/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 10](https://github.com/docxology/docxology/blob/main/papers/2026_SilverLine/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 

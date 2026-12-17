@@ -18,6 +18,58 @@ Implication: Forager brain transcriptomes differed between colony sets with diff
 Paper: https://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html
 ```
 
+## Platform drafts
+
+### Bluesky · 232 characters
+
+~~~text
+The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants
+
+https://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html
+
+#Entomology #Dopamine #ForagingBehavior #PogonomyrmexBarbatus
+~~~
+
+### Mastodon · 422 characters
+
+~~~text
+The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants
+
+Transcriptomic, physiological, and field pharmacological experiments link variation among red harvester ant colonies in humidity-sensitive foraging to forager brain neurophysiology.
+
+Paper: https://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html
+
+#Entomology #Dopamine #ForagingBehavior #PogonomyrmexBarbatus
+~~~
+
+### LinkedIn · 628 characters
+
+~~~text
+The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants
+
+Transcriptomic, physiological, and field pharmacological experiments link variation among red harvester ant colonies in humidity-sensitive foraging to forager brain neurophysiology.
+
+Implication: Forager brain transcriptomes differed between colony sets with different foraging responses to dry conditions: 273 of 20,387 reference transcripts were significantly differentially expressed.
+
+Paper: https://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html
+
+#Entomology #Dopamine #ForagingBehavior #PogonomyrmexBarbatus
+~~~
+
+### X · 232 characters
+
+~~~text
+The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants
+
+https://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveRegulation100.html
+
+#Entomology #Dopamine #ForagingBehavior #PogonomyrmexBarbatus
+~~~
+
+## Suggested hashtags
+
+#Entomology #Dopamine #ForagingBehavior #PogonomyrmexBarbatus
+
 ## Alt text
 
 - `papers/2018_DopamineForaging/images/cover.webp` — Cover page of The Role of Dopamine in the Collective Regulation of Foraging in Harvester Ants
@@ -27,10 +79,10 @@ Paper: https://danielarifriedman.com/works/Friedman2018RoleDopamineCollectiveReg
 
 ## Images
 
-- `papers/2018_DopamineForaging/images/cover.webp` — Cover page
-- `papers/2018_DopamineForaging/images/highlight-1.webp` — Page screenshot · page 2
-- `papers/2018_DopamineForaging/images/highlight-2.webp` — Page screenshot · page 11
-- `papers/2018_DopamineForaging/images/highlight-3.webp` — Page screenshot · page 21
+- [Cover page](https://github.com/docxology/docxology/blob/main/papers/2018_DopamineForaging/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2018_DopamineForaging/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2018_DopamineForaging/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 21](https://github.com/docxology/docxology/blob/main/papers/2018_DopamineForaging/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 
