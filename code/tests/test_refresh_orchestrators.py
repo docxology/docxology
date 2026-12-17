@@ -1029,7 +1029,8 @@ def _europe_page() -> dict:
 
 
 @pytest.mark.parametrize("query", [rps.europe_pmc_exact_author, inv.europe_pmc_exact_author])
-def test_europe_pmc_uses_ebi_form_with_same_author_on_last_retry(query, monkeypatch):
+@pytest.mark.parametrize("status", [500, 503])
+def test_europe_pmc_uses_ebi_form_with_same_author_on_last_retry(query, status, monkeypatch):
     requests = []
     sleeps = []
 
@@ -1038,7 +1039,7 @@ def test_europe_pmc_uses_ebi_form_with_same_author_on_last_retry(query, monkeypa
         if len(requests) == 1:
             raise TimeoutError("connection timed out")
         if len(requests) == 2:
-            raise _http_error(503)
+            raise _http_error(status)
         return _FakeResponse(json.dumps(_europe_page()).encode())
 
     monkeypatch.setattr(urllib.request, "urlopen", fetch)
@@ -1049,7 +1050,7 @@ def test_europe_pmc_uses_ebi_form_with_same_author_on_last_retry(query, monkeypa
     assert requests[-1].full_url == "https://www.ebi.ac.uk/europepmc/webservices/rest/searchPOST"
     assert requests[-1].data.decode() == urllib.parse.urlparse(row["url"]).query
     assert urllib.parse.parse_qs(requests[-1].data.decode())["query"] == ['AUTH:"Daniel Ari Friedman"']
-    assert row["fallback"]["method"] == "POST" and "503" in row["fallback"]["get_error"]
+    assert row["fallback"]["method"] == "POST" and str(status) in row["fallback"]["get_error"]
     if query is inv.europe_pmc_exact_author:
         assert row["items"][0]["title"] == "Study"
     else:
@@ -1057,7 +1058,7 @@ def test_europe_pmc_uses_ebi_form_with_same_author_on_last_retry(query, monkeypa
 
 
 @pytest.mark.parametrize("query", [rps.europe_pmc_exact_author, inv.europe_pmc_exact_author])
-@pytest.mark.parametrize("code,attempts", [(403, 1), (429, 3), (503, 3)])
+@pytest.mark.parametrize("code,attempts", [(403, 1), (429, 3), (500, 3), (503, 3)])
 def test_europe_pmc_never_certifies_archived_data_as_live(query, code, attempts, monkeypatch):
     calls, sleeps = _script_transport(monkeypatch, [_http_error(code) for _ in range(3)])
     row = query()
@@ -1065,7 +1066,7 @@ def test_europe_pmc_never_certifies_archived_data_as_live(query, code, attempts,
     assert "result" not in row and not row.get("items")
     assert len(calls) == attempts and len(sleeps) == attempts - 1
     assert all(url.startswith("https://www.ebi.ac.uk/europepmc/") for url in calls)
-    assert ("fallback" in row) == (code == 503)
+    assert ("fallback" in row) == (code in (500, 503))
 
 
 @pytest.mark.parametrize(

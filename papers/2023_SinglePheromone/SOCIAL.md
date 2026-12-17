@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html) | [PDF](https://docxology.github.io/media/papers/2023_SinglePheromone/2023_SinglePheromone.pdf) | — | [DOI](https://doi.org/10.1016/j.cogsys.2023.02.005) |
+| [Work page](https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html) | [PDF](https://docxology.github.io/media/papers/2023_SinglePheromone/2023_SinglePheromone.pdf) | [Code](https://github.com/docxology/ant-pheromone) | [DOI](https://doi.org/10.1016/j.cogsys.2023.02.005) |
 
 ## Post
 
@@ -16,6 +16,8 @@ We present a computational model showing that a single pheromone accounts for em
 Implication: The main reported observations of Dussutour et al can be explained by a one-pheromone model.
 
 Paper: https://danielarifriedman.com/works/Friedman2023SinglePheromoneModelAccounts046.html
+
+Code: https://github.com/docxology/ant-pheromone
 ```
 
 ## Alt text

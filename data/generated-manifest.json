@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:27:49Z",
+  "generated_at": "2026-12-17T03:34:24Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -200,8 +200,8 @@
       "name": "Source coverage exceptions",
       "outputs": [
         "data/coverage-exceptions.json",
-        "reports/source_coverage_2026-12-16.json",
-        "reports/source_coverage_2026-12-16.md"
+        "reports/source_coverage_2026-12-17.json",
+        "reports/source_coverage_2026-12-17.md"
       ],
       "sources": [
         "data/works.json",
@@ -257,11 +257,16 @@
         "computational-entomology.html",
         "insect-cognition.html",
         "active-inference.html",
-        "neurosymbolic-ai.html"
+        "neurosymbolic-ai.html",
+        "questions.html"
       ],
       "sources": [
         "data/works.json",
         "code/src/pillar_content.py",
+        "code/src/research_questions.py",
+        "pages/SOFTWARE.md",
+        "code/src/software_table.py",
+        "code/src/software_project_pages.py",
         "code/src/content_citations.py",
         "code/orchestrators/generate_pillar_pages.py"
       ],
@@ -449,6 +454,7 @@
         "assets/software-projects/*",
         "code/src/software_project_pages.py",
         "code/templates/software-project.html.tmpl",
+        "code/src/research_questions.py",
         "code/orchestrators/build_software_project_pages.py"
       ],
       "command": "python3 code/orchestrators/build_software_project_pages.py"
@@ -542,7 +548,8 @@
         "data/work-covers-manifest.json",
         "code/src/work_visuals.py",
         "code/src/software_project_pages.py",
-        "code/orchestrators/build_domain_pages.py"
+        "code/orchestrators/build_domain_pages.py",
+        "code/src/research_questions.py"
       ],
       "command": "python3 code/orchestrators/build_domain_pages.py"
     },
@@ -598,6 +605,7 @@
         ".gitignore",
         "code/orchestrators/build_work_pages.py",
         "code/src/paper_artifacts.py",
+        "code/src/research_questions.py",
         "code/src/paper_gallery.py",
         "code/src/work_visuals.py",
         "data/work-covers-manifest.json",
@@ -889,6 +897,7 @@
         "reports/visual-qa/*/manifest.json",
         "reports/browser-smoke/*/manifest.json",
         "code/orchestrators/build_search_index.py",
+        "code/src/research_questions.py",
         "code/src/abstract_text.py"
       ],
       "command": "python3 code/orchestrators/build_search_index.py"
@@ -938,7 +947,7 @@
     {
       "name": "External link report",
       "outputs": [
-        "reports/external_links_2026-12-16.json"
+        "reports/external_links_2026-12-17.json"
       ],
       "sources": [
         "all root-level public HTML plus site-critical Markdown and JSON-LD surfaces"
@@ -988,11 +997,11 @@
     {
       "name": "External link triage",
       "outputs": [
-        "reports/external_links_triage_2026-12-16.json",
-        "reports/external_links_triage_2026-12-16.md"
+        "reports/external_links_triage_2026-12-17.json",
+        "reports/external_links_triage_2026-12-17.md"
       ],
       "sources": [
-        "reports/external_links_2026-12-16.json",
+        "reports/external_links_2026-12-17.json",
         "pages/LINKS.md",
         "reports/link_and_identifier_review_*.md (optional same-date review)"
       ],

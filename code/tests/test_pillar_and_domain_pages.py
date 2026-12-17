@@ -26,6 +26,7 @@ PILLAR_FILES = [
     "insect-cognition.html",
     "active-inference.html",
     "neurosymbolic-ai.html",
+    "questions.html",
 ]
 
 DOMAIN_FILES = [
@@ -49,7 +50,7 @@ def test_generate_pillar_pages_check_runs_cleanly():
         text=True,
         check=True,
     )
-    assert "checked 5 shared-rendered pillar pages" in res.stdout
+    assert "checked 6 shared-rendered pillar pages" in res.stdout
     for name in PILLAR_FILES:
         path = REPO_ROOT / name
         assert path.is_file(), f"Expected pillar page {name} to exist"

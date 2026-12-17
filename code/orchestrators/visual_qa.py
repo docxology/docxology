@@ -89,6 +89,63 @@ def wait_for_server(url: str) -> None:
     raise RuntimeError(f"Server did not become ready: {url}")
 
 
+def capture_updates(url: str, size: str, out: Path) -> None:
+    """Capture consecutive strips. Chromium can silently blank the end of long pages."""
+    from base64 import b64decode
+    from io import BytesIO
+
+    from PIL import Image
+    from playwright.sync_api import sync_playwright
+
+    width, height = map(int, size.split(","))
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        try:
+            page = browser.new_page(viewport={"width": width, "height": height})
+            response = page.goto(url)
+            if not response or not response.ok:
+                raise RuntimeError("Updates did not load")
+            page.evaluate("document.fonts.ready")
+            client = page.context.new_cdp_session(page)
+            # Let Chromium settle the capture viewport before measuring the document.
+            client.send(
+                "Page.captureScreenshot",
+                {
+                    "captureBeyondViewport": True,
+                    "clip": dict(x=0, y=0, width=width, height=4096, scale=1),
+                },
+            )
+            page.wait_for_timeout(500)
+            total = page.evaluate("document.documentElement.scrollHeight")
+            if not height <= total <= 200_000 or total * width > 125_000_000:
+                raise ValueError(f"Unexpected Updates dimensions: {width}x{total}")
+            with Image.new("RGB", (width, total)) as image:
+                for top in range(0, total, 4096):
+                    rows = min(total - top, 4096)
+                    clip = dict(x=0, y=top, width=width, height=rows)
+                    raw = b64decode(
+                        client.send(
+                            "Page.captureScreenshot",
+                            {
+                                "format": "png",
+                                "captureBeyondViewport": True,
+                                "clip": dict(clip, scale=1),
+                            },
+                        )["data"]
+                    )
+                    with Image.open(BytesIO(raw)) as part:
+                        if part.size != (width, rows) or (
+                            rows >= 256 and all(a == b for a, b in part.getextrema())
+                        ):
+                            raise ValueError(f"Incomplete Updates capture at y={top}")
+                        image.paste(part, (0, top))
+                if total != page.evaluate("document.documentElement.scrollHeight"):
+                    raise ValueError("Updates layout changed during capture")
+                image.save(out)
+        finally:
+            browser.close()
+
+
 def capture() -> dict:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     port = free_port()
@@ -107,19 +164,22 @@ def capture() -> dict:
                 out = safe_generated_output_path(
                     REPO_ROOT, OUT_DIR / f"{page_name}-{viewport_name}.png"
                 )
-                subprocess.run(
-                    [
-                        "playwright",
-                        "screenshot",
-                        "--browser=chromium",
-                        f"--viewport-size={size}",
-                        "--full-page",
-                        f"{base}/{rel}",
-                        str(out),
-                    ],
-                    cwd=REPO_ROOT,
-                    check=True,
-                )
+                if page_name == "updates":
+                    capture_updates(f"{base}/{rel}", size, out)
+                else:
+                    subprocess.run(
+                        [
+                            "playwright",
+                            "screenshot",
+                            "--browser=chromium",
+                            f"--viewport-size={size}",
+                            "--full-page",
+                            f"{base}/{rel}",
+                            str(out),
+                        ],
+                        cwd=REPO_ROOT,
+                        check=True,
+                    )
                 shots.append(
                     {
                         "page": rel,
@@ -133,7 +193,7 @@ def capture() -> dict:
             "generated_at": generated_timestamp(),
             "source_commit": source_commit(),
             **source_worktree_state(),
-            "tool": "playwright screenshot",
+            "tool": "Playwright Chromium screenshots (Updates via consecutive CDP clips)",
             "note": "Human review still required; these snapshots guard against obvious layout regressions.",
             "screenshots": shots,
             "review": {

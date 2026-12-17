@@ -42,6 +42,7 @@ CRITICAL_PATHS = {
     "index.html",
     "search.html",
     "publications.html",
+    "questions.html",
     "software.html",
     "sitemap.xml",
     "art.html",

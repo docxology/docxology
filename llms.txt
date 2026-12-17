@@ -15,6 +15,7 @@ Paper PDFs are split to a separate media plane: the main Pages artifact omits `p
 
 - Human homepage: https://danielarifriedman.com/
 - Start Here: https://danielarifriedman.com/start-here.html
+- [Research questions](https://danielarifriedman.com/questions.html) with individual answer permalinks, paper citations, project pages and GitHub repositories. Follow the linked work for the citable edition.
 - Media & Talks: https://danielarifriedman.com/media.html
 - Agentic discovery map: https://danielarifriedman.com/discovery.html
 - Stable agent route manifest: https://danielarifriedman.com/data/agent-index.json
@@ -109,8 +110,8 @@ Paper PDFs are split to a separate media plane: the main Pages artifact omits `p
 - Public-source snapshot: https://github.com/docxology/docxology/blob/main/reports/public_source_snapshot_2026-12-16.json
 - Public-source inventory: https://github.com/docxology/docxology/blob/main/reports/public_source_inventory_2026-12-16.json
 - Reconciliation report: https://github.com/docxology/docxology/blob/main/reports/reconciliation_2026-12-16.md
-- External-link report: https://github.com/docxology/docxology/blob/main/reports/external_links_2026-12-16.json
-- External-link triage: https://github.com/docxology/docxology/blob/main/reports/external_links_triage_2026-12-16.md
+- External-link report: https://github.com/docxology/docxology/blob/main/reports/external_links_2026-12-17.json
+- External-link triage: https://github.com/docxology/docxology/blob/main/reports/external_links_triage_2026-12-17.md
 - Asset-size report: https://github.com/docxology/docxology/blob/main/reports/asset_size_2026-12-17.json
 - Static accessibility report: https://github.com/docxology/docxology/blob/main/reports/accessibility_static_2026-12-17.json
 - Visual QA manifest: https://github.com/docxology/docxology/blob/main/reports/visual-qa/2026-10-05/manifest.json
