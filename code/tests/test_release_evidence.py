@@ -624,7 +624,85 @@ def test_attestation_rejects_evidence_created_after_the_attestation(tmp_path):
     assert "deployment attestation predates external-link report evidence" in errors
 
 
+def test_postdeploy_pairing_is_snapshot_scoped_and_bound_to_review(tmp_path, monkeypatch):
+    import build_public_source_review as builder
+    import pytest
+
+    _write_complete_evidence(tmp_path)
+    monkeypatch.setattr(builder, "REPO_ROOT", tmp_path)
+    reports = tmp_path / "reports"
+    review = reports / "public_source_review_2026-08-25.json"
+    companion = reports / "public_source_pairing_2026-08-25.json"
+    committed = reports / "paired_publications_2026-08-25.json"
+    _write_json(committed, {})
+
+    def resolve(*options):
+        args = builder.build_parser().parse_args(options)
+        return builder._resolve_inputs(args, report_path=review)["paired_publications_path"]
+
+    def errors():
+        return collect_release_evidence(tmp_path, COMMIT, max_age_days=30, now=NOW)[1]
+
+    exact = "--exact-source-revision"
+    assert resolve(exact) == committed
+    scan = {
+        "generated_at": "2026-08-25T11:15:00Z",
+        "live_scan": {**PROVENANCE, "source_commit": COMMIT, "started_at": "2026-08-25T11:05:00Z"},
+        "source": "GitHub Releases API + Zenodo Records API",
+        "owners": ["docxology", "ActiveInferenceInstitute"],
+        "warnings": [],
+        "counts": {"pairs": 1, "github_releases": 1, "zenodo_records": 1, "needs_review": 1},
+        "actions": [{"action_type": "needs_review"}],
+        "github_releases": [{"body": "release"}],
+        "zenodo_records": [{"record_id": "11"}],
+        "observed_edition_sha256": {"11": "d" * 64},
+        "pairs": [{"record": {"record_id": "11"}}],
+    }
+    _write_json(companion, scan)
+    assert resolve() == committed
+    assert resolve(exact) == resolve(exact, "--check") == companion
+    with pytest.raises(ValueError, match="conflicts"):
+        resolve(exact, "--paired-publications", str(committed))
+    with pytest.raises(ValueError, match="canonical"):
+        resolve("--paired-publications", str(companion))
+    assert any("does not bind" in error for error in errors())
+    payload = json.loads(review.read_text())
+    payload["inputs"]["paired_publications"] = {
+        "path": companion.relative_to(tmp_path).as_posix(),
+        "generated_at": scan["generated_at"],
+        "sha256": _sha256(companion),
+    }
+    _write_json(review, payload)
+    checks = errors()
+    assert checks == []
+    _write_json(companion, {**scan, "applied": []})
+    assert any("does not bind" in error for error in errors())
+    for bad, message in (
+        ({"generated_at": "2026-08-25T10:59:00Z"}, "window"),
+        ({"warnings": ["partial"]}, "API warnings"),
+        ({"live_scan": None}, "full live scan"),
+        ({"observed_edition_sha256": {}}, "edition digests"),
+        ({"live_scan": {**scan["live_scan"], "source_commit": "b" * 40}}, "deployed source"),
+        ({"live_scan": {**scan["live_scan"], "source_worktree_clean": False}}, "deployed source"),
+        ({"live_scan": {**scan["live_scan"], "started_at": "2026-08-25T10:59:00Z"}}, "window"),
+        ({"counts": {**scan["counts"], "needs_review": 0}}, "count mismatch"),
+        ({"owners": ["docxology"]}, "both GitHub owners"),
+        ({"actions": []}, "incomplete"),
+    ):
+        _write_json(companion, {**scan, **bad})
+        with pytest.raises(ValueError, match=message):
+            resolve(exact, "--check")
+    companion.unlink()
+    assert any("missing post-deploy pairing" in error for error in errors())
+    companion.symlink_to(committed)
+    with pytest.raises(ValueError, match="symlinked"):
+        resolve(exact)
+
+
 def test_only_post_commit_release_receipts_are_worktree_exempt():
+    assert is_ephemeral_release_evidence_path("reports/public_source_pairing_2026-08-25.json")
+    assert not is_ephemeral_release_evidence_path("reports/public_source_pairing_2026-02-30.json")
+    assert not is_ephemeral_release_evidence_path("reports/paired_publications_2026-08-25.json")
     assert is_ephemeral_release_evidence_path(
         "reports/browser-smoke/2026-08-25/home.png"
     )

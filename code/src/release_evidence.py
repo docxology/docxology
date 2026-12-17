@@ -81,7 +81,7 @@ _REQUIREMENT_PATH_PATTERNS: dict[str, re.Pattern[str]] = {
 }
 
 _DATED_REPORT_NAME = re.compile(
-    r"^reports/(?:public_source_snapshot|public_source_review|external_links|external_links_triage|live_site_verification)_(\d{4}-\d{2}-\d{2})\.json$"
+    r"^reports/(?:public_source_snapshot|public_source_pairing|public_source_review|external_links|external_links_triage|live_site_verification)_(\d{4}-\d{2}-\d{2})\.json$"
 )
 _POSTDEPLOY_MARKDOWN_REPORT_NAME = re.compile(
     r"^reports/(?:public_source_review|external_links_triage)_(\d{4}-\d{2}-\d{2})\.md$"
@@ -293,6 +293,77 @@ def _safe_repo_file(repo_root: Path, path: Path) -> tuple[Path | None, str | Non
             f"unresolvable repository evidence path {path.relative_to(repo_root)}: {exc}",
         )
     return resolved_path, None
+
+
+def postdeploy_pairing_path(
+    repo_root: Path, snapshot: Path, *, as_of: datetime | None = None
+) -> Path | None:
+    """Validate the optional live scan beside an exact deployment snapshot."""
+    if snapshot.parent != repo_root / "reports":
+        return None
+    match = _REQUIREMENT_PATH_PATTERNS["public-source snapshot"].fullmatch(
+        snapshot.relative_to(repo_root).as_posix()
+    )
+    if not match or not _is_iso_date(match["date"]):
+        return None
+    path = snapshot.with_name(f"public_source_pairing_{match['date']}.json")
+    if not path.exists() and not path.is_symlink():
+        return None
+    for source in (snapshot, path):
+        _, error = _safe_repo_file(repo_root, source)
+        if error:
+            raise ValueError(error)
+    payload = _json_object(path)
+    observed = _parse_timestamp(payload.get("generated_at"))
+    baseline = _json_object(snapshot)
+    captured = _parse_timestamp(baseline.get("generated_at"))
+    scan = payload.get("live_scan")
+    if (
+        not isinstance(scan, dict)
+        or scan.get("source_worktree_clean") is not True
+        or scan.get("source_worktree_dirty_paths") != []
+        or not scan.get("source_commit")
+        or not scan.get("source_tree_sha")
+        or scan["source_commit"] != baseline.get("source_commit")
+        or scan["source_tree_sha"] != baseline.get("source_tree_sha")
+    ):
+        raise ValueError("post-deploy pairing requires a full live scan of the deployed source")
+    if (
+        observed.date().isoformat() != match["date"]
+        or observed.date() != captured.date()
+        or not captured <= _parse_timestamp(scan.get("started_at")) <= observed
+        or observed > (as_of or datetime.now(timezone.utc))
+    ):
+        raise ValueError("post-deploy pairing is outside the snapshot review window")
+    sync = _orchestrator_module("sync_paired_publications")
+    if payload.get("owners") != [*sync.DEFAULT_OWNERS, sync.AII_OWNER]:
+        raise ValueError("post-deploy pairing must cover both GitHub owners")
+    if payload.get("warnings") != []:
+        raise ValueError("post-deploy pairing must record zero API warnings")
+    counts = payload.get("counts")
+    for field in ("github_releases", "zenodo_records", "pairs", "actions"):
+        rows = payload.get(field)
+        key = "pairs" if field == "actions" else field
+        if (
+            not isinstance(counts, dict)
+            or not isinstance(rows, list)
+            or not rows
+            or not all(isinstance(row, dict) for row in rows)
+            or len(rows) != counts.get(key)
+        ):
+            raise ValueError(f"incomplete post-deploy pairing {field}")
+    try:
+        digests = payload.get("observed_edition_sha256")
+        if not isinstance(digests, dict) or len(digests) != len(payload["zenodo_records"]) or any(
+            not isinstance(record.get("record_id"), str)
+            or not re.fullmatch("[0-9a-f]{64}", str(digests.get(record["record_id"])))
+            for record in payload["zenodo_records"]
+        ):
+            raise ValueError("missing live edition digests")
+        sync.check_report(repo_root, path=path)
+    except SystemExit as exc:
+        raise ValueError(str(exc)) from exc
+    return path
 
 
 def _check_rows(
@@ -841,7 +912,8 @@ def collect_release_evidence(
     errors.extend(scholar_source_receipt_errors(repo_root))
     errors.extend(
         _review_snapshot_binding_errors(
-            repo_root, receipts, expected_commit, binding_mode=binding_mode
+            repo_root, receipts, expected_commit,
+            binding_mode=binding_mode, as_of=reference,
         )
     )
     return receipts, errors
@@ -867,6 +939,7 @@ def _review_snapshot_binding_errors(
     expected_commit: str,
     *,
     binding_mode: str = BINDING_MODE_STRICT,
+    as_of: datetime | None = None,
 ) -> list[str]:
     """Ensure the review queue is about the exact refreshed snapshot attested."""
     by_name = {receipt.name: receipt for receipt in receipts}
@@ -903,6 +976,24 @@ def _review_snapshot_binding_errors(
         errors.append(
             "public-source review public-source snapshot provenance is not bound to the release commit"
         )
+    # Only derive the companion from the attested snapshot. Never follow
+    # an input path supplied by the review itself.
+    pairing = inputs.get("paired_publications")
+    named = pairing.get("path") if isinstance(pairing, dict) else None
+    try:
+        companion = postdeploy_pairing_path(
+            repo_root, repo_root / snapshot_receipt.path, as_of=as_of
+        )
+        if companion is not None:
+            if (
+                named != companion.relative_to(repo_root).as_posix()
+                or pairing.get("sha256") != sha256_file(companion)
+            ):
+                errors.append("public-source review does not bind the post-deploy pairing")
+        elif isinstance(named, str) and "public_source_pairing_" in named:
+            errors.append("missing post-deploy pairing for the attested snapshot")
+    except (OSError, ValueError) as exc:
+        errors.append(f"invalid post-deploy pairing: {exc}")
     return errors
 
 
@@ -1150,7 +1241,8 @@ def validate_attestation(
         attested_receipts.append(receipt)
     errors.extend(
         _review_snapshot_binding_errors(
-            repo_root, attested_receipts, expected_commit, binding_mode=binding_mode
+            repo_root, attested_receipts, expected_commit,
+            binding_mode=binding_mode, as_of=binding_context,
         )
     )
     errors.extend(scholar_source_receipt_errors(repo_root))

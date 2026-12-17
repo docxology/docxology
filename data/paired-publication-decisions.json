@@ -4,8 +4,8 @@
   "source_review_queue": "reports/paired_publications_review_queue_2026-06-04.md",
   "decision_summary": {
     "decision": "mixed",
-    "groups": 689,
-    "raw_candidates": 1534,
+    "groups": 690,
+    "raw_candidates": 1535,
     "note": "Manual review decisions accept represented GitHub release + Zenodo record relations; software-only records remain software/version metadata unless a bibliography folder is explicitly curated. R20-R24 record CEREBRUM, SIA, and On-Policy Distillation supersession/version-history decisions so newer versions do not create duplicate bibliography rows. R26-R27 record CogSecSkills and Codomyrmex version-history decisions under already-cited DOIs. R71 records the untagged Codomyrmex v1.3.0 release as already represented, and R72 records Active Fedference v1.0.4 as a version-specific artifact under its existing concept DOI without a duplicate bibliography row. R73 records the re-fingerprinted untagged Codomyrmex v1.3.0 release from the 2026-09-04 report as superseded under R71 precedent, and R74 records GNN v3.2.0 as a version-specific release of its represented work. R75-R76 record the rotating Codomyrmex draft URLs as superseded under R71/R73 precedent, and R77-R78 record the ActiveInferAnts and CEREBRUM releases as version-specific artifacts under the represented Cognitive Integrity Framework DOI after the principal classified cognitive_integrity as curated. R79 records the Cognitive Diagrams v2.5.0 release (2026-09-10 scan) as version-history-only under the already-cited concept DOI 10.5281/zenodo.19695259. R80 records the six GitHub release pairs (v0.3.0-v1) under the canonical curated EvoJump concept 10.5281/zenodo.22664675 as software-catalog (SOFTWARE.md already lists EvoJump; the citable paper remains bibliography row #12, concept 10.5281/zenodo.17229924), and R81 records the GitHub-Zenodo automated integration archive concept 10.5281/zenodo.22664645 (docxology/EvoJump-v0.5.2.zip, zip-only) as a superseded duplicate deposit. R82-R83 (2026-09-17 scan) record the fep_lean v1.2.0 and GeneralizedNotationNotation v3.4.0 releases as version-history-only under their already-cited citation DOIs (10.5281/zenodo.19699233 row #113 and 10.5281/zenodo.7803313 row #168), both pairs lacking github_release_mentions_doi cross-link evidence, so neither creates a duplicate bibliography row. The 2026-10-23 completion records 11 rejected cross-project archive matches, three acknowledged/superseded version-history relations, and three accepted current/existing work relations. Every outcome retains its individual actor, timestamp and rationale. The 2026-11-05 intake individually reviews 49 new candidates: six accepted source/current-work relations, 36 superseded version/context relations and seven rejected cross-work matches; new PDF editions use explicit verified Zenodo downloads. Five additional exact current work/release candidates were independently acknowledged as already represented without a new source update or apply operation. R90 records the Active Computeference (Software) record 10.5281/zenodo.25071354 as version-specific artifact metadata under the already-declared artifact DOI without a duplicate bibliography row."
   },
   "groups": [
@@ -57401,9 +57401,36 @@
       ],
       "decided_by": "Codex public-source curation (owner-authorized)",
       "decided_at": "2026-12-16T22:39:35Z"
+    },
+    {
+      "id": "P20261217-001-25303666",
+      "decision": "reject",
+      "doi": "10.5281/zenodo.25259002",
+      "title": "FourCast — What a cut can tell us about a live stream",
+      "candidate_github_repo": "docxology/fourcast",
+      "folder": "",
+      "representation": "unrelated-release",
+      "rationale": "Within the Wind is a narrated film with ten release assets. It does not distribute the FourCast paper. Zenodo version 25303666 contains only FourCast.pdf. Keep the existing paper and its DOI.",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.25259002",
+          "github_repo": "docxology/fourcast",
+          "github_release_url": "https://github.com/docxology/fourcast/releases/tag/demos-2026.1-within-the-wind",
+          "zenodo_record_url": "https://zenodo.org/records/25259002",
+          "release_tag": "demos-2026.1-within-the-wind",
+          "title": "FourCast — What a cut can tell us about a live stream",
+          "review_decision": "reject",
+          "zenodo_version_record_id": "25303666",
+          "source_report": "reports/publication_intake_2026-12-17.json",
+          "source_report_sha256": "7df6487ca19bac7e503351b9160576e9b8c72c541c2afdbd49bd17b37647d089"
+        }
+      ],
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-17T20:29:48.299704+00:00"
     }
   ],
-  "updated_at": "2026-12-16T22:39:35Z",
+  "updated_at": "2026-12-17T20:29:48.299704+00:00",
   "current_edition_review_2026_11_06": {
     "schema_version": 1,
     "decided_by": "Codex public-source curation (owner-authorized)",
@@ -57447,5 +57474,37 @@
       }
     },
     "proposal_format": "Ordered P20261215 groups before attribution. Omit decided_at, decided_by and supersession. Restore prior_group from supersedes_group_id only for supersessions. Hash UTF-8 JSON with sorted keys, literal Unicode and no whitespace between tokens."
+  },
+  "reviewed_edition_variants": {
+    "24124417": {
+      "record_sha256": "859cf0d3446b07c2a55abfc28ef74d55c9ca5f5cb887355b5ff339c19d36bc5d",
+      "source_report_sha256": "ce9b35bdbb4e90bf3d33bf04ca9e0fb6fd8ec8b92dace620a0698b59921553f7",
+      "variant_sha256": "39825919f065133e45e079b865d00e51a96bfb461c1ceeabae49226ff502bf2c",
+      "reason": "public_projection",
+      "reviewed_by": "Codex public-source curation (owner-authorized)",
+      "reviewed_at": "2026-12-17T20:29:48.299704+00:00",
+      "rationale": "Restoring the original record in all 31 matches reproduced the full observation digest from December 15. The published projection omits a related identifier. Only these two exact record digests are equivalent.",
+      "original_observation_sha256": "bbe26173807c774d0c88c784bcf01d4ef6f093fa035490e01372178c85470ac4"
+    },
+    "24124419": {
+      "record_sha256": "2d5d9656ded4e5e7ddf6905db2fed7987f623c15a3d24b98d688c6b9bae22732",
+      "source_report_sha256": "ce9b35bdbb4e90bf3d33bf04ca9e0fb6fd8ec8b92dace620a0698b59921553f7",
+      "variant_sha256": "21b721df29fc0ae7db214575dfd8c23923e109d0a2e7121617c50da62131d18f",
+      "reason": "public_projection",
+      "reviewed_by": "Codex public-source curation (owner-authorized)",
+      "reviewed_at": "2026-12-17T20:29:48.299704+00:00",
+      "rationale": "Restoring the original record in all 31 matches reproduced the full observation digest from December 15. The published projection omits a related identifier. Only these two exact record digests are equivalent.",
+      "original_observation_sha256": "bbe26173807c774d0c88c784bcf01d4ef6f093fa035490e01372178c85470ac4"
+    },
+    "25247867": {
+      "record_sha256": "1189615dd5544372fd7eb6c04389b8bfebf86f414b8f7ebe1e872cea18119322",
+      "source_report_sha256": "76d9cb3f2e4bab327d5461bd2d59dc8b052651fbba122c1d7d4c6587c114bbbd",
+      "variant_sha256": "db186639605c1ea1cb15f9ed72c39dee86761243582f587ebd2eab444b0e305b",
+      "reason": "file_order",
+      "reviewed_by": "Codex public-source curation (owner-authorized)",
+      "reviewed_at": "2026-12-17T20:29:48.299704+00:00",
+      "rationale": "The PDF and source ZIP appear in reverse order. Both complete file entries and all other fields match the reviewed December 16 record.",
+      "manifest_multiset_sha256": "57757c85b79f6b96c52c23362b7ed19ce678aa76b8306eb4016019b179fc7d6e"
+    }
   }
 }
