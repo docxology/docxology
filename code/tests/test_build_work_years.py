@@ -12,7 +12,7 @@ if str(_DOCXOLOGY_SRC) not in sys.path:
     sys.path.append(str(_DOCXOLOGY_SRC))
 
 import docxology_tools  # noqa: E402,F401
-from build_work_years import archive_year_for, render_outputs, year_archive_paths  # noqa: E402
+from build_work_years import archive_year_for, render_outputs, work_href, year_archive_paths  # noqa: E402
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
 
 
@@ -95,7 +95,7 @@ def test_archives_are_crawlable_and_list_canonical_works_in_initial_date_order(t
     older_page = outputs[directory / "2024.html"]
     assert "Friedman2024CommentsNationalDigitalTwins033.html" in older_page
     assert 'id="work-Friedman2024CommentsSubmittedByBlockScience162"' in older_page
-    assert 'href="../Friedman2024CommentsSubmittedByBlockScience162.html#share"' in older_page
+    assert 'href="../Friedman2024CommentsNationalDigitalTwins033.html#share-Friedman2024CommentsSubmittedByBlockScience162"' in older_page
     assert older_page.count('class="year-entry"') == 1
     assert '"numberOfItems":1' in older_page
     assert 'href="2026.html">Publications from 2026' in older_page
@@ -130,12 +130,18 @@ def test_every_live_work_is_reachable_by_year_with_a_version_specific_kit():
         key = work["citation_key"]
         page = pages[directory / f"{year}.html"]
         assert page.count(f'id="work-{key}"') == 1
-        assert f'href="../{key}.html"' in page
-        assert f'href="../{key}.html#share"' in page
+        href = work_href(key)
+        kit = work_href(key, "share")
+        assert f'href="../{href}"' in page
+        assert f'href="../{kit}"' in page
+        filename, anchor = kit.split("#")
+        canonical = (root / "works" / filename).read_text()
+        assert f'id="{anchor}" data-work-key="{key}"' in canonical
+        assert f'id="{work_href(key, "citation").split("#")[1]}"' in canonical
         citation = pages[directory / f"{work['year']}.html"]
-        assert f'href="../{key}.html"' in citation
-        assert f'href="{key}.html"' in index
-        assert f'https://danielarifriedman.com/works/{key}.html' in index
+        assert f'href="../{href}"' in citation
+        assert f'href="{href}"' in index
+        assert f'https://danielarifriedman.com/works/{href}' in index
         work_page = (root / f"works/{key}.html").read_text()
         assert f'href="years/{year}.html#work-{key}"' in work_page
         assert f'id="share" data-work-key="{key}"' in work_page

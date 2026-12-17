@@ -2028,7 +2028,7 @@ section h2:hover .anchor-link,
     color: var(--text-primary);
     text-decoration-color: var(--red);
 }
-.social-kit { scroll-margin-top: 6rem; }
+.social-kit, .version-citation { scroll-margin-top: 6rem; overflow-wrap: anywhere; }
 .social-kit details { margin: .7rem auto; max-width: 48rem; text-align: left; }
 .social-kit summary {
     cursor: pointer;

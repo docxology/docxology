@@ -66,6 +66,14 @@ def year_anchor(work: dict) -> str:
     return "work-" + work["citation_key"]
 
 
+def work_href(key: str, section: str = "") -> str:
+    """Link distinct version records to stable sections of the primary page."""
+    primary = canonical_work_key(key)
+    if key != primary:
+        section = f"{section or 'citation'}-{key}"
+    return f"{primary}.html" + (f"#{section}" if section else "")
+
+
 def _group_by_year(works: Iterable[dict]) -> dict[str, list[tuple[str, dict]]]:
     groups = {}
     for work in works:
@@ -213,11 +221,11 @@ def _render_index(
 
 
 def _record_links(work: dict) -> str:
-    key = escape(work["citation_key"])
+    key = work["citation_key"]
     label = escape(str(work.get("num") or work["title"]))
     return (
-        f'<div class="year-links"><a href="../{key}.html#citation" aria-label="Citation for work {label}">Citation</a>'
-        f'<a href="../{key}.html#share" aria-label="Social media kit for work {label}">Social media kit</a></div>'
+        f'<div class="year-links"><a href="../{escape(work_href(key, "citation"))}" aria-label="Citation for work {label}">Citation</a>'
+        f'<a href="../{escape(work_href(key, "share"))}" aria-label="Social media kit for work {label}">Social media kit</a></div>'
     )
 
 
@@ -255,11 +263,11 @@ def _render_year(
         )
         version_links = []
         for version in versions.get(ckey, ()):
-            key = escape(version["citation_key"])
+            href = escape(work_href(version["citation_key"]))
             label = escape(str(version.get("doi") or version["title"]))
             version_links.append(
                 f'<div class="year-version" id="{escape(year_anchor(version))}">'
-                f'<a href="../{key}.html">Version record · {label}</a>'
+                f'<a href="../{href}">Version record · {label}</a>'
                 f'{_record_links(version)}</div>'
             )
         rows.append(
