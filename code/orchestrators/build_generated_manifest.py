@@ -286,6 +286,8 @@ ARTIFACTS = [
         "sources": [
             "data/current-counts.json",
             "reports/public_source_snapshot_*.json",
+            "pages/LINKS.md",
+            "code/orchestrators/check_external_links.py",
             "code/orchestrators/sync_site_facts.py",
         ],
         "command": "python3 code/orchestrators/sync_site_facts.py",

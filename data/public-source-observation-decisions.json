@@ -139,30 +139,30 @@
     {
       "id": "public-source-observation:GitHub user docxology",
       "label": "GitHub user docxology",
-      "previous_sha256": "74049b6728775de272718991ba760a01803574c5b9dc8ce69d5deea550b61e01",
-      "current_sha256": "23f67a48d845d88e00fb02c5581d1b96d1e481bcb31b97e2e527de39dd35ea33",
+      "previous_sha256": "23f67a48d845d88e00fb02c5581d1b96d1e481bcb31b97e2e527de39dd35ea33",
+      "current_sha256": "5caa2675d7cb33c96df69339b667e42cc126c0854df61103e02a50bc18402c2c",
       "decision": "acknowledged",
       "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-16T01:18:02.257549+00:00",
-      "rationale": "The inventory gained inference-coop-study, an original repository for the published price and performance comparison. Its software entry links to the matching report.",
+      "decided_at": "2026-12-17T20:26:05.079921+00:00",
+      "rationale": "The public repository count rose from 203 to 204. The inventory added docxology/audit-seediq-chess and lost no repositories. Account identity is unchanged. Inclusion in the curated software catalog requires separate review.",
       "curated_targets": [
         "data/github-repositories.json",
-        "pages/SOFTWARE.md"
+        "data/repository-classification.json"
       ]
     },
     {
       "id": "public-source-observation:Europe PMC exact author records",
       "label": "Europe PMC exact author records",
-      "previous_sha256": "dcf55659d22140741e655cac1aa8f3a65abf1c16498ebf4c02bd1186730c8dc9",
-      "current_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "previous_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "current_sha256": "dcf55659d22140741e655cac1aa8f3a65abf1c16498ebf4c02bd1186730c8dc9",
       "decision": "acknowledged",
       "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-16T22:30:30Z",
-      "rationale": "Europe PMC search was unavailable during the refresh. The failure supplies no new count. Keep the ten results observed on December 16 at 19:29 UTC in a dated reader link and explicitly label the outage. Retain the failed check for release verification.",
+      "decided_at": "2026-12-17T20:26:05.079921+00:00",
+      "rationale": "The live exact-author query recovered after the outage. Its eight MED and two preprint records agree with the archived December 16 results. The discovery page links both the live query and a dated inventory.",
       "curated_targets": [
-        "pages/LINKS.md",
         "pages/DISCOVERY.md",
-        "discovery.html"
+        "discovery.html",
+        "pages/LINKS.md"
       ]
     },
     {
@@ -562,6 +562,42 @@
           "curated_targets": [
             "papers/2026_FourCast/metadata.json",
             "data/work-publication-history.json"
+          ]
+        }
+      ]
+    },
+    {
+      "reviewed_at": "2026-12-17T20:26:05.079921+00:00",
+      "prior_ledger_sha256": "b6460daa162d05f745d174d9209743b61e07952ccd85d2cc81be63b54f6a16a2",
+      "prior_ledger_url": "https://github.com/docxology/docxology/blob/9b42311bf7b945f2d42023ccc2715904fff66b4c/data/public-source-observation-decisions.json",
+      "superseded_active_decisions": [
+        {
+          "id": "public-source-observation:GitHub user docxology",
+          "label": "GitHub user docxology",
+          "previous_sha256": "74049b6728775de272718991ba760a01803574c5b9dc8ce69d5deea550b61e01",
+          "current_sha256": "23f67a48d845d88e00fb02c5581d1b96d1e481bcb31b97e2e527de39dd35ea33",
+          "decision": "acknowledged",
+          "decided_by": "Codex public-source curation (owner-authorized)",
+          "decided_at": "2026-12-16T01:18:02.257549+00:00",
+          "rationale": "The inventory gained inference-coop-study, an original repository for the published price and performance comparison. Its software entry links to the matching report.",
+          "curated_targets": [
+            "data/github-repositories.json",
+            "pages/SOFTWARE.md"
+          ]
+        },
+        {
+          "id": "public-source-observation:Europe PMC exact author records",
+          "label": "Europe PMC exact author records",
+          "previous_sha256": "dcf55659d22140741e655cac1aa8f3a65abf1c16498ebf4c02bd1186730c8dc9",
+          "current_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "decision": "acknowledged",
+          "decided_by": "Codex public-source curation (owner-authorized)",
+          "decided_at": "2026-12-16T22:30:30Z",
+          "rationale": "Europe PMC search was unavailable during the refresh. The failure supplies no new count. Keep the ten results observed on December 16 at 19:29 UTC in a dated reader link and explicitly label the outage. Retain the failed check for release verification.",
+          "curated_targets": [
+            "pages/LINKS.md",
+            "pages/DISCOVERY.md",
+            "discovery.html"
           ]
         }
       ]

@@ -9,6 +9,7 @@ migrate/reuse contract the page generators use.
 from __future__ import annotations
 
 import argparse
+from html import escape
 import json
 import re
 import sys
@@ -107,6 +108,33 @@ def europe_pmc_display(facts: dict, checked: str) -> tuple[int, str, str]:
     except (AttributeError, KeyError, OSError, TypeError, ValueError) as exc:
         raise SiteFactsError(f"Missing Europe PMC evidence: {exc}") from exc
     return count, observed, f" (live refresh unavailable on {checked})"
+
+
+def render_access_rows(root: Path) -> str:
+    """Render the link checker's directory, resolving Markdown links from pages/."""
+    from check_external_links import access_rows
+
+    def note_link(match: re.Match[str]) -> str:
+        label, href = match.groups()
+        if href.startswith("../papers/"):
+            href = href[3:]
+        elif href == "BIBLIOGRAPHY.md":
+            href = "pages/" + href
+        elif not href.startswith("https://"):
+            raise SiteFactsError(f"Unsupported access note link: {href}")
+        return f'<a href="{href}">{label}</a>'
+
+    rows = []
+    for url, row in access_rows(root).items():
+        note = re.sub(r"\[([^]]+)\]\(([^\s)]+)\)", note_link, escape(row["note"]))
+        rows.append(
+            f'                        <tr><th scope="row"><a href="{escape(url)}">{escape(row["title"])}</a></th>'
+            f'<td><a href="{escape(row["url"])}">{escape(row["label"])}</a></td>'
+            f'<td>{row["coverage"].title()}</td><td>{note}</td></tr>'
+        )
+    if not rows:
+        raise SiteFactsError("Missing access alternatives in pages/LINKS.md")
+    return "\n".join(rows)
 
 
 def render(path: Path) -> str:
@@ -388,6 +416,17 @@ def render(path: Path) -> str:
                     f"reports/{prefix}/{snap_date}/manifest.json",
                     text,
                 )
+    # The access directory contains pinned historical reports. Populate it
+    # after refreshing links that deliberately track the latest evidence.
+    if path.name == "discovery.html":
+        if 'id="access-rows"' in text:
+            text, tables = re.subn(
+                r'(<tbody id="access-rows">).*?</tbody>',
+                lambda m: f"{m[1]}\n{render_access_rows(REPO_ROOT)}\n                    </tbody>",
+                text, flags=re.DOTALL,
+            )
+            if tables != 1:
+                raise SiteFactsError("Expected one access alternatives table")
     # Hand-authored shells can carry the same footer stamp as generated pages
     # (index.html does, so deploy freshness has a stamp to verify on the home
     # page). This in-place patcher owns that stamp the same way the generators

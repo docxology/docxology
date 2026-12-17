@@ -123,6 +123,13 @@ own attributed decision and exact supersession context. Offline checks use the
 curated compact evidence without fetching historical Git objects or republishing
 whole superseded reports.
 
+When an original record has both a public projection and a private identifier,
+verify the unprojected observation against its original SHA-256 in memory.
+For a reordered file list, compare every complete entry including duplicates
+and confirm that every other field matches. Record only verified digest pairs
+in `reviewed_edition_variants` with their record ID, original source report
+hash, reviewer, date and rationale. A third digest requires fresh review.
+
 GitHub repository and release readers allow at most 20 pages of 100 rows per
 endpoint. They refuse malformed rows, repeated numeric identities and a full
 final-budget page whose completion cannot be proved. This accommodates the
