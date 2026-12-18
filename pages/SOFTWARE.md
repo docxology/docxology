@@ -14,7 +14,7 @@ keywords: "Daniel Ari Friedman, active inference, SOFTWARE"
 
 *Active Inference frameworks, cryptographic tools, computational biology, and AI infrastructure*
  
- *190 owned repositories · 74 cataloged Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
+ *191 owned repositories · 74 cataloged Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
  
  *[All links](LINKS.md) · [Full profile](PROFILE.md)*
 
@@ -38,6 +38,7 @@ The [GitHub inventory](../data/github-repositories.json) supplies the primary la
 
 | Repository | Description | Language | ⭐ | Updated |
 |---|---|---|:---:|---|
+| [audit-seediq-chess](https://github.com/docxology/audit-seediq-chess) | Independent reading notes and reproducible Python examples for Game Over v1.0, with a page guide and citation register. | Python | 1 | 2026-12 |
 | [inference-coop-study](https://github.com/docxology/inference-coop-study) | Compare prices and performance for the same open-weight models across Inference Cooperative and OpenRouter. · [Citation DOI](https://doi.org/10.5281/zenodo.25219739) · [Release v2026.12.14](https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.14) · [📄](../papers/2026_InferenceCooperative/) | Python | 0 | 2026-12 |
 | [fourcast](https://github.com/docxology/fourcast) | FourCast lets OBS Studio users plan a show, rehearse in a browser, cue scenes, and keep a chapter log locally. · [Citation DOI](https://doi.org/10.5281/zenodo.25259002) · [Manuscript version 0.7.0](https://doi.org/10.5281/zenodo.25303666) · [📄](../papers/2026_FourCast/) | Python | 0 | 2026-12 |
 | [EntoTech](https://github.com/docxology/EntoTech) | Entomology Technology — configurable, provenance-first cross-sector analysis framework and 112-page report on entomology technology · [Citation DOI](https://doi.org/10.5281/zenodo.25130682) · [Release v0.1.0](https://github.com/docxology/EntoTech/releases/tag/v0.1.0) · [📄](../papers/2026_EntoTech/) | Python | 1 | 2026-12 |
@@ -345,9 +346,9 @@ The [PROJECT BOND compendium](https://github.com/docxology/bond) imports manuscr
 
 | Repository group | Repositories |
 |---|---:|
-| **docxology subtotal** | **190** |
+| **docxology subtotal** | **191** |
 | AII Contributions (non-fork) | 74 |
-| **Grand Total** | **264** |
+| **Grand Total** | **265** |
 
 > *For current public repository totals including personal forks and AII account-level repositories, see the [generated full inventory](../repositories.html), [data/github-repositories.json](../data/github-repositories.json), or the [current counts report](../reports/current_counts.md). AII catalog count includes source repositories with docxology contributions; GitHub reports the AII account as an **Organization** (observed 2026-10-06). See [BIBLIOGRAPHY.md](BIBLIOGRAPHY.md) for the full publication catalog and [DISCOVERY.md](DISCOVERY.md) for source-discovery queries.*
 

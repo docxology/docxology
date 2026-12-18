@@ -16,6 +16,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 
 from docxology_tools.report_paths import latest_report  # noqa: E402
 from docxology_tools import europe_pmc  # noqa: E402
+from docxology_tools.supplemental_profiles import SUPPLEMENTAL_PROFILE_URLS  # noqa: E402
 from check_external_links import access_options, category, doi_from_url  # noqa: E402
 
 
@@ -39,7 +40,17 @@ def checked_alternative(row: dict, options: dict, observations: dict) -> dict | 
         and option["url"] == europe_pmc.ARCHIVE
         and category(row) == "upstream-transient"
     )
-    if row["status"] not in {403, 429, 999} and category(row) != "timeout" and not dated_inventory:
+    original_category = category(row)
+    supplemental_unavailable = row["url"] in SUPPLEMENTAL_PROFILE_URLS and (
+        row["status"] in {0, 202, 401, 402, 500, 502, 503, 504}
+        or (row["status"] == 200 and row.get("access_error"))
+    )
+    if (
+        row["status"] not in {403, 429, 999}
+        and original_category != "timeout"
+        and not dated_inventory
+        and not supplemental_unavailable
+    ):
         return None
     if doi_from_url(row["url"]) and category(row) != "verified-via-doi-registry":
         return None

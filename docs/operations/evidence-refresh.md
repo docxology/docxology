@@ -12,6 +12,15 @@ GITHUB_TOKEN="$(gh auth token)" uv run python3 code/orchestrators/sync_paired_pu
 uv run python3 code/orchestrators/build_public_source_review.py
 ```
 
+The supplemental profile inventory records direct browser responses and
+checked alternatives separately. DBLP's XML identifies the exact PID and
+profile name. The ResearchGate and PhilPeople archives retain their capture
+dates. Semantic Scholar's author-name API supplies advisory candidates from
+the first page. Keep these candidates separate and verify their identities
+with publication and author records before using them in a claim. Inventory
+counts describe the original routes. The report also includes the date each
+alternative was checked.
+
 `build_public_source_review.py` writes a dated JSON and Markdown review record
 under `reports/`. It is deliberately read-only with respect to curated source:
 it never edits bibliography rows, paper metadata, claims, Scholar metrics,
@@ -199,7 +208,10 @@ alternative with GET, screens common challenge titles and checks the DOI in
 Crossref responses. For ORCID, verify the public XML record’s owner identifier.
 The same table supplies [Discovery](../../discovery.html#access-alternatives).
 Triage requires a 200 at the listed destination in the
-same report. Only 403, 429, 999 and timeout observations qualify. For DOI
+same report. HTTP 403, 429, 999 and timeouts qualify. Supplementary profile routes
+also qualify if the browser endpoint refuses access, returns an interstitial or
+suffers a transient connection or server failure. The listed alternative must
+match the provider route and coverage classification. For DOI
 links the handle must also be registered. Review `without_alternative` for
 new failures and `context_only` for gaps in coverage. The raw warnings and
 404 release gate still apply.

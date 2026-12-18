@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T20:22:18Z",
-  "source_commit": "9b42311bf7b945f2d42023ccc2715904fff66b4c",
+  "generated_at": "2026-12-17T23:49:43Z",
+  "source_commit": "cdae52982af6c57834b7b4f05c10338139f79299",
   "date": "2026-12-17",
-  "note": "Paginated public-source inventory for review. Use as discovery evidence, not automatic claim replacement.",
+  "note": "Paginated public-source inventory for discovery and review. Counts and section status describe the original routes. Supplemental observations describe a checked API or dated archive. The Semantic Scholar API is an advisory author-name search, with distinct candidate rows from the first page.",
   "sections": [
     {
       "label": "ORCID work groups",
@@ -3353,15 +3353,43 @@
       "label": "DBLP author profile",
       "url": "https://dblp.org/pid/346/2173.html",
       "ok": false,
+      "status": 202,
       "error": "ValueError: Public page response is incomplete or unavailable",
-      "items": []
+      "items": [],
+      "alternative": {
+        "url": "https://api.dblp.org/v1/pid/346/2173.xml",
+        "coverage": "record",
+        "mode": "live-api",
+        "status": 200,
+        "ok": true,
+        "final_url": "https://api.dblp.org/v1/pid/346/2173.xml",
+        "evidence": {
+          "pid": "346/2173",
+          "name": "Daniel Ari Friedman"
+        },
+        "checked_at": "2026-12-17T23:49:32+00:00"
+      }
     },
     {
       "label": "ResearchGate profile",
       "url": "https://www.researchgate.net/profile/Daniel-Friedman-2",
       "ok": false,
+      "status": 403,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "items": []
+      "items": [],
+      "alternative": {
+        "url": "https://web.archive.org/web/20260918021442/https://www.researchgate.net/profile/Daniel-Friedman-2",
+        "coverage": "record",
+        "mode": "dated-archive",
+        "status": 200,
+        "ok": true,
+        "capture_date": "2026-09-18",
+        "final_url": "https://web.archive.org/web/20260918021442/https://www.researchgate.net/profile/Daniel-Friedman-2",
+        "evidence": {
+          "title": "Daniel FRIEDMAN | PostDoc Position | PhD in Ecology & Evolution from Stanford University | University of California, Davis, Davis | UCD | Department of Entomology | Research profile"
+        },
+        "checked_at": "2026-12-17T23:49:35+00:00"
+      }
     },
     {
       "label": "SciProfiles profile",
@@ -3378,15 +3406,62 @@
       "label": "PhilPeople profile",
       "url": "https://philpeople.org/profiles/daniel-ari-friedman",
       "ok": false,
+      "status": 403,
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "items": []
+      "items": [],
+      "alternative": {
+        "url": "https://web.archive.org/web/20250913014817/https://philpeople.org/profiles/daniel-ari-friedman",
+        "coverage": "record",
+        "mode": "dated-archive",
+        "status": 200,
+        "ok": true,
+        "capture_date": "2025-09-13",
+        "final_url": "https://web.archive.org/web/20250913014817/https://philpeople.org/profiles/daniel-ari-friedman",
+        "evidence": {
+          "title": "Daniel Friedman (Stanford University) - PhilPeople"
+        },
+        "checked_at": "2026-12-17T23:49:38+00:00"
+      }
     },
     {
       "label": "Semantic Scholar exact-name search",
       "url": "https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance",
       "ok": false,
+      "status": 202,
       "error": "ValueError: Public page response is incomplete or unavailable",
-      "items": []
+      "items": [],
+      "alternative": {
+        "url": "https://api.semanticscholar.org/graph/v1/author/search?query=Daniel%20Ari%20Friedman&limit=10&fields=name,externalIds,url",
+        "coverage": "context",
+        "mode": "live-api",
+        "status": 200,
+        "ok": true,
+        "final_url": "https://api.semanticscholar.org/graph/v1/author/search?query=Daniel%20Ari%20Friedman&limit=10&fields=name,externalIds,url",
+        "evidence": {
+          "query": "Daniel Ari Friedman",
+          "candidates": [
+            {
+              "id": "2165314699",
+              "name": "D. Friedman",
+              "url": "https://www.semanticscholar.org/author/2165314699",
+              "dblp_name": "Daniel Ari Friedman"
+            },
+            {
+              "id": "47211482",
+              "name": "D. A. Friedman",
+              "url": "https://www.semanticscholar.org/author/47211482",
+              "dblp_name": "Daniel Ari Friedman"
+            },
+            {
+              "id": "1879665606",
+              "name": "D. A. Friedman",
+              "url": "https://www.semanticscholar.org/author/1879665606",
+              "dblp_name": "Daniel Ari Friedman"
+            }
+          ]
+        },
+        "checked_at": "2026-12-17T23:49:38+00:00"
+      }
     },
     {
       "label": "OpenAlex author advisory search (low-confidence)",
