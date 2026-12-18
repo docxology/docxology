@@ -34,3 +34,21 @@ preserve HTTP failures even when a second route works.
   and slides give context for the Troncale schedule. A public LinkedIn post
   shows the byline. These sources cannot establish current metrics, full
   transcripts, complete lists or access to the original pages.
+
+## Supplemental profile checks
+
+The original browser routes returned HTTP 202 for DBLP and Semantic Scholar
+and HTTP 403 for ResearchGate and PhilPeople. The inventory records those
+responses and verifies each second route separately.
+
+- DBLP's official API returned the XML record with PID \`346/2173\` and the
+  author's full name. The export lists that profile's indexed publications.
+- The ResearchGate and PhilPeople captures match their original profile URLs.
+  The capture dates are September 18, 2026 and September 13, 2025. Statements
+  about affiliations and profile content are historical observations.
+- Semantic Scholar's author API returned distinct candidates. Its author-only
+  query differs from the browser's exact phrase search. One candidate combines
+  works by different people. Use verified DOIs for attribution and verify each
+  work individually.
+
+The [Discovery directory](../discovery.html#access-alternatives) links each route.

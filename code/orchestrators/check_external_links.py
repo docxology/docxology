@@ -30,6 +30,12 @@ import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
 from docxology_tools import europe_pmc  # noqa: E402
+from docxology_tools.supplemental_profiles import (  # noqa: E402
+    SUPPLEMENTAL_PROFILE_URLS,
+    supplemental_alternative_body_error,
+    supplemental_profile_html_error,
+    supplemental_route,
+)
 from docxology_tools.report_paths import (  # noqa: E402
     dated_report_path,
     generated_timestamp,
@@ -301,6 +307,9 @@ def access_rows(repo_root: Path) -> dict[str, dict[str, str]]:
         orcid = re.fullmatch(r"https://orcid.org/([\dX-]{19})", original)
         if orcid and (kind != "Record" or url != f"https://pub.orcid.org/v3.0/{orcid[1]}"):
             raise ValueError(f"Mismatched ORCID public record: {original}")
+        supplemental = supplemental_route(original)
+        if supplemental and (url, kind.lower()) != (supplemental.url, supplemental.coverage):
+            raise ValueError(f"Mismatched supplemental profile alternative: {original}")
         options[original] = {
             "url": url, "label": label, "coverage": kind.lower(),
             "title": title, "note": note,
@@ -351,7 +360,7 @@ def access_body_error(url: str, body: bytes) -> str:
             return "Missing Crossref record"
         if not isinstance(doi, str) or doi.lower() != url[len(prefix):].lower():
             return "Crossref DOI mismatch"
-    return ""
+    return supplemental_alternative_body_error(url, body)
 
 
 def curl_probe(url: str, method: str, timeout: int, *, body_path: str = "/dev/null") -> dict:
@@ -395,13 +404,23 @@ def curl_probe(url: str, method: str, timeout: int, *, body_path: str = "/dev/nu
 
 def request_url(url: str, timeout: int, *, alternative: bool = False) -> dict:
     started = time.time()
-    for method in (("GET",) if alternative else ("HEAD", "GET")):
+    profile = url in SUPPLEMENTAL_PROFILE_URLS
+    for method in (("GET",) if alternative or profile else ("HEAD", "GET")):
         try:
-            if alternative:
+            if alternative or profile:
                 with tempfile.NamedTemporaryFile() as body:
                     result = curl_probe(url, method, timeout, body_path=body.name)
                     if result["ok"]:
-                        result["access_error"] = access_body_error(url, body.read(4_000_000))
+                        content = body.read(4_000_000)
+                        result["access_error"] = (
+                            supplemental_profile_html_error(url, content)
+                            if profile else access_body_error(url, content)
+                        )
+                        if profile and (result["status"] != 200 or result["access_error"]):
+                            result["ok"] = False
+                            result["error"] = result["access_error"] or (
+                                "Profile did not return a complete HTML response"
+                            )
             else:
                 result = curl_probe(url, method, timeout)
         except Exception as exc:
@@ -431,11 +450,15 @@ def category(row: dict) -> str:
         return "needs-replacement"
     if status == 404:
         return "needs-replacement"
-    if status in {401, 402, 403, 429, 999} or host in {
-        "linkedin.com",
-        "www.linkedin.com",
-        "www.researchgate.net",
-    }:
+    if (
+        status in {401, 402, 403, 429, 999}
+        or (row["url"] in SUPPLEMENTAL_PROFILE_URLS and status == 202)
+        or host in {
+            "linkedin.com",
+            "www.linkedin.com",
+            "www.researchgate.net",
+        }
+    ):
         return "bot-protected-or-rate-limited"
     if status in {500, 502, 503, 504}:
         return "upstream-transient"

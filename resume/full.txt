@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: full
-Generated: 2026-12-17T20:56:37Z
+Generated: 2026-12-17T23:55:08Z
 
-Current public metrics: 273 curated works; 264 cataloged software repositories (190 owned + 74 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 204 docxology + 78 AII public repositories (272 primary, 10 forks).
+Current public metrics: 273 curated works; 265 cataloged software repositories (191 owned + 74 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 204 docxology + 78 AII public repositories (272 primary, 10 forks).
 
 SUMMARY
 -------
@@ -441,8 +441,9 @@ WORKS AND PUBLICATIONS (273)
 [276] 2026 | Paper | The value of demand reports and substitution in inventory control | Zenodo (preprint) | 10.5281/zenodo.25247895
 [277] 2026 | Paper | Transfer protection and headway regulation in stochastic transit networks | Zenodo (preprint) | 10.5281/zenodo.25247928
 
-SOFTWARE (264)
+SOFTWARE (265)
 --------------
+docxology/audit-seediq-chess | Python | https://github.com/docxology/audit-seediq-chess | Independent reading notes and reproducible Python examples for Game Over v1.0, with a page guide and citation register.
 docxology/inference-coop-study | Python | https://github.com/docxology/inference-coop-study | Compare prices and performance for the same open-weight models across Inference Cooperative and OpenRouter. · Citation DOI · Release v2026.12.14 | paper: papers/2026_InferenceCooperative/ | zenodo: https://doi.org/10.5281/zenodo.25219739
 docxology/fourcast | Python | https://github.com/docxology/fourcast | FourCast lets OBS Studio users plan a show, rehearse in a browser, cue scenes, and keep a chapter log locally. · Citation DOI · Manuscript version 0.7.0 | paper: papers/2026_FourCast/ | zenodo: https://doi.org/10.5281/zenodo.25259002
 docxology/EntoTech | Python | https://github.com/docxology/EntoTech | Entomology Technology — configurable, provenance-first cross-sector analysis framework and 112-page report on entomology technology · Citation DOI · Release v0.1.0 | paper: papers/2026_EntoTech/ | zenodo: https://doi.org/10.5281/zenodo.25130682
