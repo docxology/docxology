@@ -2,14 +2,14 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `b42841026b59e164334ab3304b5fa8175bd266ac`
+Source commit: `6b89497bb0397036164fdebd0ccf769e9f343d59`
 
 ## Disposition summary
 
 | Status | Items |
 |---|---:|
 | Applied | 626 |
-| Deferred | 1 |
+| Deferred | 0 |
 | Rejected | 694 |
 
 | Category | Applied | Deferred | Rejected |
@@ -17,28 +17,28 @@ Source commit: `b42841026b59e164334ab3304b5fa8175bd266ac`
 | `ambiguous_doi_change` | 64 | 0 | 0 |
 | `biographical_claim_change` | 10 | 0 | 0 |
 | `public_source_observation` | 2 | 0 | 0 |
-| `repository_classification` | 17 | 1 | 0 |
+| `repository_classification` | 17 | 0 | 0 |
 | `scholar_metric_change` | 1 | 0 | 0 |
 | `zenodo_candidate` | 532 | 0 | 694 |
 
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`9c9c16bf583d16f93c22bb5aebb1d0f51be36626076537fff44c14af7eade1b9`)
-- `claims_ledger`: `data/claims.json` (`77c75633b243d777d46a0ed4670a6fb11aff6a6831eedee2c07f8003e11d574a`)
+- `claims_ledger`: `data/claims.json` (`66b7903d8875ed17dbcd910c1e605af99a7948299ab54a9791cec159031d41b6`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`b75b0ae72445e362baa05802f26c8995004d7ffebfe37b0d90d311aa8fbb3660`)
 - `paired_publications`: `reports/paired_publications_2026-12-17.json` (`2cad9bf464ac975cc96b347b2e5732bc383a785cdc309cc5dbbb791cbdf39d58`)
 - `previous_public_source_snapshot`: `reports/public_source_snapshot_2026-12-16.json` (`44553a8e7206de8db8c1786e5d7a8fdf43c24f1f1002d305707de0cd8d7fb78a`)
-- `public_source_inventory`: `reports/public_source_inventory_2026-12-17.json` (`9817f31cf3d1d511294b925226d8cf2a714aa48fd7f9cfd7999531cd36be5487`)
+- `public_source_inventory`: `reports/public_source_inventory_2026-12-17.json` (`fd13d7ee37c204573fd3f0c27fa3da061549fd9877330ed60b9ea637d127e20b`)
 - `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`c9b77a968ee8ac5d536e692fda734ad3453f5cafc817f69cffd710cde397dbc3`)
 - `public_source_snapshot`: `reports/public_source_snapshot_2026-12-17.json` (`90b59b361806b3abc88e0a81a8d775a6edaf8f842026917a9a93f8d69110526a`)
-- `repository_classification`: `data/repository-classification.json` (`958088ccb7fcfa0968257bb15442e030654f44ae61bb9c0e37167fc74f73349d`)
+- `repository_classification`: `data/repository-classification.json` (`db72e4fa2461dfaed42f347eab69c3d109212c85cb397f361c563008921edcd3`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`df09683dba845b392950e23ca4a8493c908889728fe1e059a943dcf4d7894f93`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`d22da70cbd87ce767df1f8fb0becc09b52bb8c50ef348096632853817ce59ba6`)
 
 ## Deferred review
 
-- **`repository_classification` — repository:docxology/audit-seediq-chess**: The repository remains outside the curated catalog pending a human classification decision.
+None.
 
 ## Applied decisions
 
