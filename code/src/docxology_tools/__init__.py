@@ -107,6 +107,7 @@ MODULES: tuple[str, ...] = (
     "public_integrity",
     "public_repository_links",
     "public_source_review",
+    "supplemental_profiles",
     "publication_pairing",
     "zenodo_pagination",
     "redirect_stubs",

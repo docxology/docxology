@@ -40,7 +40,7 @@ keywords: "Daniel Ari Friedman, active inference, LINKS"
 | PhilPeople | [philpeople.org/profiles/daniel-ari-friedman](https://philpeople.org/profiles/daniel-ari-friedman) · [Publications](https://philpeople.org/profiles/daniel-ari-friedman/publications) · [Archived profile](https://web.archive.org/web/20250913014817/https://philpeople.org/profiles/daniel-ari-friedman) | Philosophy research profile |
 | Wikidata | [Q138781444](https://www.wikidata.org/wiki/Q138781444) | Structured knowledge base entry |
 | Stanford commencement record | [2020 program, PDF page 61](https://commencement.stanford.edu/sites/g/files/sbiybj17666/files/media/file/celebration2020.pdf#page=61) | Daniel Ari Friedman, Biology, and dissertation title |
-| Semantic Scholar | [semanticscholar.org search](https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance) | AI-curated citation graph; verify candidate author merges before using as profile evidence |
+| Semantic Scholar | [semanticscholar.org search](https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance) · [Author candidates (JSON)](https://api.semanticscholar.org/graph/v1/author/search?query=Daniel%20Ari%20Friedman&limit=10&fields=name,externalIds,url) | One candidate combines works by different people. Verify each publication individually. |
 | SciProfiles | [sciprofiles.com/profile/447575](https://sciprofiles.com/profile/447575) | MDPI author profile |
 | ArXiv | [arxiv.org (search)](https://arxiv.org/search/?query=daniel+ari+friedman&searchtype=author) | Preprints |
 | ScholarGPS | [Daniel Ari Friedman](https://scholargps.com/scholars/96885945987887/daniel-ari-friedman) | Research profile and publication analytics |
@@ -186,6 +186,8 @@ If a publisher, archive or profile blocks access, try the second link. **Record*
 
 | Original source | Alternative | Coverage | What you can check |
 | --- | --- | --- | --- |
+| [DBLP author profile](https://dblp.org/pid/346/2173.html) | [DBLP author record (XML)](https://api.dblp.org/v1/pid/346/2173.xml) | Record | The XML uses the same DBLP person ID and lists the publications. DBLP marks the ORCID as inferred. |
+| [Semantic Scholar exact-name search](https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance) | [Author candidates (JSON)](https://api.semanticscholar.org/graph/v1/author/search?query=Daniel%20Ari%20Friedman&limit=10&fields=name,externalIds,url) | Context | The API searches author names. One candidate combines works by different people. Verify each publication individually. |
 | [ORCID profile](https://orcid.org/0000-0001-6232-9096) | [ORCID public record (XML)](https://pub.orcid.org/v3.0/0000-0001-6232-9096) | Record | Check the identifier and name in the public record, which also lists works. |
 | [Frontiers Loop](https://loop.frontiersin.org/people/220679/overview) | [Archived profile](https://web.archive.org/web/20261001082733/https://loop.frontiersin.org/people/220679/overview) | Record | Daniel Ari Friedman’s profile on October 1, 2026. |
 | [Europe PMC author search](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) | [Results from December 16, 2026](https://raw.githubusercontent.com/docxology/docxology/fded1dd445e8ea6541719276506d5f4f3f319084/reports/public_source_inventory_2026-12-16.json) | Record | Find “Europe PMC exact author records” in the JSON inventory for the ten results from that search. |

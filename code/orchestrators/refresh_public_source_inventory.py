@@ -8,8 +8,10 @@ import datetime as dt
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any
 
@@ -20,7 +22,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 ORCID = "0000-0001-6232-9096"
 USER_AGENT = "docxology-public-source-inventory/1.0 (+https://danielarifriedman.com/)"
 
-from docxology_tools import europe_pmc  # noqa: E402
+from docxology_tools import europe_pmc, supplemental_profiles  # noqa: E402
 from refresh_public_sources import fetch_json as fetch_with_retry  # noqa: E402
 from docxology_tools.report_paths import latest_report, source_commit  # noqa: E402
 from docxology_tools.zenodo_pagination import (  # noqa: E402
@@ -195,20 +197,15 @@ def wikidata_person() -> dict[str, Any]:
 
 
 def semantic_scholar_author_search() -> dict[str, Any]:
-    return public_page(
-        "https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance",
-        "Semantic Scholar exact-name search",
-    )
+    return supplemental_profile(supplemental_profiles.SEMANTIC_SCHOLAR)
 
 
 def dblp_author_profile() -> dict[str, Any]:
-    return public_page("https://dblp.org/pid/346/2173.html", "DBLP author profile")
+    return supplemental_profile(supplemental_profiles.DBLP)
 
 
 def researchgate_profile() -> dict[str, Any]:
-    return public_page(
-        "https://www.researchgate.net/profile/Daniel-Friedman-2", "ResearchGate profile"
-    )
+    return supplemental_profile(supplemental_profiles.RESEARCHGATE)
 
 
 def sciprofiles_profile() -> dict[str, Any]:
@@ -216,9 +213,7 @@ def sciprofiles_profile() -> dict[str, Any]:
 
 
 def philpeople_profile() -> dict[str, Any]:
-    return public_page(
-        "https://philpeople.org/profiles/daniel-ari-friedman", "PhilPeople profile"
-    )
+    return supplemental_profile(supplemental_profiles.PHILPEOPLE)
 
 
 def openalex_author_advisory() -> dict[str, Any]:
@@ -261,12 +256,18 @@ def github_profile(owner: str) -> dict[str, Any]:
 
 
 def public_page(url: str, label: str) -> dict[str, Any]:
+    status = 0
     try:
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
         with urllib.request.urlopen(req, timeout=20) as response:
-            text = response.read(200_000).decode("utf-8", errors="replace")
-        if response.status != 200 or not text.strip():
+            status = response.status
+            body = response.read(200_000)
+        if status != 200 or not body.strip():
             raise ValueError("Public page response is incomplete or unavailable")
+        error = supplemental_profiles.supplemental_profile_html_error(url, body)
+        if error:
+            raise ValueError(error)
+        text = body.decode("utf-8", errors="replace")
         title = ""
         start = text.lower().find("<title>")
         end = text.lower().find("</title>")
@@ -278,16 +279,72 @@ def public_page(url: str, label: str) -> dict[str, Any]:
             "label": label,
             "url": url,
             "ok": True,
-            "items": [{"status": response.status, "title": title}],
+            "items": [{"status": status, "title": title}],
         }
-    except Exception as exc:  # pragma: no cover
+    except Exception as exc:
         return {
             "label": label,
             "url": url,
             "ok": False,
+            "status": exc.code if isinstance(exc, urllib.error.HTTPError) else status,
             "error": f"{type(exc).__name__}: {exc}",
             "items": [],
         }
+
+
+def supplemental_profile(
+    route: supplemental_profiles.SupplementalRoute,
+) -> dict[str, Any]:
+    """Record a checked alternative separately when a live browser route fails."""
+    section = public_page(route.original_url, route.label)
+    if section["ok"]:
+        return section
+    alternative = {
+        "url": route.url,
+        "coverage": route.coverage,
+        "mode": route.mode,
+        "status": 0,
+        "ok": False,
+    }
+    if route.capture_date is not None:
+        alternative["capture_date"] = route.capture_date
+    try:
+        req = urllib.request.Request(route.url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=20) as response:
+            alternative["status"] = response.status
+            alternative["final_url"] = response.geturl()
+            if response.status != 200 or response.geturl() != route.url:
+                raise ValueError(
+                    "Alternative did not return HTTP 200 at the expected URL"
+                )
+            if route.capture_date is not None:
+                capture = parsedate_to_datetime(
+                    response.headers.get("Memento-Datetime", "")
+                )
+                stamp = capture.astimezone(dt.timezone.utc).strftime("%Y%m%d%H%M%S")
+                if not route.url.startswith(f"https://web.archive.org/web/{stamp}/"):
+                    raise ValueError(
+                        "Archive response date does not match the pinned capture"
+                    )
+            body = response.read(4_000_001)
+        if len(body) > 4_000_000:
+            raise ValueError("Supplemental profile payload exceeds the size limit")
+        alternative["evidence"] = supplemental_profiles.supplemental_evidence(
+            route, body
+        )
+        alternative["ok"] = True
+    except (
+        Exception
+    ) as exc:  # Network and format failures are reported as observations.
+        if isinstance(exc, urllib.error.HTTPError):
+            alternative["status"] = exc.code
+            alternative["final_url"] = exc.geturl()
+        alternative["error"] = f"{type(exc).__name__}: {exc}"
+    alternative["checked_at"] = (
+        dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+    )
+    section["alternative"] = alternative
+    return section
 
 
 def _zenodo_inventory_errors(sections: list[dict[str, Any]]) -> list[str]:
@@ -362,11 +419,15 @@ def load_cached_sections(
     sections = payload.get("sections")
     if (
         not isinstance(sections, list)
-        or not all(isinstance(section, dict) and "label" in section for section in sections)
+        or not all(
+            isinstance(section, dict) and "label" in section for section in sections
+        )
         or not generated_at
     ):
         return [], None
-    if _zenodo_inventory_errors(sections):
+    if _zenodo_inventory_errors(
+        sections
+    ) or supplemental_profiles.supplemental_section_errors(sections, generated_at):
         return [], None
     same_day = generated_at[:10] == today
     warnings = [
@@ -459,7 +520,12 @@ def build_report(*, cache_reports: bool = False, force: bool = False) -> dict[st
         .replace("+00:00", "Z"),
         "source_commit": source_commit(),
         "date": today,
-        "note": "Paginated public-source inventory for review. Use as discovery evidence, not automatic claim replacement.",
+        "note": (
+            "Paginated public-source inventory for discovery and review. "
+            "Counts and section status describe the original routes. Supplemental observations "
+            "describe a checked API or dated archive. The Semantic Scholar API is an advisory "
+            "author-name search, with distinct candidate rows from the first page."
+        ),
         "sections": sections,
         "counts": {
             section["label"]: len(section.get("items", [])) for section in sections
@@ -510,6 +576,11 @@ def main() -> None:
         ):
             raise SystemExit("Public-source inventory sections must be objects")
         errors = _zenodo_inventory_errors(sections)
+        errors.extend(
+            supplemental_profiles.supplemental_section_errors(
+                sections, payload.get("generated_at", "")
+            )
+        )
         if errors:
             raise SystemExit("; ".join(errors))
         print(
@@ -520,14 +591,24 @@ def main() -> None:
     out.write_text(
         json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
-    failures = [
-        section["label"] for section in payload["sections"] if not section.get("ok")
-    ]
+    failures = []
+    alternatives = []
+    for section in payload["sections"]:
+        if not section.get("ok"):
+            if section.get("alternative", {}).get("ok") is True:
+                alternatives.append(section["label"])
+            else:
+                failures.append(section["label"])
     try:
         shown = out.relative_to(REPO_ROOT)
     except ValueError:
         shown = out
     print(f"wrote {shown} with {len(payload['sections'])} sections")
+    if alternatives:
+        print(
+            "original routes unavailable with checked alternatives:",
+            ", ".join(alternatives),
+        )
     if failures:
         print("warnings:", ", ".join(failures))
 

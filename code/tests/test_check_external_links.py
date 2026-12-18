@@ -471,3 +471,43 @@ def test_access_directory_matches_the_public_routes_and_escapes_notes(tmp_path):
     )
     rows = render_access_rows(tmp_path)
     assert "&lt;img&gt;" in rows and "A&amp;B" in rows and "<img>" not in rows
+
+
+def test_accepted_without_profile_content_uses_a_checked_fallback(monkeypatch):
+    from build_external_link_triage import checked_alternative
+
+    profile = "https://dblp.org/pid/346/2173.html"
+    xml = "https://api.dblp.org/v1/pid/346/2173.xml"
+
+    def accepted(args, **kwargs):
+        assert "--head" not in args
+        Path(args[args.index("--output") + 1]).write_bytes(b"<title>Client Challenge</title>")
+        return subprocess.CompletedProcess(args, 0, f"202\t{profile}", "")
+
+    monkeypatch.setattr(subprocess, "run", accepted)
+    row = request_url(profile, 2)
+    assert row["status"] == 202 and row["method"] == "GET" and not row["ok"]
+    assert category(row) == "bot-protected-or-rate-limited"
+    choices = access_options(Path(__file__).resolve().parents[2])
+    target = {xml: dict(ok=True, status=200, method="GET", final_url=xml, access_error="")}
+    assert checked_alternative(row, choices, target)["coverage"] == "record"
+    assert checked_alternative(dict(row, status=404), choices, target) is None
+    assert checked_alternative(dict(row, status=503), choices, target) is not None
+    assert checked_alternative(row, choices, {xml: dict(target[xml], status=202)}) is None
+
+
+def test_supplemental_alternative_must_match_the_reviewed_route_and_scope(tmp_path):
+    (tmp_path / "pages").mkdir()
+    path = tmp_path / "pages/LINKS.md"
+    from docxology_tools.supplemental_profiles import DBLP, SEMANTIC_SCHOLAR
+
+    for route, url, coverage in (
+        (DBLP, "https://example.org/other-profile", "Record"),
+        (SEMANTIC_SCHOLAR, SEMANTIC_SCHOLAR.url, "Record"),
+    ):
+        path.write_text(
+            "# Links\n## Access alternatives\n"
+            f"| [Original]({route.original_url}) | [Alternate]({url}) | {coverage} | Evidence. |\n"
+        )
+        with pytest.raises(ValueError, match="Mismatched supplemental profile alternative"):
+            access_options(tmp_path)
