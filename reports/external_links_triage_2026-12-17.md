@@ -3,11 +3,11 @@
 Scoped network-link triage for public-facing repository hubs.
 
 - Source report: `reports/external_links_2026-12-17.json`
-- Checked URLs: 1372
+- Checked URLs: 1374
 - OK: 1346
-- Warnings: 26
-- Same record, work or query: 21
-- Related context only: 5
+- Warnings: 28
+- Same record, work or query: 22
+- Related context only: 6
 - Without a checked alternative: 0
 
 Alternatives require a successful GET in this scan. The original warnings remain visible. See the [access directory](../pages/LINKS.md#access-alternatives) for limits and full texts.
@@ -18,7 +18,7 @@ Alternatives require a successful GET in this scan. The original warnings remain
 
 | Category | Count | Meaning |
 | --- | ---: | --- |
-| `bot-protected-or-rate-limited` | 14 | Likely blocks automated checks; verify manually before replacing. |
+| `bot-protected-or-rate-limited` | 16 | Likely blocks automated checks; verify manually before replacing. |
 | `ok` | 1346 | Returned a 2xx/3xx response. |
 | `timeout` | 2 | Timed out under the bounded checker timeout. |
 | `verified-via-doi-registry` | 10 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
@@ -27,6 +27,7 @@ Alternatives require a successful GET in this scan. The original warnings remain
 
 | Status | URL | Alternative | Sources |
 | ---: | --- | --- | --- |
+| 202 | <https://dblp.org/pid/346/2173.html> | [DBLP author record (XML)](https://api.dblp.org/v1/pid/346/2173.xml) (record) | discovery.html, pages/DISCOVERY.md, pages/LINKS.md |
 | 403 | <https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22> | [Results from December 16, 2026](https://raw.githubusercontent.com/docxology/docxology/fded1dd445e8ea6541719276506d5f4f3f319084/reports/public_source_inventory_2026-12-16.json) (record) | discovery.html, domain-biomedicine.html, pages/DISCOVERY.md |
 | 403 | <https://medium.com/@curiocards/daniel-friedman-decentralized-beauty-nft-art-and-ants-7dc664b72534> | [Curio Cards artist profile](https://docs.curio.cards/the-artists/daniel-friedman) (context) | discovery.html, index.html, media.html |
 | 403 | <https://mitpress.mit.edu/9780262045353/active-inference/> | [Archived edition](https://web.archive.org/web/20261205081503/https://mitpress.mit.edu/9780262045353/active-inference/) (record) | active-inference.html, discovery.html, pages/LINKS.md |
@@ -41,6 +42,7 @@ Alternatives require a successful GET in this scan. The original warnings remain
 | 999 | <https://www.linkedin.com/in/danielarifriedman> | [Public LinkedIn post](https://www.linkedin.com/posts/danielarifriedman_before-pragmatism-had-a-name-blakes-america-activity-7435455783934357504-tP9F) (context) | discovery.html, pages/LINKS.md |
 | 403 | <https://www.researchgate.net/profile/Daniel-Friedman-2> | [Archived profile](https://web.archive.org/web/20260918021442/https://www.researchgate.net/profile/Daniel-Friedman-2) (record) | discovery.html, index.html, pages/BIBLIOGRAPHY.md |
 | 403 | <https://www.science.org/doi/10.1126/science.abg0904> | [Crossref (JSON)](https://api.crossref.org/works/10.1126/science.abg0904) (record) | discovery.html, pages/BIBLIOGRAPHY.md, pages/LINKS.md |
+| 202 | <https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance> | [Author candidates (JSON)](https://api.semanticscholar.org/graph/v1/author/search?query=Daniel%20Ari%20Friedman&limit=10&fields=name,externalIds,url) (context) | discovery.html, pages/DISCOVERY.md, pages/LINKS.md |
 
 ## timeout
 
