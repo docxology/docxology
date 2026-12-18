@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-17T20:56:37Z",
+      "generated_at": "2026-12-17T23:55:08Z",
       "path": "data/claims.json",
-      "sha256": "77c75633b243d777d46a0ed4670a6fb11aff6a6831eedee2c07f8003e11d574a",
+      "sha256": "66b7903d8875ed17dbcd910c1e605af99a7948299ab54a9791cec159031d41b6",
       "source_commit": null
     },
     "doi_role_review": {
@@ -39,10 +39,10 @@
       "source_commit": "5d019cc337c48ecbff746a63f940f2b09d0d4274"
     },
     "public_source_inventory": {
-      "generated_at": "2026-12-17T20:22:18Z",
+      "generated_at": "2026-12-17T23:49:43Z",
       "path": "reports/public_source_inventory_2026-12-17.json",
-      "sha256": "9817f31cf3d1d511294b925226d8cf2a714aa48fd7f9cfd7999531cd36be5487",
-      "source_commit": "9b42311bf7b945f2d42023ccc2715904fff66b4c"
+      "sha256": "fd13d7ee37c204573fd3f0c27fa3da061549fd9877330ed60b9ea637d127e20b",
+      "source_commit": "cdae52982af6c57834b7b4f05c10338139f79299"
     },
     "public_source_observation_decisions": {
       "generated_at": null,
@@ -57,9 +57,9 @@
       "source_commit": "9b42311bf7b945f2d42023ccc2715904fff66b4c"
     },
     "repository_classification": {
-      "generated_at": "2026-12-17T20:26:07Z",
+      "generated_at": "2026-12-17T23:39:20Z",
       "path": "data/repository-classification.json",
-      "sha256": "958088ccb7fcfa0968257bb15442e030654f44ae61bb9c0e37167fc74f73349d",
+      "sha256": "db72e4fa2461dfaed42f347eab69c3d109212c85cb397f361c563008921edcd3",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -1789,25 +1789,6 @@
         "data/repository-classification.json"
       ],
       "status": "applied"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "",
-        "archived": false,
-        "catalog_role": "not_curated",
-        "exclusion_reason": "primary_repo_requires_manual_review",
-        "fork": false,
-        "full_name": "docxology/audit-seediq-chess",
-        "html_url": "https://github.com/docxology/audit-seediq-chess",
-        "review_status": "defer"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/audit-seediq-chess",
-      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "deferred"
     },
     {
       "candidate": {
@@ -33745,8 +33726,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "b42841026b59e164334ab3304b5fa8175bd266ac",
-  "source_tree_sha": "4633ff621c45fd786365f07b1a812ca670163489",
+  "source_commit": "6b89497bb0397036164fdebd0ccf769e9f343d59",
+  "source_tree_sha": "bfe259a378c97950dc1423259df0693ee01e318e",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
@@ -33769,7 +33750,7 @@
       },
       "repository_classification": {
         "applied": 17,
-        "deferred": 1,
+        "deferred": 0,
         "rejected": 0
       },
       "scholar_metric_change": {
@@ -33783,9 +33764,9 @@
         "rejected": 694
       }
     },
-    "deferred": 1,
-    "items": 1321,
+    "deferred": 0,
+    "items": 1320,
     "rejected": 694,
-    "review_required": true
+    "review_required": false
   }
 }
