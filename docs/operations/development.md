@@ -115,7 +115,7 @@ env UV_PROJECT_ENVIRONMENT="$PWD/.venv" VIRTUAL_ENV="$PWD/.venv" \
 
 Run this from the repository root after qualified environment setup. Inspect
 `sys.prefix` and `sys.base_prefix` in the same admitted runtime before source
-work; both must resolve on GitVault in a managed GitVault workspace. Keep its
+work; verify both against the intended project runtime. Keep its
 cache and temporary-directory bindings external. A wrapper's manager
 environment is not evidence that this project's browser or rendering extras
 are installed.
@@ -259,7 +259,7 @@ The hosted site jobs deselect that integration.
 The session fixture automatically bounds Git discovery at each worker's
 temporary root. Non-repository fixtures cannot inherit the SSD manager repo;
 repositories initialized inside a fixture remain discoverable. Keep external
-`TMPDIR`, `UV_CACHE_DIR`, and `PLAYWRIGHT_BROWSERS_PATH` bindings on GitVault.
+`TMPDIR`, `UV_CACHE_DIR`, and `PLAYWRIGHT_BROWSERS_PATH` bindings in the selected workspace.
 After installing the full environment, `UV_NO_SYNC=1` preserves its extras
 through a `settle.py --tier full` run; its pytest step selects everything.
 
