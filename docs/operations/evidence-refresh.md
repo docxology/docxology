@@ -206,6 +206,9 @@ any available text in the last column. Verify the identity and scope manually.
 Run the full external checker and rebuild triage. The checker requests the
 alternative with GET, screens common challenge titles and checks the DOI in
 Crossref responses. For ORCID, verify the public XML record’s owner identifier.
+The known LinkedIn profile on each hostname uses a body-checked GET. The
+report keeps the host-specific observations and links both to the same
+Discovery row. The public post supplies byline context.
 For the site-hosted PhilPeople publication list, triage checks the tracked
 HTML bytes against the reviewed SHA-256. The snapshot has a fixed observation
 date. Verify the hosted bytes after deployment.

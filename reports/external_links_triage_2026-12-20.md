@@ -4,10 +4,10 @@ Scoped network-link triage for public-facing repository hubs.
 
 - Source report: `reports/external_links_2026-12-20.json`
 - Checked URLs: 1377
-- OK: 1348
-- Warnings: 29
+- OK: 1347
+- Warnings: 30
 - Same record, work or query: 26
-- Related context only: 3
+- Related context only: 4
 - Without a checked alternative: 0
 
 External alternatives require a successful GET in this scan. The site-hosted PhilPeople snapshot is checked against its reviewed content hash. The original warnings remain visible. See the [access directory](../discovery.html#access-alternatives) for limits and full texts.
@@ -18,8 +18,8 @@ External alternatives require a successful GET in this scan. The site-hosted Phi
 
 | Category | Count | Meaning |
 | --- | ---: | --- |
-| `bot-protected-or-rate-limited` | 16 | Likely blocks automated checks; verify manually before replacing. |
-| `ok` | 1348 | Returned a 2xx/3xx response. |
+| `bot-protected-or-rate-limited` | 17 | Likely blocks automated checks; verify manually before replacing. |
+| `ok` | 1347 | Returned a 2xx/3xx response. |
 | `timeout` | 3 | Timed out under the bounded checker timeout. |
 | `verified-via-doi-registry` | 10 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
 
@@ -29,6 +29,7 @@ External alternatives require a successful GET in this scan. The site-hosted Phi
 | ---: | --- | --- | --- |
 | 202 | <https://dblp.org/pid/346/2173.html> | [DBLP author record (XML)](https://api.dblp.org/v1/pid/346/2173.xml) (record) · [Source notes](../discovery.html#access-f68c4101a4a6) | discovery.html, pages/DISCOVERY.md, pages/LINKS.md |
 | 403 | <https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22> | [Live exact author results (JSON)](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Daniel%20Ari%20Friedman%22&format=json&pageSize=10) (record) · [Source notes](../discovery.html#access-a9979980a080) | discovery.html, pages/DISCOVERY.md, pages/LINKS.md |
+| 200 | <https://linkedin.com/in/danielarifriedman> | [Public LinkedIn post](https://www.linkedin.com/posts/danielarifriedman_before-pragmatism-had-a-name-blakes-america-activity-7435455783934357504-tP9F) (context) · [Source notes](../discovery.html#access-67b57012ebf6) | 404.html, active-inference.html, art.html |
 | 403 | <https://medium.com/@curiocards/daniel-friedman-decentralized-beauty-nft-art-and-ants-7dc664b72534> | [Full interview from Curio DAO](https://paragraph.com/@curio-dao/jfCSK9ivdbXSw3jqaQqW) (record) · [Source notes](../discovery.html#access-ba005e88bde0) | discovery.html, index.html, media.html |
 | 403 | <https://mitpress.mit.edu/9780262045353/active-inference/> | [Archived edition](https://web.archive.org/web/20261205081503/https://mitpress.mit.edu/9780262045353/active-inference/) (record) · [Source notes](../discovery.html#access-2230f9da8e68) | active-inference.html, discovery.html, pages/LINKS.md |
 | 403 | <https://mitpress.mit.edu/9780262050951/fundamentals-of-active-inference/> | [Distributor’s hardcover listing](https://www.penguinrandomhouse.com/books/814344/fundamentals-of-active-inference-by-sanjeev-v-namjoshi/9780262050951/) (record) · [Source notes](../discovery.html#access-ade7d2daa041) | README.md, active-inference.html, discovery.html |
