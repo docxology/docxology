@@ -67,7 +67,7 @@ Friedman's artistic practice includes abstract black-and-white pen drawings, col
 - **[Card 25 — Passion](https://curio.cards/card/25/)**: a meditation on the energy of living processes
 - **[Card 26 — Education](https://curio.cards/card/26/)**: geometric patterns reflecting improvement and discovery
 
-Founded by Thomas Hunt, Travis Uhrig, and Rhett Creighton, the 30-card collection from **seven artists** (Cryptograffiti, Cryptopop, Daniel Friedman, Marisol Vengas, Phneep, Robek World, Thoros of Myr) was sold directly on-chain for $0.50–$1.00 per card using individual ERC-20 contracts (predating ERC-721). A full set of Curio Cards plus the rare "17b" misprint sold at **Christie's New York** on September 30, 2021 for **$1,202,108 (393 ETH)**.
+Founded by Thomas Hunt, Travis Uhrig, and Rhett Creighton, the 30-card collection from **seven artists** (Cryptograffiti, Cryptopop, Daniel Friedman, Marisol Vengas, Phneep, Robek World, Thoros of Myr) was sold directly on-chain for $0.50–$1.00 per card using individual ERC-20 contracts (predating ERC-721). A full set of Curio Cards plus the rare "17b" misprint sold for **393 ETH** at [Christie’s New York](https://www.christies.com/en/lot/lot-6337619) on October 1, 2021.
 
 ### Computational Frameworks
 

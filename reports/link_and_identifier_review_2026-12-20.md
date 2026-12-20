@@ -46,3 +46,11 @@ returned HTTP 200.
 - The Troncale organizer archive covers the event. The versioned Zenodo
   record confirms the speaker, date and deposited slides. The session slot
   remains unverified in the schedule.
+
+## Christie’s auction chronology
+
+The [lot record](https://www.christies.com/en/lot/lot-6337619) and [contemporary sale report](https://press.christies.com/post-war-to-present-achieves-highest-total-34409820/?lang=eng)
+record the October 1, 2021 close in New York and a sale price of 393 ETH.
+The later collecting guide gives September 30 and a different USD conversion.
+Current site copy uses the closing date from the auction records and the
+price in ETH. Dated source notes retain the guide’s account.

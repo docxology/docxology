@@ -101,6 +101,59 @@ def test_archives_are_crawlable_and_list_canonical_works_in_initial_date_order(t
     assert 'href="2026.html">Publications from 2026' in older_page
 
 
+def test_archives_include_version_only_and_bibliography_only_years(tmp_path, monkeypatch):
+    monkeypatch.setenv("BUILD_SHA", "a1b85f2c9")
+    monkeypatch.setenv("BUILD_DATE", "2026-12-03")
+    primary = "Friedman2024CommentsNationalDigitalTwins033"
+    version = "Friedman2024CommentsSubmittedByBlockScience162"
+    works = [
+        {"citation_key": primary, "year": 2024, "title": "Original", "publication_date": "2023-10"},
+        {"citation_key": version, "year": 2027, "title": "Deposit", "publication_date": "2026-11"},
+    ]
+    assert year_archive_paths(iter(works)) == [
+        "works/years/",
+        "works/years/2027.html",
+        "works/years/2026.html",
+        "works/years/2024.html",
+        "works/years/2023.html",
+    ]
+    pages = render_outputs(iter(works), repo_root=tmp_path)
+    directory = tmp_path / "works" / "years"
+    index = pages[directory / "index.html"]
+    for year in ("2023", "2024", "2026", "2027"):
+        assert f'<a href="{year}.html">{year}</a>' in index
+    assert "1 version record" in index
+    assert "1 bibliography entry" in index
+
+    original_year = pages[directory / "2023.html"]
+    assert original_year.count(f'id="work-{primary}"') == 1
+    assert f'id="work-{version}"' not in original_year
+    version_year = pages[directory / "2026.html"]
+    assert version_year.count(f'id="work-{version}"') == 1
+    assert f'id="work-{primary}"' not in version_year
+    assert 'Version record · Deposit' in version_year
+    assert '<time datetime="2026-11">2026-11</time>' in version_year
+    assert f'href="../{work_href(version, "citation")}"' in version_year
+    assert f'href="../{work_href(version, "share")}"' in version_year
+    assert 'href="2027.html">Publications from 2027' in version_year
+    assert 'href="2024.html">Publications from 2024' in version_year
+
+    for year, work, first_year in (("2024", primary, "2023"), ("2027", version, "2026")):
+        citation_year = pages[directory / f"{year}.html"]
+        assert f'<h2>Also cited as {year}</h2>' in citation_year
+        assert f'href="../{work_href(work)}"' in citation_year
+        assert f'href="{first_year}.html#work-{work}"' in citation_year
+        assert 'href="./">Browse all publication years' in citation_year
+        assert 'class="work-year-list"' not in citation_year
+        assert f'"url":"https://danielarifriedman.com/works/{work_href(work)}"' in citation_year
+
+    assert f'"url":"https://danielarifriedman.com/works/{work_href(version)}"' in version_year
+
+    undated_version = {"citation_key": version, "title": "Undated deposit"}
+    undated_pages = render_outputs([works[0], undated_version], repo_root=tmp_path)
+    assert undated_pages[directory / "2023.html"].count(f'id="work-{version}"') == 1
+
+
 def test_archive_checks_source_drift_without_rewriting_pages(tmp_path, monkeypatch):
     monkeypatch.setenv("BUILD_SHA", "a1b85f2c9")
     monkeypatch.setenv("BUILD_DATE", "2026-12-03")
