@@ -95,6 +95,12 @@ def author_entity(display_name: str, source_type: str | None = None) -> dict:
     return source_author_entity(display_name, PRINCIPAL, source_type)
 
 
+def _author_block(authors: list[str], author_types: dict | None = None) -> list[dict]:
+    """Keep the bibliography's ordered contributors and reviewed entity types."""
+    types = author_types or {}
+    return [author_entity(name, types.get(name)) for name in authors]
+
+
 def source_works_by_num(rows: list[BiblioRow]) -> dict[int, dict]:
     """Project each static table row directly from bibliography source and papers.
 
@@ -130,9 +136,8 @@ def main_entity_object(
         "keywords": row.domain,
     }
     if row.authors:
-        types = author_types or {}
         role = (work or {}).get("contributor_role", "author")
-        obj[role] = [author_entity(name, types.get(name)) for name in row.authors]
+        obj[role] = _author_block(row.authors, author_types)
     if work and work.get("citation_key"):
         key = work["citation_key"]
         obj.update(work_schema_urls(key, work_href(key)))
