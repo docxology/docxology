@@ -35,6 +35,7 @@ from docxology_tools.generated_outputs import (  # noqa: E402
 )
 from docxology_tools.supplemental_profiles import (  # noqa: E402
     SUPPLEMENTAL_PROFILE_URLS,
+    linkedin_profile_html_error,
     supplemental_alternative_body_error,
     supplemental_profile_html_error,
     supplemental_route,
@@ -47,6 +48,10 @@ from docxology_tools.report_paths import (  # noqa: E402
     source_worktree_state,
 )
 
+LINKEDIN_PROFILE = "https://www.linkedin.com/in/danielarifriedman"
+_LINKEDIN_PROFILE_URLS = frozenset({
+    LINKEDIN_PROFILE, "https://linkedin.com/in/danielarifriedman",
+})
 PHILPEOPLE_PUBLICATIONS = "https://philpeople.org/profiles/daniel-ari-friedman/publications"
 PHILPEOPLE_SNAPSHOT_PATH = "pages/philpeople-publications-2026-12-20.html"
 PHILPEOPLE_SNAPSHOT_URL = "https://danielarifriedman.com/" + PHILPEOPLE_SNAPSHOT_PATH
@@ -311,9 +316,14 @@ def collect_urls(repo_root: Path | None = None) -> dict[str, list[str]]:
     return found
 
 
+def access_source(url: str) -> str:
+    """Map the two spellings of the known LinkedIn profile to one directory row."""
+    return LINKEDIN_PROFILE if url.rstrip("/") in _LINKEDIN_PROFILE_URLS else url
+
+
 def access_anchor(original_url: str) -> str:
     """Stable fragment for the access row belonging to an original URL."""
-    return "access-" + hashlib.sha256(original_url.encode("utf-8")).hexdigest()[:12]
+    return "access-" + hashlib.sha256(access_source(original_url).encode("utf-8")).hexdigest()[:12]
 
 
 def access_rows(repo_root: Path) -> dict[str, dict[str, str]]:
@@ -333,7 +343,9 @@ def access_rows(repo_root: Path) -> dict[str, dict[str, str]]:
         if not match:
             raise ValueError(f"Invalid access alternative: {line}")
         title, original, label, url, kind, note = match.groups()
-        if original in options or original == url:
+        if original != access_source(original):
+            raise ValueError(f"Use the canonical LinkedIn profile in the access directory: {original}")
+        if original in options or original == access_source(url):
             raise ValueError(f"Duplicate or circular access alternative: {original}")
         doi = doi_from_url(original)
         if doi and (kind != "Record" or url != f"https://api.crossref.org/works/{doi}"):
@@ -396,6 +408,8 @@ def access_body_error(url: str, body: bytes) -> str:
         body[:131072], re.I,
     ):
         return "Access alternative returned a challenge or login page"
+    if access_source(url) == LINKEDIN_PROFILE:
+        return linkedin_profile_html_error(body)
     if url == europe_pmc.READER_SEARCH:
         try:
             europe_pmc.validate_reader_response(body)
@@ -472,9 +486,11 @@ def curl_probe(url: str, method: str, timeout: int, *, body_path: str = "/dev/nu
 def request_url(url: str, timeout: int, *, alternative: bool = False) -> dict:
     started = time.time()
     profile = url in SUPPLEMENTAL_PROFILE_URLS
-    for method in (("GET",) if alternative or profile else ("HEAD", "GET")):
+    linkedin_profile = access_source(url) == LINKEDIN_PROFILE
+    check_body = alternative or profile or linkedin_profile
+    for method in (("GET",) if check_body else ("HEAD", "GET")):
         try:
-            if alternative or profile:
+            if check_body:
                 with tempfile.NamedTemporaryFile() as body:
                     result = curl_probe(url, method, timeout, body_path=body.name)
                     if result["ok"]:
@@ -483,6 +499,8 @@ def request_url(url: str, timeout: int, *, alternative: bool = False) -> dict:
                             supplemental_profile_html_error(url, content)
                             if profile else access_body_error(url, content)
                         )
+                        if linkedin_profile and access_source(result["final_url"]) != LINKEDIN_PROFILE:
+                            result["access_error"] = "LinkedIn profile redirected away from the reviewed URL"
                         if result["status"] != 200 or result["access_error"]:
                             result["ok"] = False
                             result["error"] = result["access_error"] or (
@@ -651,11 +669,23 @@ def cached_report_errors(
         )
 
     for url in sorted(expected_urls & observed_urls):
-        if by_url[url].get("sources") != expected_sources[url]:
+        row = by_url[url]
+        if row.get("sources") != expected_sources[url]:
             errors.append(
                 f"source mapping does not match the current contract for {url}"
             )
             break
+        if access_source(url) == LINKEDIN_PROFILE:
+            effective = row.get("final_url")
+            if row.get("method") != "GET" or (
+                row.get("ok") is True and (
+                    row.get("status") != 200
+                    or row.get("access_error") != ""
+                    or not isinstance(effective, str)
+                    or access_source(effective) != LINKEDIN_PROFILE
+                )
+            ):
+                errors.append(f"LinkedIn profile lacks body-checked GET evidence for {url}")
 
     expected_count = len(expected_sources)
     if payload.get("total_unique_urls") != expected_count:

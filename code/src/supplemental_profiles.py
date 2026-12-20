@@ -76,20 +76,40 @@ def supplemental_route(original_url: str) -> SupplementalRoute | None:
 
 
 class _ProfileHead(HTMLParser):
-    def __init__(self, text: str) -> None:
+    _INERT_TAGS = frozenset({"template", "svg", "math", "noscript"})
+
+    def __init__(self, text: str, *, explicit_head: bool = False) -> None:
         super().__init__()
+        self.in_head = not explicit_head
+        self.head_finished = False
+        self.inert_depth = 0
         self.in_title = False
+        self.seen_title = False
         self.title_parts: list[str] = []
         self.canonicals: set[str] = set()
         self.meta: dict[str, str] = {}
-        self.feed(text.partition("</head>")[0])
+        self.feed(text)
 
     @property
     def title(self) -> str:
         return " ".join("".join(self.title_parts).split())
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        self.in_title = tag == "title"
+        if self.head_finished:
+            return
+        if tag in self._INERT_TAGS:
+            self.inert_depth += 1
+        if self.inert_depth:
+            return
+        if tag == "head":
+            self.in_head = True
+        if tag == "body":
+            self.head_finished = True
+            return
+        if not self.in_head:
+            return
+        self.in_title = tag == "title" and not self.seen_title
+        self.seen_title |= tag == "title"
         attributes = dict(attrs)
         if tag == "link" and attributes.get("rel") == "canonical":
             self.canonicals.add(attributes.get("href") or "")
@@ -99,11 +119,17 @@ class _ProfileHead(HTMLParser):
                 self.meta[key] = attributes.get("content") or ""
 
     def handle_endtag(self, tag: str) -> None:
+        if self.inert_depth:
+            if tag in self._INERT_TAGS:
+                self.inert_depth -= 1
+            return
+        if tag == "head":
+            self.head_finished = True
         if tag == "title":
             self.in_title = False
 
     def handle_data(self, data: str) -> None:
-        if self.in_title:
+        if self.in_title and not self.inert_depth and not self.head_finished:
             self.title_parts.append(data)
 
 
@@ -118,6 +144,14 @@ def _has_profile_title(head: _ProfileHead, route: SupplementalRoute) -> bool:
     if route == PHILPEOPLE:
         return "daniel friedman" in title and "philpeople" in title
     return "semantic scholar" in title
+
+
+def linkedin_profile_html_error(body: bytes) -> str:
+    """Check the parsed title of the reviewed LinkedIn profile."""
+    title = _ProfileHead(body.decode("utf-8", errors="replace"), explicit_head=True).title
+    if re.fullmatch(r"Daniel(?:\s+Ari)?\s+Friedman\b.*\bLinkedIn", title, re.I):
+        return ""
+    return "Missing expected LinkedIn profile title"
 
 
 def supplemental_profile_html_error(url: str, body: bytes) -> str:
