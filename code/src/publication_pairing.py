@@ -15,6 +15,7 @@ from dataclasses import asdict, dataclass
 from datetime import datetime
 from html import unescape
 from typing import Any, Iterable, Mapping
+from urllib.parse import unquote, urlsplit
 
 from domain_inference import contains_term, infer_domain_emoji_for_pair as infer_domain  # noqa: F401
 from report_paths import generated_timestamp
@@ -667,12 +668,46 @@ def is_draft_release(release: GitHubRelease) -> bool:
     return "untagged-" in (release.html_url or "")
 
 
-def _identifier_text(record: ZenodoRecord) -> str:
-    values: list[str] = []
+def _github_link_evidence(
+    release: GitHubRelease, record: ZenodoRecord
+) -> tuple[bool, bool, bool]:
+    """Return exact release evidence, repository context and conflicting source scope."""
+    repository = release.full_name.casefold()
+    context = False
+    supplement_repositories: set[str] = set()
     for item in record.related_identifiers:
-        if isinstance(item, dict):
-            values.extend(str(value) for value in item.values() if value)
-    return " ".join(values)
+        identifier = item.get("identifier") if isinstance(item, dict) else None
+        if not isinstance(identifier, str):
+            continue
+        try:
+            url = urlsplit(identifier.strip())
+        except ValueError:
+            continue
+        if url.scheme != "https" or url.netloc.casefold() != "github.com":
+            continue
+        parts = url.path.strip("/").split("/", 2)
+        if len(parts) < 2 or not all(parts[:2]):
+            continue
+        linked_repository = "/".join(parts[:2]).casefold()
+        path = unquote(parts[2]) if len(parts) == 3 else ""
+        if item.get("relation") == "isSupplementTo" and (
+            not path or path.startswith(("tree/", "releases/tag/"))
+        ):
+            supplement_repositories.add(linked_repository)
+        if linked_repository != repository:
+            continue
+        if release.tag and path == f"releases/tag/{release.tag}":
+            return True, True, False
+        # Repository and branch links may provide context. A tree at the tag
+        # identifies source files, without establishing a release cross-link.
+        if (
+            path in {"", "issues", "pulls", "releases", "tree/main", "tree/master", "tree/HEAD"}
+            or path.startswith(("issues/", "pull/"))
+            or re.fullmatch(r"tree/refs/heads/[^/]+", path)
+            or (release.tag and path in {f"tree/{release.tag}", f"tree/refs/tags/{release.tag}"})
+        ):
+            context = True
+    return False, context, bool(supplement_repositories and repository not in supplement_repositories)
 
 
 def _word_tokens(value: str) -> set[str]:
@@ -700,8 +735,6 @@ def confidence_for_pair(
     evidence: list[str] = []
     release_text = release.text
     release_text_lower = release_text.lower()
-    identifier_text = _identifier_text(record)
-    identifier_text_lower = identifier_text.lower()
 
     release_dois = {doi.lower() for doi in extract_dois(release_text)}
     if record.doi and record.doi.lower() in release_dois:
@@ -710,18 +743,17 @@ def confidence_for_pair(
     if record.record_url and record.record_url.lower() in release_text_lower:
         evidence.append("github_release_mentions_zenodo_record")
 
-    if release.html_url and release.html_url.lower() in identifier_text_lower:
+    exact_release, repository_context, different_source = _github_link_evidence(release, record)
+    if exact_release:
         evidence.append("zenodo_related_identifier_mentions_release")
-
-    repo_url = f"https://github.com/{release.full_name}".lower()
-    if repo_url in identifier_text_lower:
+    if repository_context:
         evidence.append("github_repo_self_linked")
 
     overlap = title_overlap(release.name, record.title)
     if overlap >= 0.65:
         evidence.append("title_overlap")
 
-    if not evidence:
+    if not evidence or (different_source and evidence == ["title_overlap"]):
         return None
 
     strong_markers = {
