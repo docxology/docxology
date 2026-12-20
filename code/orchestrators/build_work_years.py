@@ -74,14 +74,30 @@ def work_href(key: str, section: str = "") -> str:
     return f"{primary}.html" + (f"#{section}" if section else "")
 
 
-def _group_by_year(works: Iterable[dict]) -> dict[str, list[tuple[str, dict]]]:
-    groups = {}
+def _group_by_year(
+    works: Iterable[dict],
+) -> tuple[dict[str, list[tuple[str, dict]]], dict[str, list[dict]], dict[str, list[dict]]]:
+    """Share year coverage between the rendered archives and their route consumers."""
+    works = list(works)
+    dates = {work["citation_key"]: _publication_date(work) for work in works}
+    groups: dict[str, list[tuple[str, dict]]] = {}
+    versions: dict[str, list[dict]] = {}
+    citations: dict[str, list[dict]] = {}
     for work in works:
         key = work["citation_key"]
-        publication_date = _publication_date(work)
-        if publication_date and key == canonical_work_key(key):
+        publication_date = dates[key]
+        year = publication_date[:4] if publication_date else None
+        primary = canonical_work_key(key)
+        primary_date = dates.get(primary)
+        if key != primary and primary_date and year in (None, primary_date[:4]):
+            versions.setdefault(primary, []).append(work)
+        elif publication_date:
             groups.setdefault(publication_date[:4], []).append((publication_date, work))
-    return dict(sorted(groups.items(), reverse=True))
+        citation_year = str(work.get("year", ""))
+        if citation_year != year and re.fullmatch(r"[1-9][0-9]{3}", citation_year):
+            groups.setdefault(citation_year, [])
+            citations.setdefault(citation_year, []).append(work)
+    return dict(sorted(groups.items(), reverse=True)), versions, citations
 
 
 def _year_path(year: str) -> str:
@@ -90,7 +106,8 @@ def _year_path(year: str) -> str:
 
 def year_archive_paths(works: Iterable[dict]) -> list[str]:
     """Return the canonical archive index and each nonempty year route."""
-    return [YEAR_ARCHIVE_INDEX, *(_year_path(year) for year in _group_by_year(works))]
+    groups, _, _ = _group_by_year(works)
+    return [YEAR_ARCHIVE_INDEX, *(_year_path(year) for year in groups)]
 
 
 def _page(
@@ -185,22 +202,32 @@ def _page(
 """
 
 
-def _count_label(entries: list[tuple[str, dict]], versions: dict[str, list[dict]]) -> str:
+def _count_label(
+    entries: list[tuple[str, dict]], versions: dict[str, list[dict]], citation_count: int
+) -> str:
     """List additional citable records without counting a work twice."""
-    count = len(entries)
-    extra = sum(len(versions.get(work["citation_key"], ())) for _, work in entries)
+    count = sum(
+        work["citation_key"] == canonical_work_key(work["citation_key"])
+        for _, work in entries
+    )
+    records = len(entries) + sum(len(versions.get(work["citation_key"], ())) for _, work in entries)
+    if not entries:
+        return f"{citation_count} bibliography {'entry' if citation_count == 1 else 'entries'}"
+    if count == 0:
+        return f"{records} version {'record' if records == 1 else 'records'}"
     label = f"{count} {'work' if count == 1 else 'works'}"
-    return f"{label} ({count + extra} records)" if extra else label
+    return f"{label} ({records} records)" if records != count else label
 
 
 def _render_index(
     repo_root: Path,
     groups: dict[str, list[tuple[str, dict]]],
     versions: dict[str, list[dict]],
+    citations: dict[str, list[dict]],
 ) -> str:
     rows = []
     for year, entries in groups.items():
-        label = _count_label(entries, versions)
+        label = _count_label(entries, versions, len(citations.get(year, ())))
         rows.append(
             f'            <li class="mini-card"><a href="{year}.html">{year}</a> '
             f'<span class="text-muted">· {label}</span></li>'
@@ -247,13 +274,23 @@ def _render_year(
     items = []
     for publication_date, work in entries:
         title = work["title"]
-        ckey = canonical_work_key(work["citation_key"])
-        filename = f"{ckey}.html"
+        key = work["citation_key"]
+        ckey = canonical_work_key(key)
+        filename = work_href(key)
         details = " · ".join(
             escape(value) for value in (work.get("type"), work.get("venue")) if value
         )
         time = f'<time datetime="{publication_date}">{publication_date}</time>'
         metadata = f"{time} · {details}" if details else time
+        if key != ckey:
+            label = f"Version record · {title}"
+            rows.append(
+                f'            <li class="mini-card" id="{escape(year_anchor(work))}">'
+                f'<div class="year-entry year-version"><a href="../{escape(filename)}">{escape(label)}</a>'
+                f'<p class="text-muted">{metadata}</p>{_record_links(work)}</div></li>'
+            )
+            items.append((label, f"works/{filename}"))
+            continue
         cover = covers.get(ckey)
         thumb_html = (
             f'<a class="work-year-thumb" href="../{escape(filename)}" tabindex="-1" aria-hidden="true">'
@@ -282,10 +319,13 @@ def _render_year(
         links = []
         for work in citations:
             first = archive_year_for(work)
+            filename = work_href(work["citation_key"])
             links.append(
-                f'<li><a href="../{escape(work["citation_key"])}.html">{escape(work["title"])}</a>'
+                f'<li><a href="../{escape(filename)}">{escape(work["title"])}</a>'
                 f' · <a href="{first}.html#{escape(year_anchor(work))}">First published in {first}</a></li>'
             )
+            if not entries:
+                items.append((work["title"], f"works/{filename}"))
         crossrefs = (
             f'            <aside class="section"><h2>Also cited as {year}</h2>'
             f'<ul>{"".join(links)}</ul></aside>'
@@ -294,10 +334,11 @@ def _render_year(
         f'                <a class="btn btn-outline" href="{neighbor}.html">Publications from {neighbor}</a>'
         for neighbor in adjacent_years
     )
-    main = f"""        <section class="section" aria-label="Works published in {year}">
-            <ul class="work-year-list">
-{chr(10).join(rows)}
-            </ul>
+    rows_html = f'            <ul class="work-year-list">\n{chr(10).join(rows)}\n            </ul>' if rows else ""
+    label = f"Works published in {year}" if rows else f"Works cited as {year}"
+    when = "from" if rows else "cited as"
+    main = f"""        <section class="section" aria-label="{label}">
+{rows_html}
 {crossrefs}
             <div role="navigation" class="work-year-navigation" aria-label="Publication archive">
 {year_links}
@@ -307,7 +348,7 @@ def _render_year(
     return _page(
         repo_root,
         f"Publications from {year}",
-        f"Browse {_count_label(entries, versions)} from {year} in Daniel Ari Friedman’s bibliography, with citations, sources and social media kits.",
+        f"Browse {_count_label(entries, versions, len(citations))} {when} {year} in Daniel Ari Friedman’s bibliography, with citations, sources and social media kits.",
         [*_ARCHIVE_TRAIL, (year, _year_path(year))],
         main,
         items,
@@ -321,20 +362,12 @@ def render_outputs(
         works = json.loads(
             (repo_root / "data" / "works.json").read_text(encoding="utf-8")
         )["works"]
-    works = list(works)
-    groups = _group_by_year(works)
-    versions: dict[str, list[dict]] = {}
-    citations: dict[str, list[dict]] = {}
-    for work in works:
-        key = work["citation_key"]
-        primary = canonical_work_key(key)
-        if primary != key:
-            versions.setdefault(primary, []).append(work)
-        elif (year := str(work.get("year"))) in groups and year != archive_year_for(work):
-            citations.setdefault(year, []).append(work)
+    groups, versions, citations = _group_by_year(works)
     years = list(groups)
     outputs = {
-        repo_root / YEAR_ARCHIVE_INDEX / "index.html": _render_index(repo_root, groups, versions)
+        repo_root / YEAR_ARCHIVE_INDEX / "index.html": _render_index(
+            repo_root, groups, versions, citations
+        )
     }
     for index, year in enumerate(years):
         neighbors = years[max(0, index - 1) : index] + years[index + 1 : index + 2]

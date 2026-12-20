@@ -45,6 +45,39 @@ def test_pages_deploy_waits_for_the_authoritative_validation_job():
     )
 
 
+
+def test_pages_preflight_checks_the_proposed_merge_without_deploying():
+    workflow = yaml.load(
+        (REPO_ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8"),
+        Loader=yaml.BaseLoader,
+    )
+    assert workflow["on"]["pull_request"] == {"branches": ["main"]}
+    concurrency = workflow["concurrency"]
+    assert concurrency["group"] == (
+        "${{ github.event_name == 'pull_request' && "
+        "format('github-pages-pr-{0}', github.event.pull_request.number) || 'github-pages' }}"
+    )
+    assert concurrency["cancel-in-progress"] == "${{ github.event_name == 'pull_request' }}"
+
+    jobs = workflow["jobs"]
+    preflight = jobs["pages-preflight"]
+    assert preflight["if"] == "github.event_name == 'pull_request'"
+    assert preflight["permissions"] == {"contents": "read"}
+    checkout, setup, check = preflight["steps"]
+    assert checkout["uses"].startswith("actions/checkout@")
+    assert checkout["with"] == {
+        "ref": "${{ github.sha }}",
+        "fetch-depth": "0",
+        "persist-credentials": "false",
+    }
+    assert setup["uses"].startswith("actions/setup-python@")
+    assert check["run"] == (
+        "python3 code/orchestrators/build_pages_artifact.py --check-size-only --check-manifest"
+    )
+    for job in ("validate", "browser-tests", "deploy"):
+        assert jobs[job]["if"] == "github.ref == 'refs/heads/main' && github.event_name != 'pull_request'"
+
+
 def test_pages_deploy_projects_and_verifies_the_exact_candidate():
     """Tripwire for the deploy steps that workflow-only commits can change.
 
@@ -182,6 +215,10 @@ def test_pages_workflow_name_matches_every_follower_trigger():
             r"^\s+workflows:\s*\[(.+)\]\s*$", text, re.MULTILINE
         ).group(1)
         assert [t.strip().strip("\"'") for t in triggers.split(",")] == [name], follower
+        assert (
+            "(github.event.workflow_run.event == 'push' || "
+            "github.event.workflow_run.event == 'workflow_dispatch')"
+        ) in text, follower
     verifier = (REPO_ROOT / "code/orchestrators/verify_live_site.py").read_text(
         encoding="utf-8"
     )
