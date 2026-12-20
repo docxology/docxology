@@ -197,16 +197,16 @@
     {
       "id": "public-source-observation:Zenodo exact-name creator records",
       "label": "Zenodo exact-name creator records",
-      "previous_sha256": "4fbf7bb0051d69b7e2bb002f806c1027507871fdb1b252605275f06a98df538b",
-      "current_sha256": "3c00d8f86b98a54371cffa0bea68ed729221c6dae1ccf51dec7ef11cba186d50",
+      "previous_sha256": "3c00d8f86b98a54371cffa0bea68ed729221c6dae1ccf51dec7ef11cba186d50",
+      "current_sha256": "717b314c059956081ca183b4b0a6523120e2fe8d863b7e52c3a24f7b9b20b35b",
       "decision": "acknowledged",
-      "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-16T22:30:30Z",
-      "rationale": "The complete Zenodo exact-name creator records search returned 158 records. The twelve GNN preprints are distinct works. The core GNN deposit 25306355 is a software update. The new Categorical GNN record 25308160 contains software packages and source code and belongs in its existing software entry. Search totals do not count distinct papers.",
+      "decided_by": "Codex public-source review",
+      "decided_at": "2026-12-20T03:01:00Z",
+      "rationale": "The exact-name query still returns 158 records. Its first result is the v5.3.0 source-only Template software edition under the existing concept DOI. The software catalog records the exact version and the bibliography retains its existing work and concept DOI.",
       "curated_targets": [
         "pages/SOFTWARE.md",
-        "pages/BIBLIOGRAPHY.md",
-        "data/work-publication-history.json"
+        "data/paired-publication-decisions.json",
+        "reports/publication_intake_2026-12-20_template_v5_3_0.json"
       ]
     }
   ],

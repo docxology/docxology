@@ -11,7 +11,7 @@ keywords: "Daniel Ari Friedman, discovery, ORCID, PubMed, Zenodo, GitHub, resear
 
 **Machine-readable public-source map for agents, search engines, and researchers**
 
-*Public sources checked on 2026-12-17. Each index lists its observation date where available.*
+*Public sources checked on 2026-12-20. Each index lists its observation date where available.*
 
 [Website version](../discovery.html) · [Verified reader routes](../discovery.html#access-alternatives) · [Research questions](../questions.html) · [Agent route manifest](../data/agent-index.json) · [Search](../search.html) · [Data catalog](../catalog.html) · [Updates](../updates.html) · [Curated bibliography](../publications.html) · [All links](LINKS.md)
 
@@ -48,11 +48,11 @@ Open `works/{citation_key}.html` or find the work through [`data/agent-index.jso
 
 | Index | Link | Notes |
 |-------|------|-------|
-| PubMed | [Daniel Ari Friedman author search](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | NCBI E-utilities returned 8 records for the exact author query on 2026-12-17 |
-| Europe PMC | [Live author results (JSON)](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Daniel%20Ari%20Friedman%22&format=json&pageSize=10) · [Search interface](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) · [Access and archive notes](../discovery.html#access-a9979980a080) | Europe PMC returned 10 exact-author results, including preprints, on 2026-12-17 |
-| Crossref API | [ORCID DOI records](https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096) | Crossref returned 15 DOI records attached to the ORCID on 2026-12-17 |
-| Zenodo | [Exact-name creator search](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22) | Zenodo returned 158 exact-name records on 2026-12-17 |
-| Zenodo API | [ORCID-linked records](https://zenodo.org/api/records?q=metadata.creators.person_or_org.identifiers.identifier%3A%220000-0001-6232-9096%22) | ORCID-linked query returned 248 records on 2026-12-17, including versioned deposits and software archives |
+| PubMed | [Daniel Ari Friedman author search](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | NCBI E-utilities returned 8 records for the exact author query on 2026-12-20 |
+| Europe PMC | [Live author results (JSON)](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Daniel%20Ari%20Friedman%22&format=json&pageSize=10) · [Search interface](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) · [Access and archive notes](../discovery.html#access-a9979980a080) | Europe PMC returned 10 exact-author results, including preprints, on 2026-12-20 |
+| Crossref API | [ORCID DOI records](https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096) | Crossref returned 15 DOI records attached to the ORCID on 2026-12-20 |
+| Zenodo | [Exact-name creator search](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22) | Zenodo returned 158 exact-name records on 2026-12-20 |
+| Zenodo API | [ORCID-linked records](https://zenodo.org/api/records?q=metadata.creators.person_or_org.identifiers.identifier%3A%220000-0001-6232-9096%22) | ORCID-linked query returned 248 records on 2026-12-20, including versioned deposits and software archives |
 | Semantic Scholar | [Author candidates and access notes](../discovery.html#access-d384f215c221) · [Search interface](https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance) | Author search candidates are advisory. Verify attribution by work. |
 | DBLP | [DBLP author record (XML)](https://api.dblp.org/v1/pid/346/2173.xml) · [Author page](https://dblp.org/pid/346/2173.html) · [Access notes](../discovery.html#access-f68c4101a4a6) | DBLP marks the ORCID as inferred. |
 | PubMed Central / NCBI | [PubMed query](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | Use for biomedical indexing and PMID lookup |
@@ -111,9 +111,9 @@ Open `works/{citation_key}.html` or find the work through [`data/agent-index.jso
 | Generated-file manifest | [GENERATED.md](../GENERATED.md) / [data/generated-manifest.json](../data/generated-manifest.json) | Rebuild commands and source-to-output mapping for generated artifacts |
 | Updates | [updates.html](../updates.html) / [CHANGELOG.md](../CHANGELOG.md) | Human-facing update history and source changelog |
 | Humans / security | [humans.txt](../humans.txt) / [security.txt](../.well-known/security.txt) | Contact, credits, and responsible disclosure metadata |
-| Public-source snapshot | [reports/public_source_snapshot_2026-12-17.json](../reports/public_source_snapshot_2026-12-17.json) | Latest public API freshness report |
+| Public-source snapshot | [reports/public_source_snapshot_2026-12-20.json](../reports/public_source_snapshot_2026-12-20.json) | Latest public API freshness report |
 | Public-source inventory | [reports/public_source_inventory_2026-12-17.json](../reports/public_source_inventory_2026-12-17.json) | Paginated public-source inventory for ORCID, Crossref, PubMed, Europe PMC, Zenodo, Wikidata, Semantic Scholar, GitHub, and AII pages |
-| Reconciliation report | [reports/reconciliation_2026-12-17.md](../reports/reconciliation_2026-12-17.md) | Human-readable comparison of curated counts and public-source counts |
+| Reconciliation report | [reports/reconciliation_2026-12-20.md](../reports/reconciliation_2026-12-20.md) | Human-readable comparison of curated counts and public-source counts |
 | External-link report | [reports/external_links_2026-12-20.json](../reports/external_links_2026-12-20.json) | Cached scoped network check for site-critical outbound links |
 | External-link triage | [reports/external_links_triage_2026-12-20.md](../reports/external_links_triage_2026-12-20.md) | Categorized link warnings: bot-protected, transient, timeout, stale, and review |
 | Live-site verification | [latest dated report](../reports/live_site_verification_2026-12-14.json) | Deployed-site checks for expected markers, JSON contracts/counts, cache headers, deployment metadata, and GitHub Pages status |
