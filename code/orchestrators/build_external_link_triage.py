@@ -17,7 +17,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 from docxology_tools.report_paths import latest_report  # noqa: E402
 from docxology_tools import europe_pmc  # noqa: E402
 from docxology_tools.supplemental_profiles import SUPPLEMENTAL_PROFILE_URLS  # noqa: E402
-from check_external_links import access_options, category, doi_from_url  # noqa: E402
+from check_external_links import access_anchor, access_options, category, doi_from_url  # noqa: E402
 
 
 def source_report() -> Path:
@@ -28,33 +28,33 @@ def source_date(path: Path) -> str:
     return path.stem.removeprefix("external_links_")
 
 
-def checked_alternative(row: dict, options: dict, observations: dict) -> dict | None:
-    """A reader route supplements an access warning. Never excuse a dead link."""
-    option = options.get(row["url"])
-    if not option:
-        return None
-    # The dated, checksum-verified reader copy remains useful during an EBI
-    # outage. It cannot supply a fresh live result for either source report.
-    dated_inventory = (
-        row["url"].startswith(europe_pmc.SEARCH + "?")
-        and option["url"] == europe_pmc.ARCHIVE
-        and category(row) == "upstream-transient"
-    )
+def _can_use_alternative(row: dict) -> bool:
+    """Require an observed access problem rather than a dead or missing record."""
+    if row.get("ok") is not False or row["status"] == 404:
+        return False
     original_category = category(row)
-    supplemental_unavailable = row["url"] in SUPPLEMENTAL_PROFILE_URLS and (
-        row["status"] in {0, 202, 401, 402, 500, 502, 503, 504}
-        or (row["status"] == 200 and row.get("access_error"))
+    if doi_from_url(row["url"]):
+        return original_category == "verified-via-doi-registry"
+    exact_europe_pmc = row["url"] == europe_pmc.READER_SEARCH
+    if exact_europe_pmc and row.get("final_url") != europe_pmc.READER_SEARCH:
+        return False
+    if exact_europe_pmc and row["status"] == 206:
+        return True
+    known_reader_source = row["url"] in SUPPLEMENTAL_PROFILE_URLS or exact_europe_pmc
+    return (
+        row["status"] in {403, 429, 999}
+        or original_category == "timeout"
+        or (
+            known_reader_source
+            and (
+                row["status"] in {0, 202, 401, 402, 500, 502, 503, 504}
+                or bool(row["status"] == 200 and row.get("access_error"))
+            )
+        )
     )
-    if (
-        row["status"] not in {403, 429, 999}
-        and original_category != "timeout"
-        and not dated_inventory
-        and not supplemental_unavailable
-    ):
-        return None
-    if doi_from_url(row["url"]) and category(row) != "verified-via-doi-registry":
-        return None
-    target = observations.get(option["url"])
+
+
+def _checked_reader(option: dict, target: dict | None) -> dict | None:
     if (
         not target or not target["ok"] or target["status"] != 200
         or target.get("method") != "GET" or target.get("access_error") != ""
@@ -62,6 +62,35 @@ def checked_alternative(row: dict, options: dict, observations: dict) -> dict | 
     ):
         return None
     return {**option, "status": target["status"]}
+
+
+def checked_alternative(row: dict, options: dict, observations: dict) -> dict | None:
+    """A reader route supplements an access warning. Never excuse a dead link."""
+    option = options.get(row["url"])
+    if not option or not _can_use_alternative(row):
+        return None
+    target = observations.get(option["url"])
+    direct = _checked_reader(option, target)
+    if direct is not None:
+        return direct
+
+    # Only the exact Europe PMC chain may fall through. A missing probe or
+    # third-party redirect cannot establish the condition for dated evidence.
+    if (
+        row["url"] != europe_pmc.BROWSER_SEARCH
+        or option["url"] != europe_pmc.READER_SEARCH
+        or not target or target.get("method") != "GET"
+        or target.get("url") != europe_pmc.READER_SEARCH
+        or not _can_use_alternative(target)
+    ):
+        return None
+    pinned = options.get(europe_pmc.READER_SEARCH)
+    if not pinned or (pinned["url"], pinned["coverage"]) != (europe_pmc.ARCHIVE, "record"):
+        return None
+    fallback = _checked_reader(pinned, observations.get(europe_pmc.ARCHIVE))
+    if fallback is not None:
+        fallback["via"] = europe_pmc.READER_SEARCH
+    return fallback
 
 
 def build(
@@ -90,6 +119,7 @@ def build(
             alternative = checked_alternative(row, options, observations)
             if alternative:
                 enriched["alternative"] = alternative
+                enriched["access_guide"] = f"discovery.html#{access_anchor(row['url'])}"
                 coverage[alternative["coverage"]] += 1
             else:
                 coverage["uncovered"] += 1
@@ -123,7 +153,7 @@ def build(
         f"- Without a checked alternative: {triage['without_alternative']}",
         "",
         "Alternatives require a successful GET in this scan. The original warnings remain visible. "
-        "See the [access directory](../pages/LINKS.md#access-alternatives) for limits and full texts.",
+        "See the [access directory](../discovery.html#access-alternatives) for limits and full texts.",
         "",
         "## Categories",
         "",
@@ -159,7 +189,10 @@ def build(
         for item in items:
             sources = ", ".join(list(dict.fromkeys(item["sources"]))[:3])
             alt = item.get("alternative")
-            route = f"[{alt['label']}]({alt['url']}) ({alt['coverage']})" if alt else "Review required"
+            route = "Review required"
+            if alt:
+                guide = item["access_guide"]
+                route = f"[{alt['label']}]({alt['url']}) ({alt['coverage']}) · [Source notes](../{guide})"
             lines.append(f"| {item['status']} | <{item['url']}> | {route} | {sources} |")
     return triage, "\n".join(lines).rstrip() + "\n"
 

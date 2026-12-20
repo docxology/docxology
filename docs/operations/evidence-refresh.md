@@ -206,9 +206,16 @@ any available text in the last column. Verify the identity and scope manually.
 Run the full external checker and rebuild triage. The checker requests the
 alternative with GET, screens common challenge titles and checks the DOI in
 Crossref responses. For ORCID, verify the public XML record’s owner identifier.
-The same table supplies [Discovery](../../discovery.html#access-alternatives).
-Triage requires a 200 at the listed destination in the
-same report. HTTP 403, 429, 999 and timeouts qualify. Supplementary profile routes
+The same table supplies [Discovery](../../discovery.html#access-alternatives),
+which puts the reader route first and keeps the original source in the last
+column. Use a note consisting of a single `Read the full text` link plus a
+period to put a local `papers/.../full_text.md` ahead of citation metadata.
+Triage links directly to each source's stable row in Discovery.
+
+Triage requires a complete HTTP 200 at the listed destination in the same
+report. Europe PMC checks the exact live API query and uses the dated, digest
+pinned inventory only after an observed failure at that API URL. HTTP 403,
+429, 999 and timeouts qualify. Supplementary profile routes
 also qualify if the browser endpoint refuses access, returns an interstitial or
 suffers a transient connection or server failure. The listed alternative must
 match the provider route and coverage classification. For DOI
