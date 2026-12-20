@@ -33726,8 +33726,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "690c7f84bcb66bc2736f9403987034a8d6a98610",
-  "source_tree_sha": "6fb1902b40727b26b886d3c02be874dd5d2dc895",
+  "source_commit": "25d6712e76e39d246a52db183818d77e65fa1ded",
+  "source_tree_sha": "1b53f480c54a40a75637ec6436dcbde1fda93606",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
