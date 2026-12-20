@@ -6,6 +6,8 @@ import re
 import sys
 from pathlib import Path
 
+import pytest
+
 # docxology_tools owns the canonical bootstrap; this locate makes the package importable.
 _DOCXOLOGY_SRC = Path(__file__).resolve().parents[1] / "src"
 if str(_DOCXOLOGY_SRC) not in sys.path:
@@ -278,6 +280,59 @@ def test_template_cross_linked_release_is_strong_pair():
     assert "zenodo_related_identifier_mentions_release" in pairs[0].evidence
 
 
+@pytest.mark.parametrize(
+    ("identifier", "confidence", "evidence"),
+    [
+        (
+            "https://GITHUB.com/Docxology/Template/releases/tag/v5.3.0/?source=zenodo#assets",
+            "strong",
+            ("zenodo_related_identifier_mentions_release", "github_repo_self_linked"),
+        ),
+        ("https://github.com/docxology/template", "needs_review", ("github_repo_self_linked",)),
+        ("https://github.com/docxology/template/issues/12", "needs_review", ("github_repo_self_linked",)),
+        ("https://github.com/docxology/template/tree/main", "needs_review", ("github_repo_self_linked",)),
+        ("https://github.com/docxology/template/tree/refs/heads/develop", "needs_review", ("github_repo_self_linked",)),
+        ("https://github.com/docxology/template/tree/v5.3.0", "needs_review", ("github_repo_self_linked",)),
+        ("https://github.com/docxology/template/tree/refs/tags/v5.3.0", "needs_review", ("github_repo_self_linked",)),
+        ("https://github.com/docxology/template_autoresearch_project/releases/tag/v5.3.0", None, ()),
+        ("https://github.com/docxology/template/releases/tag/v5.3.0-rc1", None, ()),
+        ("https://github.com/docxology/template/releases/tag/v5.0.0", None, ()),
+        ("https://github.com/docxology/template/tree/v5.0.0", None, ()),
+        ("https://github.com/docxology/template/tree/main/projects/templates/template_example", None, ()),
+        ("https://github.com/docxology/template/tree/v5.3.0/projects/templates/template_example", None, ()),
+        ("https://example.test/?target=https://github.com/docxology/template/releases/tag/v5.3.0", None, ()),
+    ],
+)
+def test_github_related_identifiers_keep_exact_repo_and_release_scope(identifier, confidence, evidence):
+    release = GitHubRelease.from_api(
+        "docxology",
+        "template",
+        {
+            "tag_name": "v5.3.0",
+            "name": "Root framework tooling",
+            "html_url": "https://github.com/docxology/template/releases/tag/v5.3.0",
+        },
+    )
+    record = ZenodoRecord.from_api(
+        {
+            "id": 25434716,
+            "conceptdoi": "10.5281/zenodo.16903351",
+            "metadata": {
+                "title": "Archived research outputs",
+                "related_identifiers": [{"identifier": identifier}],
+            },
+        }
+    )
+
+    pair = confidence_for_pair(release, record)
+
+    if confidence is None:
+        assert pair is None
+    else:
+        assert pair is not None
+        assert (pair.confidence, pair.evidence) == (confidence, evidence)
+
+
 def test_unlinked_title_only_match_needs_review():
     release = GitHubRelease(
         owner="docxology",
@@ -308,6 +363,44 @@ def test_unlinked_title_only_match_needs_review():
 
     assert pair is not None
     assert pair.confidence == "needs_review"
+
+
+@pytest.mark.parametrize(
+    ("related_paths", "body", "expected"),
+    [
+        ([("other/tree/v5.3.0", "isSupplementTo")], "", None),
+        ([("other", "isSupplementTo")], "", None),
+        ([("other/issues/42", "isSupplementTo")], "", "needs_review"),
+        ([("other/tree/v5.3.0", "isReferencedBy")], "", "needs_review"),
+        ([("template/tree/v5.0.0", "isSupplementTo")], "", "needs_review"),
+        ([("other/tree/v5.3.0", "isSupplementTo"), ("template/tree/v5.0.0", "isSupplementTo")], "", "needs_review"),
+        ([("other/tree/v5.3.0", "isSupplementTo")], "DOI: 10.5281/zenodo.16903351", "strong"),
+        ([("other/tree/v5.3.0", "isSupplementTo"), ("template/releases/tag/v5.3.0", "isReferencedBy")], "", "strong"),
+    ],
+)
+def test_title_overlap_respects_declared_source_repository(related_paths, body, expected):
+    release = GitHubRelease.from_api(
+        "docxology",
+        "template",
+        {"tag_name": "v5.3.0", "name": "Research Project Template", "body": body},
+    )
+    record = ZenodoRecord.from_api(
+        {
+            "id": 25434716,
+            "conceptdoi": "10.5281/zenodo.16903351",
+            "metadata": {
+                "title": "Research Project Template",
+                "related_identifiers": [
+                    {"identifier": "https://github.com/docxology/" + path, "relation": relation}
+                    for path, relation in related_paths
+                ],
+            },
+        }
+    )
+
+    pair = confidence_for_pair(release, record)
+
+    assert (pair.confidence if pair else None) == expected
 
 
 def test_release_self_repo_link_alone_does_not_create_pair():

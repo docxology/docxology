@@ -14,7 +14,7 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: full
-Generated: 2026-12-20T02:00:51Z
+Generated: 2026-12-20T03:06:15Z
 
 Current public metrics: 273 curated works; 265 cataloged software repositories (191 owned + 74 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 204 docxology + 78 AII public repositories (272 primary, 10 forks).
 
@@ -461,7 +461,7 @@ docxology/OPH-FEP-Synergetics | Python | https://github.com/docxology/OPH-FEP-Sy
 docxology/CrossTalk-study | Python | https://github.com/docxology/CrossTalk-study | CrossTalk on the Page: literature review, corpus linguistics, and visual analysis of the defense software engineering journal · Tag v0.1.0 · Citation DOI | paper: papers/2026_CrossTalk_on_the_Page/ | zenodo: https://doi.org/10.5281/zenodo.24297223
 docxology/Cascadian_Synergetics | HTML | https://github.com/docxology/Cascadian_Synergetics | Two browser games and a manuscript on synergetic geometry · Release v0.5.1 · Citation DOI · Software artifact v0.5.1 | paper: papers/2026_CascadianSynergetics/ | zenodo: https://doi.org/10.5281/zenodo.24508082
 docxology/py-CIPro | Python | https://github.com/docxology/py-CIPro | Python interface to the CIPro Wolfram Language package for exact complete-intersection Calabi–Yau calculations · Release v0.9.3 · Citation DOI · Software artifact v0.9.3 | paper: papers/2026_PyCIPro/ | zenodo: https://doi.org/10.5281/zenodo.24352379
-docxology/template | Python | https://github.com/docxology/template | Production-grade scaffold for reproducible computational research — 10-stage DAG pipelines, ≥90% test coverage, cryptographic provenance, multi-project workspace, and agent-ready documentation · Earlier software v3.3.0 · Zenodo · Software version 5.0.0 artifact · Citation DOI · GitHub release v5.0.0 | paper: papers/2026_AutopoieticProjectGeneration/ | zenodo: https://doi.org/10.5281/zenodo.16903351
+docxology/template | Python | https://github.com/docxology/template | Production-grade scaffold for reproducible computational research — 10-stage DAG pipelines, ≥90% test coverage, cryptographic provenance, multi-project workspace, and agent-ready documentation · Earlier software v3.3.0 · Zenodo · Software v5.3.0 source archive · Citation DOI · GitHub release v5.3.0 | paper: papers/2026_AutopoieticProjectGeneration/ | zenodo: https://doi.org/10.5281/zenodo.16903351
 docxology/codomyrmex | Python | https://github.com/docxology/codomyrmex | AI-native modular coding workspace — 100+ modules, 500+ MCP tools, 21K+ zero-mock tests, multi-agent orchestration (Claude/Gemini/GPT), PAI integration · Citation DOI · Release v1.3.1 | paper: papers/2026_Codomyrmex/ | zenodo: https://doi.org/10.5281/zenodo.21750800
 docxology/MetaInformAnt | Python | https://github.com/docxology/MetaInformAnt | Meta-framework integrating computational entomology, Active Inference, and information theory for modeling ant colony cognition and beyond | paper: papers/2021_ActiveInferants/
 docxology/QuadCraft | JavaScript | https://github.com/docxology/QuadCraft | Tetrahedral voxel game in C++/OpenGL and a JavaScript browser game portfolio, with deterministic simulation, geometry-aware collision and picking, and conservative graph transport · Release v0.6.0 · Software DOI · Software artifact v0.6.0 | zenodo: https://doi.org/10.5281/zenodo.16887767
