@@ -100,21 +100,24 @@
     {
       "id": "biographical-claim:curio-cards-early-ethereum-art",
       "claim_id": "curio-cards-early-ethereum-art",
-      "claim_sha256": "6d41527d8091fc8a14692c030b7fb19bb94dc1f04a383ebbd83e2e51bc1006c4",
-      "evidence_sha256": "0d93662adc578166a3f1e81aad95acc747f9e03d7dc953cbfa85cc7685f24e79",
+      "claim_sha256": "a7f463b63728eadc009ba3273886c8227600d5664b4f22ded1f8ee59f253d2a6",
+      "evidence_sha256": "1267a9fdb6b21a0aed28cf8697c378ae0780e97c07e88fba818f9aa0c4169087",
       "decision": "acknowledged",
-      "decided_by": "user",
-      "decided_at": "2026-08-26T17:44:21Z",
-      "rationale": "User-authorized review corrected the collection debut, 2017 minting window, and Christie's sale wording without assigning the May 9 date to individual cards.",
+      "decided_by": "Codex public-source review",
+      "decided_at": "2026-12-20T01:52:54Z",
+      "rationale": "The Christie's lot record and contemporary sale report give October 1, 2021 and 393 ETH. Current copy uses the closing date from the auction records and the amount in ETH. The collecting guide gives a different date and USD conversion. The earlier collection debut and minting review is preserved in the Git history.",
       "curated_targets": [
-        "README.md",
+        "code/orchestrators/export_agent_data.py",
+        "data/claims.json",
+        "discovery.html",
+        "evidence.html",
+        "media.html",
+        "pages/EVIDENCE.md",
         "pages/LINKS.md",
+        "pages/MEDIA.md",
         "pages/PROFILE.md",
-        "pages/VERIFICATION_LOG.md",
         "pages/WIKIPEDIA.md",
-        "resume/source.json",
-        "data/verification-log.json",
-        "code/orchestrators/export_agent_data.py"
+        "resume/source.json"
       ]
     },
     {

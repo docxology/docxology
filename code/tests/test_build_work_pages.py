@@ -179,7 +179,11 @@ def test_citation_preserves_verified_author_order_and_collectives():
     assert citation.startswith(
         "Tickles, Dean; Friedman, Daniel; Research Collective. 2026."
     )
-    assert citation in bwp.json_ld(work)
+    schema = json.loads(bwp.json_ld(work))
+    assert [entity["name"] for entity in schema["author"]] == [
+        "Dean Tickles", "Daniel Ari Friedman", "Research Collective"
+    ]
+    assert "citation" not in schema
 
 
 def test_citation_does_not_invent_an_author_when_none_are_recorded():

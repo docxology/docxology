@@ -41,6 +41,8 @@ from export_bibliography import project_works  # noqa: E402
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
 from docxology_tools.site_facts import generated_date, generated_month_year  # noqa: E402
 from docxology_tools.site_nav import canonical_work_key  # noqa: E402
+from docxology_tools.work_schema import work_schema_type, work_schema_urls  # noqa: E402
+from build_work_years import work_href  # noqa: E402
 from docxology_tools.work_visuals import load_work_covers_manifest  # noqa: E402
 from docxology_tools.author_entities import (  # noqa: E402
     author_entity as source_author_entity,
@@ -71,23 +73,6 @@ PUBLICATIONS_TEMPLATE_TOKENS = (
 )
 
 
-def schema_type_for_row(typ: str) -> str:
-    t = typ.strip()
-    if t in ("Paper", "Book Chapter"):
-        return "ScholarlyArticle"
-    if t == "Book":
-        return "Book"
-    if t == "Presentation":
-        return "PresentationDigitalDocument"
-    if t == "Course":
-        return "Course"
-    if t == "Series":
-        return "CreativeWorkSeries"
-    if t == "Playbook":
-        return "CreativeWork"
-    return "ScholarlyArticle"
-
-
 PRINCIPAL = {
     "@type": "Person",
     "@id": "https://danielarifriedman.com/#person",
@@ -108,15 +93,6 @@ def is_principal(display_name: str) -> bool:
 def author_entity(display_name: str, source_type: str | None = None) -> dict:
     """One ordered author with reviewed type or explicit unknown identity."""
     return source_author_entity(display_name, PRINCIPAL, source_type)
-
-
-def _author_block(
-    authors: list[str] | None = None, author_types: dict | None = None
-) -> list[dict]:
-    if not authors:
-        return [PRINCIPAL]
-    types = author_types or {}
-    return [author_entity(name, types.get(name)) for name in authors]
 
 
 def source_works_by_num(rows: list[BiblioRow]) -> dict[int, dict]:
@@ -146,21 +122,20 @@ def main_entity_object(
 ) -> dict:
     pub_name = row.venue if row.venue else "Unknown"
     obj: dict = {
-        "@type": schema_type_for_row(row.typ),
+        "@type": work_schema_type(row.typ),
         "name": row.title,
         "headline": row.title,
         "datePublished": (work or {}).get("publication_date") or row.year,
-        (work or {}).get("contributor_role", "author"): _author_block(
-            row.authors, author_types
-        ),
         "publisher": {"@type": "Organization", "name": pub_name},
         "keywords": row.domain,
     }
+    if row.authors:
+        types = author_types or {}
+        role = (work or {}).get("contributor_role", "author")
+        obj[role] = [author_entity(name, types.get(name)) for name in row.authors]
     if work and work.get("citation_key"):
-        canonical = f"https://danielarifriedman.com/works/{work['citation_key']}.html"
-        obj["@id"] = f"{canonical}#work"
-        obj["url"] = canonical
-        obj["mainEntityOfPage"] = canonical
+        key = work["citation_key"]
+        obj.update(work_schema_urls(key, work_href(key)))
         if work.get("doi"):
             obj["identifier"] = {
                 "@type": "PropertyValue",
@@ -171,13 +146,8 @@ def main_entity_object(
     if same_as:
         obj["sameAs"] = same_as
     if work:
-        from build_work_pages import citation_text
-
         if work.get("latest_update_date"):
             obj["dateModified"] = work["latest_update_date"]
-        cite = citation_text(work)
-        if cite:
-            obj["citation"] = cite
         if work.get("license"):
             obj["license"] = work["license"]
     return obj

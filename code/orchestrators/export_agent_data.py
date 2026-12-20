@@ -445,7 +445,7 @@ def _claims() -> list[dict]:
         },
         {
             "id": "curio-cards-early-ethereum-art",
-            "claim": "Daniel Friedman created Curio Cards 24, 25, and 26, part of a collection that debuted on Ethereum on May 9, 2017; all original cards were minted in 2017. A full set of 30 cards plus 17b, representing seven artists, sold at Christie's New York in September 2021 for 393 ETH ($1,202,108).",
+            "claim": "Daniel Friedman created Curio Cards 24, 25, and 26, part of a collection that debuted on Ethereum on May 9, 2017; all original cards were minted in 2017. A full set of 30 cards plus 17b, representing seven artists, sold for 393 ETH at Christie's New York on October 1, 2021.",
             "status": "public-profile",
             "sources": [
                 "https://curio.cards/artist/danielfriedman/",
@@ -453,14 +453,15 @@ def _claims() -> list[dict]:
                 "https://docs.curio.cards/",
                 "https://docs.curio.cards/faqs",
                 "https://www.christies.com/en/lot/lot-6337619",
+                "https://press.christies.com/post-war-to-present-achieves-highest-total-34409820/?lang=eng",
                 "https://www.christies.com/en/stories/a-to-z-nft-collecting-guide-b9f875b864c7488eb094595ced7d60cd",
                 "papers/2024_CurioCards/README.md",
             ],
-            "checked_at": "2026-08-26",
+            "checked_at": "2026-12-20",
             "confidence": "high",
-            "verification_method": "Curio's official artist and project documentation confirms the card attribution, collection debut, and 2017 minting window. Christie's first-party material confirms the New York sale amount, artist count, and September 2021 date; the lot page identifies the specific Curio set.",
+            "verification_method": "Curio's official documentation confirms the card attribution, collection debut, and minting window. The Christie's lot record and contemporary sale report confirm the October 1 closing date and sale price of 393 ETH.",
             "maintenance_owner": "RESEARCHER",
-            "caveat": "Do not claim that cards 24-26 were individually minted on May 9: the collection debuted then and its cards were released in groups during 2017. Avoid unqualified first/earliest-NFT superlatives and treat the exact Christie's lot number as first-party metadata.",
+            "caveat": "Do not claim that cards 24-26 were individually minted on May 9: the collection debuted then and its cards were released in groups during 2017. The later Christie's guide gives a different date and USD conversion. The contemporary auction record supplies the closing date and native-currency price.",
         },
         _scholar_claim(),
         {

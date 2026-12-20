@@ -3,6 +3,8 @@ name: Deploy bounded GitHub Pages artifact
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -13,14 +15,37 @@ env:
   UV_LOCKED: "1"
 
 concurrency:
-  group: github-pages
-  cancel-in-progress: false
+  group: ${{ github.event_name == 'pull_request' && format('github-pages-pr-{0}', github.event.pull_request.number) || 'github-pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  pages-preflight:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out proposed merge
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # actions/checkout@v7.0.1
+        with:
+          # GitHub supplies the test merge of this branch with main. Check the
+          # combined payload, with its parent history for manifest provenance.
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # actions/setup-python@v7.1.0
+        with:
+          python-version-file: .python-version
+
+      - name: Check proposed Pages manifest and size
+        run: python3 code/orchestrators/build_pages_artifact.py --check-size-only --check-manifest
+
   validate:
     # The public deployment baseline is origin/main. A manually dispatched
     # workflow may select another ref, so do not validate/deploy it as Pages.
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -81,12 +106,12 @@ jobs:
         run: uv run python3 code/src/artifact_budget.py
 
   browser-tests:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     uses: ./.github/workflows/browser-qa.yml
 
   deploy:
     needs: [validate, browser-tests]
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:
       contents: read

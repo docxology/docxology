@@ -33,7 +33,7 @@ from sync_publications_html import (  # noqa: E402
     load_rows,
     render_outputs,
     render_outputs_from_template,
-    schema_type_for_row,
+    work_schema_type,
     validate_rows,
 )
 
@@ -171,6 +171,7 @@ def test_explicit_doi_destination_and_identifier(cell_template, doi, url_suffix)
     assert entity["sameAs"] == url
     assert entity["identifier"]["url"] == doi_url
     assert entity["identifier"]["value"] == doi
+    assert "citation" not in entity
     tbody = outputs[PUBLICATIONS_HTML].split('<tbody id="pub-tbody">', 1)[1]
     assert f'href="{html.escape(url)}" target="_blank" rel="noopener">→ Link</a>' in tbody
 
@@ -359,13 +360,51 @@ def test_canonical_link_url_handles_markdown_doi_and_isbn():
     assert canonical_link_url("—", "Zenodo") == ""
 
 
-def test_schema_type_for_row_maps_known_types():
-    assert schema_type_for_row("Paper") == "ScholarlyArticle"
-    assert schema_type_for_row("Book") == "Book"
-    assert schema_type_for_row("Presentation") == "PresentationDigitalDocument"
-    assert schema_type_for_row("Course") == "Course"
-    assert schema_type_for_row("Series") == "CreativeWorkSeries"
-    assert schema_type_for_row("Unknown Type") == "ScholarlyArticle"
+def test_collection_omits_unsigned_science_contributors():
+    row = next(row for row in load_rows() if row.num == 156)
+    assert not row.authors
+    outputs = render_outputs([row])
+    page = json.loads(outputs[PUBLICATIONS_LD_JSON])
+    (entity,) = page["mainEntity"]
+    assert page["author"]["name"] == "Daniel Ari Friedman"
+    assert "author" not in entity
+    assert "editor" not in entity
+
+
+def test_version_entity_uses_same_identity_in_collection_and_work_page():
+    from build_work_pages import json_ld
+
+    row = next(row for row in load_rows() if row.num == 162)
+    outputs = render_outputs([row])
+    (collection_entity,) = json.loads(outputs[PUBLICATIONS_LD_JSON])["mainEntity"]
+    work = row_to_work(row, visible_source_paths=source_paths())
+    from dataclasses import asdict
+
+    version = asdict(work)
+    version["publishing"] = {"present_platforms": ["Zenodo (DOI)"]}
+    with pytest.MonkeyPatch.context() as patch:
+        patch.setattr(
+            "build_work_pages.present_platform_urls",
+            lambda _: ["https://doi.org/10.5281/zenodo.13273681"],
+        )
+        work_entity = json.loads(json_ld(version))
+    assert work_entity["sameAs"] == ["https://doi.org/10.5281/zenodo.13273682"]
+    for field in ("@id", "url", "mainEntityOfPage", "@type"):
+        assert collection_entity[field] == work_entity[field]
+    assert work_entity["url"].endswith(
+        "Friedman2024CommentsNationalDigitalTwins033.html#citation-"
+        "Friedman2024CommentsSubmittedByBlockScience162"
+    )
+    assert collection_entity["identifier"]["value"] == work.doi
+
+
+def test_work_schema_type_maps_known_types():
+    assert work_schema_type("Paper") == "ScholarlyArticle"
+    assert work_schema_type("Book") == "Book"
+    assert work_schema_type("Presentation") == "PresentationDigitalDocument"
+    assert work_schema_type("Course") == "Course"
+    assert work_schema_type("Series") == "CreativeWorkSeries"
+    assert work_schema_type("Unknown Type") == "CreativeWork"
 
 
 def test_publications_template_includes_report_filter_button():
