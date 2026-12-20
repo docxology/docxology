@@ -15,6 +15,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code/orchestrators onto sys.path)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
+from check_external_links import access_anchor  # noqa: E402
+from docxology_tools import europe_pmc  # noqa: E402
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
 from docxology_tools.build_stamp import footer_build_stamp_html  # noqa: E402
 from docxology_tools.research_questions import topic_links  # noqa: E402
@@ -232,7 +234,9 @@ DOMAINS = [
             "Read evolutionary and developmental synthesis in <a href='works/Friedman2023VariationalSynthesisEvolutionaryDevelopmental048.html'>A Variational Synthesis of Evolutionary and Developmental Dynamics</a>.",
             "Investigate cellular biophysics and mechanobiology in <a href='works/Friedman2016CellsMechanobiologyOsteopathy164.html'>Cells, Mechanobiology, and Osteopathy</a>.",
             "Review undergraduate open curriculum materials in <a href='https://github.com/docxology/biology_textbook'>biology_textbook</a>, <a href='https://github.com/docxology/biol-1'>biol-1</a>, and <a href='https://github.com/docxology/biol-8'>biol-8</a>.",
-            "Query public biomedical indexing records directly via the <a href='https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D'>PubMed Author Query</a> and <a href='https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22'>Europe PMC</a>.",
+            "Query public biomedical indexing records through the "
+            "<a href='https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D'>PubMed author search</a> "
+            f"and the <a href='discovery.html#{access_anchor(europe_pmc.BROWSER_SEARCH)}'>Europe PMC reader routes</a>.",
         ),
         collaborators=("Deborah Gordon", "UC Davis Genetics", "Stanford Biology"),
     ),

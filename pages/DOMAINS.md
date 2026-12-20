@@ -263,7 +263,7 @@ Honey bee evolution, gene expression variation, nuclear structure, population ge
 - Read evolutionary and developmental synthesis in A Variational Synthesis of Evolutionary and Developmental Dynamics.
 - Investigate cellular biophysics and mechanobiology in Cells, Mechanobiology, and Osteopathy.
 - Review undergraduate open curriculum materials in biology_textbook, biol-1, and biol-8.
-- Query public biomedical indexing records directly via the PubMed Author Query and Europe PMC.
+- Query public biomedical indexing records through the PubMed author search and the Europe PMC reader routes.
 
 **Selected works**
 

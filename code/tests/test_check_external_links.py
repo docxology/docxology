@@ -17,6 +17,7 @@ import docxology_tools  # noqa: E402, F401  (canonical bootstrap: code/src + cod
 
 
 from check_external_links import (  # noqa: E402
+    access_anchor,
     access_body_error,
     access_options,
     build_report,
@@ -356,7 +357,22 @@ def test_access_get_rejects_challenges_and_wrong_metadata(monkeypatch):
 
     monkeypatch.setattr(subprocess, "run", get)
     result = request_url("https://example.org/post", 2, alternative=True)
-    assert result["ok"] and result["status"] == 200 and "challenge" in result["access_error"]
+    assert not result["ok"] and result["status"] == 200
+    assert "challenge" in result["access_error"] == result["error"]
+
+
+def test_access_get_rejects_non_200_success_status(monkeypatch):
+    url = "https://example.org/partial"
+
+    def get(args, **kwargs):
+        assert "--head" not in args
+        Path(args[args.index("--output") + 1]).write_bytes(b"Partial response")
+        return subprocess.CompletedProcess(args, 0, f"206\t{url}", "")
+
+    monkeypatch.setattr(subprocess, "run", get)
+    result = request_url(url, 2, alternative=True)
+    assert not result["ok"] and result["status"] == 206
+    assert "complete HTTP 200" in result["error"]
 
 
 def test_access_triage_preserves_warnings_and_distinguishes_context(tmp_path):
@@ -377,6 +393,9 @@ def test_access_triage_preserves_warnings_and_distinguishes_context(tmp_path):
     data = triage(source, target)
     assert data["warnings"] == data["context_only"] == data["ok"] == 1
     assert data["without_alternative"] == data["alternative_records"] == 0
+    row, = data["warnings_by_category"]["bot-protected-or-rate-limited"]
+    assert row["access_guide"] == f"discovery.html#{access_anchor(url)}"
+    assert access_anchor(url) == "access-7e6f89e71065"
     assert triage(source)["without_alternative"] == 1
     assert triage(dict(source, status=404), target)["without_alternative"] == 1
     for patch in (dict(status=404, ok=False), dict(status=302), dict(method="HEAD"),
@@ -400,11 +419,10 @@ def test_archived_europe_pmc_reader_link_is_pinned_and_checked():
     from docxology_tools import europe_pmc
 
     options = access_options(Path(__file__).resolve().parents[2])
-    originals = [url for url in options if "europepmc" in url]
-    assert len(originals) == 2
-    for url in originals:
-        assert options[url]["url"] == europe_pmc.ARCHIVE
-        assert options[url]["coverage"] == "record"
+    assert options[europe_pmc.BROWSER_SEARCH]["url"] == europe_pmc.READER_SEARCH
+    assert options[europe_pmc.READER_SEARCH]["url"] == europe_pmc.ARCHIVE
+    assert options[europe_pmc.BROWSER_SEARCH]["coverage"] == "record"
+    assert options[europe_pmc.READER_SEARCH]["coverage"] == "record"
     assert "checksum" in access_body_error(europe_pmc.ARCHIVE, b'{"sections": []}')
 
 
@@ -413,9 +431,9 @@ def test_live_ebi_outage_retains_warning_and_requires_verified_dated_reader_copy
     from docxology_tools import europe_pmc
 
     options = access_options(Path(__file__).resolve().parents[2])
-    live = next(url for url in options if url.startswith(europe_pmc.SEARCH + "?"))
+    live = europe_pmc.READER_SEARCH
     archive = europe_pmc.ARCHIVE
-    row = dict(url=live, ok=False, status=503)
+    row = dict(url=live, ok=False, status=503, final_url=live)
     target = dict(ok=True, status=200, method="GET", final_url=archive, access_error="")
     result = checked_alternative(row, options, {archive: target})
     assert result and result["url"] == archive
@@ -423,6 +441,81 @@ def test_live_ebi_outage_retains_warning_and_requires_verified_dated_reader_copy
     assert checked_alternative(row, options, {}) is None
     assert checked_alternative(row, options, {archive: dict(target, access_error="checksum")}) is None
     assert checked_alternative(dict(row, status=404), options, {archive: target}) is None
+
+
+def test_europe_pmc_browser_falls_back_only_after_observed_live_failure():
+    from build_external_link_triage import checked_alternative
+    from docxology_tools import europe_pmc
+
+    options = access_options(Path(__file__).resolve().parents[2])
+    browser = dict(url=europe_pmc.BROWSER_SEARCH, ok=False, status=403)
+    live = europe_pmc.READER_SEARCH
+    archive = europe_pmc.ARCHIVE
+
+    def checked(url):
+        return dict(url=url, status=200, ok=True, method="GET", final_url=url, access_error="")
+
+    observations = {live: checked(live), archive: checked(archive)}
+    assert checked_alternative(browser, options, observations)["url"] == live
+    observations[live].update(ok=False, status=503, method="HEAD")
+    assert checked_alternative(browser, options, observations) is None
+    observations[live]["method"] = "GET"
+    result = checked_alternative(browser, options, observations)
+    assert result["url"] == archive and result["via"] == live
+    observations[live].update(ok=False, status=200, access_error="query mismatch")
+    assert checked_alternative(browser, options, observations)["url"] == archive
+    observations[live]["status"] = 206
+    assert checked_alternative(browser, options, observations)["url"] == archive
+    observations[live]["final_url"] = "https://example.org/login"
+    assert checked_alternative(browser, options, observations) is None
+    assert checked_alternative(observations[live], options, observations) is None
+    observations[live]["final_url"] = live
+    assert checked_alternative(browser | {"status": 404}, options, observations) is None
+    observations[live].update(status=404)
+    assert checked_alternative(browser, options, observations) is None
+    observations.pop(live)
+    assert checked_alternative(browser, options, observations) is None
+    observations[live] = checked(live) | {"ok": False, "status": 503}
+    observations[archive]["access_error"] = "checksum mismatch"
+    assert checked_alternative(browser, options, observations) is None
+
+
+def test_europe_pmc_live_reader_requires_exact_query_and_complete_page():
+    from docxology_tools import europe_pmc
+
+    url = europe_pmc.READER_SEARCH
+    payload = {
+        "request": {"queryString": europe_pmc.QUERY},
+        "hitCount": 1,
+        "resultList": {"result": [{"title": "Example", "id": "1", "source": "MED"}]},
+    }
+    assert access_body_error(url, json.dumps(payload).encode()) == ""
+    for invalid in (
+        payload | {"request": {"queryString": "another author"}},
+        payload | {"hitCount": 2},
+        payload | {"errCode": 500},
+    ):
+        assert "Invalid Europe PMC reader results" in access_body_error(
+            url, json.dumps(invalid).encode(),
+        )
+    assert "Invalid Europe PMC reader results" in access_body_error(url, b"not json")
+
+
+def test_europe_pmc_alternatives_are_fixed_to_the_reviewed_chain(tmp_path):
+    from docxology_tools import europe_pmc
+
+    (tmp_path / "pages").mkdir()
+    path = tmp_path / "pages/LINKS.md"
+    for original, wrong in (
+        (europe_pmc.BROWSER_SEARCH, europe_pmc.ARCHIVE),
+        (europe_pmc.READER_SEARCH, "https://example.org/index"),
+    ):
+        path.write_text(
+            "# Links\n## Access alternatives\n"
+            f"| [Europe PMC]({original}) | [Results]({wrong}) | Record | Evidence. |\n"
+        )
+        with pytest.raises(ValueError, match="Mismatched Europe PMC alternative"):
+            access_options(tmp_path)
 
 
 def test_access_alternative_requires_the_record_owners_orcid(tmp_path):
@@ -455,14 +548,18 @@ def test_access_alternative_requires_the_record_owners_orcid(tmp_path):
 def test_access_directory_matches_the_public_routes_and_escapes_notes(tmp_path):
     from html import escape
 
+    from check_external_links import access_anchor, access_rows
     from sync_site_facts import render_access_rows
 
     repo = Path(__file__).resolve().parents[2]
     rows = render_access_rows(repo)
     assert rows in (repo / "discovery.html").read_text()
-    for url, option in access_options(repo).items():
-        assert f'href="{escape(url)}"' in rows
-        assert f'href="{escape(option["url"])}"' in rows
+    for original, source in access_rows(repo).items():
+        anchor = f'<tr id="{access_anchor(original)}">'
+        (row,) = (line for line in rows.splitlines() if anchor in line)
+        assert row.index(f'href="{escape(source["url"])}"') < row.index(f'href="{escape(original)}"')
+        if source["note"].startswith("[Read the full text]"):
+            assert row.index('>Read full text</a>') < row.index(f'href="{escape(source["url"])}"')
     assert 'href="papers/' in rows and 'href="pages/BIBLIOGRAPHY.md"' in rows
     (tmp_path / "pages").mkdir()
     (tmp_path / "pages/LINKS.md").write_text(

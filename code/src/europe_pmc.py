@@ -13,6 +13,12 @@ from typing import Any
 LABEL = "Europe PMC exact author records"
 QUERY = 'AUTH:"Daniel Ari Friedman"'
 SEARCH = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+BROWSER_SEARCH = "https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22"
+READER_PAGE_SIZE = 10
+READER_SEARCH = SEARCH + "?" + urllib.parse.urlencode(
+    {'query': QUERY, 'format': 'json', 'pageSize': READER_PAGE_SIZE},
+    quote_via=urllib.parse.quote,
+)
 # Public reader fallback only. Never feed this inventory into a freshness check.
 ARCHIVE = (
     "https://raw.githubusercontent.com/docxology/docxology/"
@@ -93,6 +99,11 @@ def _results(data: dict, page_size: int) -> tuple[int, list[dict]]:
             raise ValueError("Duplicate Europe PMC record")
         seen.add(identity)
     return total, rows
+
+
+def validate_reader_response(body: bytes) -> None:
+    """Require the live reader URL's author query and a complete result page."""
+    _results(json.loads(body), READER_PAGE_SIZE)
 
 
 def author_search(fetch_json: Callable, *, inventory: bool = False) -> dict[str, Any]:

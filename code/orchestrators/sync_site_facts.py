@@ -112,7 +112,7 @@ def europe_pmc_display(facts: dict, checked: str) -> tuple[int, str, str]:
 
 def render_access_rows(root: Path) -> str:
     """Render the link checker's directory, resolving Markdown links from pages/."""
-    from check_external_links import access_rows
+    from check_external_links import access_anchor, access_rows
 
     def note_link(match: re.Match[str]) -> str:
         label, href = match.groups()
@@ -127,10 +127,20 @@ def render_access_rows(root: Path) -> str:
     rows = []
     for url, row in access_rows(root).items():
         note = re.sub(r"\[([^]]+)\]\(([^\s)]+)\)", note_link, escape(row["note"]))
+        reader = f'<a href="{escape(row["url"])}">{escape(row["label"])}</a>'
+        # A local full text takes precedence over a metadata-only reader route.
+        full_text = re.fullmatch(
+            r"\[Read the full text\]\((\.\./papers/[\w/-]+/full_text\.md)\)\.",
+            row["note"],
+        )
+        if full_text:
+            reader = f'<a href="{escape(full_text[1][3:])}">Read full text</a> · {reader}'
+            note = ""
         rows.append(
-            f'                        <tr><th scope="row"><a href="{escape(url)}">{escape(row["title"])}</a></th>'
-            f'<td><a href="{escape(row["url"])}">{escape(row["label"])}</a></td>'
-            f'<td>{row["coverage"].title()}</td><td>{note}</td></tr>'
+            f'                        <tr id="{access_anchor(url)}"><th scope="row">{escape(row["title"])}</th>'
+            f'<td>{reader}</td><td>{row["coverage"].title()}</td><td>{note} '
+            f'<a class="access-original" href="{escape(url)}" '
+            f'aria-label="{escape("Original source for " + row["title"])}">Original source</a></td></tr>'
         )
     if not rows:
         raise SiteFactsError("Missing access alternatives in pages/LINKS.md")
