@@ -660,3 +660,97 @@ def test_philpeople_snapshot_cannot_cover_a_different_record_or_changed_bytes(tm
     assert check(original, options, {}, repo_root=tmp_path) is None
     snapshot.write_bytes(b" " * 32_769)
     assert check(original, options, {}, repo_root=tmp_path) is None
+
+
+@pytest.mark.parametrize(
+    "url",
+    [
+        "https://linkedin.com/in/danielarifriedman",
+        "https://www.linkedin.com/in/danielarifriedman/",
+    ],
+)
+def test_linkedin_profile_body_and_redirect_are_checked(monkeypatch, url):
+    profile = "https://www.linkedin.com/in/danielarifriedman"
+    title = b"<title>Daniel Ari Friedman | LinkedIn</title>"
+    profile_html = b"<html><head>" + title + b"</head></html>"
+
+    def request(body, final_url):
+        def get(args, **kwargs):
+            assert "--head" not in args
+            Path(args[args.index("--output") + 1]).write_bytes(body)
+            return subprocess.CompletedProcess(args, 0, f"200\t{final_url}", "")
+
+        monkeypatch.setattr(subprocess, "run", get)
+        return request_url(url, 2)
+
+    challenge = request(b"<title>Checking your browser - reCAPTCHA</title>", url)
+    assert challenge["status"] == 200 and challenge["method"] == "GET"
+    assert not challenge["ok"] and "challenge" in challenge["access_error"]
+    login = b"<title>Sign Up | LinkedIn</title>"
+    assert not request(login, url)["ok"]
+    assert not request(login + b"<!-- " + title + b" -->", url)["ok"]
+    assert not request(login + b"<script>const name = '" + title + b"';</script>", url)["ok"]
+    assert not request(b"<head><template>" + title + b"</template></head>", url)["ok"]
+    assert not request(b"<template>" + profile_html + b"</template>", url)["ok"]
+    assert not request(b"<head></HEAD><body><svg>" + title + b"</svg></body>", url)["ok"]
+    assert not request(profile_html, "https://www.linkedin.com/")["ok"]
+    assert request(profile_html, profile)["ok"]
+
+
+def test_linkedin_alias_shares_only_the_canonical_profile_context(tmp_path):
+    profile = "https://www.linkedin.com/in/danielarifriedman"
+    alias = "https://linkedin.com/in/danielarifriedman"
+    post = "https://www.linkedin.com/posts/danielarifriedman_example"
+    (tmp_path / "pages").mkdir()
+    (tmp_path / "pages/LINKS.md").write_text(
+        "# Links\n## Access alternatives\n"
+        f"| [Profile]({profile}) | [Post]({post}) | Context | Byline only. |\n"
+    )
+    source = tmp_path / "external_links_2026-12-20.json"
+    blocked = {"url": alias, "status": 200, "ok": False, "access_error": "reCAPTCHA"}
+    target = {"url": post, "status": 200, "ok": True, "access_error": "",
+              "method": "GET", "final_url": post}
+    source.write_text(json.dumps({"checked_urls": 2, "results": [blocked, target]}))
+    doc, _ = build_external_link_triage.build(source, repo_root=tmp_path)
+    warning, = doc["warnings_by_category"]["bot-protected-or-rate-limited"]
+    assert warning["url"] == alias
+    assert warning["alternative"]["coverage"] == "context"
+    assert warning["access_guide"] == f"discovery.html#{access_anchor(profile)}"
+    options = access_options(tmp_path)
+    check = build_external_link_triage.checked_alternative
+    assert not check({**blocked, "status": 404}, options, {post: target})
+    assert not check({**blocked, "url": alias + "-other"}, options, {post: target})
+
+
+def test_cached_linkedin_profile_needs_body_checked_get_evidence():
+    url = "https://linkedin.com/in/danielarifriedman"
+    sources = {url: ["index.html"]}
+    row = {"url": url, "status": 200, "ok": True, "method": "GET", "final_url": url,
+           "access_error": "", "sources": sources[url]}
+    payload = {"scope": ["index.html"], "total_unique_urls": 1, "checked_urls": 1,
+               "unchecked_urls": 0, "results": [row]}
+
+    def errors(**patch):
+        return cached_report_errors(
+            {**payload, "results": [{**row, **patch}]}, url_sources=sources, scope=payload["scope"]
+        )
+
+    assert not errors()
+    assert not errors(ok=False, access_error="challenge")
+    for patch in ({"method": "HEAD"}, {"access_error": None}, {"access_error": "challenge"},
+                  {"final_url": "https://www.linkedin.com/"}, {"status": 206}):
+        assert "LinkedIn profile lacks body-checked GET evidence" in errors(**patch)[0]
+
+
+def test_linkedin_access_rows_require_canonical_profile_spelling(tmp_path):
+    (tmp_path / "pages").mkdir()
+    profile = "https://www.linkedin.com/in/danielarifriedman"
+    alias = "https://linkedin.com/in/danielarifriedman"
+    table = tmp_path / "pages/LINKS.md"
+    header = "# Links\n## Access alternatives\n"
+    table.write_text(header + f"| [Profile]({alias}) | [Post](https://example.org/post) | Context | Byline only. |\n")
+    with pytest.raises(ValueError, match="canonical LinkedIn profile"):
+        access_options(tmp_path)
+    table.write_text(header + f"| [Profile]({profile}) | [Alias]({alias}) | Record | Same request. |\n")
+    with pytest.raises(ValueError, match="circular access alternative"):
+        access_options(tmp_path)
