@@ -282,6 +282,11 @@ def collect_urls(repo_root: Path | None = None) -> dict[str, list[str]]:
     return found
 
 
+def access_anchor(original_url: str) -> str:
+    """Stable fragment for the access row belonging to an original URL."""
+    return "access-" + hashlib.sha256(original_url.encode("utf-8")).hexdigest()[:12]
+
+
 def access_rows(repo_root: Path) -> dict[str, dict[str, str]]:
     """Read the reader-facing table. Keep the URLs in the ordinary scan scope."""
     path = repo_root / "pages/LINKS.md"
@@ -307,6 +312,12 @@ def access_rows(repo_root: Path) -> dict[str, dict[str, str]]:
         orcid = re.fullmatch(r"https://orcid.org/([\dX-]{19})", original)
         if orcid and (kind != "Record" or url != f"https://pub.orcid.org/v3.0/{orcid[1]}"):
             raise ValueError(f"Mismatched ORCID public record: {original}")
+        europe_route = {
+            europe_pmc.BROWSER_SEARCH: europe_pmc.READER_SEARCH,
+            europe_pmc.READER_SEARCH: europe_pmc.ARCHIVE,
+        }.get(original)
+        if europe_route and (url != europe_route or kind != "Record"):
+            raise ValueError(f"Mismatched Europe PMC alternative: {original}")
         supplemental = supplemental_route(original)
         if supplemental and (url, kind.lower()) != (supplemental.url, supplemental.coverage):
             raise ValueError(f"Mismatched supplemental profile alternative: {original}")
@@ -336,6 +347,11 @@ def access_body_error(url: str, body: bytes) -> str:
         body[:131072], re.I,
     ):
         return "Access alternative returned a challenge or login page"
+    if url == europe_pmc.READER_SEARCH:
+        try:
+            europe_pmc.validate_reader_response(body)
+        except ValueError as exc:
+            return f"Invalid Europe PMC reader results: {exc}"
     if url == europe_pmc.ARCHIVE and hashlib.sha256(body).hexdigest() != europe_pmc.ARCHIVE_SHA256:
         return "Europe PMC dated inventory checksum mismatch"
     orcid = re.fullmatch(r"https://pub.orcid.org/v3.0/([\dX-]{19})", url)
@@ -416,10 +432,10 @@ def request_url(url: str, timeout: int, *, alternative: bool = False) -> dict:
                             supplemental_profile_html_error(url, content)
                             if profile else access_body_error(url, content)
                         )
-                        if profile and (result["status"] != 200 or result["access_error"]):
+                        if result["status"] != 200 or result["access_error"]:
                             result["ok"] = False
                             result["error"] = result["access_error"] or (
-                                "Profile did not return a complete HTML response"
+                                "Access route did not return a complete HTTP 200 response"
                             )
             else:
                 result = curl_probe(url, method, timeout)
