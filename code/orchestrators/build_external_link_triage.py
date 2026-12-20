@@ -17,7 +17,15 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 from docxology_tools.report_paths import latest_report  # noqa: E402
 from docxology_tools import europe_pmc  # noqa: E402
 from docxology_tools.supplemental_profiles import SUPPLEMENTAL_PROFILE_URLS  # noqa: E402
-from check_external_links import access_anchor, access_options, category, doi_from_url  # noqa: E402
+from check_external_links import (  # noqa: E402
+    PHILPEOPLE_PUBLICATIONS,
+    PHILPEOPLE_SNAPSHOT_URL,
+    access_anchor,
+    access_options,
+    category,
+    doi_from_url,
+    philpeople_snapshot_digest,
+)
 
 
 def source_report() -> Path:
@@ -64,11 +72,18 @@ def _checked_reader(option: dict, target: dict | None) -> dict | None:
     return {**option, "status": target["status"]}
 
 
-def checked_alternative(row: dict, options: dict, observations: dict) -> dict | None:
+def checked_alternative(
+    row: dict, options: dict, observations: dict, *, repo_root: Path | None = None
+) -> dict | None:
     """A reader route supplements an access warning. Never excuse a dead link."""
     option = options.get(row["url"])
     if not option or not _can_use_alternative(row):
         return None
+    if option["url"] == PHILPEOPLE_SNAPSHOT_URL:
+        if repo_root is None or row["url"] != PHILPEOPLE_PUBLICATIONS or option["coverage"] != "record":
+            return None
+        digest = philpeople_snapshot_digest(repo_root)
+        return {**option, "verification": "pinned-site-snapshot", "sha256": digest} if digest else None
     target = observations.get(option["url"])
     direct = _checked_reader(option, target)
     if direct is not None:
@@ -116,7 +131,7 @@ def build(
         }
         counts[cat] += 1
         if cat != "ok":
-            alternative = checked_alternative(row, options, observations)
+            alternative = checked_alternative(row, options, observations, repo_root=repo_root)
             if alternative:
                 enriched["alternative"] = alternative
                 enriched["access_guide"] = f"discovery.html#{access_anchor(row['url'])}"
@@ -152,7 +167,9 @@ def build(
         f"- Related context only: {triage['context_only']}",
         f"- Without a checked alternative: {triage['without_alternative']}",
         "",
-        "Alternatives require a successful GET in this scan. The original warnings remain visible. "
+        "External alternatives require a successful GET in this scan. "
+        "The site-hosted PhilPeople snapshot is checked against its reviewed content hash. "
+        "The original warnings remain visible. "
         "See the [access directory](../discovery.html#access-alternatives) for limits and full texts.",
         "",
         "## Categories",
