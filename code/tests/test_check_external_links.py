@@ -17,6 +17,7 @@ import docxology_tools  # noqa: E402, F401  (canonical bootstrap: code/src + cod
 
 
 from check_external_links import (  # noqa: E402
+    PHILPEOPLE_SNAPSHOT_URL,
     access_anchor,
     access_body_error,
     access_options,
@@ -325,6 +326,7 @@ def test_access_options_are_scoped_and_doi_records_are_exact(tmp_path):
     assert options and all(
         "pages/LINKS.md" in sources[url]
         for key, value in options.items() for url in (key, value["url"])
+        if url != PHILPEOPLE_SNAPSHOT_URL
     )
     (tmp_path / "pages").mkdir()
     path = tmp_path / "pages/LINKS.md"
@@ -608,3 +610,53 @@ def test_supplemental_alternative_must_match_the_reviewed_route_and_scope(tmp_pa
         )
         with pytest.raises(ValueError, match="Mismatched supplemental profile alternative"):
             access_options(tmp_path)
+
+
+@pytest.mark.parametrize(
+    ("original", "markers"),
+    [
+        ("https://medium.com/@curiocards/daniel-friedman-decentralized-beauty-nft-art-and-ants-7dc664b72534", (
+            'id="post-title"', "Daniel Friedman: Drawing Decentralized Beauty From Biology",
+            "2022-08-21", "A form for success", "Decentralized Science",
+        )),
+        ("https://troncale.sched.com/", (
+            "Celebrating Dr. Len Troncale: Print Schedule", "2025-09-17",
+            "Active Inference and Systems Process", "Daniel Ari Friedman",
+            'id="c091ab33fb97fc9fd0419b1fa329c7b7"',
+        )),
+    ],
+)
+def test_reviewed_external_routes_require_record_markers(original, markers):
+    repo = Path(__file__).resolve().parents[2]
+    option = access_options(repo)[original]
+    assert option["coverage"] == "record"
+    assert not access_body_error(option["url"], "<p>".join(markers).encode())
+    for marker in markers:
+        incomplete = "<p>".join(value for value in markers if value != marker).encode()
+        assert access_body_error(option["url"], incomplete)
+
+
+def test_philpeople_snapshot_cannot_cover_a_different_record_or_changed_bytes(tmp_path):
+    from check_external_links import PHILPEOPLE_PUBLICATIONS, PHILPEOPLE_SNAPSHOT_PATH
+
+    repo = Path(__file__).resolve().parents[2]
+    options = access_options(repo)
+    option = options[PHILPEOPLE_PUBLICATIONS]
+    original = {"url": PHILPEOPLE_PUBLICATIONS, "status": 403, "ok": False}
+    check = build_external_link_triage.checked_alternative
+    assert check(original, options, {}, repo_root=tmp_path) is None
+
+    snapshot = tmp_path / PHILPEOPLE_SNAPSHOT_PATH
+    snapshot.parent.mkdir()
+    snapshot.write_bytes((repo / PHILPEOPLE_SNAPSHOT_PATH).read_bytes())
+    result = check(original, options, {}, repo_root=tmp_path)
+    assert result["coverage"] == "record"
+    assert result["verification"] == "pinned-site-snapshot" and "status" not in result
+    assert check({**original, "status": 404}, options, {}, repo_root=tmp_path) is None
+    assert check({**original, "url": "https://example.org"}, {"https://example.org": option},
+                 {}, repo_root=tmp_path) is None
+
+    snapshot.write_bytes(snapshot.read_bytes() + b"\n")
+    assert check(original, options, {}, repo_root=tmp_path) is None
+    snapshot.write_bytes(b" " * 32_769)
+    assert check(original, options, {}, repo_root=tmp_path) is None
