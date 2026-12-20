@@ -4,8 +4,8 @@
   "source_review_queue": "reports/paired_publications_review_queue_2026-06-04.md",
   "decision_summary": {
     "decision": "mixed",
-    "groups": 690,
-    "raw_candidates": 1535,
+    "groups": 691,
+    "raw_candidates": 1536,
     "note": "Manual review decisions accept represented GitHub release + Zenodo record relations; software-only records remain software/version metadata unless a bibliography folder is explicitly curated. R20-R24 record CEREBRUM, SIA, and On-Policy Distillation supersession/version-history decisions so newer versions do not create duplicate bibliography rows. R26-R27 record CogSecSkills and Codomyrmex version-history decisions under already-cited DOIs. R71 records the untagged Codomyrmex v1.3.0 release as already represented, and R72 records Active Fedference v1.0.4 as a version-specific artifact under its existing concept DOI without a duplicate bibliography row. R73 records the re-fingerprinted untagged Codomyrmex v1.3.0 release from the 2026-09-04 report as superseded under R71 precedent, and R74 records GNN v3.2.0 as a version-specific release of its represented work. R75-R76 record the rotating Codomyrmex draft URLs as superseded under R71/R73 precedent, and R77-R78 record the ActiveInferAnts and CEREBRUM releases as version-specific artifacts under the represented Cognitive Integrity Framework DOI after the principal classified cognitive_integrity as curated. R79 records the Cognitive Diagrams v2.5.0 release (2026-09-10 scan) as version-history-only under the already-cited concept DOI 10.5281/zenodo.19695259. R80 records the six GitHub release pairs (v0.3.0-v1) under the canonical curated EvoJump concept 10.5281/zenodo.22664675 as software-catalog (SOFTWARE.md already lists EvoJump; the citable paper remains bibliography row #12, concept 10.5281/zenodo.17229924), and R81 records the GitHub-Zenodo automated integration archive concept 10.5281/zenodo.22664645 (docxology/EvoJump-v0.5.2.zip, zip-only) as a superseded duplicate deposit. R82-R83 (2026-09-17 scan) record the fep_lean v1.2.0 and GeneralizedNotationNotation v3.4.0 releases as version-history-only under their already-cited citation DOIs (10.5281/zenodo.19699233 row #113 and 10.5281/zenodo.7803313 row #168), both pairs lacking github_release_mentions_doi cross-link evidence, so neither creates a duplicate bibliography row. The 2026-10-23 completion records 11 rejected cross-project archive matches, three acknowledged/superseded version-history relations, and three accepted current/existing work relations. Every outcome retains its individual actor, timestamp and rationale. The 2026-11-05 intake individually reviews 49 new candidates: six accepted source/current-work relations, 36 superseded version/context relations and seven rejected cross-work matches; new PDF editions use explicit verified Zenodo downloads. Five additional exact current work/release candidates were independently acknowledged as already represented without a new source update or apply operation. R90 records the Active Computeference (Software) record 10.5281/zenodo.25071354 as version-specific artifact metadata under the already-declared artifact DOI without a duplicate bibliography row."
   },
   "groups": [
@@ -57428,9 +57428,49 @@
       ],
       "decided_by": "Codex public-source curation (owner-authorized)",
       "decided_at": "2026-12-17T20:29:48.299704+00:00"
+    },
+    {
+      "id": "review-2026-12-20-b579cba69098ee65",
+      "doi": "10.5281/zenodo.16903351",
+      "title": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication",
+      "github_release_url": "https://github.com/docxology/template/releases/tag/v5.3.0",
+      "zenodo_record_url": "https://zenodo.org/records/16903351",
+      "candidate_github_repo": "docxology/template",
+      "release_tag": "v5.3.0",
+      "folder": "2026_ReproducibleResearch",
+      "decision": "accept",
+      "representation": "software-catalog",
+      "review_category": "template-current-source-archive",
+      "decided_by": "Codex public-source review",
+      "decided_at": "2026-12-20T03:01:00Z",
+      "rationale": "The software archive identifies the exact root repository tree at v5.3.0 and has version DOI 10.5281/zenodo.25434716. It contains one source ZIP. The existing bibliography work uses the concept DOI and retains its separately sourced manuscript evidence.",
+      "source_report": "reports/publication_intake_2026-12-20_template_v5_3_0.json",
+      "raw_candidate_count": 1,
+      "raw_candidates": [
+        {
+          "doi": "10.5281/zenodo.16903351",
+          "github_release_url": "https://github.com/docxology/template/releases/tag/v5.3.0",
+          "github_repo": "docxology/template",
+          "zenodo_record_url": "https://zenodo.org/records/16903351",
+          "record_title": "A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication",
+          "release_tag": "v5.3.0",
+          "zenodo_version_record_id": "25434716",
+          "source_report": "reports/publication_intake_2026-12-20_template_v5_3_0.json",
+          "source_report_sha256": "16bc504753d04a390f15fa3c7463d4171b8669b6eb6af85960ddf87b7c42f6ae"
+        }
+      ],
+      "candidate_fingerprint": [
+        "10.5281/zenodo.16903351",
+        "https://github.com/docxology/template/releases/tag/v5.3.0",
+        "https://zenodo.org/records/16903351",
+        "docxology/template",
+        "a template/ approach to reproducible generative research: architecture and ergonomics from configuration through publication",
+        "v5.3.0"
+      ],
+      "candidate_fingerprint_sha256": "b579cba69098ee6576dc1cfe4eab0c94b1dea8cf5fa25117a9f4e4af0f78b555"
     }
   ],
-  "updated_at": "2026-12-17T20:29:48.299704+00:00",
+  "updated_at": "2026-12-20T03:01:00Z",
   "current_edition_review_2026_11_06": {
     "schema_version": 1,
     "decided_by": "Codex public-source curation (owner-authorized)",
