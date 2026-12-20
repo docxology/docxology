@@ -206,14 +206,18 @@ any available text in the last column. Verify the identity and scope manually.
 Run the full external checker and rebuild triage. The checker requests the
 alternative with GET, screens common challenge titles and checks the DOI in
 Crossref responses. For ORCID, verify the public XML record’s owner identifier.
+For the site-hosted PhilPeople publication list, triage checks the tracked
+HTML bytes against the reviewed SHA-256. The snapshot has a fixed observation
+date. Verify the hosted bytes after deployment.
+
 The same table supplies [Discovery](../../discovery.html#access-alternatives),
 which puts the reader route first and keeps the original source in the last
 column. Use a note consisting of a single `Read the full text` link plus a
 period to put a local `papers/.../full_text.md` ahead of citation metadata.
 Triage links directly to each source's stable row in Discovery.
 
-Triage requires a complete HTTP 200 at the listed destination in the same
-report. Europe PMC checks the exact live API query and uses the dated, digest
+For external destinations, triage requires a complete HTTP 200 at the listed
+URL in the same report. Europe PMC checks the exact live API query and uses the dated, digest
 pinned inventory only after an observed failure at that API URL. HTTP 403,
 429, 999 and timeouts qualify. Supplementary profile routes
 also qualify if the browser endpoint refuses access, returns an interstitial or
