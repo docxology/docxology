@@ -18,10 +18,12 @@ from docxology_tools.report_paths import latest_report  # noqa: E402
 from docxology_tools import europe_pmc  # noqa: E402
 from docxology_tools.supplemental_profiles import SUPPLEMENTAL_PROFILE_URLS  # noqa: E402
 from check_external_links import (  # noqa: E402
+    LINKEDIN_PROFILE,
     PHILPEOPLE_PUBLICATIONS,
     PHILPEOPLE_SNAPSHOT_URL,
     access_anchor,
     access_options,
+    access_source,
     category,
     doi_from_url,
     philpeople_snapshot_digest,
@@ -48,7 +50,11 @@ def _can_use_alternative(row: dict) -> bool:
         return False
     if exact_europe_pmc and row["status"] == 206:
         return True
-    known_reader_source = row["url"] in SUPPLEMENTAL_PROFILE_URLS or exact_europe_pmc
+    known_reader_source = (
+        row["url"] in SUPPLEMENTAL_PROFILE_URLS
+        or exact_europe_pmc
+        or access_source(row["url"]) == LINKEDIN_PROFILE
+    )
     return (
         row["status"] in {403, 429, 999}
         or original_category == "timeout"
@@ -76,7 +82,7 @@ def checked_alternative(
     row: dict, options: dict, observations: dict, *, repo_root: Path | None = None
 ) -> dict | None:
     """A reader route supplements an access warning. Never excuse a dead link."""
-    option = options.get(row["url"])
+    option = options.get(access_source(row["url"]))
     if not option or not _can_use_alternative(row):
         return None
     if option["url"] == PHILPEOPLE_SNAPSHOT_URL:
