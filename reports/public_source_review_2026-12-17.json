@@ -5,13 +5,13 @@
     "biographical_claim_decisions": {
       "generated_at": null,
       "path": "data/biographical-claim-decisions.json",
-      "sha256": "9c9c16bf583d16f93c22bb5aebb1d0f51be36626076537fff44c14af7eade1b9",
+      "sha256": "cf4918e6db1f81007c08288961628d7636df2469354112b4d3fbff8388ce554e",
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-17T23:55:08Z",
+      "generated_at": "2026-12-20T01:52:54Z",
       "path": "data/claims.json",
-      "sha256": "66b7903d8875ed17dbcd910c1e605af99a7948299ab54a9791cec159031d41b6",
+      "sha256": "83ef8d7d3dc9c262014a04ee388498e1f55a520059444dfd65b03c80a63d2cff",
       "source_commit": null
     },
     "doi_role_review": {
@@ -1289,25 +1289,28 @@
     },
     {
       "candidate": {
-        "checked_at": "2026-08-26",
-        "claim": "Daniel Friedman created Curio Cards 24, 25, and 26, part of a collection that debuted on Ethereum on May 9, 2017; all original cards were minted in 2017. A full set of 30 cards plus 17b, representing seven artists, sold at Christie's New York in September 2021 for 393 ETH ($1,202,108).",
+        "checked_at": "2026-12-20",
+        "claim": "Daniel Friedman created Curio Cards 24, 25, and 26, part of a collection that debuted on Ethereum on May 9, 2017; all original cards were minted in 2017. A full set of 30 cards plus 17b, representing seven artists, sold for 393 ETH at Christie's New York on October 1, 2021.",
         "claim_id": "curio-cards-early-ethereum-art",
-        "claim_sha256": "6d41527d8091fc8a14692c030b7fb19bb94dc1f04a383ebbd83e2e51bc1006c4",
+        "claim_sha256": "a7f463b63728eadc009ba3273886c8227600d5664b4f22ded1f8ee59f253d2a6",
         "claim_status": "public-profile",
         "curated_targets": [
-          "README.md",
+          "code/orchestrators/export_agent_data.py",
+          "data/claims.json",
+          "discovery.html",
+          "evidence.html",
+          "media.html",
+          "pages/EVIDENCE.md",
           "pages/LINKS.md",
+          "pages/MEDIA.md",
           "pages/PROFILE.md",
-          "pages/VERIFICATION_LOG.md",
           "pages/WIKIPEDIA.md",
-          "resume/source.json",
-          "data/verification-log.json",
-          "code/orchestrators/export_agent_data.py"
+          "resume/source.json"
         ],
-        "evidence_sha256": "0d93662adc578166a3f1e81aad95acc747f9e03d7dc953cbfa85cc7685f24e79",
+        "evidence_sha256": "1267a9fdb6b21a0aed28cf8697c378ae0780e97c07e88fba818f9aa0c4169087",
         "refreshed_sources": [],
         "review_decision": "acknowledged",
-        "review_rationale": "User-authorized review corrected the collection debut, 2017 minting window, and Christie's sale wording without assigning the May 9 date to individual cards."
+        "review_rationale": "The Christie's lot record and contemporary sale report give October 1, 2021 and 393 ETH. Current copy uses the closing date from the auction records and the amount in ETH. The collecting guide gives a different date and USD conversion. The earlier collection debut and minting review is preserved in the Git history."
       },
       "category": "biographical_claim_change",
       "id": "biographical-claim:curio-cards-early-ethereum-art",
@@ -33726,8 +33729,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "25d6712e76e39d246a52db183818d77e65fa1ded",
-  "source_tree_sha": "1b53f480c54a40a75637ec6436dcbde1fda93606",
+  "source_commit": "5cc0f09add0c19e784b518e03ea8d3df3443c656",
+  "source_tree_sha": "a71319ead2ecffde6042dbcc91ff718c9b809464",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {

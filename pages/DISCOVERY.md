@@ -24,7 +24,7 @@ keywords: "Daniel Ari Friedman, discovery, ORCID, PubMed, Zenodo, GitHub, resear
 | Source | Link | Use |
 |--------|------|-----|
 | Wikidata | [Q138781444](https://www.wikidata.org/wiki/Q138781444) | Canonical entity anchor for knowledge graph reconciliation |
-| ORCID | [0000-0001-6232-9096](https://orcid.org/0000-0001-6232-9096) · [Public record (XML)](https://pub.orcid.org/v3.0/0000-0001-6232-9096) | Persistent researcher identifier; public record currently groups 20 works |
+| ORCID | [Public record (XML)](https://pub.orcid.org/v3.0/0000-0001-6232-9096) · [ORCID 0000-0001-6232-9096](https://orcid.org/0000-0001-6232-9096) · [Access notes](../discovery.html#access-0017ec81b7c6) | Persistent researcher identifier; public record currently groups 20 works |
 | Google Scholar | [DXjPFtYAAAAJ](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en) | **Canonical** citation profile. Metrics recorded as a dated snapshot in [`data/scholar-snapshot.json`](../data/scholar-snapshot.json): 856 citations, h-index 14, i10-index 18 (as of 2026-12-16). A secondary Scholar profile (`Y2bMf3MAAAAJ`) is linked from ORCID and should be consolidated/disambiguated — do not mix metrics across the two. |
 | GitHub | [@docxology](https://github.com/docxology) | Primary software profile; latest generated API snapshot and public repo count are recorded in [`../reports/current_counts.md`](../reports/current_counts.md) and [`../data/github-repositories.json`](../data/github-repositories.json) |
 | Main Site | [danielarifriedman.com](https://danielarifriedman.com/) | Canonical public homepage and SEO target |
@@ -49,12 +49,12 @@ Open `works/{citation_key}.html` or find the work through [`data/agent-index.jso
 | Index | Link | Notes |
 |-------|------|-------|
 | PubMed | [Daniel Ari Friedman author search](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | NCBI E-utilities returned 8 records for the exact author query on 2026-12-17 |
-| Europe PMC | [Daniel Ari Friedman author search](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) · [Live results (JSON)](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Daniel%20Ari%20Friedman%22&format=json&pageSize=10) | Europe PMC returned 10 exact-author results, including preprints, on 2026-12-17 |
+| Europe PMC | [Live author results (JSON)](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Daniel%20Ari%20Friedman%22&format=json&pageSize=10) · [Search interface](https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22) · [Access and archive notes](../discovery.html#access-a9979980a080) | Europe PMC returned 10 exact-author results, including preprints, on 2026-12-17 |
 | Crossref API | [ORCID DOI records](https://api.crossref.org/works?filter=orcid:0000-0001-6232-9096) | Crossref returned 15 DOI records attached to the ORCID on 2026-12-17 |
 | Zenodo | [Exact-name creator search](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Friedman%2C%20Daniel%20Ari%22) | Zenodo returned 158 exact-name records on 2026-12-17 |
 | Zenodo API | [ORCID-linked records](https://zenodo.org/api/records?q=metadata.creators.person_or_org.identifiers.identifier%3A%220000-0001-6232-9096%22) | ORCID-linked query returned 248 records on 2026-12-17, including versioned deposits and software archives |
-| Semantic Scholar | [Exact-name search](https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance) | AI-curated citation graph; verify candidate author merges before using as profile evidence |
-| DBLP | [Author page](https://dblp.org/pid/346/2173.html) · [XML export](https://api.dblp.org/v1/pid/346/2173.xml) | DBLP marks the ORCID as inferred. |
+| Semantic Scholar | [Author candidates and access notes](../discovery.html#access-d384f215c221) · [Search interface](https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance) | Author search candidates are advisory. Verify attribution by work. |
+| DBLP | [DBLP author record (XML)](https://api.dblp.org/v1/pid/346/2173.xml) · [Author page](https://dblp.org/pid/346/2173.html) · [Access notes](../discovery.html#access-f68c4101a4a6) | DBLP marks the ORCID as inferred. |
 | PubMed Central / NCBI | [PubMed query](https://pubmed.ncbi.nlm.nih.gov/?term=Daniel+Ari+Friedman%5BAuthor%5D) | Use for biomedical indexing and PMID lookup |
 
 ## Verified Software Releases

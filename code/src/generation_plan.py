@@ -259,6 +259,8 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "data/work-covers-manifest.json",
             "code/src/work_visuals.py",
             "code/orchestrators/build_work_pages.py",
+            "code/src/work_schema.py",
+            "code/orchestrators/build_work_years.py",
         ),
     ),
     GenerationStep(
@@ -492,6 +494,8 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "code/src/work_visuals.py",
             "code/orchestrators/export_bibliography.py",
             "code/orchestrators/build_work_pages.py",
+            "code/src/work_schema.py",
+            "code/orchestrators/build_work_years.py",
         ),
     ),
     GenerationStep(
@@ -561,6 +565,7 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
             "papers/*/social/images/manifest.json",
             ".gitignore",
             "code/orchestrators/build_work_pages.py",
+            "code/src/work_schema.py",
             *PAPER_ROUTING_INPUTS,
             "code/src/paper_gallery.py",
             "code/src/work_visuals.py",

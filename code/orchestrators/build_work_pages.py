@@ -85,6 +85,7 @@ from docxology_tools.author_entities import (  # noqa: E402
     verified_author_types,
 )
 from docxology_tools.series_catalog import series_hub_summary  # noqa: E402
+from docxology_tools.work_schema import work_schema_type, work_schema_urls  # noqa: E402
 from build_work_years import archive_year_for, work_href, year_anchor  # noqa: E402
 
 
@@ -1061,28 +1062,26 @@ def keyword_html(keyword: str) -> str:
 
 
 def json_ld(work: dict) -> str:
-    typ = (
-        "ScholarlyArticle"
-        if work["type"]
-        in {"Paper", "Book Chapter", "Poster", "Thesis", "Report", "Preprint", "Review"}
-        else "CreativeWork"
-    )
     enrich = work.get("enrichment", {})
     same_as = [work["url"]] if work.get("url") else []
     if work.get("doi"):
-        same_as.append(f"https://doi.org/{work['doi']}")
-    # Keep structured data in sync with the visible Platform availability card.
-    for url in present_platform_urls(work):
-        if url not in same_as:
-            same_as.append(url)
+        doi_url = f"https://doi.org/{work['doi']}"
+        if doi_url not in same_as:
+            same_as.append(doi_url)
+    key = work["citation_key"]
+    # A publishing record for the shared folder can point at a different
+    # deposit or at documentation for all versions. Keep those reader links
+    # in the platform card without merging the structured version identities.
+    if key == canonical_work_key(key) and not work.get("_versions"):
+        for url in present_platform_urls(work):
+            if url not in same_as:
+                same_as.append(url)
     data = {
         "@context": "https://schema.org",
-        "@type": typ,
-        "@id": f"https://danielarifriedman.com/works/{work['citation_key']}.html#work",
+        "@type": work_schema_type(work["type"]),
+        **work_schema_urls(key, work_href(key)),
         "name": work["title"],
         "headline": work["title"],
-        "url": f"https://danielarifriedman.com/works/{work['citation_key']}.html",
-        "mainEntityOfPage": f"https://danielarifriedman.com/works/{work['citation_key']}.html",
         "isPartOf": {"@id": "https://danielarifriedman.com/#website"},
         "about": [
             {"@type": "DefinedTerm", "name": work["domain_name"]},
@@ -1135,9 +1134,6 @@ def json_ld(work: dict) -> str:
         data["description"] = " ".join(
             [*(enrich.get("findings") or []), *(enrich.get("methods") or [])]
         )[:700]
-    cite_str = citation_text(work)
-    if cite_str:
-        data["citation"] = cite_str
 
     if work.get("license"):
         data["license"] = work["license"]

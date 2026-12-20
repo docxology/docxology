@@ -72,6 +72,7 @@ def _seed_page_inputs(tmp_path, step):
         "code/src/software_project_pages.py",
         "code/orchestrators/build_work_years.py",
         "code/src/metadata_templates.py",
+        "code/src/work_schema.py",
         "code/src/series_catalog.py",
         "code/data/youtube_institute.json",
         "code/data/youtube_personal.json",
@@ -118,6 +119,7 @@ def test_abstract_display_boundary_is_an_explicit_page_generation_input(identifi
     [
         "data/publishing-status.json",
         "data/published-editions.json",
+        "code/src/work_schema.py",
         "bibliography.bib",
         "data/work-authors.json",
         "code/src/author_entities.py",
