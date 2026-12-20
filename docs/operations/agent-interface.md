@@ -44,8 +44,7 @@ Use [`AGENT_START.md`](../../AGENT_START.md) for task routing,
 [`GENERATED.md`](../../GENERATED.md) for output ownership, and
 [`regeneration.md`](regeneration.md) for rebuild semantics. Edit sources on a
 work branch, rebuild their projections, and follow [`settle.md`](settle.md).
-In a managed GitVault, follow the enclosing repository lease and migration
-rules. Use bounded admitted operations for shared checkout changes. For an
+Use an isolated Git worktree and check for an existing writer. Use bounded admitted operations for shared checkout changes. For an
 independent validation run, capture the exact source under a short lease and
 run the project gates in a separate staging checkout. The capture and gate
 result must identify the source they cover.
