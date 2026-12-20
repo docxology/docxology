@@ -31,7 +31,7 @@ returned HTTP 200.
   MED and two PPR records. The pinned December 16 inventory preserves the same
   query as of that date for API outages.
 
-## Related evidence
+## Related evidence from the initial review
 
 - The original Medium interview was independently read in full. Its approved
   reader route is the Curio Cards artist profile, which gives related
@@ -54,3 +54,17 @@ record the October 1, 2021 close in New York and a sale price of 393 ETH.
 The later collecting guide gives September 30 and a different USD conversion.
 Current site copy uses the closing date from the auction records and the
 price in ETH. Dated source notes retain the guide’s account.
+
+## Follow-up on the six context-only routes
+
+The follow-up checks upgraded three entries in the access directory on December 20, 2026.
+
+- [Curio DAO’s Paragraph republication](https://paragraph.com/@curio-dao/jfCSK9ivdbXSw3jqaQqW) contains all eight sections from the [Medium interview](https://medium.com/@curiocards/daniel-friedman-decentralized-beauty-nft-art-and-ants-7dc664b72534) and retains its August 21, 2022 date. It has a revised headline and minor copy edits. [Curio Cards’ documentation](https://docs.curio.cards/) identifies the publisher’s prior channels. The interview’s [original Mirror address](https://mirror.xyz/0x8Fbf5c7Ca1295e892cC865500A8420C3316b889c/ztyis_d2IhlBUAb0LI4mCjJrvomZr939O1T71a5-R1Y) redirects to the Paragraph copy.
+- The [October 7, 2025 capture of Sched’s print program](https://web.archive.org/web/20251007094325/https://troncale.sched.com/print#c091ab33fb97fc9fd0419b1fa329c7b7) contains 27 scheduled entries. It places Daniel Ari Friedman’s *Active Inference and Systems Process* session on September 17, 2025 from 3:30 to 4:30 p.m. The [Zenodo deposit](https://zenodo.org/records/17138224) supplies the talk slides.
+- The [site-hosted PhilPeople publication list](../pages/philpeople-publications-2026-12-20.html) transcribes all five entries on the [provider tab](https://philpeople.org/profiles/daniel-ari-friedman/publications) as observed on December 20, 2026. The Springer record ties the two ant-colony entries to one article. The [BnF catalog](https://catalogue.bnf.fr/ark:/12148/cb40033152b) identifies the author of the unrelated book. This snapshot covers that date’s list only. The checker pins its content hash.
+
+Three routes retain context coverage after further checks.
+
+- [LinkedIn](https://www.linkedin.com/in/danielarifriedman) returned an access block. The archived profile URL served a CAPTCHA and the checked public post covers only the byline.
+- [ScholarGPS](https://scholargps.com/scholars/96885945987887/daniel-ari-friedman) blocked the named profile and bare scholar ID. The archives checked yielded no usable profile capture. The [ORCID record](https://pub.orcid.org/v3.0/0000-0001-6232-9096) supplies identity information.
+- [Semantic Scholar’s exact-name relevance search](https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance) returned an empty HTTP 202 response. The [documented API](https://api.semanticscholar.org/graph/v1/swagger.json) exposes author candidates and separate paper search modes. None reproduces the quoted web query with its relevance ordering. One author candidate contains publications by different people.

@@ -30,6 +30,9 @@ import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code
 REPO_ROOT = Path(__file__).resolve().parents[2]
 
 from docxology_tools import europe_pmc  # noqa: E402
+from docxology_tools.generated_outputs import (  # noqa: E402
+    read_generated_output_text,
+)
 from docxology_tools.supplemental_profiles import (  # noqa: E402
     SUPPLEMENTAL_PROFILE_URLS,
     supplemental_alternative_body_error,
@@ -43,6 +46,32 @@ from docxology_tools.report_paths import (  # noqa: E402
     source_commit,
     source_worktree_state,
 )
+
+PHILPEOPLE_PUBLICATIONS = "https://philpeople.org/profiles/daniel-ari-friedman/publications"
+PHILPEOPLE_SNAPSHOT_PATH = "pages/philpeople-publications-2026-12-20.html"
+PHILPEOPLE_SNAPSHOT_URL = "https://danielarifriedman.com/" + PHILPEOPLE_SNAPSHOT_PATH
+PHILPEOPLE_SNAPSHOT_SHA256 = "8ce1c04349db0897d7b19c78d4d3a49f7812901c56ab29d0c549c1af4942f4f7"
+
+_REVIEWED_EXTERNAL_RECORDS = {
+    "https://medium.com/@curiocards/daniel-friedman-decentralized-beauty-nft-art-and-ants-7dc664b72534": "https://paragraph.com/@curio-dao/jfCSK9ivdbXSw3jqaQqW",
+    "https://troncale.sched.com/": "https://web.archive.org/web/20251007094325/https://troncale.sched.com/print",
+}
+_REVIEWED_ACCESS_MARKERS = {
+    "https://paragraph.com/@curio-dao/jfCSK9ivdbXSw3jqaQqW": (
+        b'id="post-title"',
+        b"Daniel Friedman: Drawing Decentralized Beauty From Biology",
+        b"2022-08-21",
+        b"A form for success",
+        b"Decentralized Science",
+    ),
+    "https://web.archive.org/web/20251007094325/https://troncale.sched.com/print": (
+        b"Celebrating Dr. Len Troncale: Print Schedule",
+        b"2025-09-17",
+        b"Active Inference and Systems Process",
+        b"Daniel Ari Friedman",
+        b'id="c091ab33fb97fc9fd0419b1fa329c7b7"',
+    ),
+}
 
 OUT = dated_report_path("external_links", "json")
 
@@ -318,6 +347,13 @@ def access_rows(repo_root: Path) -> dict[str, dict[str, str]]:
         }.get(original)
         if europe_route and (url != europe_route or kind != "Record"):
             raise ValueError(f"Mismatched Europe PMC alternative: {original}")
+        reviewed = (
+            PHILPEOPLE_SNAPSHOT_URL
+            if original == PHILPEOPLE_PUBLICATIONS
+            else _REVIEWED_EXTERNAL_RECORDS.get(original)
+        )
+        if reviewed and (url != reviewed or kind != "Record"):
+            raise ValueError(f"Mismatched reviewed access record: {original}")
         supplemental = supplemental_route(original)
         if supplemental and (url, kind.lower()) != (supplemental.url, supplemental.coverage):
             raise ValueError(f"Mismatched supplemental profile alternative: {original}")
@@ -334,6 +370,19 @@ def access_options(repo_root: Path) -> dict[str, dict[str, str]]:
         url: {key: row[key] for key in ("url", "label", "coverage")}
         for url, row in access_rows(repo_root).items()
     }
+
+
+def philpeople_snapshot_digest(repo_root: Path) -> str | None:
+    """Check the bytes of the site-owned, dated PhilPeople publication list."""
+    try:
+        content = read_generated_output_text(
+            repo_root, repo_root / PHILPEOPLE_SNAPSHOT_PATH, newline="", max_bytes=32_768
+        )
+    except (OSError, ValueError):
+        return None
+    if content is not None and hashlib.sha256(content.encode("utf-8")).hexdigest() == PHILPEOPLE_SNAPSHOT_SHA256:
+        return PHILPEOPLE_SNAPSHOT_SHA256
+    return None
 
 
 def access_body_error(url: str, body: bytes) -> str:
@@ -376,6 +425,8 @@ def access_body_error(url: str, body: bytes) -> str:
             return "Missing Crossref record"
         if not isinstance(doi, str) or doi.lower() != url[len(prefix):].lower():
             return "Crossref DOI mismatch"
+    if any(marker not in body for marker in _REVIEWED_ACCESS_MARKERS.get(url, ())):
+        return "Reviewed access record content could not be confirmed"
     return supplemental_alternative_body_error(url, body)
 
 
