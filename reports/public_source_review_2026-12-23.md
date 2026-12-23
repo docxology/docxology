@@ -2,13 +2,13 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `71387a133561d9dba85435327384676b8b421fe6`
+Source commit: `98949c4774f6757a4895e96adca9ff6950f925a5`
 
 ## Disposition summary
 
 | Status | Items |
 |---|---:|
-| Applied | 452 |
+| Applied | 449 |
 | Deferred | 0 |
 | Rejected | 330 |
 
@@ -17,14 +17,14 @@ Source commit: `71387a133561d9dba85435327384676b8b421fe6`
 | `ambiguous_doi_change` | 64 | 0 | 0 |
 | `biographical_claim_change` | 10 | 0 | 0 |
 | `public_source_observation` | 2 | 0 | 0 |
-| `repository_classification` | 17 | 0 | 0 |
+| `repository_classification` | 14 | 0 | 0 |
 | `scholar_metric_change` | 1 | 0 | 0 |
 | `zenodo_candidate` | 358 | 0 | 330 |
 
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`cf4918e6db1f81007c08288961628d7636df2469354112b4d3fbff8388ce554e`)
-- `claims_ledger`: `data/claims.json` (`4da557ae74e50a62af67af3cdfafa5eabe24a021c0f1563114edd9ea5a39e1cd`)
+- `claims_ledger`: `data/claims.json` (`81558e2dc3a0b87c9735cc15bb6d67cca0f114e2bf0123f288dcf5c6294bccb0`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`6d83156f199c2e6db3e446d6aa9bf53fe50b0bcafde40fb3d352c5a68b2540f5`)
 - `paired_publications`: `reports/paired_publications_2026-12-23.json` (`8224d0a0702251738742b0556b81eac7676dc2e3fe21ddda2894e21b2a4ee911`)
@@ -32,7 +32,7 @@ Source commit: `71387a133561d9dba85435327384676b8b421fe6`
 - `public_source_inventory`: `reports/public_source_inventory_2026-12-22.json` (`634a858c163e4055c801f5ea7433d8a58468f465d596a0503ce7e28eb5f57c18`)
 - `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`d5e0de7da30f321b0d2c083f530702ce37ad04f1c33899338fd7ba5b1644c7e3`)
 - `public_source_snapshot`: `reports/public_source_snapshot_2026-12-23.json` (`746bc40a58448039741012b3aef58ecc6d6cf14e7ce9c270244ebccfc4fa5710`)
-- `repository_classification`: `data/repository-classification.json` (`cbbf2cfddc1da46aaa314ca0c9f8c7cbd173f5792210336036a55e775ae91184`)
+- `repository_classification`: `data/repository-classification.json` (`a31121f2f82ddeca4ca30a243883cf61fe198c5a5dbe8d3f21cdf0dcddc95b80`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`df09683dba845b392950e23ca4a8493c908889728fe1e059a943dcf4d7894f93`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`d22da70cbd87ce767df1f8fb0becc09b52bb8c50ef348096632853817ce59ba6`)
 
@@ -126,12 +126,9 @@ None.
 - **`repository_classification` — repository:docxology/ActiveACO**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/FluSight-forecast-hub**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/covid19-forecast-hub**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/crescent_city**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/links**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/math-and-science**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/media**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/oh-my-pi**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
-- **`repository_classification` — repository:docxology/prior_cognitive_art**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/rsv-forecast-hub**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/template-release-smoke**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
 - **`repository_classification` — repository:docxology/template_experiment_tree**: A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.
