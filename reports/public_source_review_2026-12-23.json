@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-23T00:29:09Z",
+      "generated_at": "2026-12-23T02:34:36Z",
       "path": "data/claims.json",
-      "sha256": "4da557ae74e50a62af67af3cdfafa5eabe24a021c0f1563114edd9ea5a39e1cd",
+      "sha256": "81558e2dc3a0b87c9735cc15bb6d67cca0f114e2bf0123f288dcf5c6294bccb0",
       "source_commit": null
     },
     "doi_role_review": {
@@ -57,9 +57,9 @@
       "source_commit": "e586326183b54eb11cac9f7f4bda84108ef8e73f"
     },
     "repository_classification": {
-      "generated_at": "2026-12-23T00:03:05Z",
+      "generated_at": "2026-12-23T02:20:25Z",
       "path": "data/repository-classification.json",
-      "sha256": "cbbf2cfddc1da46aaa314ca0c9f8c7cbd173f5792210336036a55e775ae91184",
+      "sha256": "a31121f2f82ddeca4ca30a243883cf61fe198c5a5dbe8d3f21cdf0dcddc95b80",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -1636,44 +1636,6 @@
     },
     {
       "candidate": {
-        "acknowledged_reason": "rename_duplicate",
-        "archived": false,
-        "catalog_role": "acknowledged_not_curated",
-        "exclusion_reason": "acknowledged_not_cataloged",
-        "fork": false,
-        "full_name": "docxology/crescent_city",
-        "html_url": "https://github.com/docxology/crescent_city",
-        "review_status": "acknowledged"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/crescent_city",
-      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "applied"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "profile_infrastructure",
-        "archived": false,
-        "catalog_role": "acknowledged_not_curated",
-        "exclusion_reason": "acknowledged_not_cataloged",
-        "fork": false,
-        "full_name": "docxology/links",
-        "html_url": "https://github.com/docxology/links",
-        "review_status": "acknowledged"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/links",
-      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "applied"
-    },
-    {
-      "candidate": {
         "acknowledged_reason": "fork_not_curated",
         "archived": false,
         "catalog_role": "acknowledged_not_curated",
@@ -1723,25 +1685,6 @@
       },
       "category": "repository_classification",
       "id": "repository:docxology/oh-my-pi",
-      "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
-      "sources": [
-        "data/repository-classification.json"
-      ],
-      "status": "applied"
-    },
-    {
-      "candidate": {
-        "acknowledged_reason": "private_mirror",
-        "archived": false,
-        "catalog_role": "acknowledged_not_curated",
-        "exclusion_reason": "acknowledged_not_cataloged",
-        "fork": false,
-        "full_name": "docxology/prior_cognitive_art",
-        "html_url": "https://github.com/docxology/prior_cognitive_art",
-        "review_status": "acknowledged"
-      },
-      "category": "repository_classification",
-      "id": "repository:docxology/prior_cognitive_art",
       "reason": "A recorded classification or acknowledged exclusion is retained; this report does not alter catalog membership.",
       "sources": [
         "data/repository-classification.json"
@@ -19753,12 +19696,12 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "71387a133561d9dba85435327384676b8b421fe6",
-  "source_tree_sha": "2e056e570420992bfbeeb1293596be1edf06b2cc",
+  "source_commit": "98949c4774f6757a4895e96adca9ff6950f925a5",
+  "source_tree_sha": "8591dd69f72dab24d0ea6c9079d91d52af885da9",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
-    "applied": 452,
+    "applied": 449,
     "categories": {
       "ambiguous_doi_change": {
         "applied": 64,
@@ -19776,7 +19719,7 @@
         "rejected": 0
       },
       "repository_classification": {
-        "applied": 17,
+        "applied": 14,
         "deferred": 0,
         "rejected": 0
       },
@@ -19792,7 +19735,7 @@
       }
     },
     "deferred": 0,
-    "items": 782,
+    "items": 779,
     "rejected": 330,
     "review_required": false
   }
