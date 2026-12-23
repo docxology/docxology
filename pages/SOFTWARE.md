@@ -14,7 +14,7 @@ keywords: "Daniel Ari Friedman, active inference, SOFTWARE"
 
 *Active Inference frameworks, cryptographic tools, computational biology, and AI infrastructure*
  
- *192 owned repositories · 74 cataloged Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
+ *195 owned repositories · 74 cataloged Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
  
  *[All links](LINKS.md) · [Full profile](PROFILE.md)*
 
@@ -38,6 +38,9 @@ The [GitHub inventory](../data/github-repositories.json) supplies the primary la
 
 | Repository | Description | Language | ⭐ | Updated |
 |---|---|---|:---:|---|
+| [links](https://github.com/docxology/links) | Nine-stage Python pipeline that turns a curated URL list into a synthesized political platform — cached collection, LLM extraction, and Markdown/HTML/JSON rendering. | Python | 2 | 2026-12 |
+| [crescent_city](https://github.com/docxology/crescent_city) | Reproducible scholarly history of Crescent City, California — 46 chapters, 25 generated figures, validated bibliography, and a Pandoc/XeLaTeX PDF build. · [Citation DOI](https://doi.org/10.5281/zenodo.20286170) · [Release v1.0.0](https://github.com/docxology/crescent_city/releases/tag/v1.0.0) · [📄](../papers/2026_CrescentCity/) | Python | 1 | 2026-12 |
+| [prior_cognitive_art](https://github.com/docxology/prior_cognitive_art) | Prior Cognitive Art — conceptual working manuscript and deterministic figures on why priors exist, Tinbergen's four questions, and the hyperprior regress. · [Citation DOI](https://doi.org/10.5281/zenodo.21316510) · [Release v0.1.0](https://github.com/docxology/prior_cognitive_art/releases/tag/v0.1.0) · [📄](../papers/2026_PriorCognitiveArt/) | Python | 1 | 2026-12 |
 | [template_organetic_yuce](https://github.com/docxology/template_organetic_yuce) | Starting template for evidence-grounded projects built on YuCe — deterministic evidence-control kernel for AI agent teams; seed status with only the README present. | — | 0 | 2026-12 |
 | [audit-seediq-chess](https://github.com/docxology/audit-seediq-chess) | Independent reading notes and reproducible Python examples for Game Over v1.0, with a page guide and citation register. | Python | 1 | 2026-12 |
 | [inference-coop-study](https://github.com/docxology/inference-coop-study) | Compare prices and performance for the same open-weight models across Inference Cooperative and OpenRouter. · [Citation DOI](https://doi.org/10.5281/zenodo.25219739) · [Release v2026.12.14](https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.14) · [📄](../papers/2026_InferenceCooperative/) | Python | 0 | 2026-12 |
@@ -347,9 +350,9 @@ The [PROJECT BOND compendium](https://github.com/docxology/bond) imports manuscr
 
 | Repository group | Repositories |
 |---|---:|
-| **docxology subtotal** | **192** |
+| **docxology subtotal** | **195** |
 | AII Contributions (non-fork) | 74 |
-| **Grand Total** | **266** |
+| **Grand Total** | **269** |
 
 > *For current public repository totals including personal forks and AII account-level repositories, see the [generated full inventory](../repositories.html), [data/github-repositories.json](../data/github-repositories.json), or the [current counts report](../reports/current_counts.md). AII catalog count includes source repositories with docxology contributions; GitHub reports the AII account as an **Organization** (observed 2026-10-06). See [BIBLIOGRAPHY.md](BIBLIOGRAPHY.md) for the full publication catalog and [DISCOVERY.md](DISCOVERY.md) for source-discovery queries.*
 

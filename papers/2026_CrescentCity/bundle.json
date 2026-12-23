@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T19:07:16Z",
+  "generated_at": "2026-12-23T02:35:28Z",
   "links": {
     "codebase": "https://github.com/docxology/crescent_city",
     "full_text": "https://danielarifriedman.com/papers/2026_CrescentCity/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_CrescentCity",
     "pdf": "https://docxology.github.io/media/papers/2026_CrescentCity/crescent_city_v1_DAF_05_19_2026.pdf",
     "pdf_source": "local",
-    "software_page": null,
+    "software_page": "software/docxology--crescent_city.html",
     "work_page": "https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html"
   },
   "media": {
