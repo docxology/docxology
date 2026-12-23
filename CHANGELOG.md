@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-23 — Security and Pages validation hardening
+
+- Re-point the pinned transcript Office source to a reachable commit and keep historical archive URLs valid during history rewrites.
+- Accept multiple Stripe `v1` webhook signatures during signing-secret rotation, with bounds-checked timestamp parsing and regression coverage.
+- Remove the unsigned warrant-canary placeholder and its metadata pointers until a signed canary and PGP key are published.
+
 ## 2026-12-16 — GNN preprints and software
 
 - Add twelve individual [preprints](pages/BIBLIOGRAPHY.md) and their [repositories](pages/SOFTWARE.md). Each has its own citation DOI, version DOI, verified PDF and page references for methods and findings.

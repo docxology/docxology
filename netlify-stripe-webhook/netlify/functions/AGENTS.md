@@ -6,6 +6,6 @@ service.
 - Treat it as production code for a service outside the repository's CI: verify signing
   behavior and error handling locally before deploying, and never log or commit
   secrets — the signing material belongs in Netlify's environment configuration.
-- No test in this repository executes this function.
+- The signature contract is covered by `code/tests/test_stripe_webhook_signature.py`.
 
 Repository rules: [root guide](../../../AGENTS.md).

@@ -59,6 +59,37 @@ def test_original_bytes_remain_and_pinned_downloads_are_allowed(archive):
     assert file.read_bytes() == b"archived-office-source"
 
 
+def test_unreachable_pin_falls_back_to_head_with_the_same_bytes(archive):
+    root, name, file, entry, _registry = archive
+    tree = subprocess.check_output(
+        ["git", "rev-parse", "HEAD^{tree}"], cwd=root, text=True
+    ).strip()
+    rewritten = subprocess.check_output(
+        [
+            "git",
+            "-c",
+            "user.name=Fixture",
+            "-c",
+            "user.email=fixture@example.org",
+            "-c",
+            "commit.gpgsign=false",
+            "commit-tree",
+            tree,
+            "-m",
+            "rewritten history",
+        ],
+        cwd=root,
+        text=True,
+    ).strip()
+    subprocess.run(["git", "reset", "--hard", rewritten], cwd=root, check=True)
+    verified = verified_archives(root)[name]
+    assert verified["commit"] == rewritten
+    assert verified["url"].endswith(
+        f"/blob/{rewritten}/{name}"
+    )
+    assert file.read_bytes() == b"archived-office-source"
+
+
 @pytest.mark.parametrize(
     "reference",
     [

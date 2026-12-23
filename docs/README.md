@@ -63,8 +63,7 @@ generated-layer rebuild ordering, canonical/reports). This README is the human m
   snapshot in place.
 - **Cross-repo entry points:** root [`AGENTS.md`](../AGENTS.md) and
   [`GENERATED.md`](../GENERATED.md) (the exhaustive orchestrator → output rebuild matrix).
-- Keep public security/transparency artifacts (`/canary.txt`, `/.well-known/security.txt`)
-  documented under [`security/`](security/).
+- Keep public security/transparency artifacts (`/.well-known/security.txt`) documented under [`security/`](security/).
 - Keep `TODO.md` limited to unfinished work. Do not copy completed maintenance-log entries into it.
 
 - [Backend profiling](operations/backend-profiling.md): bounded Python 3.15 timing/tracing, stable source/runtime bindings and measured optimization scope.

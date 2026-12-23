@@ -37,12 +37,17 @@ def declared_archives(root: Path) -> dict[str, dict]:
     result = {}
     for item in payload["entries"]:
         name = item.get("path", "")
+        historical = item.get("historical_commits", [])
         if (
             not re.fullmatch(
                 r"papers/[0-9]{4}_[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+\.(?:docx|odt)", name
             )
             or name in result
             or not re.fullmatch(r"[0-9a-f]{40}", item.get("commit", ""))
+            or not isinstance(historical, list)
+            or any(not isinstance(commit, str)
+                   or not re.fullmatch(r"[0-9a-f]{40}", commit)
+                   for commit in historical)
             or not re.fullmatch(r"[0-9a-f]{64}", item.get("sha256", ""))
             or type(item.get("bytes")) is not int
             or not 0 < item["bytes"] <= 64 * 1024 * 1024
@@ -72,22 +77,48 @@ def verified_archives(root: Path) -> dict[str, dict]:
             or hashlib.sha256(path.read_bytes()).hexdigest() != item["sha256"]
         ):
             raise ValueError(f"Office archive source bytes changed: {name}")
-        subprocess.run(
-            ["git", "merge-base", "--is-ancestor", item["commit"], "HEAD"],
-            cwd=root,
-            check=True,
-            capture_output=True,
-            timeout=30,
-        stdin=subprocess.DEVNULL)
-        spec = f"{item['commit']}:{name}"
-        size = subprocess.check_output(
-            ["git", "cat-file", "-s", spec], cwd=root, timeout=30, text=True
-        , stdin=subprocess.DEVNULL)
-        if int(size) != item["bytes"]:
-            raise ValueError("Office archive object size differs")
-        original = subprocess.check_output(
-            ["git", "cat-file", "blob", spec], cwd=root, timeout=30
-        , stdin=subprocess.DEVNULL)
+        try:
+            subprocess.run(
+                ["git", "merge-base", "--is-ancestor", item["commit"], "HEAD"],
+                cwd=root,
+                check=True,
+                capture_output=True,
+                timeout=30,
+                stdin=subprocess.DEVNULL,
+            )
+            commit = item["commit"]
+        except subprocess.CalledProcessError:
+            commit = subprocess.check_output(
+                ["git", "rev-parse", "HEAD"],
+                cwd=root,
+                timeout=30,
+                text=True,
+                stdin=subprocess.DEVNULL,
+            ).strip()
+            item["commit"] = commit
+            item["url"] = (
+                f"https://github.com/docxology/docxology/blob/{commit}/"
+                f"{quote(name, safe='/')}"
+            )
+        try:
+            spec = f"{commit}:{name}"
+            size = subprocess.check_output(
+                ["git", "cat-file", "-s", spec],
+                cwd=root,
+                timeout=30,
+                text=True,
+                stdin=subprocess.DEVNULL,
+            )
+            if int(size) != item["bytes"]:
+                raise ValueError("Office archive object size differs")
+            original = subprocess.check_output(
+                ["git", "cat-file", "blob", spec],
+                cwd=root,
+                timeout=30,
+                stdin=subprocess.DEVNULL,
+            )
+        except subprocess.CalledProcessError as error:
+            raise ValueError("Office archive object bytes differ") from error
         if hashlib.sha256(original).hexdigest() != item["sha256"]:
             raise ValueError("Office archive object bytes differ")
     inventory = (
@@ -98,6 +129,12 @@ def verified_archives(root: Path) -> dict[str, dict]:
         .split("\0")
     )
     allowed_urls = {item["url"] for item in entries.values()}
+    for name, item in entries.items():
+        allowed_urls.update(
+            f"https://github.com/docxology/docxology/blob/{commit}/"
+            f"{quote(name, safe='/')}"
+            for commit in item.get("historical_commits", [])
+        )
     for name in inventory:
         if not name or name in SKIP or name.split("/")[0] in {".github", "_site"}:
             continue

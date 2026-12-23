@@ -19696,10 +19696,25 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "98949c4774f6757a4895e96adca9ff6950f925a5",
+  "source_commit": "c6ad027ecd50600f8c0850926d394a8ab2b94a7f",
   "source_tree_sha": "8591dd69f72dab24d0ea6c9079d91d52af885da9",
-  "source_worktree_clean": true,
-  "source_worktree_dirty_paths": [],
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    ".well-known/security.txt",
+    "canary.txt",
+    "code/src/archive_projection.py",
+    "code/tests/test_archive_projection.py",
+    "code/tests/test_stripe_webhook_signature.py",
+    "data/pages-archive-documents.json",
+    "data/scholar-readiness.json",
+    "docs/README.md",
+    "docs/security/security-posture.md",
+    "netlify-stripe-webhook/netlify/functions/AGENTS.md",
+    "netlify-stripe-webhook/netlify/functions/stripe-webhook.js",
+    "papers/2022_Transcript/index.html",
+    "security.txt",
+    "works/Friedman2022TranscriptMarkSolmsConsciousness142.html"
+  ],
   "summary": {
     "applied": 449,
     "categories": {
