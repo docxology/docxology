@@ -19961,14 +19961,14 @@
       }
     },
     "Friedman2026CrescentCityLivingWaves116": {
-      "generated_at": "2026-12-17T19:07:16Z",
+      "generated_at": "2026-12-23T02:35:28Z",
       "links": {
         "codebase": "https://github.com/docxology/crescent_city",
         "full_text": "https://danielarifriedman.com/papers/2026_CrescentCity/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_CrescentCity",
         "pdf": "https://docxology.github.io/media/papers/2026_CrescentCity/crescent_city_v1_DAF_05_19_2026.pdf",
         "pdf_source": "local",
-        "software_page": null,
+        "software_page": "software/docxology--crescent_city.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026CrescentCityLivingWaves116.html"
       },
       "media": {
@@ -27739,14 +27739,14 @@
       }
     },
     "Friedman2026PriorCognitiveArt194": {
-      "generated_at": "2026-12-17T19:07:16Z",
+      "generated_at": "2026-12-23T02:35:28Z",
       "links": {
         "codebase": "https://github.com/docxology/prior_cognitive_art",
         "full_text": "https://danielarifriedman.com/papers/2026_PriorCognitiveArt/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_PriorCognitiveArt",
         "pdf": "https://docxology.github.io/media/papers/2026_PriorCognitiveArt/Friedman_2026_Prior_62aa1d8d.pdf",
         "pdf_source": "local",
-        "software_page": null,
+        "software_page": "software/docxology--prior_cognitive_art.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026PriorCognitiveArt194.html"
       },
       "media": {
@@ -32117,6 +32117,6 @@
     }
   },
   "count": 273,
-  "generated_at": "2026-12-17T19:07:16Z",
+  "generated_at": "2026-12-23T02:35:28Z",
   "schema_version": "SocialBundles.v1"
 }
