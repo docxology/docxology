@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T02:34:00.828714+00:00",
-  "snapshot": "reports/public_source_snapshot_2026-12-20.json",
+  "generated_at": "2026-12-23T00:11:33.022640+00:00",
+  "snapshot": "reports/public_source_snapshot_2026-12-23.json",
   "claims_count": 15,
   "comparisons": [
     {
@@ -33,8 +33,8 @@
     },
     {
       "name": "Cataloged docxology software vs GitHub public repository count",
-      "local_value": 191,
-      "public_value": 204,
+      "local_value": 192,
+      "public_value": 205,
       "relationship": "curated subset",
       "interpretation": "SOFTWARE.md intentionally catalogs selected owned repositories; GitHub counts all public repositories including forks and uncataloged experiments."
     },
