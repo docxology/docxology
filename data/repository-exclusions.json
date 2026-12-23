@@ -233,15 +233,6 @@
       "github_node_id": "R_kgDOUwu4Jw"
     },
     {
-      "full_name": "docxology/crescent_city",
-      "reason": "rename_duplicate",
-      "reviewed_by": "principal",
-      "reviewed_at": "2026-08-26",
-      "note": "Underscore variant of the catalogued docxology/crescent-city.",
-      "github_id": 1243672301,
-      "github_node_id": "R_kgDOSiDu7Q"
-    },
-    {
       "full_name": "docxology/delphi-epidata",
       "reason": "fork_not_curated",
       "reviewed_by": "standing_policy",
@@ -376,7 +367,7 @@
       "reviewed_by": "standing_policy",
       "reviewed_at": "2026-11-04",
       "policy_source": "principal decision 2026-08-26 (TODO.md DOC-005): public forks stay fork_not_curated",
-      "note": "Current public inventory identifies an archived fork created 2026-11-02 under this spelling, with immutable GitHub ID 1443301258. Apply the standing policy to this new identity; the previous acknowledgement covered ID 1393276879 and is retained in the dated review evidence. No repository deletion or individual principal review is asserted.",
+      "note": "Current public inventory identifies a public fork created 2026-11-02 under this spelling, with immutable GitHub ID 1443301258. The standing fork policy applies to this identity; this records policy application, not an individual principal review or a deletion decision.",
       "github_id": 1443301258,
       "github_node_id": "R_kgDOVgcHig",
       "source_url": "https://github.com/docxology/FluSight-forecast-hub"
@@ -663,15 +654,6 @@
       "github_node_id": "R_kgDOVLBztQ"
     },
     {
-      "full_name": "docxology/links",
-      "reason": "profile_infrastructure",
-      "reviewed_by": "principal",
-      "reviewed_at": "2026-08-26",
-      "note": "Link-hub page repository.",
-      "github_id": 963451287,
-      "github_node_id": "R_kgDOOW0Zlw"
-    },
-    {
       "full_name": "docxology/MacroEnergy.jl",
       "reason": "fork_not_curated",
       "reviewed_by": "standing_policy",
@@ -875,15 +857,6 @@
       "note": "Principal approved keeping this public fork out of the curated software catalog.",
       "github_id": 1128649500,
       "github_node_id": "R_kgDOQ0XTHA"
-    },
-    {
-      "full_name": "docxology/prior_cognitive_art",
-      "reason": "private_mirror",
-      "reviewed_by": "principal",
-      "reviewed_at": "2026-08-26",
-      "note": "Public mirror of working/prior_cognitive_art in docxology/projects.",
-      "github_id": 1293812034,
-      "github_node_id": "R_kgDOTR4BQg"
     },
     {
       "full_name": "docxology/psw.vibelandia.sing13",
@@ -1193,7 +1166,7 @@
       "reason": "rename_duplicate",
       "reviewed_by": "principal",
       "reviewed_at": "2026-12-11",
-      "note": "Experiment Tree exemplar mirror from the curated docxology/template project; not a separate software project.",
+      "note": "Standalone export/mirror of templates/template_experiment_tree from the curated docxology/template monorepo (source_commit 3dd13aa7c31f50c23f5b01c6db6ea01d03c2eb16, infrastructure 5.3.0); CITATION marks v0.2.0 as unpublished draft metadata with no GitHub release/tag or DOI, so treated as a mirror/variant of the curated template project, not a separate catalog entry.",
       "github_id": 1487705798,
       "github_node_id": "R_kgDOWKyWxg"
     },

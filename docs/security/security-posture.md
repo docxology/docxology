@@ -69,6 +69,15 @@ No browser console or page error is accepted by the QA gate.
 - If bundling React artifacts under `code/artifacts/`, pin dependencies and run `npm audit` before copying bundles to `js/`.
 - The site uses system font fallbacks and carries no runtime Google Fonts dependency.
 
+### Dependency advisory monitor — Pillow GHSA-rr9w-vmjp-9cg9 (observed 2026-12-23)
+
+- **Status:** GitHub Dependabot alert #8 is open: medium severity, "Pillow: ImageMath integer division and modulo can trigger a hardware exception", vulnerable range `<= 13.0.0`, **no first patched version** published (GitHub advisory published 2026-12-22; PyPI latest release and `uv.lock` pin are 13.0.0). Dependabot's update job failed with `security_update_not_found`; there is no fixed release to adopt yet.
+- **Current constraint:** `pyproject.toml` declares `pillow>=13.0.0`; `uv.lock` pins `pillow==13.0.0`; `[tool.uv] no-build-package` requires prebuilt Pillow wheels for Python 3.15 platforms.
+- **Exposure boundary:** Pillow is a build/generation-time dependency (`generate_og_images.py`, `build_work_covers.py`, `build_software_project_pages.py`, `build_work_figures.py`, `visual_qa.py`, `sync_flickr_artworks.py`, `work_visuals.py`, `paper_media.py`, `paper_gallery.py`); it is not shipped in the static client/Pages runtime. The vulnerable ImageMath integer division/modulo paths are not invoked by repository build code, but the dependency remains in scope until patched.
+- **Monitor trigger:** recheck Dependabot alert #8, the GitHub advisory, and PyPI releases at least weekly and before dependency/release changes. Do not pin a nonexistent version, ignore the advisory, or widen build settings to make the alert disappear.
+- **When a patched release exists:** once a fixed release with wheels for Python 3.15 on macOS/Linux is available, raise the `pyproject.toml` floor to `pillow>=<patched>`, regenerate `uv.lock` (Dependabot or `uv lock --upgrade-package pillow`), confirm the resolved wheel/hash and `PIL.__version__`, and land the payload with its Pages manifest/control tail. Confirm the Dependabot alert closes and record the receipt.
+- **Test plan after bump:** run `uv sync --locked --all-extras --group lint`; verify `PIL.__version__`; run Pillow-backed focused tests (`code/tests/test_work_visuals.py`, `test_paper_media.py`, `test_paper_artifacts.py`, `test_software_project_pages.py`, `test_updates_layout_browser.py`); run `regenerate_all.py --validate` and compare generated covers/OG/media bytes; run core pytest `-m "not browser and not manuscript_render" -n 4 --dist loadfile`; then run the normal post-deploy browser, visual-QA, Lighthouse and live-verification gates. Review any generated-image byte drift explicitly before committing; never hand-edit generated images.
+
 ## External links
 
 Use `rel="noopener"` (and `noreferrer` when appropriate) on `target="_blank"` anchors. Publications and work pages already follow this pattern.
