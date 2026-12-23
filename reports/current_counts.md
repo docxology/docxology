@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-20T03:06:13+00:00`
+Generated: `2026-12-23T00:29:07+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -24,8 +24,8 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - works_export: `data/works.json`
 - software_export: `data/software.json`
 - github_inventory: `data/github-repositories.json`
-- public_source_snapshot: `reports/public_source_snapshot_2026-12-20.json`
-- paired_publications: `reports/paired_publications_2026-12-20.json`
+- public_source_snapshot: `reports/public_source_snapshot_2026-12-23.json`
+- paired_publications: `reports/paired_publications_2026-12-23.json`
 - paired_publication_decisions: `data/paired-publication-decisions.json`
 
 ## Counts
@@ -60,38 +60,38 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### Software
 
-- docxology_owned: `191`
+- docxology_owned: `192`
 - active_inference_institute: `74`
-- curated_total: `265`
+- curated_total: `266`
 
 ### Generated Exports
 
 - data_works_json: `273`
-- data_software_json: `265`
+- data_software_json: `266`
 - data_publications_ld_main_entity: `273`
-- data_software_ld_main_entity: `265`
+- data_software_ld_main_entity: `266`
 
 ### GitHub Inventory
 
-- total: `282`
-- docxology: `204`
+- total: `283`
+- docxology: `205`
 - ActiveInferenceInstitute: `78`
-- curated: `265`
+- curated: `266`
 - uncataloged: `17`
 - forks: `10`
 - archived: `9`
-- public: `282`
+- public: `283`
 - private: `0`
-- recently_updated: `282`
-- primary_total: `272`
-- primary_docxology: `196`
+- recently_updated: `283`
+- primary_total: `273`
+- primary_docxology: `197`
 - primary_ActiveInferenceInstitute: `76`
 - fork_docxology: `8`
 - fork_ActiveInferenceInstitute: `2`
 
 ### Public Source Snapshot
 
-- GitHub user docxology: `204`
+- GitHub user docxology: `205`
 - GitHub user ActiveInferenceInstitute: `78`
 - ORCID work groups: `20`
 - PubMed exact author records: `8`
