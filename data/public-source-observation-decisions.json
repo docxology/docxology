@@ -47,15 +47,16 @@
     {
       "id": "public-source-observation:GitHub repo ActiveInferenceInstitute/CEREBRUM",
       "label": "GitHub repo ActiveInferenceInstitute/CEREBRUM",
-      "previous_sha256": "615795daa15792ec4ab95e41f96841f9e34ceebe5022c105cc92713c0112c303",
-      "current_sha256": "4126e4d27ac3e70eb9fcacb9d96f9fe728b02051656df99c3c4d183b5e593315",
+      "previous_sha256": "4126e4d27ac3e70eb9fcacb9d96f9fe728b02051656df99c3c4d183b5e593315",
+      "current_sha256": "b79ab0aec98d90726f54863066c53d1030922748edb78885e55cd356872d8588",
       "decision": "acknowledged",
-      "decided_by": "Docxology Maintainer, owner-authorized public-source review",
-      "decided_at": "2026-11-17T00:39:18.811702+00:00",
-      "rationale": "Fresh primary API facts differ only in repository/account activity timestamps or star telemetry. Public identity, account type where present, repository URL and language remain unchanged. This acknowledgement establishes no new publication, software edition or biographical claim.",
+      "decided_by": "Codex public-source curation (owner-authorized, DAF 2026-12-22 \"Yes vastly proceed with all\")",
+      "decided_at": "2026-12-22T23:59:41Z",
+      "rationale": "The public CEREBRUM repository gained one star (14 to 15) and its activity timestamp advanced to 2026-12-20T23:18:47Z. The Python language and repository identity agree with the inventory. A star count measures activity at the observation date and supports no new scientific claim.",
       "curated_targets": [
-        "reports/public_source_drift_review_2026-11-17.md",
-        "data/github-repositories.json"
+        "data/github-repositories.json",
+        "pages/SOFTWARE.md",
+        "reports/public_source_drift_review_2026-12-22.md"
       ]
     },
     {
@@ -139,15 +140,17 @@
     {
       "id": "public-source-observation:GitHub user docxology",
       "label": "GitHub user docxology",
-      "previous_sha256": "23f67a48d845d88e00fb02c5581d1b96d1e481bcb31b97e2e527de39dd35ea33",
-      "current_sha256": "5caa2675d7cb33c96df69339b667e42cc126c0854df61103e02a50bc18402c2c",
+      "previous_sha256": "5caa2675d7cb33c96df69339b667e42cc126c0854df61103e02a50bc18402c2c",
+      "current_sha256": "8c8772e02e29ca6158bf98a94fc3eb9c411de80b68110de17ed5e7b5c53738b2",
       "decision": "acknowledged",
-      "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-17T20:26:05.079921+00:00",
-      "rationale": "The public repository count rose from 203 to 204. The inventory added docxology/audit-seediq-chess and lost no repositories. Account identity is unchanged. Inclusion in the curated software catalog requires separate review.",
+      "decided_by": "Codex public-source curation (owner-authorized, DAF 2026-12-22 \"Yes vastly proceed with all\")",
+      "decided_at": "2026-12-22T23:59:41Z",
+      "rationale": "The public repository count rose from 204 to 205. The refreshed inventory adds docxology/template_organetic_yuce and loses no repositories; account identity is unchanged. The new primary template repository was individually reviewed and cataloged as curated software.",
       "curated_targets": [
         "data/github-repositories.json",
-        "data/repository-classification.json"
+        "data/repository-classification.json",
+        "pages/SOFTWARE.md",
+        "reports/public_source_drift_review_2026-12-22.md"
       ]
     },
     {
