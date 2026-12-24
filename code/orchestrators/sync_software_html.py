@@ -47,7 +47,7 @@ from docxology_tools.collection_jsonld import (  # noqa: E402
 )
 from docxology_tools.count_consistency import parse_software_catalog_counts  # noqa: E402
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
-from docxology_tools.site_nav import canonical_work_key, render_nav  # noqa: E402
+from docxology_tools.site_nav import canonical_work_key, clip_description, render_nav  # noqa: E402
 from docxology_tools.work_identifiers import key_for_num, load_registry  # noqa: E402
 
 SOFTWARE_HTML = REPO_ROOT / "software.html"
@@ -155,14 +155,12 @@ def main_entity_object(
         "@type": "SoftwareSourceCode",
         "@id": f"{(row.url or '').rstrip('/')}#software",
         "name": row.name,
-        "description": description_plain(row.description_raw),
+        "description": clip_description(description_plain(row.description_raw)),
         "codeRepository": row.url,
         "author": {"@type": "Person", "name": "Daniel Ari Friedman"},
     }
     if row.language:
         obj["programmingLanguage"] = row.language
-    if project := software_project_path(row.url):
-        obj["mainEntityOfPage"] = f"https://danielarifriedman.com/{project}"
     repo = (repos_by_url or {}).get((row.url or "").rstrip("/"))
     if repo:
         spdx = repo.get("license")
