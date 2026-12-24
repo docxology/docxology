@@ -534,3 +534,38 @@ def test_legacy_cover_entry_falls_back_to_a_1200x630_jpeg(monkeypatch):
     url, width, height = bwp._cover_image_meta(_work())
     assert url == "https://danielarifriedman.com/og-publications.jpg"
     assert (width, height) == (1200, 630)
+
+
+def test_json_ld_exposes_only_safe_related_resource_links(tmp_path):
+    work = _work(
+        type="Paper",
+        domain_name="Active Inference",
+        domain="🧠",
+        _resources=bwp.PaperResources(
+            repo_root=tmp_path,
+            metadata={
+                "related_resources": [
+                    {
+                        "type": "discussion",
+                        "label": "alphaXiv AI Track discussion",
+                        "url": "https://www.alphaxiv.org/abs/2612.example",
+                    },
+                    {"type": "web", "label": "Unsafe", "url": "javascript:alert(1)"},
+                    {
+                        "type": "web",
+                        "label": "Credentials",
+                        "url": "https://user:secret@example.org/source",
+                    },
+                    {
+                        "type": "source",
+                        "label": "Duplicate",
+                        "url": "https://www.alphaxiv.org/abs/2612.example",
+                    },
+                ]
+            },
+        )
+    )
+
+    schema = json.loads(bwp.json_ld(work))
+
+    assert schema["relatedLink"] == ["https://www.alphaxiv.org/abs/2612.example"]

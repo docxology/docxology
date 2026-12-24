@@ -270,7 +270,7 @@ def render_html(ledger: dict) -> str:
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reproducibility Ledger — Daniel Ari Friedman</title>
-    <meta name="description" content="Per-work reproducibility ledger: which of {total} cataloged works carry a persistent identifier, an archived copy, open full text, source documents, executable code, and agent-readable guidance.">
+    <meta name="description" content="Per-work reproducibility ledger: DOI, archive, full-text, source, code, and agent-guidance signals for {total} cataloged works.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://danielarifriedman.com/reproducibility.html">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">

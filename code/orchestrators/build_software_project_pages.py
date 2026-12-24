@@ -288,6 +288,24 @@ def facts_section(row: SoftwareRow, repository: dict, release: dict) -> str:
     )
 
 
+def project_meta_description(summary: str, row: SoftwareRow) -> str:
+    """Return a SERP-sized project description with owner/project context.
+
+    Short catalog summaries otherwise produce very thin snippets. Add one
+    neutral catalog sentence only when the summary is short, then clip once on
+    a word boundary so every project page stays within the ~160-char budget.
+    """
+    text = " ".join(str(summary or "").split()).strip()
+    if len(text) < 90:
+        separator = " " if text.endswith((".", "!", "?")) else ". "
+        language = f"{row.language} " if row.language else ""
+        text = (
+            f"{text}{separator}Curated {language}software project by "
+            f"{row.owner} with source code, releases, and related publications."
+        ).strip()
+    return clip_description(text)
+
+
 def render_page(
     template: str,
     row: SoftwareRow,
@@ -304,7 +322,7 @@ def render_page(
             repository.get("description")
             or f"Public repository {row.owner}/{row.name}."
         )
-    description = clip_description(summary)
+    description = project_meta_description(summary, row)
     trail = [("Home", ""), ("Software", "software.html"), (row.name, path)]
     release = software_release(row)
     material = material_links(row.description_raw)
