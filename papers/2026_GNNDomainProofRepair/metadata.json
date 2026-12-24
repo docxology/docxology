@@ -104,6 +104,11 @@
       "type": "source",
       "label": "Reviewed repository revision",
       "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/tree/29e824b6ce12330f268f31399f5a800921b0658f"
+    },
+    {
+      "type": "discussion",
+      "label": "alphaXiv AI Track discussion",
+      "url": "https://www.alphaxiv.org/abs/2612.lean-proof-maintenance-diagnostics"
     }
   ],
   "checked_at": "2026-12-23T22:43:28Z",

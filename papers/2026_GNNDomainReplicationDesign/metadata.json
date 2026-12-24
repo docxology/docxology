@@ -104,6 +104,11 @@
       "type": "source",
       "label": "Reviewed repository revision",
       "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design/tree/8d191780c44b52f272caad60d4949819be603ac4"
+    },
+    {
+      "type": "discussion",
+      "label": "alphaXiv AI Track discussion",
+      "url": "https://www.alphaxiv.org/abs/2612.replication-cohort-overlap-disclosure"
     }
   ],
   "checked_at": "2026-12-23T22:43:27Z",

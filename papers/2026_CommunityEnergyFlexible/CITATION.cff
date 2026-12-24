@@ -30,3 +30,6 @@ identifiers:
   - type: url
     value: "https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/releases/tag/v2026.12.23.2"
     description: "GitHub release"
+  - type: url
+    value: "https://www.alphaxiv.org/abs/2612.community-energy-flexible-demand-peaks"
+    description: "alphaXiv AI Track discussion"

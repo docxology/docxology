@@ -30,3 +30,6 @@ identifiers:
   - type: url
     value: "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/releases/tag/v2026.12.23"
     description: "GitHub release"
+  - type: url
+    value: "https://www.alphaxiv.org/abs/2612.case-law-retrieval-temporal-validity"
+    description: "alphaXiv AI Track discussion"

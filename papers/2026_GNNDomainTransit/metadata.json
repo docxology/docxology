@@ -104,6 +104,11 @@
       "type": "source",
       "label": "Reviewed repository revision",
       "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit/tree/8566e852c297b1927fd59eeaff8f4c5f22d684f3"
+    },
+    {
+      "type": "discussion",
+      "label": "alphaXiv AI Track discussion",
+      "url": "https://www.alphaxiv.org/abs/2612.stochastic-transit-transfer-headway-regulation"
     }
   ],
   "checked_at": "2026-12-23T22:43:28Z",

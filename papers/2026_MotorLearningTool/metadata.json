@@ -52,6 +52,11 @@
       "type": "release",
       "label": "Release v2026.12.23",
       "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-motor/releases/tag/v2026.12.23"
+    },
+    {
+      "type": "discussion",
+      "label": "alphaXiv AI Track discussion",
+      "url": "https://www.alphaxiv.org/abs/2612.motor-learning-tool-use-movement-drift"
     }
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-domain-motor",

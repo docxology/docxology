@@ -104,6 +104,11 @@
       "type": "source",
       "label": "Reviewed repository revision",
       "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants/tree/235a43c00e8e52a20f433d9fa8ea5e3589c8743d"
+    },
+    {
+      "type": "discussion",
+      "label": "alphaXiv AI Track discussion",
+      "url": "https://www.alphaxiv.org/abs/2612.contact-reliability-ant-colonies"
     }
   ],
   "checked_at": "2026-12-23T22:43:28Z",
