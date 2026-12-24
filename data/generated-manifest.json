@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:15:29Z",
+  "generated_at": "2026-12-24T22:36:30Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -953,7 +953,7 @@
     {
       "name": "External link report",
       "outputs": [
-        "reports/external_links_2026-12-23.json"
+        "reports/external_links_2026-12-24.json"
       ],
       "sources": [
         "all root-level public HTML plus site-critical Markdown and JSON-LD surfaces"
@@ -1003,11 +1003,11 @@
     {
       "name": "External link triage",
       "outputs": [
-        "reports/external_links_triage_2026-12-23.json",
-        "reports/external_links_triage_2026-12-23.md"
+        "reports/external_links_triage_2026-12-24.json",
+        "reports/external_links_triage_2026-12-24.md"
       ],
       "sources": [
-        "reports/external_links_2026-12-23.json",
+        "reports/external_links_2026-12-24.json",
         "pages/LINKS.md",
         "reports/link_and_identifier_review_*.md (optional same-date review)"
       ],
