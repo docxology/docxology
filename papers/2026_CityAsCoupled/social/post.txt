@@ -1,0 +1,7 @@
+The city as coupled infrastructure: when should the bus fleet and the grid plan together?
+
+Urban services increasingly couple across sectors: electric buses need charging power from a district grid, while grid operators need to know when charging demand will arrive.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CityAsCoupledInfrastructure282.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city

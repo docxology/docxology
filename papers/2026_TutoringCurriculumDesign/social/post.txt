@@ -1,0 +1,7 @@
+Tutoring and curriculum design: should a tutor teach, test or wait?
+
+This study addresses Should a tutor teach, test or wait? within the Active Inference Institute GNN program, field: Education.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TutoringCurriculumDesignShould296.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-tutoring

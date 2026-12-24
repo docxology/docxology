@@ -1,7 +1,7 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Generalized_Notation_Notation (GNN)"
-description: "A sensor reports a change in position. Did the object move, or did the sensor drift? A model that attributes both effects to one hidden variable can fit a reading while giving a misleading account of its cause. Sharing the model therefore requires a ..."
+description: "Generalized Notation Notation (GNN) is a text-based language designed to standardize the representation and communication of Active Inference generative models. It aims to enhance clarity, reproducibility, and interoperability in the field of Active ..."
 tags: ["active-inference", "generative-models", "cognitive-modeling", "notation-system", "reproducibility", "computational-neuroscience", "bayesian-inference", "standards", "gnn", "python"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2026). *Generalized_Notation_Notation (GNN)*. Zenodo."
@@ -52,7 +52,7 @@ Verification points for this work:
 - Canonical DOI: 10.5281/zenodo.7803313
 - PDF SHA-256: 8bacfe3356e474b1969eabe6f2b389ba2c59a5a92be92ca82b178c5c7af434be
 - Pairing confidence: strong
-- Last checked: 2026-12-16T22:18:19Z
+- Last checked: 2026-12-23T22:43:49Z
 - Artifact DOI: 10.5281/zenodo.25306355
 
 ## Prerequisites

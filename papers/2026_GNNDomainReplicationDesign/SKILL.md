@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Replication design under cohort overlap and selective disclosure"
-description: "An overlap audit can reveal whether a proposed replication would share a source of error with an earlier study. The simulated funding policies tied under stress, even with faster audits. In a second study, modeling missing reports helped when sites r..."
+description: "A registry can expose overlap between samples and show which sites have yet to report. We tested whether paying for an overlap audit before selecting a replication source, or treating an absent report as evidence, changes funding and deployment decis..."
 tags: ["generalized-notation-notation", "active-inference", "reproducibility", "simulation-studies"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2026). *Replication design under cohort overlap and selective disclosure*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25247846"
-artifact_doi: "10.5281/zenodo.25247847"
+artifact_doi: "10.5281/zenodo.25581625"
 ---
 
 # Replication design under cohort overlap and selective disclosure
@@ -44,10 +44,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25247846
-- PDF SHA-256: 112d9a7d6286af6e5ae03b6eea895acaa553a34572e4e61626404cfdba1ad913
-- Pairing confidence: manually_reviewed
-- Last checked: 2026-12-16T22:21:25Z
-- Artifact DOI: 10.5281/zenodo.25247847
+- PDF SHA-256: 8c020b1616b00c7fed1259259eb08d60002ae961a33a2cb8b6f4f8a027964442
+- Pairing confidence: strong
+- Last checked: 2026-12-23T22:43:27Z
+- Artifact DOI: 10.5281/zenodo.25581625
 
 ## Prerequisites
 

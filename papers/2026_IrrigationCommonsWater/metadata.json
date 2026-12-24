@@ -1,0 +1,100 @@
+{
+  "title": "Irrigation commons and water rights: what keeps downstream users in a shared system?",
+  "version": "2026.12.23",
+  "doi": "10.5281/zenodo.25580006",
+  "doi_url": "https://doi.org/10.5281/zenodo.25580006",
+  "zenodo_record": "https://zenodo.org/records/25580007",
+  "record_id": "25580007",
+  "publication_date": "2026-12-23",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Context. Irrigation commons and water rights: what keeps downstream users in a shared system? This study addresses What keeps downstream users in a shared system? within the Active Inference Institute GNN program, field: Institutions.",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies",
+    "institutions",
+    "paired simulation",
+    "evidence registry"
+  ],
+  "files": [
+    {
+      "name": "gnn-domain-irrigation-v2026.12.23-source.zip",
+      "size_bytes": 1649534,
+      "checksum": "md5:deb6eb36d12051a47d3b231cf461179e",
+      "download_url": "https://zenodo.org/api/records/25580007/files/gnn-domain-irrigation-v2026.12.23-source.zip/content"
+    },
+    {
+      "name": "gnn-domain-irrigation.pdf",
+      "size_bytes": 659799,
+      "checksum": "md5:625cfd92c6622614940f6e6ccbe9dff5",
+      "download_url": "https://zenodo.org/api/records/25580007/files/gnn-domain-irrigation.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-irrigation"
+    },
+    {
+      "type": "release",
+      "label": "Release v2026.12.23",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-irrigation/releases/tag/v2026.12.23"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-irrigation",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-irrigation/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-domain-irrigation v2026.12.23",
+  "pdf_sha256": "31df82fd713e1031c0a38a61324312232a12192f2346dffa797d73aa0cd13629",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-23T22:43:30Z",
+  "artifact_doi": "10.5281/zenodo.25580007",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25580007",
+  "primary_pdf": "gnn-domain-irrigation.pdf",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-irrigation.pdf",
+    "url": "https://zenodo.org/api/records/25580007/files/gnn-domain-irrigation.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580007",
+    "bytes": 659799,
+    "sha256": "31df82fd713e1031c0a38a61324312232a12192f2346dffa797d73aa0cd13629"
+  },
+  "pages": 12,
+  "abstract": "Context. Irrigation commons and water rights: what keeps downstream users in a shared system? This study addresses What keeps downstream users in a shared system? within the Active Inference Institute GNN program, field: Institutions. Approach. - Synthetic two-user canal (upstream/downstream) over three 120-day seasons (normal, drought, wet) and four scenarios: upstream advantage low/high × noisy reporting accuracy 0.55/0.95. - Policies: self_interested (upstream claims need plus advantage bonus; no maintenance), equal_shares (half-flow cap; daily maintenance), and conditional_cooperation (fair-share restraint on noisy shortage signal; maintenance after fair prior days). - Daily water accounting: inflow = upstream withdrawal + conveyance loss + downstream available; downstream withdrawal + unused spill = available. Maintenance lowers conveyance loss; excess upstream claim is reported as excess waste. Findings. - 36 season rows ; all water balances close (max residual 1.776e-15 ). - Known drought stress: equal-shares downstream shortfall is below self-interested in every scenario (−273.85 to −381.81 season units); conditional cooperation is also below self-interested (−155.38 to −334.37). - Under low advantage, self-interested downstream shortfall is 180.2 vs 71.6 for equal shares (means across seasons); under high advantage, self-interested wastes 202.3 units upstream and downstream shortfall rises to 264.1. - Equal shares has contribution persistence 1.0; conditional cooperation 0.57–0.60; self-interested 0.0. Higher reporting accuracy improves conditional cooperation's target (low-advantage downstream shortfall 120.1 → 91.0). - Full tables: evidence/report.md ( evidence/report.md ), analysis.json ( evidence/analysis.json ). Scope. Synthetic canal, modeled inflow/preferences and maintenance effects; not calibrated to a real watershed or field-game dataset. No real water-rights or policy claim follows. See docs/review.md ( docs/review.md ). Outlook. The verified pilot and manuscript provide a reproducible baseline for follow-up analyses under the stated gate and release boundary. See [@fig:design] , [@fig:results] , [@fig:sensitivity] and [@fig:checks] .",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "venue": "Zenodo (preprint)",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-irrigation"
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_IrrigationCommonsWater/full_text.md"
+    ],
+    "completed_at": "2026-12-23"
+  }
+}

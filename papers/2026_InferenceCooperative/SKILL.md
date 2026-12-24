@@ -6,7 +6,7 @@ tags: ["llm-inference", "inference-pricing", "open-weight-models", "trusted-exec
 domain: "Computational"
 citation: "Daniel Ari Friedman (2026). *Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes*. Zenodo."
 doi: "10.5281/zenodo.25219739"
-artifact_doi: "10.5281/zenodo.25219740"
+artifact_doi: "10.5281/zenodo.25554775"
 ---
 
 # Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes
@@ -21,19 +21,19 @@ This work addresses topics in **Computational**: LLM inference, inference pricin
 
 Primary methods and techniques applied in this work:
 
-- **Sequential calls in shuffled rounds** — Each of 13 rounds visited every combination of route and task in a shuffled order.
-- **Matched route comparisons** — The report compares the costs and times of two routes serving the same named model.
-- **Task selection for cost and timing** — The analysis excludes a task from the cost and time ratios when the routes differ in whether the model performs reasoning.
-- **Scoring completed tasks** — Mean score comparisons include the tasks that both routes completed.
+- **Seven graded tasks** — Each of the 7 tasks stands for a kind of everyday agent work (tbl. 3).
+- **Matched route comparisons** — A comparison sets route B against route A for the same model and divides B by A.
+- **Endpoint price attribution** — For non-cached turns, the median call paid 1.00× of the route headline and the billed cost matched a serving endpoint list price on 98.9% of turns.
+- **Round bootstrap uncertainty** — Uncertainty over rounds was estimated by a nonparametric bootstrap of the 13 rounds.
 
 ## Key Findings
 
 Core contributions and results:
 
-- The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.
-- OpenRouter had the lower overall cost per call in each of the 11 direct comparisons.
-- Under the stricter rule requiring a lead in every round, OpenRouter led on cost in ten comparisons.
-- Neither route consistently led on model time in eight comparisons or on mean score in ten.
+- On 2026-12-22, 1,931 calls ran one at a time through one agent harness, across 22 routes for 8 models and 7 kinds of ordinary agent work; 1,907 succeeded.
+- Against OpenRouter’s ordinary route for the same weights, the co-op’s green routes cost 1.12× to 3.09× as much per call across 4 models, with model time from 0.88× to 2.40× and a mean score difference of -0.02.
+- Its enclave routes cost 1.63× to 3.40× as much across 4 models.
+- Recording each OpenRouter call’s serving provider showed 46 providers across 998 of 998 successful calls; the billed cost matched a listed endpoint price on 98.9% of non-cached turns.
 
 Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`).
 
@@ -46,10 +46,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25219739
-- PDF SHA-256: 45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d
+- PDF SHA-256: 5873b85cb96cf172bbf622e9ebfd12358fb163e1dfd4e9500cdb83dfc529e435
 - Pairing confidence: manually_reviewed
 - Last checked: 2026-12-15T23:54:03Z
-- Artifact DOI: 10.5281/zenodo.25219740
+- Artifact DOI: 10.5281/zenodo.25554775
 
 ## Prerequisites
 

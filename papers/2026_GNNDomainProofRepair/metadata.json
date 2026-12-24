@@ -1,12 +1,12 @@
 {
   "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
-  "version": "2026.12.16",
+  "version": "2026.12.23",
   "doi_url": "https://doi.org/10.5281/zenodo.25247850",
-  "zenodo_record": "https://zenodo.org/records/25247851",
-  "record_id": "25247851",
-  "artifact_doi": "10.5281/zenodo.25247851",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247851",
-  "publication_date": "2026-12-16",
+  "zenodo_record": "https://zenodo.org/records/25580379",
+  "record_id": "25580379",
+  "artifact_doi": "10.5281/zenodo.25580379",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25580379",
+  "publication_date": "2026-12-23",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -21,7 +21,7 @@
   ],
   "description": "Lean audit records and simulated proof dependencies support two tests of when to recheck a diagnostic or a cached proof.",
   "abstract": "One model replays missing-name diagnostics from Lean and asks whether a cached message applies to the current goal. A separate model compares checking immediate and indirect dependents after an edit. Scope checks improved repair scores under a limited budget. Following indirect dependencies reduced the combined cost of rechecking proofs and keeping invalid results.",
-  "pages": 26,
+  "pages": 34,
   "methods": [
     {
       "name": "Diagnostic replay",
@@ -60,7 +60,7 @@
     "simulation studies"
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-domain-proof-repair",
-  "pdf_sha256": "256f59bd4395ce20a86959dc1d27323878f40e55832d6b78e379b6ab3be20b7d",
+  "pdf_sha256": "735ece5fc0c974d8370434f5dd11d4169977d17bf27e182581bd323753936531",
   "license": "Apache-2.0",
   "summary_provenance": {
     "source": "full_text.md",
@@ -83,15 +83,15 @@
   "files": [
     {
       "name": "gnn-domain-proof-repair.pdf",
-      "size_bytes": 820234,
-      "checksum": "md5:473d117f96475fe9fbe7458ec4322e14",
-      "download_url": "https://zenodo.org/api/records/25247851/files/gnn-domain-proof-repair.pdf/content"
+      "size_bytes": 2324332,
+      "checksum": "md5:27ebf53a6fb70d42dee62c0f1a3253fe",
+      "download_url": "https://zenodo.org/api/records/25580379/files/gnn-domain-proof-repair.pdf/content"
     },
     {
-      "name": "gnn-domain-proof-repair-v2026.12.16-source.zip",
-      "size_bytes": 6167966,
-      "checksum": "md5:e9e8fee2ecb6cff97f5855a6132d588d",
-      "download_url": "https://zenodo.org/api/records/25247851/files/gnn-domain-proof-repair-v2026.12.16-source.zip/content"
+      "name": "gnn-domain-proof-repair-v2026.12.23-source.zip",
+      "size_bytes": 26661281,
+      "checksum": "md5:049b1193b4e40f68d9c5e5181e2bdaf2",
+      "download_url": "https://zenodo.org/api/records/25580379/files/gnn-domain-proof-repair-v2026.12.23-source.zip/content"
     }
   ],
   "related_resources": [
@@ -103,17 +103,17 @@
     {
       "type": "source",
       "label": "Reviewed repository revision",
-      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/tree/392d176b5586f38d1e20e967ef3fc71db74e58de"
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/tree/29e824b6ce12330f268f31399f5a800921b0658f"
     }
   ],
-  "checked_at": "2026-12-16T22:21:15Z",
+  "checked_at": "2026-12-23T22:43:28Z",
   "remote_primary_pdf": {
     "name": "gnn-domain-proof-repair.pdf",
-    "url": "https://zenodo.org/api/records/25247851/files/gnn-domain-proof-repair.pdf/content",
-    "version": "2026.12.16",
-    "record_id": "25247851",
-    "bytes": 820234,
-    "sha256": "256f59bd4395ce20a86959dc1d27323878f40e55832d6b78e379b6ab3be20b7d"
+    "url": "https://zenodo.org/api/records/25580379/files/gnn-domain-proof-repair.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580379",
+    "bytes": 2324332,
+    "sha256": "735ece5fc0c974d8370434f5dd11d4169977d17bf27e182581bd323753936531"
   },
   "document_title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -122,6 +122,14 @@
   "related_software": [
     "ActiveInferenceInstitute/gnn-domain-proof-repair"
   ],
-  "pairing_confidence": "manually_reviewed",
-  "primary_pdf": "gnn-domain-proof-repair.pdf"
+  "pairing_confidence": "strong",
+  "primary_pdf": "gnn-domain-proof-repair-2026.12.23.pdf",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-domain-proof-repair v2026.12.23",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ]
 }

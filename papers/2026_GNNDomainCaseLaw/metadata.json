@@ -1,12 +1,12 @@
 {
   "title": "Retrieval and temporal validity in a synthetic case-law archive",
-  "version": "2026.12.16",
+  "version": "2026.12.23",
   "doi_url": "https://doi.org/10.5281/zenodo.25247935",
-  "zenodo_record": "https://zenodo.org/records/25247936",
-  "record_id": "25247936",
-  "artifact_doi": "10.5281/zenodo.25247936",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247936",
-  "publication_date": "2026-12-16",
+  "zenodo_record": "https://zenodo.org/records/25581338",
+  "record_id": "25581338",
+  "artifact_doi": "10.5281/zenodo.25581338",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25581338",
+  "publication_date": "2026-12-23",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -21,7 +21,7 @@
   ],
   "description": "In a fictional archive, clues can improve search even when missing updates make it hard to identify which rule was in effect on a given date.",
   "abstract": "The study compares search strategies under a fixed reading budget and then tests two ways to identify the operative rule at a historical cutoff. Clues from earlier readings helped search under ambiguous vocabulary. Following the visible sequence of effective changes reduced error under stress, but removing reporting delays while withholding some updates favored the most recent publication.",
-  "pages": 27,
+  "pages": 36,
   "methods": [
     {
       "name": "Search with a reading budget",
@@ -60,7 +60,7 @@
     "simulation studies"
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-domain-case-law",
-  "pdf_sha256": "633b56aec6d722451a84f39502cde657316112ce0c30ec0684031aee835aad29",
+  "pdf_sha256": "963ca674d3018534d0fe5887cded305b8c2b61a60bc6cf24b481b5b2aab08cfa",
   "license": "Apache-2.0",
   "summary_provenance": {
     "source": "full_text.md",
@@ -82,16 +82,16 @@
   },
   "files": [
     {
-      "name": "gnn-domain-case-law.pdf",
-      "size_bytes": 892464,
-      "checksum": "md5:e36e202e8d6788c9cf81828477653518",
-      "download_url": "https://zenodo.org/api/records/25247936/files/gnn-domain-case-law.pdf/content"
+      "name": "gnn-domain-case-law-v2026.12.23-source.zip",
+      "size_bytes": 18832226,
+      "checksum": "md5:63b7095c05843188dd97c18d416a6a19",
+      "download_url": "https://zenodo.org/api/records/25581338/files/gnn-domain-case-law-v2026.12.23-source.zip/content"
     },
     {
-      "name": "gnn-domain-case-law-v2026.12.16-source.zip",
-      "size_bytes": 6179350,
-      "checksum": "md5:a895255ddeca2ca37c5ce49bb58024da",
-      "download_url": "https://zenodo.org/api/records/25247936/files/gnn-domain-case-law-v2026.12.16-source.zip/content"
+      "name": "gnn-domain-case-law.pdf",
+      "size_bytes": 1965540,
+      "checksum": "md5:fec98d5e79341db9fc7df3892c9b752d",
+      "download_url": "https://zenodo.org/api/records/25581338/files/gnn-domain-case-law.pdf/content"
     }
   ],
   "related_resources": [
@@ -103,17 +103,17 @@
     {
       "type": "source",
       "label": "Reviewed repository revision",
-      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/tree/e3fad8a457f60aef01f1f62c5c425dedb3f45003"
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/tree/89277bc7c6861f84ab7b1ab65bff0184d67af3f6"
     }
   ],
-  "checked_at": "2026-12-16T22:20:14Z",
+  "checked_at": "2026-12-23T22:43:28Z",
   "remote_primary_pdf": {
     "name": "gnn-domain-case-law.pdf",
-    "url": "https://zenodo.org/api/records/25247936/files/gnn-domain-case-law.pdf/content",
-    "version": "2026.12.16",
-    "record_id": "25247936",
-    "bytes": 892464,
-    "sha256": "633b56aec6d722451a84f39502cde657316112ce0c30ec0684031aee835aad29"
+    "url": "https://zenodo.org/api/records/25581338/files/gnn-domain-case-law.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25581338",
+    "bytes": 1965540,
+    "sha256": "963ca674d3018534d0fe5887cded305b8c2b61a60bc6cf24b481b5b2aab08cfa"
   },
   "document_title": "Retrieval and temporal validity in a synthetic case-law archive",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -122,6 +122,14 @@
   "related_software": [
     "ActiveInferenceInstitute/gnn-domain-case-law"
   ],
-  "pairing_confidence": "manually_reviewed",
-  "primary_pdf": "gnn-domain-case-law.pdf"
+  "pairing_confidence": "strong",
+  "primary_pdf": "gnn-domain-case-law-2026.12.23.pdf",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-domain-case-law v2026.12.23",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ]
 }

@@ -1,0 +1,7 @@
+Hearable State-Space Music Inference in RxInfer.jl: exact GNN state-space inference, formal guarantees, exact three-seed statistics, and proof-bound MIDI clocks in a continuation program
+
+Hearable State-Space Music Inference in RxInfer.jl reports a six-study continuation of the GNN-MIDI program in which Generalized Notation Notation (GNN) models are compiled into exact categorical chains and executed in Julia 1.13.4 with RxInfer 6.2.0.
+
+Paper: https://danielarifriedman.com/works/Friedman2026HearableStateSpaceMusic279.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-music

@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Transient follow-up and population inference under selective observation"
-description: "The author asks how to schedule a telescope before classification deadlines and how to estimate class prevalence when faint events receive less follow-up. The two schedules tied under tight deadlines. In a separate simulated survey, weighting observe..."
+description: "Selective observation couples what a transient survey chooses to follow with what it can infer afterwards. We ask two paired-simulation questions under a shared evidence discipline: when contingent telescope schedules diverge from rolling schedules u..."
 tags: ["generalized-notation-notation", "active-inference", "reproducibility", "simulation-studies"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2026). *Transient follow-up and population inference under selective observation*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25247907"
-artifact_doi: "10.5281/zenodo.25247908"
+artifact_doi: "10.5281/zenodo.25581070"
 ---
 
 # Transient follow-up and population inference under selective observation
@@ -44,10 +44,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25247907
-- PDF SHA-256: 646f7b984ab0db4c26d9a352f93bb09bf17ada1d4943fe876d1610d4ea5c41cd
-- Pairing confidence: manually_reviewed
-- Last checked: 2026-12-16T22:19:38Z
-- Artifact DOI: 10.5281/zenodo.25247908
+- PDF SHA-256: a32ee923b4b6190e9522e989dd23ca270c1ab51e47ff5977aa1dab9c948234ef
+- Pairing confidence: strong
+- Last checked: 2026-12-23T22:43:28Z
+- Artifact DOI: 10.5281/zenodo.25581070
 
 ## Prerequisites
 

@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 **Publications and Research Outputs in Active Inference, Entomology, Cognitive Security, Bayesian Modeling & Computational Neuroscience**
 
-**273 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
+**295 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-856_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6232--9096-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6232-9096)
@@ -34,9 +34,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 🐜 Entomology · 🧠 Active Inference · 🛡️ Cognitive Security · 🎨 Art & Synergetics · 💻 Computational · 🌍 AII Ecosystem · 🎥 Presentations & Media · 🧬 Genetics & Biomedical · 🔍 Other
 
-**246** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **3** Reports
+**268** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **3** Reports
 
-> **273** works in the table below **·** **272** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
+> **295** works in the table below **·** **294** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
 
 ---
 
@@ -319,6 +319,28 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 275 | 2026 | 🧠 | Paper | Replication design under cohort overlap and selective disclosure | *Zenodo (preprint)* | [10.5281/zenodo.25247846](https://doi.org/10.5281/zenodo.25247846) | [📁](../papers/2026_GNNDomainReplicationDesign/) | Friedman, Daniel Ari |
 | 276 | 2026 | 🧠 | Paper | The value of demand reports and substitution in inventory control | *Zenodo (preprint)* | [10.5281/zenodo.25247895](https://doi.org/10.5281/zenodo.25247895) | [📁](../papers/2026_GNNDomainSupplyChains/) | Friedman, Daniel Ari |
 | 277 | 2026 | 🧠 | Paper | Transfer protection and headway regulation in stochastic transit networks | *Zenodo (preprint)* | [10.5281/zenodo.25247928](https://doi.org/10.5281/zenodo.25247928) | [📁](../papers/2026_GNNDomainTransit/) | Friedman, Daniel Ari |
+| 278 | 2026 | 💻 | Paper | GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29) | *Zenodo* | [10.5281/zenodo.25578806](https://doi.org/10.5281/zenodo.25578806) | [📁](../papers/2026_GNNLife/) | Friedman, Daniel Ari |
+| 279 | 2026 | 💻 | Paper | Hearable State-Space Music Inference in RxInfer.jl: exact GNN state-space inference, formal guarantees, exact three-seed statistics, and proof-bound MIDI clocks in a continuation program | *Zenodo* | [10.5281/zenodo.25579146](https://doi.org/10.5281/zenodo.25579146) | [📁](../papers/2026_HearableStateSpace/) | Friedman, Daniel Ari |
+| 280 | 2026 | 💻 | Paper | Community energy and flexible demand: when do cooperating buildings create a new peak? | *Zenodo* | [10.5281/zenodo.25579646](https://doi.org/10.5281/zenodo.25579646) | [📁](../papers/2026_CommunityEnergyFlexible/) | Friedman, Daniel Ari |
+| 281 | 2026 | 💻 | Paper | Auctions and preference discovery: how many bundle valuations must a market ask for? | *Zenodo* | [10.5281/zenodo.25579822](https://doi.org/10.5281/zenodo.25579822) | [📁](../papers/2026_AuctionsPreferenceDiscovery/) | Friedman, Daniel Ari |
+| 282 | 2026 | 💻 | Paper | The city as coupled infrastructure: when should the bus fleet and the grid plan together? | *Zenodo* | [10.5281/zenodo.25579912](https://doi.org/10.5281/zenodo.25579912) | [📁](../papers/2026_CityAsCoupled/) | Friedman, Daniel Ari |
+| 283 | 2026 | 💻 | Paper | Distributed consensus under delay: what can a local observer know about agreement? | *Zenodo* | [10.5281/zenodo.25579914](https://doi.org/10.5281/zenodo.25579914) | [📁](../papers/2026_DistributedConsensusUnder/) | Friedman, Daniel Ari |
+| 284 | 2026 | 💻 | Paper | Cumulative culture and technology: which social learning rules preserve an invention? | *Zenodo* | [10.5281/zenodo.25579916](https://doi.org/10.5281/zenodo.25579916) | [📁](../papers/2026_CumulativeCultureTechnology/) | Friedman, Daniel Ari |
+| 285 | 2026 | 💻 | Paper | Fisheries and changing ecosystems: when should a manager buy a better survey? | *Zenodo* | [10.5281/zenodo.25579918](https://doi.org/10.5281/zenodo.25579918) | [📁](../papers/2026_FisheriesChangingEcosystems/) | Friedman, Daniel Ari |
+| 286 | 2026 | 💻 | Paper | Ancient inscriptions and damaged texts: which missing mark would resolve an attribution? | *Zenodo* | [10.5281/zenodo.25579981](https://doi.org/10.5281/zenodo.25579981) | [📁](../papers/2026_AncientInscriptionsDamaged/) | Friedman, Daniel Ari |
+| 287 | 2026 | 💻 | Paper | Irrigation commons and water rights: what keeps downstream users in a shared system? | *Zenodo* | [10.5281/zenodo.25580006](https://doi.org/10.5281/zenodo.25580006) | [📁](../papers/2026_IrrigationCommonsWater/) | Friedman, Daniel Ari |
+| 288 | 2026 | 💻 | Paper | Grounded language and conversational repair: when is a question better than a guess? | *Zenodo* | [10.5281/zenodo.25580010](https://doi.org/10.5281/zenodo.25580010) | [📁](../papers/2026_GroundedLanguageConversational/) | Friedman, Daniel Ari |
+| 289 | 2026 | 💻 | Paper | Open-source maintenance networks: which review prevents a queue from stalling? | *Zenodo* | [10.5281/zenodo.25580016](https://doi.org/10.5281/zenodo.25580016) | [📁](../papers/2026_OpenSourceMaintenance/) | Friedman, Daniel Ari |
+| 290 | 2026 | 💻 | Paper | Team sport and collective anticipation: can local views explain a team's next pass? | *Zenodo* | [10.5281/zenodo.25580184](https://doi.org/10.5281/zenodo.25580184) | [📁](../papers/2026_TeamSportCollective/) | Friedman, Daniel Ari |
+| 291 | 2026 | 💻 | Paper | Weather and adaptive observation: where would one more measurement help most? | *Zenodo* | [10.5281/zenodo.25579884](https://doi.org/10.5281/zenodo.25579884) | [📁](../papers/2026_WeatherAdaptiveObservation/) | Friedman, Daniel Ari |
+| 292 | 2026 | 💻 | Paper | Manufacturing and quality control: where is an inspection worth the delay? | *Zenodo* | [10.5281/zenodo.25580538](https://doi.org/10.5281/zenodo.25580538) | [📁](../papers/2026_ManufacturingQualityControl/) | Friedman, Daniel Ari |
+| 293 | 2026 | 💻 | Paper | Collaborative maps and spatial memory: which part of a map needs another observation? | *Zenodo* | [10.5281/zenodo.25580543](https://doi.org/10.5281/zenodo.25580543) | [📁](../papers/2026_CollaborativeMapsSpatial/) | Friedman, Daniel Ari |
+| 294 | 2026 | 💻 | Paper | Migration and community science: did the birds move, or did the observers? | *Zenodo* | [10.5281/zenodo.25580545](https://doi.org/10.5281/zenodo.25580545) | [📁](../papers/2026_MigrationCommunityScience/) | Friedman, Daniel Ari |
+| 295 | 2026 | 💻 | Paper | Motor learning and tool use: did the tool change, or did the movement drift? | *Zenodo* | [10.5281/zenodo.25580562](https://doi.org/10.5281/zenodo.25580562) | [📁](../papers/2026_MotorLearningTool/) | Friedman, Daniel Ari |
+| 296 | 2026 | 💻 | Paper | Tutoring and curriculum design: should a tutor teach, test or wait? | *Zenodo* | [10.5281/zenodo.25580568](https://doi.org/10.5281/zenodo.25580568) | [📁](../papers/2026_TutoringCurriculumDesign/) | Friedman, Daniel Ari |
+| 297 | 2026 | 💻 | Paper | Visual search and scene construction: which glance reveals the structure of a scene? | *Zenodo* | [10.5281/zenodo.25580572](https://doi.org/10.5281/zenodo.25580572) | [📁](../papers/2026_VisualSearchScene/) | Friedman, Daniel Ari |
+| 298 | 2026 | 💻 | Paper | Warehouse fleet coordination: which local signal prevents congestion? | *Zenodo* | [10.5281/zenodo.25580578](https://doi.org/10.5281/zenodo.25580578) | [📁](../papers/2026_WarehouseFleetCoordination/) | Friedman, Daniel Ari |
+| 299 | 2026 | 💻 | Paper | Participatory budgeting: whose priorities remain uncertain after the vote? | *Zenodo* | [10.5281/zenodo.25581001](https://doi.org/10.5281/zenodo.25581001) | [📁](../papers/2026_ParticipatoryBudgeting/) | Friedman, Daniel Ari |
 ---
 
 ## Domain Index

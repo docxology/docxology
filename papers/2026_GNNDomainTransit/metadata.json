@@ -1,12 +1,12 @@
 {
   "title": "Transfer protection and headway regulation in stochastic transit networks",
-  "version": "2026.12.16",
+  "version": "2026.12.23",
   "doi_url": "https://doi.org/10.5281/zenodo.25247928",
-  "zenodo_record": "https://zenodo.org/records/25247929",
-  "record_id": "25247929",
-  "artifact_doi": "10.5281/zenodo.25247929",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247929",
-  "publication_date": "2026-12-16",
+  "zenodo_record": "https://zenodo.org/records/25581855",
+  "record_id": "25581855",
+  "artifact_doi": "10.5281/zenodo.25581855",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25581855",
+  "publication_date": "2026-12-23",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -21,7 +21,7 @@
   ],
   "description": "Simulated bus services show how protecting transfers and keeping departures evenly spaced affect total passenger time.",
   "abstract": "The interchange model asks whether a forecast about the next bus helps a dispatcher decide when to wait for transferring riders. A second model compares holding buses to a timetable with keeping a regular gap between departures. Under stress the transfer forecast saved time on average despite frequent ties. More regular departures increased total passenger time on the simulated corridor.",
-  "pages": 28,
+  "pages": 38,
   "methods": [
     {
       "name": "Transfer protection",
@@ -60,7 +60,7 @@
     "simulation studies"
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-domain-transit",
-  "pdf_sha256": "0c6639e15cc427f49ff12e06ca6766b833a37abbcb1487245b62994745ac940a",
+  "pdf_sha256": "f2803c57fe099b17d840ddf5bcfc7b54393a211e26ed69637c78722b64762f1f",
   "license": "Apache-2.0",
   "summary_provenance": {
     "source": "full_text.md",
@@ -82,16 +82,16 @@
   },
   "files": [
     {
-      "name": "gnn-domain-transit.pdf",
-      "size_bytes": 875892,
-      "checksum": "md5:e0fc71bd4c8924e22a61853251370994",
-      "download_url": "https://zenodo.org/api/records/25247929/files/gnn-domain-transit.pdf/content"
+      "name": "gnn-domain-transit-v2026.12.23-source.zip",
+      "size_bytes": 21553133,
+      "checksum": "md5:96313bcfce61db1beff395f91ddc4f88",
+      "download_url": "https://zenodo.org/api/records/25581855/files/gnn-domain-transit-v2026.12.23-source.zip/content"
     },
     {
-      "name": "gnn-domain-transit-v2026.12.16-source.zip",
-      "size_bytes": 6700825,
-      "checksum": "md5:63616048623bbadb78f6286f7c9c208d",
-      "download_url": "https://zenodo.org/api/records/25247929/files/gnn-domain-transit-v2026.12.16-source.zip/content"
+      "name": "gnn-domain-transit.pdf",
+      "size_bytes": 2131594,
+      "checksum": "md5:cbd195ff93be4dc000bd405f195c5d14",
+      "download_url": "https://zenodo.org/api/records/25581855/files/gnn-domain-transit.pdf/content"
     }
   ],
   "related_resources": [
@@ -103,17 +103,17 @@
     {
       "type": "source",
       "label": "Reviewed repository revision",
-      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit/tree/6a69456680f5e0d57e19bf5adbe032735a0c87de"
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit/tree/8566e852c297b1927fd59eeaff8f4c5f22d684f3"
     }
   ],
-  "checked_at": "2026-12-16T22:22:01Z",
+  "checked_at": "2026-12-23T22:43:28Z",
   "remote_primary_pdf": {
     "name": "gnn-domain-transit.pdf",
-    "url": "https://zenodo.org/api/records/25247929/files/gnn-domain-transit.pdf/content",
-    "version": "2026.12.16",
-    "record_id": "25247929",
-    "bytes": 875892,
-    "sha256": "0c6639e15cc427f49ff12e06ca6766b833a37abbcb1487245b62994745ac940a"
+    "url": "https://zenodo.org/api/records/25581855/files/gnn-domain-transit.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25581855",
+    "bytes": 2131594,
+    "sha256": "f2803c57fe099b17d840ddf5bcfc7b54393a211e26ed69637c78722b64762f1f"
   },
   "document_title": "Transfer protection and headway regulation in stochastic transit networks",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -122,6 +122,14 @@
   "related_software": [
     "ActiveInferenceInstitute/gnn-domain-transit"
   ],
-  "pairing_confidence": "manually_reviewed",
-  "primary_pdf": "gnn-domain-transit.pdf"
+  "pairing_confidence": "strong",
+  "primary_pdf": "gnn-domain-transit-2026.12.23.pdf",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-domain-transit v2026.12.23",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ]
 }

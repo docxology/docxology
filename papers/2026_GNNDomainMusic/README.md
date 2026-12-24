@@ -10,7 +10,15 @@
 
 ## Abstract
 
-> The first model compares beat forecasts that measure the age of a report from when it was sent or when it arrived. The second compares long and short memories for pitches after an unannounced key change. Accounting for transmission delay reduced timing error, and discounting older pitch evidence improved key identification, especially with cleaner notes.
+> Musical ensembles must infer a shared beat and tonal center from observations that arrive late, drop out, or become obsolete after an abrupt change. We asked whether dating a cue by its emission beat rather than its arrival beat improves next-beat tempo forecasts under delay, cue loss, and tempo shock, and whether discounting older pitch-class evidence improves tonal-center inference after an unannounced modulation. An earlier closed-loop control asked when role cues improve leadership estimates without improving timing forecasts.
+>
+> All analyses use seeded synthetic worlds; no human performance data are analyzed. In the original development control with ten seeds per ensemble size, a switching filter assigned higher probability to the simulated leader when cues were visible (0.772 versus 0.536 in duets; 0.702 versus 0.364 in quartets) but did not reliably reduce next-onset error. In two preregistered studies with 512 fresh paired worlds each, the primary stress estimates favored emission-dated cue weighting for tempo forecasting (mean gain 0.7376 ms of next-beat period error, paired SE 0.02539; 470 wins, 42 losses, 0 ties) and leaky tonal evidence for harmonic inference (gain 0.1003 of chord events, paired SE 0.008685; 351 wins, 19 ties, 142 losses). Independent validation on another 512 fresh labels per study reproduced the directions (stress gains 0.6524 ms, SE 0.02364; and 0.09489, SE 0.009469). In a 128-world held-out closed-loop comparison, emission-dated control changed mean spread by only −0.01579 ms (paired SE 0.01222; 65 favorable, 49 adverse, 14 ties) and did not shorten recovery.
+>
+> The evidence is limited to the specified simulators, metrics, and parameter ranges. The advantages are conditional; role probabilities are not causal leadership estimates, and neither study tests human performers. A performance experiment that varies emission and receipt timing independently, and a listening study that separates true modulations from brief chromatic excursions, would provide the needed tests.
+>
+> This preprint reports controlled synthetic experiments. The supplementary sensitivity analyses reuse existing labels and are exploratory. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results.
+>
+> Source repository: https://github.com/ActiveInferenceInstitute/gnn-domain-music · Release v2026.12.23.1 (https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.23.1) · Zenodo record 25580694 (https://zenodo.org/records/25580694).
 
 ## Keywords
 
@@ -33,13 +41,15 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - GitHub repository: [ActiveInferenceInstitute/gnn-domain-music](https://github.com/ActiveInferenceInstitute/gnn-domain-music)
+- GitHub release: [v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.23.1)
 - DOI: [10.5281/zenodo.25247866](https://doi.org/10.5281/zenodo.25247866)
-- Artifact DOI: [10.5281/zenodo.25247867](https://doi.org/10.5281/zenodo.25247867)
-- Zenodo record: [https://zenodo.org/records/25247867](https://zenodo.org/records/25247867)
-- Verified local copy of the current edition: [gnn-domain-music.pdf](gnn-domain-music.pdf)
-- Current PDF (Zenodo, version 2026.12.16): [gnn-domain-music.pdf](https://zenodo.org/api/records/25247867/files/gnn-domain-music.pdf/content)
+- Artifact DOI: [10.5281/zenodo.25580694](https://doi.org/10.5281/zenodo.25580694)
+- Zenodo record: [https://zenodo.org/records/25580694](https://zenodo.org/records/25580694)
+- Verified local copy of the current edition: [gnn-domain-music-2026.12.23.1.pdf](gnn-domain-music-2026.12.23.1.pdf)
+- Historical local PDF: [gnn-domain-music.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_GNNDomainMusic/gnn-domain-music.pdf)
+- Current PDF (Zenodo, version 2026.12.23.1): [gnn-domain-music.pdf](https://zenodo.org/api/records/25580694/files/gnn-domain-music.pdf/content)
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
-- PDF SHA-256: 4821b7720c2c4c06060951c33a78966d24757e3416df9c3c7a9b3d12dccd4487
+- PDF SHA-256: 6cdcf70be9f2c39491d40810ba964a9b13b1258af084afdfc1224b5f36e7bede
 
 ## Citation
 

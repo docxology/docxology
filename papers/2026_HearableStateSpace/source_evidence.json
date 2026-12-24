@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "continuation-manuscript.pdf",
+    "url": "https://zenodo.org/api/records/25579147/files/continuation-manuscript.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25579147",
+    "bytes": 3568738,
+    "sha256": "b9fc0c6a34ba54301e6eb022b62194e01df773aab061bd5c23d34081d27722fa",
+    "concept_doi": "10.5281/zenodo.25579146",
+    "artifact_doi": "10.5281/zenodo.25579147",
+    "md5": "3a06826e4ae73d0211b7574d6f23e9ad",
+    "pages": 42,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at continuation-manuscript.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "dd954cbcfb801a483aaeac4514c09ac8fb761aab6769fb3fea0b2f54f0e423b2",
+    "source_pdf_sha256": "b9fc0c6a34ba54301e6eb022b62194e01df773aab061bd5c23d34081d27722fa",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25579147",
+    "record_id": "25579147",
+    "doi": "10.5281/zenodo.25579147",
+    "conceptdoi": "10.5281/zenodo.25579146",
+    "title": "Hearable State-Space Music Inference in RxInfer.jl: exact GNN state-space inference, formal guarantees, exact three-seed statistics, and proof-bound MIDI clocks in a continuation program",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "continuation-manuscript.pdf",
+        "size": 3568738,
+        "checksum": "md5:3a06826e4ae73d0211b7574d6f23e9ad"
+      },
+      {
+        "key": "continuation-manuscript.html",
+        "size": 4430648,
+        "checksum": "md5:b38c51e204508742069f8f7b099323bd"
+      },
+      {
+        "key": "RELEASE-ASSETS.sha256",
+        "size": 3029,
+        "checksum": "md5:16165f5afbfdbbe6b87b3866dc30a696"
+      },
+      {
+        "key": "MANIFEST.json",
+        "size": 51983,
+        "checksum": "md5:3dae3f1e3b632125f6f8685e198d6eba"
+      },
+      {
+        "key": "gnn-domain-music-followup-program.zip",
+        "size": 80720334,
+        "checksum": "md5:199d7263fe0aa0b69e3ed9abbdebb24b"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

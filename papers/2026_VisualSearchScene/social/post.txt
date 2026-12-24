@@ -1,0 +1,7 @@
+Visual search and scene construction: which glance reveals the structure of a scene?
+
+This study addresses Which glance reveals the structure of a scene? within the Active Inference Institute GNN program, field: Perception.
+
+Paper: https://danielarifriedman.com/works/Friedman2026VisualSearchSceneConstruction297.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-vision

@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-23T22:58:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-inscriptions",
+    "full_text": "https://danielarifriedman.com/papers/2026_AncientInscriptionsDamaged/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_AncientInscriptionsDamaged",
+    "pdf": "https://zenodo.org/api/records/25579982/files/gnn-domain-inscriptions.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-domain-inscriptions.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026AncientInscriptionsDamagedTexts286.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_AncientInscriptionsDamaged/images/cover.webp",
+      "papers/2026_AncientInscriptionsDamaged/images/highlight-1.webp",
+      "papers/2026_AncientInscriptionsDamaged/images/highlight-2.webp",
+      "papers/2026_AncientInscriptionsDamaged/images/highlight-3.webp",
+      "papers/2026_AncientInscriptionsDamaged/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?",
+      "caption": "Cover page",
+      "path": "papers/2026_AncientInscriptionsDamaged/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_AncientInscriptionsDamaged/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2026_AncientInscriptionsDamaged/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?, page 3",
+        "caption": "Highlight figure · page 3",
+        "path": "papers/2026_AncientInscriptionsDamaged/images/highlight-3.webp",
+        "source_page": 3
+      },
+      {
+        "alt": "Figure from Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?, page 5",
+        "caption": "Highlight figure · page 5",
+        "path": "papers/2026_AncientInscriptionsDamaged/images/highlight-4.webp",
+        "source_page": 5
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_AncientInscriptionsDamaged/images/cover.webp": "Cover page of Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?",
+      "papers/2026_AncientInscriptionsDamaged/images/highlight-1.webp": "Figure from Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?, page 1",
+      "papers/2026_AncientInscriptionsDamaged/images/highlight-2.webp": "Figure from Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?, page 2",
+      "papers/2026_AncientInscriptionsDamaged/images/highlight-3.webp": "Figure from Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?, page 3",
+      "papers/2026_AncientInscriptionsDamaged/images/highlight-4.webp": "Figure from Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?, page 5"
+    },
+    "hashtags": [
+      "#Computational",
+      "#GeneralizedNotationNotation",
+      "#ActiveInference",
+      "#Reproducibility"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Ancient%20inscriptions%20and%20damaged%20texts%3A%20which%20missing%20mark%20would%20resolve%20an%20attribution%3F%0A%0AThis%20study%20addresses%20Which%20missing%20mark%20would%20resolve%20an%20attribution%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AncientInscriptionsDamagedTexts286.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AncientInscriptionsDamagedTexts286.html",
+      "x": "https://twitter.com/intent/tweet?text=Ancient%20inscriptions%20and%20damaged%20texts%3A%20which%20missing%20mark%20would%20resolve%20an%20attribution%3F%0A%0AThis%20study%20addresses%20Which%20missing%20mark%20would%20resolve%20an%20attribution%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026AncientInscriptionsDamagedTexts286.html"
+    },
+    "platforms": {
+      "bluesky": "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?\n\nThis study addresses Which missing mark would resolve an attribution?\n\nhttps://danielarifriedman.com/works/Friedman2026AncientInscriptionsDamagedTexts286.html",
+      "linkedin": "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?\n\nThis study addresses Which missing mark would resolve an attribution? within the Active Inference Institute GNN program, field: Humanities.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AncientInscriptionsDamagedTexts286.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-inscriptions\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+      "mastodon": "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?\n\nThis study addresses Which missing mark would resolve an attribution? within the Active Inference Institute GNN program, field: Humanities.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AncientInscriptionsDamagedTexts286.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-inscriptions\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+      "x": "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?\n\nThis study addresses Which missing mark would resolve an attribution?\n\nhttps://danielarifriedman.com/works/Friedman2026AncientInscriptionsDamagedTexts286.html"
+    },
+    "post": "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?\n\nThis study addresses Which missing mark would resolve an attribution? within the Active Inference Institute GNN program, field: Humanities.\n\nPaper: https://danielarifriedman.com/works/Friedman2026AncientInscriptionsDamagedTexts286.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-inscriptions",
+    "short_post": "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?\n\nThis study addresses Which missing mark would resolve an attribution?\n\nhttps://danielarifriedman.com/works/Friedman2026AncientInscriptionsDamagedTexts286.html",
+    "summary": "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution? This study addresses Which missing mark would resolve an attribution? within the Active Inference Institute GNN program, field: Humanities."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies",
+      "humanities",
+      "paired simulation",
+      "evidence registry"
+    ],
+    "methods": [],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-domain-inscriptions"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026AncientInscriptionsDamagedTexts286",
+    "doi": "10.5281/zenodo.25579981",
+    "doi_url": "https://doi.org/10.5281/zenodo.25579981",
+    "domain_name": "Computational",
+    "num": 286,
+    "title": "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

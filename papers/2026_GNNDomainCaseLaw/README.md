@@ -10,7 +10,11 @@
 
 ## Abstract
 
-> The study compares search strategies under a fixed reading budget and then tests two ways to identify the operative rule at a historical cutoff. Clues from earlier readings helped search under ambiguous vocabulary. Following the visible sequence of effective changes reduced error under stress, but removing reporting delays while withholding some updates favored the most recent publication.
+> Context. Legal and archival retrieval systems must respect what a reader could have known at a query date: later citations, text revisions and notices of legal effect cannot shape a historical answer. We ask when an adaptive reader profits from clues released by opened documents, and when a time-aware supersession graph recovers the operative rule more reliably than recency. Approach and design. We built a synthetic case-law archive of authored opinions, citations, issue families and effective-date notices, pairing policies within generated worlds. An initial archive control compared adaptive, fixed and historical BM25 purchasing over 64 development and 128 held-out worlds under a seven-credit budget. A preregistered replication then evaluated two studies over 512 fresh paired worlds per study: clue-guided replanning against term ranking for time-locked retrieval, and effective supersession against latest publication when publication, effectiveness and notice release are separate clocks. Findings. Under stress, clue-guided replanning gained 1.465 net fictional citation credits per query (paired SE 0.1439), rising to 2.361 (SE 0.1402) when clue accuracy was restored; restoring accuracy changed the gain by 0.8965 (SE 0.08403). In the validity study the policies tied at 0 across all 512 mechanism worlds, but under stress the supersession graph reduced penalized retrieval error by 0.1523 (SE 0.06377); removing effective-date lag while notices remained withheld reversed the comparison, changing the gain by −1.664 (SE 0.0566). In the earlier archive control, adaptive purchase exceeded historical BM25 by 3.602 credits per query (paired SE 0.535) and improved 85 of 128 held-out worlds. Matched leakage tests showed that filtering candidates alone does not restore historical ranking: future in-degree raised starter recall from 20.8% to 45.8% for delayed or retrospective edges and 58.3% with target edges, while same-day side documents changed the first BM25 choice in 2 of 52 perturbations. Scope. All estimates are Monte Carlo summaries from specified synthetic simulators with authored labels; they establish conditional mechanisms, not legal authority or real-world performance. Outlook. The paired design and formal boundary results yield falsifiable tests for empirical archives that record publication, effect and notice separately.
+>
+> This preprint reports controlled synthetic experiments. The supplementary sensitivity analyses reuse existing labels and are exploratory. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results.
+>
+> Source repository: https://github.com/ActiveInferenceInstitute/gnn-domain-case-law · Release v2026.12.23 (https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/releases/tag/v2026.12.23) · Zenodo record 25581338 (https://zenodo.org/records/25581338).
 
 ## Keywords
 
@@ -33,13 +37,15 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - GitHub repository: [ActiveInferenceInstitute/gnn-domain-case-law](https://github.com/ActiveInferenceInstitute/gnn-domain-case-law)
+- GitHub release: [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/releases/tag/v2026.12.23)
 - DOI: [10.5281/zenodo.25247935](https://doi.org/10.5281/zenodo.25247935)
-- Artifact DOI: [10.5281/zenodo.25247936](https://doi.org/10.5281/zenodo.25247936)
-- Zenodo record: [https://zenodo.org/records/25247936](https://zenodo.org/records/25247936)
-- Verified local copy of the current edition: [gnn-domain-case-law.pdf](gnn-domain-case-law.pdf)
-- Current PDF (Zenodo, version 2026.12.16): [gnn-domain-case-law.pdf](https://zenodo.org/api/records/25247936/files/gnn-domain-case-law.pdf/content)
+- Artifact DOI: [10.5281/zenodo.25581338](https://doi.org/10.5281/zenodo.25581338)
+- Zenodo record: [https://zenodo.org/records/25581338](https://zenodo.org/records/25581338)
+- Verified local copy of the current edition: [gnn-domain-case-law-2026.12.23.pdf](gnn-domain-case-law-2026.12.23.pdf)
+- Historical local PDF: [gnn-domain-case-law.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_GNNDomainCaseLaw/gnn-domain-case-law.pdf)
+- Current PDF (Zenodo, version 2026.12.23): [gnn-domain-case-law.pdf](https://zenodo.org/api/records/25581338/files/gnn-domain-case-law.pdf/content)
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
-- PDF SHA-256: 633b56aec6d722451a84f39502cde657316112ce0c30ec0684031aee835aad29
+- PDF SHA-256: 963ca674d3018534d0fe5887cded305b8c2b61a60bc6cf24b481b5b2aab08cfa
 
 ## Citation
 

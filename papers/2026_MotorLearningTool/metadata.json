@@ -1,0 +1,100 @@
+{
+  "title": "Motor learning and tool use: did the tool change, or did the movement drift?",
+  "version": "2026.12.23",
+  "doi": "10.5281/zenodo.25580562",
+  "doi_url": "https://doi.org/10.5281/zenodo.25580562",
+  "zenodo_record": "https://zenodo.org/records/25580563",
+  "record_id": "25580563",
+  "publication_date": "2026-12-23",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Context. Motor learning and tool use: did the tool change, or did the movement drift? This study addresses Did the tool change, or did the movement drift? within the Active Inference Institute GNN program, field: Embodiment.",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies",
+    "embodiment",
+    "paired simulation",
+    "evidence registry"
+  ],
+  "files": [
+    {
+      "name": "gnn-domain-motor-v2026.12.23-source.zip",
+      "size_bytes": 1418316,
+      "checksum": "md5:202df0cecd17a359534f85a63f34d7e9",
+      "download_url": "https://zenodo.org/api/records/25580563/files/gnn-domain-motor-v2026.12.23-source.zip/content"
+    },
+    {
+      "name": "gnn-domain-motor.pdf",
+      "size_bytes": 549090,
+      "checksum": "md5:1af5e41b1b5e4e389853f56e5d1eb908",
+      "download_url": "https://zenodo.org/api/records/25580563/files/gnn-domain-motor.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-motor"
+    },
+    {
+      "type": "release",
+      "label": "Release v2026.12.23",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-motor/releases/tag/v2026.12.23"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-motor",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-motor/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-domain-motor v2026.12.23",
+  "pdf_sha256": "fd179daa440cba2d5dad5db6c4c5a87810727ac75fd2bdd73922adc8a650c7f4",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-23T22:43:40Z",
+  "artifact_doi": "10.5281/zenodo.25580563",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25580563",
+  "primary_pdf": "gnn-domain-motor.pdf",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-motor.pdf",
+    "url": "https://zenodo.org/api/records/25580563/files/gnn-domain-motor.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580563",
+    "bytes": 549090,
+    "sha256": "fd179daa440cba2d5dad5db6c4c5a87810727ac75fd2bdd73922adc8a650c7f4"
+  },
+  "pages": 12,
+  "abstract": "Context. Motor learning and tool use: did the tool change, or did the movement drift? This study addresses Did the tool change, or did the movement drift? within the Active Inference Institute GNN program, field: Embodiment. Approach. - 24 synthetic participants (16 development, 8 held-out by participant ID), 60 trials each, 4-trial alternating cue A/B blocks: baseline trials 1–8 (0°), perturbation trials 9–45 (+30° cue A / −25° cue B), washout trials 46–60 (0°). Population two-rate parameters [a_fast, b_fast, a_slow, b_slow] = [0.65, 0.35, 0.95, 0.08] ; deterministic per-participant heterogeneity ±0.05 fast / ±0.02 slow; noise sd 1.2°. - Models compared, each fit by deterministic grid search on development participants only: - two_rate_state_space : single context-agnostic fast/slow adaptation. - contextual_learner : separate two-rate states per cue A/B. - Scoring: held-out trial MSE, context-switch trial MSE, first-washout aftereffect error, washout MAE, and half-recovery trial error. - Known single-context 30° step recovery curve with preregistered criterion: |first washout error| ≥ 5° and half-recovery ≤ 10 trials; both model classes independently reproduce the reference recurrence. - Active calibration simulation on held-out participants with budget 3 aim reports each: no_calibration , fixed_schedule (trials 16/26/36), active_large_error ( |predicted error| ≥ 10°, 4-trial cooldown). - 7 tests, 5 evidence files (protocol, trial data, results, analysis, report), deterministic replay manifest. Findings. - Gate passes: participant split disjoint; known recovery curve reproduced (max abs diff 0.0 for both models; first washout −20.358°, half-recovery 1 trial); preregistered recovery criterion met; contextual grid fit recovers exact population parameters [0.65, 0.35, 0.95, 0.08] ; mechanism distinction rule passes; calibration budget respected; fixed schedule beats no calibration. - Held-out model comparison: - two_rate_state_space : fitted [0.5, 0.25, 0.98, 0.04] , held-out MSE 197.702 , switch-trial MSE 333.021 , aftereffect error 19.823°, washout MAE 6.925°, half-life error 8.625 trials. - contextual_learner : fitted [0.65, 0.35, 0.95, 0.08] , held-out MSE 11.660 , switch-trial MSE 12.037 , aftereffect error 4.388°, washout MAE 3.073°, half-life error 0.125 trials. - Calibration simulation (held-out, budget 3): no calibration MSE 13.294 (0 reports); fixed schedule 10.905 (3 reports); active large-error rule 12.496 (mean 2.88 reports, max 3). In this fixture fixed-schedule calibration beats the threshold-triggered active rule. - Full tables: evidence/report.md ( evidence/report.md ), analysis.json ( evidence/analysis.json ). Scope. Synthetic 60-trial rotation sequences, synthetic participant heterogeneity and synthetic aim reports; no human cursor, aim-report or aftereffect records were downloaded . The contextual model reproduces the synthetic generator and strongly outperforms the single-context two-rate baseline under this criterion, but empirical mechanism interpretation Remains out of scope outside this synthetic benchmark. See docs/review.md ( docs/review.md ). Outlook. The verified pilot and manuscript provide a reproducible baseline for follow-up analyses under the stated gate and release boundary. See [@fig:design] , [@fig:results] , [@fig:sensitivity] and [@fig:checks] .",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "venue": "Zenodo (preprint)",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-motor"
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_MotorLearningTool/full_text.md"
+    ],
+    "completed_at": "2026-12-23"
+  }
+}

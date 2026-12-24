@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-warehouse.pdf",
+    "url": "https://zenodo.org/api/records/25580579/files/gnn-domain-warehouse.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580579",
+    "bytes": 525054,
+    "sha256": "777ac5c7dac351336eb8fe1e2ce3003c8ff86d5764cc085499724f984123ff71",
+    "concept_doi": "10.5281/zenodo.25580578",
+    "artifact_doi": "10.5281/zenodo.25580579",
+    "md5": "a79305da28d1545d54f54a50639cf915",
+    "pages": 12,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-warehouse.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "d41f2346539f48c233d3f6d9a08dfe23bbaae3a83c0aa16869d68cb7ca29078c",
+    "source_pdf_sha256": "777ac5c7dac351336eb8fe1e2ce3003c8ff86d5764cc085499724f984123ff71",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25580579",
+    "record_id": "25580579",
+    "doi": "10.5281/zenodo.25580579",
+    "conceptdoi": "10.5281/zenodo.25580578",
+    "title": "Warehouse fleet coordination: which local signal prevents congestion?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-warehouse-v2026.12.23-source.zip",
+        "size": 1269629,
+        "checksum": "md5:48a300ef6ae8ee6007cfdf965ae98a92"
+      },
+      {
+        "key": "gnn-domain-warehouse.pdf",
+        "size": 525054,
+        "checksum": "md5:a79305da28d1545d54f54a50639cf915"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

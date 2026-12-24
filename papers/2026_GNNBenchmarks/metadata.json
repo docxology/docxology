@@ -1,12 +1,12 @@
 {
   "title": "Independent checks for generative models under changing observation laws",
-  "version": "2026.12.16",
+  "version": "2026.12.23",
   "doi_url": "https://doi.org/10.5281/zenodo.25247819",
-  "zenodo_record": "https://zenodo.org/records/25247820",
-  "record_id": "25247820",
-  "artifact_doi": "10.5281/zenodo.25247820",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247820",
-  "publication_date": "2026-12-16",
+  "zenodo_record": "https://zenodo.org/records/25580284",
+  "record_id": "25580284",
+  "artifact_doi": "10.5281/zenodo.25580284",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25580284",
+  "publication_date": "2026-12-23",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -21,7 +21,7 @@
   ],
   "description": "An independent benchmark reconstructs scores in twenty simulation studies and tests how a change in the reliability of report labels affects predictions.",
   "abstract": "The benchmark recalculates paired scores and checks whether equal scores hide different recorded outputs. In a separate experiment, a flag tells the reader whether the second of two reports might copy the first. When flag errors and missing reports changed, a reader using the original calibration scored worse on average than one that ignored the flag. The analysis distinguishes arithmetic checks from checks on what a policy could observe.",
-  "pages": 22,
+  "pages": 33,
   "methods": [
     {
       "name": "Score reconstruction",
@@ -60,7 +60,7 @@
     "simulation studies"
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-benchmarks",
-  "pdf_sha256": "e27de5c9adc787ab4a8fedd57ef547515d2df232ca5860a680f60c27e9cde4bf",
+  "pdf_sha256": "80bd73dca9c99fc71ecdf8c269adb53dd5a36cef6ac072ad748a52abaa66c7f0",
   "license": "Apache-2.0",
   "summary_provenance": {
     "source": "full_text.md",
@@ -83,15 +83,15 @@
   "files": [
     {
       "name": "gnn-benchmarks.pdf",
-      "size_bytes": 723156,
-      "checksum": "md5:e1a7252c6a6db0b3aea3c6f1304bc99b",
-      "download_url": "https://zenodo.org/api/records/25247820/files/gnn-benchmarks.pdf/content"
+      "size_bytes": 1594958,
+      "checksum": "md5:aaff66461b291f060d828ea16e4e91c8",
+      "download_url": "https://zenodo.org/api/records/25580284/files/gnn-benchmarks.pdf/content"
     },
     {
-      "name": "gnn-benchmarks-v2026.12.16-source.zip",
-      "size_bytes": 4374933,
-      "checksum": "md5:c3fb5bc50ba9cff5e61a5a5d708c12e5",
-      "download_url": "https://zenodo.org/api/records/25247820/files/gnn-benchmarks-v2026.12.16-source.zip/content"
+      "name": "gnn-benchmarks-v2026.12.23-source.zip",
+      "size_bytes": 15203415,
+      "checksum": "md5:5e5151a7505b81932240fcf4683719fb",
+      "download_url": "https://zenodo.org/api/records/25580284/files/gnn-benchmarks-v2026.12.23-source.zip/content"
     }
   ],
   "related_resources": [
@@ -103,17 +103,17 @@
     {
       "type": "source",
       "label": "Reviewed repository revision",
-      "url": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks/tree/26f8bb40d2a059611db8b92dd216b9a39875fc8e"
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks/tree/efce007bf354bb5de338f985457ff66e80effeed"
     }
   ],
-  "checked_at": "2026-12-16T22:19:08Z",
+  "checked_at": "2026-12-23T22:43:27Z",
   "remote_primary_pdf": {
     "name": "gnn-benchmarks.pdf",
-    "url": "https://zenodo.org/api/records/25247820/files/gnn-benchmarks.pdf/content",
-    "version": "2026.12.16",
-    "record_id": "25247820",
-    "bytes": 723156,
-    "sha256": "e27de5c9adc787ab4a8fedd57ef547515d2df232ca5860a680f60c27e9cde4bf"
+    "url": "https://zenodo.org/api/records/25580284/files/gnn-benchmarks.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580284",
+    "bytes": 1594958,
+    "sha256": "80bd73dca9c99fc71ecdf8c269adb53dd5a36cef6ac072ad748a52abaa66c7f0"
   },
   "document_title": "Independent checks for generative models under changing observation laws",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -122,6 +122,14 @@
   "related_software": [
     "ActiveInferenceInstitute/gnn-benchmarks"
   ],
-  "pairing_confidence": "manually_reviewed",
-  "primary_pdf": "gnn-benchmarks.pdf"
+  "pairing_confidence": "strong",
+  "primary_pdf": "gnn-benchmarks-2026.12.23.pdf",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-benchmarks v2026.12.23",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ]
 }

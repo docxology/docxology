@@ -1,12 +1,12 @@
 {
   "title": "The value of demand reports and substitution in inventory control",
-  "version": "2026.12.16",
+  "version": "2026.12.23",
   "doi_url": "https://doi.org/10.5281/zenodo.25247895",
-  "zenodo_record": "https://zenodo.org/records/25247896",
-  "record_id": "25247896",
-  "artifact_doi": "10.5281/zenodo.25247896",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247896",
-  "publication_date": "2026-12-16",
+  "zenodo_record": "https://zenodo.org/records/25581784",
+  "record_id": "25581784",
+  "artifact_doi": "10.5281/zenodo.25581784",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25581784",
+  "publication_date": "2026-12-23",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -21,7 +21,7 @@
   ],
   "description": "Simulated inventory decisions test when later demand reports or stocking a substitute can reduce shortages and waste.",
   "abstract": "The author compares buying a demand report early or at the last useful moment. A separate shop model compares stocking two perishable products independently with planning for one product to replace the other. Both comparisons tied in every stressed episode. In a less constrained setting, waiting for a report yielded a small estimated average saving despite losing more often than it won.",
-  "pages": 22,
+  "pages": 31,
   "methods": [
     {
       "name": "Report timing",
@@ -60,7 +60,7 @@
     "simulation studies"
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-domain-supply-chains",
-  "pdf_sha256": "600a22e33c1dfd857f0e86e7c4026e9e1a51e07ba0221d8c9cbd8a29914ada86",
+  "pdf_sha256": "8a8a94b8ef47629e8232cf1bb0832d78088cafc951c4f59afac0826709898ca6",
   "license": "Apache-2.0",
   "summary_provenance": {
     "source": "full_text.md",
@@ -82,16 +82,16 @@
   },
   "files": [
     {
-      "name": "gnn-domain-supply-chains.pdf",
-      "size_bytes": 813359,
-      "checksum": "md5:c8dd22fb3435c4b746718d93a2eb0512",
-      "download_url": "https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains.pdf/content"
+      "name": "gnn-domain-supply-chains-v2026.12.23-source.zip",
+      "size_bytes": 20640992,
+      "checksum": "md5:6b688e1781129207ee39bd82eb135d23",
+      "download_url": "https://zenodo.org/api/records/25581784/files/gnn-domain-supply-chains-v2026.12.23-source.zip/content"
     },
     {
-      "name": "gnn-domain-supply-chains-v2026.12.16-source.zip",
-      "size_bytes": 7001288,
-      "checksum": "md5:4b6b0a3095dec0cf20cab3a247c12358",
-      "download_url": "https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains-v2026.12.16-source.zip/content"
+      "name": "gnn-domain-supply-chains.pdf",
+      "size_bytes": 2050110,
+      "checksum": "md5:9b168b180e30739dbf5c92701f905ba2",
+      "download_url": "https://zenodo.org/api/records/25581784/files/gnn-domain-supply-chains.pdf/content"
     }
   ],
   "related_resources": [
@@ -103,17 +103,17 @@
     {
       "type": "source",
       "label": "Reviewed repository revision",
-      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/tree/d18d9753c52a8fcc9b779232695b571dcf0938c7"
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/tree/73671a12772050f88accb09f4e69ea004cdd259e"
     }
   ],
-  "checked_at": "2026-12-16T22:21:38Z",
+  "checked_at": "2026-12-23T22:43:28Z",
   "remote_primary_pdf": {
     "name": "gnn-domain-supply-chains.pdf",
-    "url": "https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains.pdf/content",
-    "version": "2026.12.16",
-    "record_id": "25247896",
-    "bytes": 813359,
-    "sha256": "600a22e33c1dfd857f0e86e7c4026e9e1a51e07ba0221d8c9cbd8a29914ada86"
+    "url": "https://zenodo.org/api/records/25581784/files/gnn-domain-supply-chains.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25581784",
+    "bytes": 2050110,
+    "sha256": "8a8a94b8ef47629e8232cf1bb0832d78088cafc951c4f59afac0826709898ca6"
   },
   "document_title": "The value of demand reports and substitution in inventory control",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -122,6 +122,14 @@
   "related_software": [
     "ActiveInferenceInstitute/gnn-domain-supply-chains"
   ],
-  "pairing_confidence": "manually_reviewed",
-  "primary_pdf": "gnn-domain-supply-chains.pdf"
+  "pairing_confidence": "strong",
+  "primary_pdf": "gnn-domain-supply-chains-2026.12.23.pdf",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-domain-supply-chains v2026.12.23",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ]
 }

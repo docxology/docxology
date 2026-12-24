@@ -207,7 +207,7 @@ Combined bibliography catalog for visual art, William Blake, and Synergetics.
 
 Research templates, markdown containers, discovery engines, reproducible workflows, and software infrastructure.
 
-- Works: 90
+- Works: 112
 - Selected repositories: 17
 - Collaborator context: Active Inference Institute contributors, Open-source repository contributors
 
@@ -231,11 +231,11 @@ Research templates, markdown containers, discovery engines, reproducible workflo
 
 **Recent bibliography additions**
 
-- 2026 — [FourCast — What a cut can tell us about a live stream](https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html)
-- 2026 — [Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes](https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html)
-- 2026 — [Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions](https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html)
-- 2026 — [A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres](https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html)
-- 2026 — [An Agentic Energy and Information Ledger](https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html)
+- 2026 — [Participatory budgeting: whose priorities remain uncertain after the vote?](https://danielarifriedman.com/works/Friedman2026ParticipatoryBudgetingWhosePriorities299.html)
+- 2026 — [Warehouse fleet coordination: which local signal prevents congestion?](https://danielarifriedman.com/works/Friedman2026WarehouseFleetCoordinationWhich298.html)
+- 2026 — [Visual search and scene construction: which glance reveals the structure of a scene?](https://danielarifriedman.com/works/Friedman2026VisualSearchSceneConstruction297.html)
+- 2026 — [Tutoring and curriculum design: should a tutor teach, test or wait?](https://danielarifriedman.com/works/Friedman2026TutoringCurriculumDesignShould296.html)
+- 2026 — [Motor learning and tool use: did the tool change, or did the movement drift?](https://danielarifriedman.com/works/Friedman2026MotorLearningToolUse295.html)
 
 **Selected repositories**
 

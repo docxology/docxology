@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html) | [PDF](https://zenodo.org/api/records/25247923/files/gnn-domain-causal-discovery.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery) | [DOI](https://doi.org/10.5281/zenodo.25247922) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html) | [PDF](https://zenodo.org/api/records/25581505/files/gnn-domain-causal-discovery.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery) | [DOI](https://doi.org/10.5281/zenodo.25247922) |
 
 ## Post
 
@@ -80,15 +80,15 @@ https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery
 
 - `papers/2026_GNNDomainCausalDiscovery/images/cover.webp` — Cover page of Experimental identification under incomplete compliance and confounding
 - `papers/2026_GNNDomainCausalDiscovery/images/highlight-1.webp` — Page 2 of Experimental identification under incomplete compliance and confounding
-- `papers/2026_GNNDomainCausalDiscovery/images/highlight-2.webp` — Page 11 of Experimental identification under incomplete compliance and confounding
-- `papers/2026_GNNDomainCausalDiscovery/images/highlight-3.webp` — Page 22 of Experimental identification under incomplete compliance and confounding
+- `papers/2026_GNNDomainCausalDiscovery/images/highlight-2.webp` — Page 17 of Experimental identification under incomplete compliance and confounding
+- `papers/2026_GNNDomainCausalDiscovery/images/highlight-3.webp` — Page 33 of Experimental identification under incomplete compliance and confounding
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCausalDiscovery/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCausalDiscovery/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCausalDiscovery/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCausalDiscovery/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 17](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCausalDiscovery/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 33](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCausalDiscovery/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

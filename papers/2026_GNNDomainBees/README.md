@@ -10,7 +10,11 @@
 
 ## Abstract
 
-> The author separates two ways that a recruitment signal can mislead a colony. Several reports can describe one inspection, and a previously productive patch can lose value. In separate simulations, counting distinct inspections improved timely nest choice and discounting older returns reduced nectar losses. More frequent sampling recovered some of the foraging advantage lost under stress.
+> Honeybee colonies must combine social reports with noisy personal experience, and the same report can carry new information or merely repeat an older measurement. We ask two separate questions in paired synthetic worlds: does counting each founding inspection once improve timely physical quorum at a superior nest site when routes are unequal, and does discounting older nectar returns improve allocation after the rewarding patch changes? The first study compares a provenance-aware rule with a packet-averaging rule under correlated scout assessments, uneven route durations and physical quorum thresholds. The second compares discounted sentinel returns (retention 0.73) with cumulative returns while a hidden reward reversal changes which patch is rich. In a preregistered replication of 512 fresh paired worlds per study, counting distinct inspections under stress increased the fraction of swarms with timely quorum at the superior site by 0.02563 (paired SE 0.00703; 65 wins, 419 ties, 28 losses), and faster departures restored this gain to 0.03271 (SE 0.008698; restoration minus stress 0.00708, SE 0.002885). Discounting older returns under stress saved 0.4573 nectar units foregone per interval (paired SE 0.01499; 455 wins, 10 ties, 47 losses), and more frequent sampling increased the saving to 0.4869 (SE 0.01401; restoration minus stress 0.02953, SE 0.01182). An independent validation sample of 512 fresh worlds per study, reused across settings, reproduced positive stress gains in both studies, whereas most quorum comparisons tied and an earlier held-out closed-loop comparison was near zero (+0.00781, paired SE 0.01752). These simulations isolate two information problems—dependence among copied reports and obsolescence of past returns—rather than field performance. Provenance tags are observable in only one arm, lineage is fixed, and sentinel sampling omits depletion and communication feedback. Field experiments that mark founding visitors and independently time route changes or reward reversals are needed to test whether real colonies approximate either rule.
+>
+> This preprint reports controlled synthetic experiments. The supplementary sensitivity analyses reuse existing labels and are exploratory. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results.
+>
+> Source repository: https://github.com/ActiveInferenceInstitute/gnn-domain-bees · Release v2026.12.23 (https://github.com/ActiveInferenceInstitute/gnn-domain-bees/releases/tag/v2026.12.23) · Zenodo record 25581147 (https://zenodo.org/records/25581147).
 
 ## Keywords
 
@@ -33,13 +37,15 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - GitHub repository: [ActiveInferenceInstitute/gnn-domain-bees](https://github.com/ActiveInferenceInstitute/gnn-domain-bees)
+- GitHub release: [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-bees/releases/tag/v2026.12.23)
 - DOI: [10.5281/zenodo.25247831](https://doi.org/10.5281/zenodo.25247831)
-- Artifact DOI: [10.5281/zenodo.25247832](https://doi.org/10.5281/zenodo.25247832)
-- Zenodo record: [https://zenodo.org/records/25247832](https://zenodo.org/records/25247832)
-- Verified local copy of the current edition: [gnn-domain-bees.pdf](gnn-domain-bees.pdf)
-- Current PDF (Zenodo, version 2026.12.16): [gnn-domain-bees.pdf](https://zenodo.org/api/records/25247832/files/gnn-domain-bees.pdf/content)
+- Artifact DOI: [10.5281/zenodo.25581147](https://doi.org/10.5281/zenodo.25581147)
+- Zenodo record: [https://zenodo.org/records/25581147](https://zenodo.org/records/25581147)
+- Verified local copy of the current edition: [gnn-domain-bees-2026.12.23.pdf](gnn-domain-bees-2026.12.23.pdf)
+- Historical local PDF: [gnn-domain-bees.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_GNNDomainBees/gnn-domain-bees.pdf)
+- Current PDF (Zenodo, version 2026.12.23): [gnn-domain-bees.pdf](https://zenodo.org/api/records/25581147/files/gnn-domain-bees.pdf/content)
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
-- PDF SHA-256: 9ed29afe829f898987b4346b6782b2559c115495da22c20bf21dc3861981047b
+- PDF SHA-256: 42155003c904f9bd48a6052ed9cb143d1c091e6576799ac5f505f056f32c652c
 
 ## Citation
 

@@ -1,12 +1,12 @@
 {
   "title": "Social evidence in honeybee nest choice and adaptive foraging",
-  "version": "2026.12.16",
+  "version": "2026.12.23",
   "doi_url": "https://doi.org/10.5281/zenodo.25247831",
-  "zenodo_record": "https://zenodo.org/records/25247832",
-  "record_id": "25247832",
-  "artifact_doi": "10.5281/zenodo.25247832",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247832",
-  "publication_date": "2026-12-16",
+  "zenodo_record": "https://zenodo.org/records/25581147",
+  "record_id": "25581147",
+  "artifact_doi": "10.5281/zenodo.25581147",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25581147",
+  "publication_date": "2026-12-23",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -21,7 +21,7 @@
   ],
   "description": "Simulated honeybee colonies count independent nest inspections and give recent foraging reports more weight when food sources change.",
   "abstract": "The author separates two ways that a recruitment signal can mislead a colony. Several reports can describe one inspection, and a previously productive patch can lose value. In separate simulations, counting distinct inspections improved timely nest choice and discounting older returns reduced nectar losses. More frequent sampling recovered some of the foraging advantage lost under stress.",
-  "pages": 27,
+  "pages": 37,
   "methods": [
     {
       "name": "Nest inspection counts",
@@ -60,7 +60,7 @@
     "simulation studies"
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-domain-bees",
-  "pdf_sha256": "9ed29afe829f898987b4346b6782b2559c115495da22c20bf21dc3861981047b",
+  "pdf_sha256": "42155003c904f9bd48a6052ed9cb143d1c091e6576799ac5f505f056f32c652c",
   "license": "Apache-2.0",
   "summary_provenance": {
     "source": "full_text.md",
@@ -82,16 +82,16 @@
   },
   "files": [
     {
-      "name": "gnn-domain-bees.pdf",
-      "size_bytes": 811729,
-      "checksum": "md5:a7bd63199dcc7bbf6c0604bead8c0724",
-      "download_url": "https://zenodo.org/api/records/25247832/files/gnn-domain-bees.pdf/content"
+      "name": "gnn-domain-bees-v2026.12.23-source.zip",
+      "size_bytes": 27117928,
+      "checksum": "md5:65262e9de2d53d15f53a3229d0679bed",
+      "download_url": "https://zenodo.org/api/records/25581147/files/gnn-domain-bees-v2026.12.23-source.zip/content"
     },
     {
-      "name": "gnn-domain-bees-v2026.12.16-source.zip",
-      "size_bytes": 6019814,
-      "checksum": "md5:e7f54cdf31bc09c6b2df8b3eb921bca2",
-      "download_url": "https://zenodo.org/api/records/25247832/files/gnn-domain-bees-v2026.12.16-source.zip/content"
+      "name": "gnn-domain-bees.pdf",
+      "size_bytes": 2529212,
+      "checksum": "md5:3ef33abef5477d09a35f9057c3b7ccc1",
+      "download_url": "https://zenodo.org/api/records/25581147/files/gnn-domain-bees.pdf/content"
     }
   ],
   "related_resources": [
@@ -103,17 +103,17 @@
     {
       "type": "source",
       "label": "Reviewed repository revision",
-      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees/tree/7a592ed1617d045438944a8e065530de9ef71d5f"
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees/tree/a576cf832c151198e772ea4eca99bef25100576d"
     }
   ],
-  "checked_at": "2026-12-16T22:19:52Z",
+  "checked_at": "2026-12-23T22:43:27Z",
   "remote_primary_pdf": {
     "name": "gnn-domain-bees.pdf",
-    "url": "https://zenodo.org/api/records/25247832/files/gnn-domain-bees.pdf/content",
-    "version": "2026.12.16",
-    "record_id": "25247832",
-    "bytes": 811729,
-    "sha256": "9ed29afe829f898987b4346b6782b2559c115495da22c20bf21dc3861981047b"
+    "url": "https://zenodo.org/api/records/25581147/files/gnn-domain-bees.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25581147",
+    "bytes": 2529212,
+    "sha256": "42155003c904f9bd48a6052ed9cb143d1c091e6576799ac5f505f056f32c652c"
   },
   "document_title": "Social evidence in honeybee nest choice and adaptive foraging",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -122,6 +122,14 @@
   "related_software": [
     "ActiveInferenceInstitute/gnn-domain-bees"
   ],
-  "pairing_confidence": "manually_reviewed",
-  "primary_pdf": "gnn-domain-bees.pdf"
+  "pairing_confidence": "strong",
+  "primary_pdf": "gnn-domain-bees-2026.12.23.pdf",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-domain-bees v2026.12.23",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ]
 }

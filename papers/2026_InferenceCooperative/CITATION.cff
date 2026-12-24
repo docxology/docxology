@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: report
 title: "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes"
-version: "2026.12.14"
-date-released: 2026-12-14
+version: "2026.12.22"
+date-released: 2026-12-22
 doi: 10.5281/zenodo.25219739
 url: "https://doi.org/10.5281/zenodo.25219739"
 repository-code: "https://github.com/docxology/inference-coop-study"
@@ -19,14 +19,14 @@ identifiers:
     value: "https://doi.org/10.5281/zenodo.25219739"
     description: "Canonical citation DOI resolver"
   - type: doi
-    value: "10.5281/zenodo.25219740"
+    value: "10.5281/zenodo.25554775"
     description: "Version/download DOI (Zenodo artifact)"
   - type: url
-    value: "https://doi.org/10.5281/zenodo.25219740"
+    value: "https://doi.org/10.5281/zenodo.25554775"
     description: "Version/download DOI resolver (Zenodo artifact)"
   - type: url
-    value: "https://zenodo.org/records/25219740"
+    value: "https://zenodo.org/records/25554775"
     description: "Version/download landing page (Zenodo artifact)"
   - type: url
-    value: "https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.14"
+    value: "https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.22"
     description: "GitHub release"

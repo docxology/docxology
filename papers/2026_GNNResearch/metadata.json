@@ -1,12 +1,12 @@
 {
   "title": "What a reproducible experiment can establish about independent evidence",
-  "version": "2026.12.16",
+  "version": "2026.12.23.1",
   "doi_url": "https://doi.org/10.5281/zenodo.25247793",
-  "zenodo_record": "https://zenodo.org/records/25247794",
-  "record_id": "25247794",
-  "artifact_doi": "10.5281/zenodo.25247794",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247794",
-  "publication_date": "2026-12-16",
+  "zenodo_record": "https://zenodo.org/records/25579761",
+  "record_id": "25579761",
+  "artifact_doi": "10.5281/zenodo.25579761",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25579761",
+  "publication_date": "2026-12-23",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -21,7 +21,7 @@
   ],
   "description": "Twenty synthetic studies and an audit of simulated research histories examine when agreement between calculations can hide a shared source.",
   "abstract": "The author models research histories in which two calculations can share an undisclosed input. Tracing recorded dependencies caught more errors than checking the final records alone, but concealed links still escaped detection. Across twenty studies in ten domains, the author also compared policies in matched simulations and found that equal scores often hid different recorded outputs.",
-  "pages": 21,
+  "pages": 33,
   "methods": [
     {
       "name": "Research histories",
@@ -60,7 +60,7 @@
     "simulation studies"
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-research",
-  "pdf_sha256": "bc8c4245d51b24c1f331a2d90d6c27d42731fc3535caeec0362bb7e5eee5f63b",
+  "pdf_sha256": "d1dd4e66eb7495a7b802a1aa87ece1a221887c1c3e9acc37aef0458ac8f1638e",
   "license": "Apache-2.0",
   "summary_provenance": {
     "source": "full_text.md",
@@ -82,16 +82,16 @@
   },
   "files": [
     {
-      "name": "gnn-research-v2026.12.16-source.zip",
-      "size_bytes": 4471112,
-      "checksum": "md5:80e19368abd1a1cb3bf9ddaf389187a7",
-      "download_url": "https://zenodo.org/api/records/25247794/files/gnn-research-v2026.12.16-source.zip/content"
+      "name": "gnn-research-v2026.12.23.1-source.zip",
+      "size_bytes": 19749284,
+      "checksum": "md5:c880d3b50bad037da204c8b24dcea1d2",
+      "download_url": "https://zenodo.org/api/records/25579761/files/gnn-research-v2026.12.23.1-source.zip/content"
     },
     {
       "name": "gnn-research.pdf",
-      "size_bytes": 688537,
-      "checksum": "md5:593dde2a08e5f1a2ef40a1f3e3a0d75e",
-      "download_url": "https://zenodo.org/api/records/25247794/files/gnn-research.pdf/content"
+      "size_bytes": 2265369,
+      "checksum": "md5:ab2d737dbe521621ef8dbd10e8c9f295",
+      "download_url": "https://zenodo.org/api/records/25579761/files/gnn-research.pdf/content"
     }
   ],
   "related_resources": [
@@ -103,17 +103,17 @@
     {
       "type": "source",
       "label": "Reviewed repository revision",
-      "url": "https://github.com/ActiveInferenceInstitute/gnn-research/tree/5505517a0ff1fe2e6bf9fb262ba8718fd70c9d05"
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-research/tree/16fec381938040eb04e133e986ea26226e78c11d"
     }
   ],
-  "checked_at": "2026-12-16T22:22:11Z",
+  "checked_at": "2026-12-23T22:43:27Z",
   "remote_primary_pdf": {
     "name": "gnn-research.pdf",
-    "url": "https://zenodo.org/api/records/25247794/files/gnn-research.pdf/content",
-    "version": "2026.12.16",
-    "record_id": "25247794",
-    "bytes": 688537,
-    "sha256": "bc8c4245d51b24c1f331a2d90d6c27d42731fc3535caeec0362bb7e5eee5f63b"
+    "url": "https://zenodo.org/api/records/25579761/files/gnn-research.pdf/content",
+    "version": "2026.12.23.1",
+    "record_id": "25579761",
+    "bytes": 2265369,
+    "sha256": "d1dd4e66eb7495a7b802a1aa87ece1a221887c1c3e9acc37aef0458ac8f1638e"
   },
   "document_title": "What a reproducible experiment can establish about independent evidence",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -122,6 +122,14 @@
   "related_software": [
     "ActiveInferenceInstitute/gnn-research"
   ],
-  "pairing_confidence": "manually_reviewed",
-  "primary_pdf": "gnn-research.pdf"
+  "pairing_confidence": "strong",
+  "primary_pdf": "gnn-research-2026.12.23.1.pdf",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-research/releases/tag/v2026.12.23.1",
+  "release_tag": "v2026.12.23.1",
+  "release_name": "gnn-research v2026.12.23.1",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ]
 }

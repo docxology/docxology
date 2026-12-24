@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Retrieval and temporal validity in a synthetic case-law archive"
-description: "The study compares search strategies under a fixed reading budget and then tests two ways to identify the operative rule at a historical cutoff. Clues from earlier readings helped search under ambiguous vocabulary. Following the visible sequence of e..."
+description: "Context. Legal and archival retrieval systems must respect what a reader could have known at a query date: later citations, text revisions and notices of legal effect cannot shape a historical answer. We ask when an adaptive reader profits from clues..."
 tags: ["generalized-notation-notation", "active-inference", "reproducibility", "simulation-studies"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2026). *Retrieval and temporal validity in a synthetic case-law archive*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25247935"
-artifact_doi: "10.5281/zenodo.25247936"
+artifact_doi: "10.5281/zenodo.25581338"
 ---
 
 # Retrieval and temporal validity in a synthetic case-law archive
@@ -44,10 +44,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25247935
-- PDF SHA-256: 633b56aec6d722451a84f39502cde657316112ce0c30ec0684031aee835aad29
-- Pairing confidence: manually_reviewed
-- Last checked: 2026-12-16T22:20:14Z
-- Artifact DOI: 10.5281/zenodo.25247936
+- PDF SHA-256: 963ca674d3018534d0fe5887cded305b8c2b61a60bc6cf24b481b5b2aab08cfa
+- Pairing confidence: strong
+- Last checked: 2026-12-23T22:43:28Z
+- Artifact DOI: 10.5281/zenodo.25581338
 
 ## Prerequisites
 

@@ -69,18 +69,24 @@ exports.handler = async (event) => {
 function verifyStripeSignature(payload, signatureHeader, secret) {
   if (!secret) return false;
 
-  const parts = Object.fromEntries(
-    signatureHeader.split(",").map((kv) => {
-      const [k, v] = kv.split("=");
-      return [k, v];
-    })
-  );
-  const timestamp = parts.t;
-  const expectedSig = parts.v1;
-  if (!timestamp || !expectedSig) return false;
+  const timestamps = [];
+  const signatures = [];
+  for (const part of signatureHeader.split(",")) {
+    const separator = part.indexOf("=");
+    if (separator === -1) continue;
+    const key = part.slice(0, separator).trim();
+    const value = part.slice(separator + 1).trim();
+    if (key === "t") timestamps.push(value);
+    if (key === "v1") signatures.push(value);
+  }
+  const timestamp = timestamps[timestamps.length - 1];
+  if (!timestamp || signatures.length === 0) return false;
+
+  const timestampNumber = Number(timestamp);
+  if (!Number.isFinite(timestampNumber)) return false;
 
   const nowSeconds = Math.floor(Date.now() / 1000);
-  if (Math.abs(nowSeconds - Number(timestamp)) > SIGNATURE_TOLERANCE_SECONDS) {
+  if (Math.abs(nowSeconds - timestampNumber) > SIGNATURE_TOLERANCE_SECONDS) {
     return false;
   }
 
@@ -90,11 +96,13 @@ function verifyStripeSignature(payload, signatureHeader, secret) {
     .update(signedPayload)
     .digest("hex");
 
-  return timingSafeEqualHex(computedSig, expectedSig);
+  return signatures.some((signature) =>
+    timingSafeEqualHex(computedSig, signature)
+  );
 }
 
 function timingSafeEqualHex(a, b) {
-  if (a.length !== b.length) return false;
+  if (a.length !== b.length || !/^[0-9a-f]+$/i.test(b)) return false;
   try {
     return crypto.timingSafeEqual(Buffer.from(a, "hex"), Buffer.from(b, "hex"));
   } catch {

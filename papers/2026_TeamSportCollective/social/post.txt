@@ -1,0 +1,7 @@
+Team sport and collective anticipation: can local views explain a team's next pass?
+
+This study addresses Can local views explain a team's next pass? within the Active Inference Institute GNN program, field: Joint action.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TeamSportCollectiveAnticipation290.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-sport

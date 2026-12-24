@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html) | [PDF](https://zenodo.org/api/records/25247929/files/gnn-domain-transit.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-transit) | [DOI](https://doi.org/10.5281/zenodo.25247928) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html) | [PDF](https://zenodo.org/api/records/25581855/files/gnn-domain-transit.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-transit) | [DOI](https://doi.org/10.5281/zenodo.25247928) |
 
 ## Post
 
@@ -80,15 +80,15 @@ https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html
 
 - `papers/2026_GNNDomainTransit/images/cover.webp` — Cover page of Transfer protection and headway regulation in stochastic transit networks
 - `papers/2026_GNNDomainTransit/images/highlight-1.webp` — Page 2 of Transfer protection and headway regulation in stochastic transit networks
-- `papers/2026_GNNDomainTransit/images/highlight-2.webp` — Page 14 of Transfer protection and headway regulation in stochastic transit networks
-- `papers/2026_GNNDomainTransit/images/highlight-3.webp` — Page 28 of Transfer protection and headway regulation in stochastic transit networks
+- `papers/2026_GNNDomainTransit/images/highlight-2.webp` — Page 19 of Transfer protection and headway regulation in stochastic transit networks
+- `papers/2026_GNNDomainTransit/images/highlight-3.webp` — Page 38 of Transfer protection and headway regulation in stochastic transit networks
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainTransit/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainTransit/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainTransit/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 28](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainTransit/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 19](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainTransit/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 38](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainTransit/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

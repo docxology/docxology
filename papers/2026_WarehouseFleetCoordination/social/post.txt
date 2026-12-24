@@ -1,0 +1,7 @@
+Warehouse fleet coordination: which local signal prevents congestion?
+
+This study addresses Which local signal prevents congestion? within the Active Inference Institute GNN program, field: Embodied logistics.
+
+Paper: https://danielarifriedman.com/works/Friedman2026WarehouseFleetCoordinationWhich298.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-warehouse

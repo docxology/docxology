@@ -10,7 +10,17 @@
 
 ## Abstract
 
-> One model replays missing-name diagnostics from Lean and asks whether a cached message applies to the current goal. A separate model compares checking immediate and indirect dependents after an edit. Scope checks improved repair scores under a limited budget. Following indirect dependencies reduced the combined cost of rechecking proofs and keeping invalid results.
+> Context and question. A Lean proof maintainer can waste effort either by trying a repair suggested for a different goal environment or by rechecking declarations that an edit cannot affect. We ask whether diagnostic provenance and declared dependency structure can reduce that waste without weakening kernel verification.
+>
+> Approach and design. We study two separate synthetic decisions on a frozen packet of authored Lean 4 proof repairs. Study I compares cache-directed dispatch with scope-aware exclusion, bounded existence probing, and abstention under a fixed work budget; Study II compares direct with transitive invalidation in a synthetic acyclic dependency graph after revisions. Both studies pair policies on the same worlds, report Monte Carlo standard errors from within-label paired differences, and were evaluated through a preregistered replication with 512 fresh synthetic pairs per study, an independent 512-pair validation, and exploratory two-factor sensitivity grids.
+>
+> Findings. Under the stress setting, scoped diagnostic probes gained 0.3668 net audited repair units per task over cache-directed dispatch (paired SE 0.01143; 490 of 512 pairs favored the proposal). Transitive invalidation lowered recheck charge plus invalidity penalty by 0.163 per proof (paired SE 0.01075; 260 pairs favored the proposal, 231 tied, and 21 favored the comparator). Independent validation gave stress gains of 0.4178 (SE 0.01362) and 0.1959 (SE 0.01154). In the six-target fixture audit, the diagnostic policy repaired all 6/6 targets with 10 checks versus 14 for retrieval. Increasing the attempt budget narrowed the probe advantage, and restoring omitted dependency links reduced the transitive-invalidation advantage.
+>
+> Scope and outlook. Costs, interruptions, and revision breakage are modeled; the Lean packet is authored and the dependency graph is synthetic. These gains depend on the assigned costs of postponed work and invalid reuse, and they do not establish safe reuse on an existing library. A decisive next test is to replay real revision pairs against clean builds under matched toolchains and query budgets.
+>
+> This preprint reports controlled synthetic experiments. The supplementary sensitivity analyses reuse existing labels and are exploratory. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results.
+>
+> Source repository: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair · Release v2026.12.23 (https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/releases/tag/v2026.12.23) · Zenodo record 25580379 (https://zenodo.org/records/25580379).
 
 ## Keywords
 
@@ -33,13 +43,15 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - GitHub repository: [ActiveInferenceInstitute/gnn-domain-proof-repair](https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair)
+- GitHub release: [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/releases/tag/v2026.12.23)
 - DOI: [10.5281/zenodo.25247850](https://doi.org/10.5281/zenodo.25247850)
-- Artifact DOI: [10.5281/zenodo.25247851](https://doi.org/10.5281/zenodo.25247851)
-- Zenodo record: [https://zenodo.org/records/25247851](https://zenodo.org/records/25247851)
-- Verified local copy of the current edition: [gnn-domain-proof-repair.pdf](gnn-domain-proof-repair.pdf)
-- Current PDF (Zenodo, version 2026.12.16): [gnn-domain-proof-repair.pdf](https://zenodo.org/api/records/25247851/files/gnn-domain-proof-repair.pdf/content)
+- Artifact DOI: [10.5281/zenodo.25580379](https://doi.org/10.5281/zenodo.25580379)
+- Zenodo record: [https://zenodo.org/records/25580379](https://zenodo.org/records/25580379)
+- Verified local copy of the current edition: [gnn-domain-proof-repair-2026.12.23.pdf](gnn-domain-proof-repair-2026.12.23.pdf)
+- Historical local PDF: [gnn-domain-proof-repair.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_GNNDomainProofRepair/gnn-domain-proof-repair.pdf)
+- Current PDF (Zenodo, version 2026.12.23): [gnn-domain-proof-repair.pdf](https://zenodo.org/api/records/25580379/files/gnn-domain-proof-repair.pdf/content)
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
-- PDF SHA-256: 256f59bd4395ce20a86959dc1d27323878f40e55832d6b78e379b6ab3be20b7d
+- PDF SHA-256: 735ece5fc0c974d8370434f5dd11d4169977d17bf27e182581bd323753936531
 
 ## Citation
 

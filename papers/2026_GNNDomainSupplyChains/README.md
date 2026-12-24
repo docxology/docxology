@@ -10,7 +10,17 @@
 
 ## Abstract
 
-> The author compares buying a demand report early or at the last useful moment. A separate shop model compares stocking two perishable products independently with planning for one product to replace the other. Both comparisons tied in every stressed episode. In a less constrained setting, waiting for a report yielded a small estimated average saving despite losing more often than it won.
+> Context. Demand reports and flexible substitutes are two levers for controlling inventory when supply is slow and stock is scarce, but a report can help only if it arrives before an order can act, and a substitute can help only if suitable stock remains. We ask whether buying a demand report at the latest actionable snapshot reduces replenishment cost, and whether substitution-aware stocking reduces lost sales without increasing expiry costs.
+>
+> Approach. We study two linked inventory models in paired synthetic simulations: a single replenishment decision timed against a physical clock, and a nine-day expiry-and-substitution shop episode with daily stocking. The design combines a development sample, original mechanism and stress settings, independent validation on 512 fresh worlds per study and setting, a preregistered replication on 512 shared labels per study, and post hoc exploratory sensitivity grids. Outcomes are measured in study-specific cost units per episode, with paired standard errors across worlds or labels.
+>
+> Findings. Under stress, both comparisons tied on all 512 validation worlds and all 512 replication labels (mean gain 0; 0 recorded-output differences). In the mechanism setting, independent validation estimated mean gains of 1.79 (SE 0.70) inventory and report cost units per replenishment episode for deadline reporting (175 wins, 337 losses; 512 pairs) and 11.26 (SE 0.88) lost-sales and waste cost units per shop episode for substitution stocking (370 wins, 142 losses; 512 pairs). Prospective mechanism estimates were 0.70 (SE 0.75) and 10.9 (SE 0.85), respectively. In validation, substitution lowered total cost but raised discarded units by 0.953 (SE 0.075) per shop, with terminal disposal up 1.475 and ordinary expiry down 0.521. Restoring lead time or substitution acceptance alone left the stress ties unchanged.
+>
+> Scope and outlook. The evidence comes from stylized simulators with illustrative cost weights; ties are conditional on the compared arms, sample and parameter settings and do not establish field validity. Tests that vary report age, release and supplier delay independently, track rolling-horizon disposal, and measure accepted and declined substitutions would discriminate the mechanisms.
+>
+> This preprint reports controlled synthetic experiments. The supplementary sensitivity analyses reuse existing labels and are exploratory. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results.
+>
+> Source repository: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains · Release v2026.12.23 (https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/releases/tag/v2026.12.23) · Zenodo record 25581784 (https://zenodo.org/records/25581784).
 
 ## Keywords
 
@@ -33,13 +43,15 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - GitHub repository: [ActiveInferenceInstitute/gnn-domain-supply-chains](https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains)
+- GitHub release: [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/releases/tag/v2026.12.23)
 - DOI: [10.5281/zenodo.25247895](https://doi.org/10.5281/zenodo.25247895)
-- Artifact DOI: [10.5281/zenodo.25247896](https://doi.org/10.5281/zenodo.25247896)
-- Zenodo record: [https://zenodo.org/records/25247896](https://zenodo.org/records/25247896)
-- Verified local copy of the current edition: [gnn-domain-supply-chains.pdf](gnn-domain-supply-chains.pdf)
-- Current PDF (Zenodo, version 2026.12.16): [gnn-domain-supply-chains.pdf](https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains.pdf/content)
+- Artifact DOI: [10.5281/zenodo.25581784](https://doi.org/10.5281/zenodo.25581784)
+- Zenodo record: [https://zenodo.org/records/25581784](https://zenodo.org/records/25581784)
+- Verified local copy of the current edition: [gnn-domain-supply-chains-2026.12.23.pdf](gnn-domain-supply-chains-2026.12.23.pdf)
+- Historical local PDF: [gnn-domain-supply-chains.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_GNNDomainSupplyChains/gnn-domain-supply-chains.pdf)
+- Current PDF (Zenodo, version 2026.12.23): [gnn-domain-supply-chains.pdf](https://zenodo.org/api/records/25581784/files/gnn-domain-supply-chains.pdf/content)
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
-- PDF SHA-256: 600a22e33c1dfd857f0e86e7c4026e9e1a51e07ba0221d8c9cbd8a29914ada86
+- PDF SHA-256: 8a8a94b8ef47629e8232cf1bb0832d78088cafc951c4f59afac0826709898ca6
 
 ## Citation
 

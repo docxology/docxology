@@ -1035,6 +1035,14 @@
       "reason": "Verbatim extraction retains the manuscript's repository reference; the link is not rendered as a public repository route.",
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-12-14"
+    },
+    {
+      "path": "papers/2026_GNNLife/full_text.md",
+      "sha256": "0bb9b44fb1e49ba166bd8ac202bf0c3d2ccdba7c2edb3dd0c0f672d7ebec9b3e",
+      "class": "archived-document-extraction",
+      "reason": "Verbatim extraction retains the manuscript's line-wrapped repository reference; the link is not rendered as a public repository route.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-12-24"
     }
   ]
 }

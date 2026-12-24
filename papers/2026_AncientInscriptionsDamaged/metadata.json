@@ -1,0 +1,100 @@
+{
+  "title": "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?",
+  "version": "2026.12.23",
+  "doi": "10.5281/zenodo.25579981",
+  "doi_url": "https://doi.org/10.5281/zenodo.25579981",
+  "zenodo_record": "https://zenodo.org/records/25579982",
+  "record_id": "25579982",
+  "publication_date": "2026-12-23",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Context. Ancient inscriptions and damaged texts: which missing mark would resolve an attribution? This study addresses Which missing mark would resolve an attribution? within the Active Inference Institute GNN program, field: Humanities.",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies",
+    "humanities",
+    "paired simulation",
+    "evidence registry"
+  ],
+  "files": [
+    {
+      "name": "gnn-domain-inscriptions-v2026.12.23.1-source.zip",
+      "size_bytes": 1459203,
+      "checksum": "md5:3892df95da4d11d8e5e3b74fecb2d261",
+      "download_url": "https://zenodo.org/api/records/25579982/files/gnn-domain-inscriptions-v2026.12.23.1-source.zip/content"
+    },
+    {
+      "name": "gnn-domain-inscriptions.pdf",
+      "size_bytes": 587682,
+      "checksum": "md5:b7dd6132c5cd37c176482ed8f5effb17",
+      "download_url": "https://zenodo.org/api/records/25579982/files/gnn-domain-inscriptions.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-inscriptions"
+    },
+    {
+      "type": "release",
+      "label": "Release v2026.12.23.1",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-inscriptions/releases/tag/v2026.12.23.1"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-inscriptions",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-inscriptions/releases/tag/v2026.12.23.1",
+  "release_tag": "v2026.12.23.1",
+  "release_name": "gnn-domain-inscriptions v2026.12.23.1",
+  "pdf_sha256": "1602c282f0ab6828ed713c216508d661f1f7501de729c0d39ad48bd951b49e1b",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-23T22:43:30Z",
+  "artifact_doi": "10.5281/zenodo.25579982",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25579982",
+  "primary_pdf": "gnn-domain-inscriptions.pdf",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-inscriptions.pdf",
+    "url": "https://zenodo.org/api/records/25579982/files/gnn-domain-inscriptions.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25579982",
+    "bytes": 587682,
+    "sha256": "1602c282f0ab6828ed713c216508d661f1f7501de729c0d39ad48bd951b49e1b"
+  },
+  "pages": 12,
+  "abstract": "Context. Ancient inscriptions and damaged texts: which missing mark would resolve an attribution? This study addresses Which missing mark would resolve an attribution? within the Active Inference Institute GNN program, field: Humanities. Approach. - Pinned synthetic corpus: 24 inscription groups (16 development, 8 held-out), 4 related witnesses per group (96 fragments), 20 glyphs each over 10-symbol alphabet, 6 provenance strata (3 periods × 2 regions). Each stratum follows a cyclic-stride transition (stride 1/6/2/7/3/8) with 15% noise; true dates are period years 300/600/900 ± 50 years. - Artificial masks: 4 positions per fragment ( 384 masked preserved characters , 128 held-out); every mask hides a preserved synthetic character with ground truth ( mask_source: preserved_character ), so query outcomes are evaluable; related witnesses stay in the same group split. - Models and reveal policy: - character_ngrams : global pooled bigram model on development visible transitions, add-0.5 smoothing; date baseline predicts development mean. - contextual_restorer : six stratum-specific bigram models, posterior over strata from visible adjacent pairs, posterior-predictive masked character distribution; date = posterior expected period year. - Entropy-based reveals q=0..3: reveal the masked position minimizing expected total predictive entropy of remaining masked characters. Revealed chars are fed back into posterior/context for the next prediction. - 7 tests, 5 evidence files (protocol, corpus data, restoration results, analysis, report), deterministic replay manifest. Findings. - Gate passes: 24 groups / 96 witnesses; group split disjoint; related witnesses same split; preserved characters supply evaluable masks (384) and query outcomes; contextual restorer beats n-grams; entropy reveals reduce held-out character log loss monotonically. - Held-out restoration (character log loss / date MAE): - character_ngrams q=0: 2.1540 / 134.81 years . - contextual_restorer q=0: 1.3733 / 21.25 years . - Entropy reveals: q=1 1.1955 / 21.25 (96 remaining chars); q=2 1.0691 / 21.25 (64 remaining); q=3 0.8480 / 21.25 (32 remaining). - Full tables: evidence/report.md ( evidence/report.md ), analysis.json ( evidence/analysis.json ). Scope. Synthetic 24-group cyclic-stride corpus with six provenance strata and 10 glyphs; no licensed real inscription corpus, Ithaca weights, transcription states or parallel editions were downloaded . Masks hide preserved synthetic characters only; authentic losses remain unresolved without independent evidence and no historical or provenance claim follows. See docs/review.md ( docs/review.md ). Outlook. The verified pilot and manuscript provide a reproducible baseline for follow-up analyses under the stated gate and release boundary. See [@fig:design] , [@fig:results] , [@fig:sensitivity] and [@fig:checks] .",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "venue": "Zenodo (preprint)",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-inscriptions"
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_AncientInscriptionsDamaged/full_text.md"
+    ],
+    "completed_at": "2026-12-23"
+  }
+}

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-23 — GNN domain series, GNN Life, and edition refresh
+
+- Add 20 new Active Inference Institute GNN domain preprints with paper folders, verified PDFs and full-text extractions, plus GNN Life (*Generalized Notation Notation Models for Healthcare Records and Phenotypes*) and the Hearable State-Space Music Inference continuation work (22 new bibliography works, rows 278–299). Link each work to its version DOI, GitHub release and software entry.
+- Advance the twelve existing GNN works (gnn-research, gnn-benchmarks, and the ten earlier gnn-domain-* works) to their 2026.12.23 editions while preserving earlier local PDFs and extracted text as historical archives.
+- Curate 23 new Active Inference Institute repositories in [`pages/SOFTWARE.md`](pages/SOFTWARE.md), including the GNN Life healthcare-record and phenotype domain packages; record the standing-policy fork exclusion for `docxology/bmel` with immutable GitHub identities. The software catalog now lists 292 repositories (195 docxology, 97 Active Inference Institute).
+- Update the Inference Cooperative and OpenRouter report to the 2026.12.22 edition with preserved historical text, current metadata, source evidence and social bundle.
+- Refresh the public-source snapshot, 20-section source inventory, GitHub inventory (307 public repositories), release/Zenodo pairing report (735 pairs, zero needs-review), Zenodo uncataloged check (zero uncataloged, zero drift), public-source review (zero deferred), work authors (295 records) and selected publication decisions.
+- Rebuild paper media, social bundles, work/paper pages, citation exports, software project pages, search index, sitemap and Pages artifact controls; all 294 paper folders are current or documented no-source editions.
+
 ## 2026-12-16 — GNN preprints and software
 
 - Add twelve individual [preprints](pages/BIBLIOGRAPHY.md) and their [repositories](pages/SOFTWARE.md). Each has its own citation DOI, version DOI, verified PDF and page references for methods and findings.

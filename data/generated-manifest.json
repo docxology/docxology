@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:48:32Z",
+  "generated_at": "2026-12-24T00:20:54Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -351,7 +351,7 @@
       "outputs": [
         "bounded _site/ deployment projection",
         "data/pages-artifact-manifest.json",
-        "reports/pages_artifact_growth_2026-12-23.json"
+        "reports/pages_artifact_growth_2026-12-24.json"
       ],
       "sources": [
         "data/scholar-pdf-projections.json",
@@ -730,7 +730,7 @@
       "name": "Paper edition audit",
       "outputs": [
         "data/paper-editions.json",
-        "reports/paper_editions_2026-12-16.json"
+        "reports/paper_editions_2026-12-23.json"
       ],
       "sources": [
         "papers/*/metadata.json",
@@ -973,7 +973,7 @@
     {
       "name": "Public source inventory",
       "outputs": [
-        "reports/public_source_inventory_2026-12-22.json"
+        "reports/public_source_inventory_2026-12-23.json"
       ],
       "sources": [
         "ORCID, Crossref, PubMed, Europe PMC, Zenodo, Wikidata, Semantic Scholar, GitHub, AII pages"
@@ -983,8 +983,8 @@
     {
       "name": "Public-source review record",
       "outputs": [
-        "reports/public_source_review_2026-12-23.json",
-        "reports/public_source_review_2026-12-23.md"
+        "reports/public_source_review_2026-12-24.json",
+        "reports/public_source_review_2026-12-24.md"
       ],
       "sources": [
         "reports/public_source_snapshot_*.json",
@@ -1016,7 +1016,7 @@
     {
       "name": "Asset size audit",
       "outputs": [
-        "reports/asset_size_2026-12-23.json"
+        "reports/asset_size_2026-12-24.json"
       ],
       "sources": [
         "root HTML pages",
@@ -1032,7 +1032,7 @@
     {
       "name": "Static accessibility report",
       "outputs": [
-        "reports/accessibility_static_2026-12-23.json"
+        "reports/accessibility_static_2026-12-24.json"
       ],
       "sources": [
         "root HTML pages",

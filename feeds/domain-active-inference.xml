@@ -4,14 +4,77 @@
     <title>Active Inference &amp; Free Energy Principle — RSS</title>
     <link>https://danielarifriedman.com/domain-active-inference.html</link>
     <description>Free Energy Principle, generative models, belief sharing, formalization, and educational infrastructure.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <language>en</language>
     <atom:link href="https://danielarifriedman.com/feeds/domain-active-inference.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
     <item>
       <title>Experimental identification under incomplete compliance and confounding</title>
       <link>https://doi.org/10.5281/zenodo.25247922</link>
       <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247922</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Independent checks for generative models under changing observation laws</title>
+      <link>https://doi.org/10.5281/zenodo.25247819</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247819</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Replication design under cohort overlap and selective disclosure</title>
+      <link>https://doi.org/10.5281/zenodo.25247846</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247846</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Retrieval and temporal validity in a synthetic case-law archive</title>
+      <link>https://doi.org/10.5281/zenodo.25247935</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247935</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Stale diagnostics and dependency-aware maintenance of Lean proofs</title>
+      <link>https://doi.org/10.5281/zenodo.25247850</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247850</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>The value of demand reports and substitution in inventory control</title>
+      <link>https://doi.org/10.5281/zenodo.25247895</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247895</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Timing and tonal inference in changing musical ensembles</title>
+      <link>https://doi.org/10.5281/zenodo.25247866</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247866</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Transfer protection and headway regulation in stochastic transit networks</title>
+      <link>https://doi.org/10.5281/zenodo.25247928</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247928</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Transient follow-up and population inference under selective observation</title>
+      <link>https://doi.org/10.5281/zenodo.25247907</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247907</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>What a reproducible experiment can establish about independent evidence</title>
+      <link>https://doi.org/10.5281/zenodo.25247793</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247793</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
     </item>
     <item>
@@ -20,69 +83,6 @@
       <guid isPermaLink="true">https://doi.org/10.5281/zenodo.7803313</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Independent checks for generative models under changing observation laws</title>
-      <link>https://doi.org/10.5281/zenodo.25247819</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247819</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Replication design under cohort overlap and selective disclosure</title>
-      <link>https://doi.org/10.5281/zenodo.25247846</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247846</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Retrieval and temporal validity in a synthetic case-law archive</title>
-      <link>https://doi.org/10.5281/zenodo.25247935</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247935</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Stale diagnostics and dependency-aware maintenance of Lean proofs</title>
-      <link>https://doi.org/10.5281/zenodo.25247850</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247850</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>The value of demand reports and substitution in inventory control</title>
-      <link>https://doi.org/10.5281/zenodo.25247895</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247895</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Timing and tonal inference in changing musical ensembles</title>
-      <link>https://doi.org/10.5281/zenodo.25247866</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247866</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Transfer protection and headway regulation in stochastic transit networks</title>
-      <link>https://doi.org/10.5281/zenodo.25247928</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247928</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Transient follow-up and population inference under selective observation</title>
-      <link>https://doi.org/10.5281/zenodo.25247907</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247907</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>What a reproducible experiment can establish about independent evidence</title>
-      <link>https://doi.org/10.5281/zenodo.25247793</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25247793</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
     </item>
     <item>
       <title>Active Inference Skills</title>

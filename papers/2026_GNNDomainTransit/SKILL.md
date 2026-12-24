@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Transfer protection and headway regulation in stochastic transit networks"
-description: "The interchange model asks whether a forecast about the next bus helps a dispatcher decide when to wait for transferring riders. A second model compares holding buses to a timetable with keeping a regular gap between departures. Under stress the tran..."
+description: "Context. Holding a transit vehicle to protect a connecting transfer saves waiting time for arriving riders but delays everyone already aboard, while headway regulation can regularize service spacing at the cost of additional onboard time. We ask when..."
 tags: ["generalized-notation-notation", "active-inference", "reproducibility", "simulation-studies"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2026). *Transfer protection and headway regulation in stochastic transit networks*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25247928"
-artifact_doi: "10.5281/zenodo.25247929"
+artifact_doi: "10.5281/zenodo.25581855"
 ---
 
 # Transfer protection and headway regulation in stochastic transit networks
@@ -44,10 +44,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25247928
-- PDF SHA-256: 0c6639e15cc427f49ff12e06ca6766b833a37abbcb1487245b62994745ac940a
-- Pairing confidence: manually_reviewed
-- Last checked: 2026-12-16T22:22:01Z
-- Artifact DOI: 10.5281/zenodo.25247929
+- PDF SHA-256: f2803c57fe099b17d840ddf5bcfc7b54393a211e26ed69637c78722b64762f1f
+- Pairing confidence: strong
+- Last checked: 2026-12-23T22:43:28Z
+- Artifact DOI: 10.5281/zenodo.25581855
 
 ## Prerequisites
 

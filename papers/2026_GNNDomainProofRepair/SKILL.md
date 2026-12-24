@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Stale diagnostics and dependency-aware maintenance of Lean proofs"
-description: "One model replays missing-name diagnostics from Lean and asks whether a cached message applies to the current goal. A separate model compares checking immediate and indirect dependents after an edit. Scope checks improved repair scores under a limite..."
+description: "Context and question. A Lean proof maintainer can waste effort either by trying a repair suggested for a different goal environment or by rechecking declarations that an edit cannot affect. We ask whether diagnostic provenance and declared dependency..."
 tags: ["generalized-notation-notation", "active-inference", "reproducibility", "simulation-studies"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2026). *Stale diagnostics and dependency-aware maintenance of Lean proofs*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25247850"
-artifact_doi: "10.5281/zenodo.25247851"
+artifact_doi: "10.5281/zenodo.25580379"
 ---
 
 # Stale diagnostics and dependency-aware maintenance of Lean proofs
@@ -44,10 +44,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25247850
-- PDF SHA-256: 256f59bd4395ce20a86959dc1d27323878f40e55832d6b78e379b6ab3be20b7d
-- Pairing confidence: manually_reviewed
-- Last checked: 2026-12-16T22:21:15Z
-- Artifact DOI: 10.5281/zenodo.25247851
+- PDF SHA-256: 735ece5fc0c974d8370434f5dd11d4169977d17bf27e182581bd323753936531
+- Pairing confidence: strong
+- Last checked: 2026-12-23T22:43:28Z
+- Artifact DOI: 10.5281/zenodo.25580379
 
 ## Prerequisites
 
