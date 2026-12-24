@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Contact reliability and adaptive allocation in simulated ant colonies"
-description: "The author compares how workers allocate effort after removals and how they choose routes after an obstruction. In a replication with 512 new pairs of worlds per study, reliability weighting reduced allocation costs and route inspection reduced resou..."
+description: "Context. In ant colonies, work is directed by local signals that are noisy, partial and sometimes stale. Two linked problems frame the question: how should a colony allocate reserve workers when encounter marks differ in reliability, and how should f..."
 tags: ["generalized-notation-notation", "active-inference", "reproducibility", "simulation-studies"]
 domain: "Entomology"
 citation: "Daniel Ari Friedman (2026). *Contact reliability and adaptive allocation in simulated ant colonies*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25247914"
-artifact_doi: "10.5281/zenodo.25247915"
+artifact_doi: "10.5281/zenodo.25580919"
 ---
 
 # Contact reliability and adaptive allocation in simulated ant colonies
@@ -44,10 +44,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25247914
-- PDF SHA-256: f8af887765fc54c76425c4db642835227ca6158252b6f23212dbdd2871bdce37
-- Pairing confidence: manually_reviewed
-- Last checked: 2026-12-16T22:19:23Z
-- Artifact DOI: 10.5281/zenodo.25247915
+- PDF SHA-256: e03a4d98782efdb00f2b1ce16b3f0c690492ca2c3656d228a6eacc886565d0de
+- Pairing confidence: strong
+- Last checked: 2026-12-23T22:43:28Z
+- Artifact DOI: 10.5281/zenodo.25580919
 
 ## Prerequisites
 

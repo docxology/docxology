@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-23T22:58:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-sport",
+    "full_text": "https://danielarifriedman.com/papers/2026_TeamSportCollective/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_TeamSportCollective",
+    "pdf": "https://zenodo.org/api/records/25580185/files/gnn-domain-sport.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-domain-sport.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026TeamSportCollectiveAnticipation290.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_TeamSportCollective/images/cover.webp",
+      "papers/2026_TeamSportCollective/images/highlight-1.webp",
+      "papers/2026_TeamSportCollective/images/highlight-2.webp",
+      "papers/2026_TeamSportCollective/images/highlight-3.webp",
+      "papers/2026_TeamSportCollective/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Team sport and collective anticipation: can local views explain a team's next pass?",
+      "caption": "Cover page",
+      "path": "papers/2026_TeamSportCollective/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Team sport and collective anticipation: can local views explain a team's next pass?, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_TeamSportCollective/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Team sport and collective anticipation: can local views explain a team's next pass?, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2026_TeamSportCollective/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from Team sport and collective anticipation: can local views explain a team's next pass?, page 3",
+        "caption": "Highlight figure · page 3",
+        "path": "papers/2026_TeamSportCollective/images/highlight-3.webp",
+        "source_page": 3
+      },
+      {
+        "alt": "Figure from Team sport and collective anticipation: can local views explain a team's next pass?, page 4",
+        "caption": "Highlight figure · page 4",
+        "path": "papers/2026_TeamSportCollective/images/highlight-4.webp",
+        "source_page": 4
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_TeamSportCollective/images/cover.webp": "Cover page of Team sport and collective anticipation: can local views explain a team's next pass?",
+      "papers/2026_TeamSportCollective/images/highlight-1.webp": "Figure from Team sport and collective anticipation: can local views explain a team's next pass?, page 1",
+      "papers/2026_TeamSportCollective/images/highlight-2.webp": "Figure from Team sport and collective anticipation: can local views explain a team's next pass?, page 2",
+      "papers/2026_TeamSportCollective/images/highlight-3.webp": "Figure from Team sport and collective anticipation: can local views explain a team's next pass?, page 3",
+      "papers/2026_TeamSportCollective/images/highlight-4.webp": "Figure from Team sport and collective anticipation: can local views explain a team's next pass?, page 4"
+    },
+    "hashtags": [
+      "#Computational",
+      "#GeneralizedNotationNotation",
+      "#ActiveInference",
+      "#Reproducibility"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Team%20sport%20and%20collective%20anticipation%3A%20can%20local%20views%20explain%20a%20team%27s%20next%20pass%3F%0A%0AThis%20study%20addresses%20Can%20local%20views%20explain%20a%20team%27s%20next%20pass%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TeamSportCollectiveAnticipation290.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-domain-sport",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TeamSportCollectiveAnticipation290.html",
+      "x": "https://twitter.com/intent/tweet?text=Team%20sport%20and%20collective%20anticipation%3A%20can%20local%20views%20explain%20a%20team%27s%20next%20pass%3F%0A%0AThis%20study%20addresses%20Can%20local%20views%20explain%20a%20team%27s%20next%20pass%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TeamSportCollectiveAnticipation290.html"
+    },
+    "platforms": {
+      "bluesky": "Team sport and collective anticipation: can local views explain a team's next pass?\n\nThis study addresses Can local views explain a team's next pass?\n\nhttps://danielarifriedman.com/works/Friedman2026TeamSportCollectiveAnticipation290.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-domain-sport",
+      "linkedin": "Team sport and collective anticipation: can local views explain a team's next pass?\n\nThis study addresses Can local views explain a team's next pass? within the Active Inference Institute GNN program, field: Joint action.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TeamSportCollectiveAnticipation290.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-sport\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+      "mastodon": "Team sport and collective anticipation: can local views explain a team's next pass?\n\nThis study addresses Can local views explain a team's next pass? within the Active Inference Institute GNN program, field: Joint action.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TeamSportCollectiveAnticipation290.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-sport\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+      "x": "Team sport and collective anticipation: can local views explain a team's next pass?\n\nThis study addresses Can local views explain a team's next pass?\n\nhttps://danielarifriedman.com/works/Friedman2026TeamSportCollectiveAnticipation290.html"
+    },
+    "post": "Team sport and collective anticipation: can local views explain a team's next pass?\n\nThis study addresses Can local views explain a team's next pass? within the Active Inference Institute GNN program, field: Joint action.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TeamSportCollectiveAnticipation290.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-sport",
+    "short_post": "Team sport and collective anticipation: can local views explain a team's next pass?\n\nThis study addresses Can local views explain a team's next pass?\n\nhttps://danielarifriedman.com/works/Friedman2026TeamSportCollectiveAnticipation290.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-domain-sport",
+    "summary": "Team sport and collective anticipation: can local views explain a team's next pass? This study addresses Can local views explain a team's next pass? within the Active Inference Institute GNN program, field: Joint action."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies",
+      "joint action",
+      "paired simulation",
+      "evidence registry"
+    ],
+    "methods": [],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-domain-sport"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026TeamSportCollectiveAnticipation290",
+    "doi": "10.5281/zenodo.25580184",
+    "doi_url": "https://doi.org/10.5281/zenodo.25580184",
+    "domain_name": "Computational",
+    "num": 290,
+    "title": "Team sport and collective anticipation: can local views explain a team's next pass?",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

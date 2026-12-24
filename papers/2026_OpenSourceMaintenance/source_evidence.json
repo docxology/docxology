@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-maintenance.pdf",
+    "url": "https://zenodo.org/api/records/25580017/files/gnn-domain-maintenance.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580017",
+    "bytes": 529391,
+    "sha256": "d74debec0cf712eb15a210dc989d5af2d360a8dee2bdcd4a1ae2b2d5495d914a",
+    "concept_doi": "10.5281/zenodo.25580016",
+    "artifact_doi": "10.5281/zenodo.25580017",
+    "md5": "d3a8d2d5b14a4574ebd16e8ca96c90cb",
+    "pages": 12,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-maintenance.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "101e62eb1e7f292f9c00a5a1b96c2c2da1b32c9b26b387f27e68bd6d5e5aed7b",
+    "source_pdf_sha256": "d74debec0cf712eb15a210dc989d5af2d360a8dee2bdcd4a1ae2b2d5495d914a",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25580017",
+    "record_id": "25580017",
+    "doi": "10.5281/zenodo.25580017",
+    "conceptdoi": "10.5281/zenodo.25580016",
+    "title": "Open-source maintenance networks: which review prevents a queue from stalling?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-maintenance-v2026.12.23-source.zip",
+        "size": 1294565,
+        "checksum": "md5:f18a6f682c49894da09899c42244cedd"
+      },
+      {
+        "key": "gnn-domain-maintenance.pdf",
+        "size": 529391,
+        "checksum": "md5:d3a8d2d5b14a4574ebd16e8ca96c90cb"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

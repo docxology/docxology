@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T19:07:16Z",
+  "generated_at": "2026-12-23T22:09:32Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains",
     "full_text": "https://danielarifriedman.com/papers/2026_GNNDomainSupplyChains/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNDomainSupplyChains",
-    "pdf": "https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains.pdf/content",
+    "pdf": "https://zenodo.org/api/records/25581784/files/gnn-domain-supply-chains.pdf/content",
     "pdf_source": "remote",
     "software_page": "software/activeinferenceinstitute--gnn-domain-supply-chains.html",
     "work_page": "https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html"
@@ -29,16 +29,16 @@
         "source_page": 2
       },
       {
-        "alt": "Page 11 of The value of demand reports and substitution in inventory control",
-        "caption": "Page screenshot · page 11",
+        "alt": "Page 16 of The value of demand reports and substitution in inventory control",
+        "caption": "Page screenshot · page 16",
         "path": "papers/2026_GNNDomainSupplyChains/images/highlight-2.webp",
-        "source_page": 11
+        "source_page": 16
       },
       {
-        "alt": "Page 22 of The value of demand reports and substitution in inventory control",
-        "caption": "Page screenshot · page 22",
+        "alt": "Page 31 of The value of demand reports and substitution in inventory control",
+        "caption": "Page screenshot · page 31",
         "path": "papers/2026_GNNDomainSupplyChains/images/highlight-3.webp",
-        "source_page": 22
+        "source_page": 31
       }
     ]
   },
@@ -47,8 +47,8 @@
     "alt_text": {
       "papers/2026_GNNDomainSupplyChains/images/cover.webp": "Cover page of The value of demand reports and substitution in inventory control",
       "papers/2026_GNNDomainSupplyChains/images/highlight-1.webp": "Page 2 of The value of demand reports and substitution in inventory control",
-      "papers/2026_GNNDomainSupplyChains/images/highlight-2.webp": "Page 11 of The value of demand reports and substitution in inventory control",
-      "papers/2026_GNNDomainSupplyChains/images/highlight-3.webp": "Page 22 of The value of demand reports and substitution in inventory control"
+      "papers/2026_GNNDomainSupplyChains/images/highlight-2.webp": "Page 16 of The value of demand reports and substitution in inventory control",
+      "papers/2026_GNNDomainSupplyChains/images/highlight-3.webp": "Page 31 of The value of demand reports and substitution in inventory control"
     },
     "hashtags": [
       "#ActiveInference",

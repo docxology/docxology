@@ -1,0 +1,104 @@
+{
+  "title": "The city as coupled infrastructure: when should the bus fleet and the grid plan together?",
+  "version": "2026.12.23",
+  "doi": "10.5281/zenodo.25579912",
+  "doi_url": "https://doi.org/10.5281/zenodo.25579912",
+  "zenodo_record": "https://zenodo.org/records/25579913",
+  "record_id": "25579913",
+  "publication_date": "2026-12-23",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Context. Urban services increasingly couple across sectors: electric buses need charging power from a district grid, while grid operators need to know when charging demand will arrive. If each subsystem plans independently, service and peak demand may be worse than necessary; if they share information through delayed or absent links, coordination may...",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies",
+    "coupled infrastructure",
+    "transit",
+    "community energy",
+    "co-simulation",
+    "message delay",
+    "electric bus depot",
+    "route equity"
+  ],
+  "files": [
+    {
+      "name": "gnn-domain-coupled-city-v2026.12.23.1-source.zip",
+      "size_bytes": 4488348,
+      "checksum": "md5:d56957c83bc94c7cdc00456caac60ac4",
+      "download_url": "https://zenodo.org/api/records/25579913/files/gnn-domain-coupled-city-v2026.12.23.1-source.zip/content"
+    },
+    {
+      "name": "gnn-domain-coupled-city.pdf",
+      "size_bytes": 671223,
+      "checksum": "md5:1a344289e4fdcd53419e13a700b52ee6",
+      "download_url": "https://zenodo.org/api/records/25579913/files/gnn-domain-coupled-city.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city"
+    },
+    {
+      "type": "release",
+      "label": "Release v2026.12.23.1",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city/releases/tag/v2026.12.23.1"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-coupled-city",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city/releases/tag/v2026.12.23.1",
+  "release_tag": "v2026.12.23.1",
+  "release_name": "gnn-domain-coupled-city v2026.12.23.1",
+  "pdf_sha256": "ffc3e3b9dfd87b1b0463cacc5fb3e570a298d487a4848e606bc848162523147b",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-23T22:43:30Z",
+  "artifact_doi": "10.5281/zenodo.25579913",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25579913",
+  "primary_pdf": "gnn-domain-coupled-city.pdf",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-coupled-city.pdf",
+    "url": "https://zenodo.org/api/records/25579913/files/gnn-domain-coupled-city.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25579913",
+    "bytes": 671223,
+    "sha256": "ffc3e3b9dfd87b1b0463cacc5fb3e570a298d487a4848e606bc848162523147b"
+  },
+  "pages": 14,
+  "abstract": "Context. Urban services increasingly couple across sectors: electric buses need charging power from a district grid, while grid operators need to know when charging demand will arrive. If each subsystem plans independently, service and peak demand may be worse than necessary; if they share information through delayed or absent links, coordination may redistribute benefits across routes and costs. A controlled co-simulation can test when joint planning helps and what it trades away. Approach. We couple an electric bus depot adapted from Study 09 transit (two routes, three buses per route, six 110 kWh buses, three 45 kW chargers) to the pinned Study 12 CityLearn two-building community-energy feeder and shared 220 kWh battery on a shared hourly clock, common weather/travel shocks and equal feasible bounds. Seven variants compare separate-no-links , routed-both-delay0/2/4 , one-way link removals and centralized-full-info across three held-out weather years (365 service days per year, 1,095 days per variant, 7,665 day runs total). Findings. All 7,665 runs close energy balance (maximum residual 0.0 ), respect the three- charger cap and satisfy the message delay rule. Centralized scheduling cuts total missed trips from 3523 to 42 and mean peak demand from 228.2 to 220.2 kW versus separate control, while mean energy cost rises from 611.7 to 638.3 EUR/day . Routed delay-0 cuts missed trips to 514 and peak to 222.2 kW at 627.1 EUR/day . Delay is non-monotonic in this fixture: delay 2 hours performs better than delay 0 on missed trips ( 421 versus 514 ), while delay 4 hours degrades to 2141 missed trips. All missed trips occur on route B, the higher-energy 65 kWh route; route A has zero missed trips in every variant, and route B waiting falls from 23.846 to 0.275 min/passenger under centralization. Scope. One pinned CityLearn 2021 two-building scenario and a synthetic two-route electric bus adaptation; a deterministic three-year stress test, not a citywide, deployment or physical-district claim. Message delay is integer-hour staleness, not a network protocol simulation; central uses current coupled state without messages. Outlook. The coupled-city pilot provides a shared-clock, unit-checked contract for extending service and energy coupling to more routes, depots, chargers and district resources.",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "venue": "Zenodo (preprint)",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-coupled-city"
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_CityAsCoupled/full_text.md"
+    ],
+    "completed_at": "2026-12-23"
+  }
+}

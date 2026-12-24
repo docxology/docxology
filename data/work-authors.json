@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T20:27:28Z",
+  "generated_at": "2026-12-23T23:04:55Z",
   "generator": "code/orchestrators/fetch_work_authors.py",
   "policy": {
     "sources": [
@@ -6634,6 +6634,66 @@
         }
       ]
     },
+    "Friedman2026LocalFirstVisualArchive254": {
+      "num": 254,
+      "doi": "10.5281/zenodo.25024929",
+      "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
+      "registration_agency": "DataCite",
+      "resolved_title": "A Local-First Visual Archive of Pen-and-ink Science Art: Metadata, High-resolution Renditions, and On-device Embedding Analysis",
+      "title_similarity": 0.99,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari"
+        }
+      ]
+    },
+    "Friedman2026ReadingDeclaredResourceUse255": {
+      "num": 255,
+      "doi": "10.5281/zenodo.25069690",
+      "title": "Reading Declared Resource Use and Commitments with Copper Line",
+      "registration_agency": "DataCite",
+      "resolved_title": "Reading Declared Resource Use and Commitments with Copper Line",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari"
+        }
+      ]
+    },
+    "Friedman2026IronLineComparingRecorded256": {
+      "num": 256,
+      "doi": "10.5281/zenodo.25069692",
+      "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
+      "registration_agency": "DataCite",
+      "resolved_title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari"
+        }
+      ]
+    },
+    "Friedman2026ActiveComputeference257": {
+      "num": 257,
+      "doi": "10.5281/zenodo.25071358",
+      "title": "Active Computeference: Bayesian Generative Models of the Computer Stack",
+      "registration_agency": "DataCite",
+      "resolved_title": "Active Computeference: Bayesian Generative Models of the Computer Stack",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari"
+        }
+      ]
+    },
     "Friedman2026EntomologyTechnologyEntoTechQuantitative258": {
       "num": 258,
       "doi": "10.5281/zenodo.25130682",
@@ -6712,66 +6772,6 @@
       "source": "papers/2026_ExoplanetReviewPipeline/authorship-evidence.md",
       "evidence": "Daniel Ari Friedman\nActive Inference Institute",
       "verified_on": "2026-12-13"
-    },
-    "Friedman2026LocalFirstVisualArchive254": {
-      "num": 254,
-      "doi": "10.5281/zenodo.25024929",
-      "title": "A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis",
-      "registration_agency": "DataCite",
-      "resolved_title": "A Local-First Visual Archive of Pen-and-ink Science Art: Metadata, High-resolution Renditions, and On-device Embedding Analysis",
-      "title_similarity": 0.99,
-      "status": "verified",
-      "authors": [
-        {
-          "family": "Friedman",
-          "given": "Daniel Ari"
-        }
-      ]
-    },
-    "Friedman2026ReadingDeclaredResourceUse255": {
-      "num": 255,
-      "doi": "10.5281/zenodo.25069690",
-      "title": "Reading Declared Resource Use and Commitments with Copper Line",
-      "registration_agency": "DataCite",
-      "resolved_title": "Reading Declared Resource Use and Commitments with Copper Line",
-      "title_similarity": 1.0,
-      "status": "verified",
-      "authors": [
-        {
-          "family": "Friedman",
-          "given": "Daniel Ari"
-        }
-      ]
-    },
-    "Friedman2026IronLineComparingRecorded256": {
-      "num": 256,
-      "doi": "10.5281/zenodo.25069692",
-      "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
-      "registration_agency": "DataCite",
-      "resolved_title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
-      "title_similarity": 1.0,
-      "status": "verified",
-      "authors": [
-        {
-          "family": "Friedman",
-          "given": "Daniel Ari"
-        }
-      ]
-    },
-    "Friedman2026ActiveComputeference257": {
-      "num": 257,
-      "doi": "10.5281/zenodo.25071358",
-      "title": "Active Computeference: Bayesian Generative Models of the Computer Stack",
-      "registration_agency": "DataCite",
-      "resolved_title": "Active Computeference: Bayesian Generative Models of the Computer Stack",
-      "title_similarity": 1.0,
-      "status": "verified",
-      "authors": [
-        {
-          "family": "Friedman",
-          "given": "Daniel Ari"
-        }
-      ]
     },
     "Friedman2026LeanScriptureFiveLayer262": {
       "num": 262,
@@ -7019,6 +7019,358 @@
       "title": "Transfer protection and headway regulation in stochastic transit networks",
       "registration_agency": "DataCite",
       "resolved_title": "Transfer protection and headway regulation in stochastic transit networks",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GNNLifeGeneralizedNotation278": {
+      "num": 278,
+      "doi": "10.5281/zenodo.25578806",
+      "title": "GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)",
+      "registration_agency": "DataCite",
+      "resolved_title": "GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026HearableStateSpaceMusic279": {
+      "num": 279,
+      "doi": "10.5281/zenodo.25579146",
+      "title": "Hearable State-Space Music Inference in RxInfer.jl: exact GNN state-space inference, formal guarantees, exact three-seed statistics, and proof-bound MIDI clocks in a continuation program",
+      "registration_agency": "DataCite",
+      "resolved_title": "Hearable State-Space Music Inference in RxInfer.jl: exact GNN state-space inference, formal guarantees, exact three-seed statistics, and proof-bound MIDI clocks in a continuation program",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026CommunityEnergyFlexibleDemand280": {
+      "num": 280,
+      "doi": "10.5281/zenodo.25579646",
+      "title": "Community energy and flexible demand: when do cooperating buildings create a new peak?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Community energy and flexible demand: when do cooperating buildings create a new peak?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026AuctionsPreferenceDiscoveryHow281": {
+      "num": 281,
+      "doi": "10.5281/zenodo.25579822",
+      "title": "Auctions and preference discovery: how many bundle valuations must a market ask for?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Auctions and preference discovery: how many bundle valuations must a market ask for?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026CityAsCoupledInfrastructure282": {
+      "num": 282,
+      "doi": "10.5281/zenodo.25579912",
+      "title": "The city as coupled infrastructure: when should the bus fleet and the grid plan together?",
+      "registration_agency": "DataCite",
+      "resolved_title": "The city as coupled infrastructure: when should the bus fleet and the grid plan together?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026DistributedConsensusUnderDelay283": {
+      "num": 283,
+      "doi": "10.5281/zenodo.25579914",
+      "title": "Distributed consensus under delay: what can a local observer know about agreement?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Distributed consensus under delay: what can a local observer know about agreement?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026CumulativeCultureTechnologyWhich284": {
+      "num": 284,
+      "doi": "10.5281/zenodo.25579916",
+      "title": "Cumulative culture and technology: which social learning rules preserve an invention?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Cumulative culture and technology: which social learning rules preserve an invention?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026FisheriesChangingEcosystemsWhen285": {
+      "num": 285,
+      "doi": "10.5281/zenodo.25579918",
+      "title": "Fisheries and changing ecosystems: when should a manager buy a better survey?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Fisheries and changing ecosystems: when should a manager buy a better survey?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026AncientInscriptionsDamagedTexts286": {
+      "num": 286,
+      "doi": "10.5281/zenodo.25579981",
+      "title": "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026IrrigationCommonsWaterRights287": {
+      "num": 287,
+      "doi": "10.5281/zenodo.25580006",
+      "title": "Irrigation commons and water rights: what keeps downstream users in a shared system?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Irrigation commons and water rights: what keeps downstream users in a shared system?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026GroundedLanguageConversationalRepair288": {
+      "num": 288,
+      "doi": "10.5281/zenodo.25580010",
+      "title": "Grounded language and conversational repair: when is a question better than a guess?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Grounded language and conversational repair: when is a question better than a guess?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026OpenSourceMaintenanceNetworks289": {
+      "num": 289,
+      "doi": "10.5281/zenodo.25580016",
+      "title": "Open-source maintenance networks: which review prevents a queue from stalling?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Open-source maintenance networks: which review prevents a queue from stalling?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026TeamSportCollectiveAnticipation290": {
+      "num": 290,
+      "doi": "10.5281/zenodo.25580184",
+      "title": "Team sport and collective anticipation: can local views explain a team's next pass?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Team sport and collective anticipation: can local views explain a team's next pass?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026WeatherAdaptiveObservationWhere291": {
+      "num": 291,
+      "doi": "10.5281/zenodo.25579884",
+      "title": "Weather and adaptive observation: where would one more measurement help most?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Weather and adaptive observation: where would one more measurement help most?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026ManufacturingQualityControlWhere292": {
+      "num": 292,
+      "doi": "10.5281/zenodo.25580538",
+      "title": "Manufacturing and quality control: where is an inspection worth the delay?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Manufacturing and quality control: where is an inspection worth the delay?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026CollaborativeMapsSpatialMemory293": {
+      "num": 293,
+      "doi": "10.5281/zenodo.25580543",
+      "title": "Collaborative maps and spatial memory: which part of a map needs another observation?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Collaborative maps and spatial memory: which part of a map needs another observation?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026MigrationCommunityScienceDid294": {
+      "num": 294,
+      "doi": "10.5281/zenodo.25580545",
+      "title": "Migration and community science: did the birds move, or did the observers?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Migration and community science: did the birds move, or did the observers?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026MotorLearningToolUse295": {
+      "num": 295,
+      "doi": "10.5281/zenodo.25580562",
+      "title": "Motor learning and tool use: did the tool change, or did the movement drift?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Motor learning and tool use: did the tool change, or did the movement drift?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026TutoringCurriculumDesignShould296": {
+      "num": 296,
+      "doi": "10.5281/zenodo.25580568",
+      "title": "Tutoring and curriculum design: should a tutor teach, test or wait?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Tutoring and curriculum design: should a tutor teach, test or wait?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026VisualSearchSceneConstruction297": {
+      "num": 297,
+      "doi": "10.5281/zenodo.25580572",
+      "title": "Visual search and scene construction: which glance reveals the structure of a scene?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Visual search and scene construction: which glance reveals the structure of a scene?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026WarehouseFleetCoordinationWhich298": {
+      "num": 298,
+      "doi": "10.5281/zenodo.25580578",
+      "title": "Warehouse fleet coordination: which local signal prevents congestion?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Warehouse fleet coordination: which local signal prevents congestion?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026ParticipatoryBudgetingWhosePriorities299": {
+      "num": 299,
+      "doi": "10.5281/zenodo.25581001",
+      "title": "Participatory budgeting: whose priorities remain uncertain after the vote?",
+      "registration_agency": "DataCite",
+      "resolved_title": "Participatory budgeting: whose priorities remain uncertain after the vote?",
       "title_similarity": 1.0,
       "status": "verified",
       "authors": [

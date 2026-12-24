@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "The value of demand reports and substitution in inventory control"
-description: "The author compares buying a demand report early or at the last useful moment. A separate shop model compares stocking two perishable products independently with planning for one product to replace the other. Both comparisons tied in every stressed e..."
+description: "Context. Demand reports and flexible substitutes are two levers for controlling inventory when supply is slow and stock is scarce, but a report can help only if it arrives before an order can act, and a substitute can help only if suitable stock rema..."
 tags: ["generalized-notation-notation", "active-inference", "reproducibility", "simulation-studies"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2026). *The value of demand reports and substitution in inventory control*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25247895"
-artifact_doi: "10.5281/zenodo.25247896"
+artifact_doi: "10.5281/zenodo.25581784"
 ---
 
 # The value of demand reports and substitution in inventory control
@@ -44,10 +44,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25247895
-- PDF SHA-256: 600a22e33c1dfd857f0e86e7c4026e9e1a51e07ba0221d8c9cbd8a29914ada86
-- Pairing confidence: manually_reviewed
-- Last checked: 2026-12-16T22:21:38Z
-- Artifact DOI: 10.5281/zenodo.25247896
+- PDF SHA-256: 8a8a94b8ef47629e8232cf1bb0832d78088cafc951c4f59afac0826709898ca6
+- Pairing confidence: strong
+- Last checked: 2026-12-23T22:43:28Z
+- Artifact DOI: 10.5281/zenodo.25581784
 
 ## Prerequisites
 

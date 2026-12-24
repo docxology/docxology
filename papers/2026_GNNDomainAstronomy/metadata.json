@@ -1,12 +1,12 @@
 {
   "title": "Transient follow-up and population inference under selective observation",
-  "version": "2026.12.16",
+  "version": "2026.12.23",
   "doi_url": "https://doi.org/10.5281/zenodo.25247907",
-  "zenodo_record": "https://zenodo.org/records/25247908",
-  "record_id": "25247908",
-  "artifact_doi": "10.5281/zenodo.25247908",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247908",
-  "publication_date": "2026-12-16",
+  "zenodo_record": "https://zenodo.org/records/25581070",
+  "record_id": "25581070",
+  "artifact_doi": "10.5281/zenodo.25581070",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25581070",
+  "publication_date": "2026-12-23",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -21,7 +21,7 @@
   ],
   "description": "Two simulated astronomy studies compare exposure schedules and measure how selective spectroscopy affects estimates of the fraction of rapidly changing events.",
   "abstract": "The author asks how to schedule a telescope before classification deadlines and how to estimate class prevalence when faint events receive less follow-up. The two schedules tied under tight deadlines. In a separate simulated survey, weighting observed counts by the chance of obtaining a spectrum reduced the error in estimated prevalence.",
-  "pages": 22,
+  "pages": 33,
   "methods": [
     {
       "name": "Telescope scheduling",
@@ -60,7 +60,7 @@
     "simulation studies"
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-domain-astronomy",
-  "pdf_sha256": "646f7b984ab0db4c26d9a352f93bb09bf17ada1d4943fe876d1610d4ea5c41cd",
+  "pdf_sha256": "a32ee923b4b6190e9522e989dd23ca270c1ab51e47ff5977aa1dab9c948234ef",
   "license": "Apache-2.0",
   "summary_provenance": {
     "source": "full_text.md",
@@ -83,15 +83,15 @@
   "files": [
     {
       "name": "gnn-domain-astronomy.pdf",
-      "size_bytes": 833769,
-      "checksum": "md5:71caa95487cdffdcb2d96199425a291c",
-      "download_url": "https://zenodo.org/api/records/25247908/files/gnn-domain-astronomy.pdf/content"
+      "size_bytes": 1986294,
+      "checksum": "md5:c9ac7eaed7ddc3bb13eb9b0e9534e781",
+      "download_url": "https://zenodo.org/api/records/25581070/files/gnn-domain-astronomy.pdf/content"
     },
     {
-      "name": "gnn-domain-astronomy-v2026.12.16-source.zip",
-      "size_bytes": 6234167,
-      "checksum": "md5:a73ee471191daa60a08074745046a4a3",
-      "download_url": "https://zenodo.org/api/records/25247908/files/gnn-domain-astronomy-v2026.12.16-source.zip/content"
+      "name": "gnn-domain-astronomy-v2026.12.23-source.zip",
+      "size_bytes": 16869628,
+      "checksum": "md5:1c3d1d071e5259e8c6f8e32ca59c8b64",
+      "download_url": "https://zenodo.org/api/records/25581070/files/gnn-domain-astronomy-v2026.12.23-source.zip/content"
     }
   ],
   "related_resources": [
@@ -103,17 +103,17 @@
     {
       "type": "source",
       "label": "Reviewed repository revision",
-      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/tree/c85a41e0395cd12ce581b96db90cbcf5dc3e36ee"
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/tree/ddd79fd0efd51a33b6dafc3a69aca3bdf5cd95bc"
     }
   ],
-  "checked_at": "2026-12-16T22:19:38Z",
+  "checked_at": "2026-12-23T22:43:28Z",
   "remote_primary_pdf": {
     "name": "gnn-domain-astronomy.pdf",
-    "url": "https://zenodo.org/api/records/25247908/files/gnn-domain-astronomy.pdf/content",
-    "version": "2026.12.16",
-    "record_id": "25247908",
-    "bytes": 833769,
-    "sha256": "646f7b984ab0db4c26d9a352f93bb09bf17ada1d4943fe876d1610d4ea5c41cd"
+    "url": "https://zenodo.org/api/records/25581070/files/gnn-domain-astronomy.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25581070",
+    "bytes": 1986294,
+    "sha256": "a32ee923b4b6190e9522e989dd23ca270c1ab51e47ff5977aa1dab9c948234ef"
   },
   "document_title": "Transient follow-up and population inference under selective observation",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -122,6 +122,14 @@
   "related_software": [
     "ActiveInferenceInstitute/gnn-domain-astronomy"
   ],
-  "pairing_confidence": "manually_reviewed",
-  "primary_pdf": "gnn-domain-astronomy.pdf"
+  "pairing_confidence": "strong",
+  "primary_pdf": "gnn-domain-astronomy-2026.12.23.pdf",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-domain-astronomy v2026.12.23",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ]
 }

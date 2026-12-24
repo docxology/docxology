@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html) | [PDF](https://zenodo.org/api/records/25247820/files/gnn-benchmarks.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-benchmarks) | [DOI](https://doi.org/10.5281/zenodo.25247819) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html) | [PDF](https://zenodo.org/api/records/25580284/files/gnn-benchmarks.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-benchmarks) | [DOI](https://doi.org/10.5281/zenodo.25247819) |
 
 ## Post
 
@@ -80,15 +80,15 @@ https://github.com/ActiveInferenceInstitute/gnn-benchmarks
 
 - `papers/2026_GNNBenchmarks/images/cover.webp` — Cover page of Independent checks for generative models under changing observation laws
 - `papers/2026_GNNBenchmarks/images/highlight-1.webp` — Page 2 of Independent checks for generative models under changing observation laws
-- `papers/2026_GNNBenchmarks/images/highlight-2.webp` — Page 11 of Independent checks for generative models under changing observation laws
-- `papers/2026_GNNBenchmarks/images/highlight-3.webp` — Page 22 of Independent checks for generative models under changing observation laws
+- `papers/2026_GNNBenchmarks/images/highlight-2.webp` — Page 17 of Independent checks for generative models under changing observation laws
+- `papers/2026_GNNBenchmarks/images/highlight-3.webp` — Page 33 of Independent checks for generative models under changing observation laws
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBenchmarks/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBenchmarks/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBenchmarks/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBenchmarks/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 17](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBenchmarks/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 33](https://github.com/docxology/docxology/blob/main/papers/2026_GNNBenchmarks/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

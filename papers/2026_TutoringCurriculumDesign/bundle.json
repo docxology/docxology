@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-23T22:58:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-tutoring",
+    "full_text": "https://danielarifriedman.com/papers/2026_TutoringCurriculumDesign/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_TutoringCurriculumDesign",
+    "pdf": "https://zenodo.org/api/records/25580569/files/gnn-domain-tutoring.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-domain-tutoring.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026TutoringCurriculumDesignShould296.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_TutoringCurriculumDesign/images/cover.webp",
+      "papers/2026_TutoringCurriculumDesign/images/highlight-1.webp",
+      "papers/2026_TutoringCurriculumDesign/images/highlight-2.webp",
+      "papers/2026_TutoringCurriculumDesign/images/highlight-3.webp",
+      "papers/2026_TutoringCurriculumDesign/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Tutoring and curriculum design: should a tutor teach, test or wait?",
+      "caption": "Cover page",
+      "path": "papers/2026_TutoringCurriculumDesign/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Tutoring and curriculum design: should a tutor teach, test or wait?, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_TutoringCurriculumDesign/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Tutoring and curriculum design: should a tutor teach, test or wait?, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2026_TutoringCurriculumDesign/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from Tutoring and curriculum design: should a tutor teach, test or wait?, page 3",
+        "caption": "Highlight figure · page 3",
+        "path": "papers/2026_TutoringCurriculumDesign/images/highlight-3.webp",
+        "source_page": 3
+      },
+      {
+        "alt": "Figure from Tutoring and curriculum design: should a tutor teach, test or wait?, page 4",
+        "caption": "Highlight figure · page 4",
+        "path": "papers/2026_TutoringCurriculumDesign/images/highlight-4.webp",
+        "source_page": 4
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_TutoringCurriculumDesign/images/cover.webp": "Cover page of Tutoring and curriculum design: should a tutor teach, test or wait?",
+      "papers/2026_TutoringCurriculumDesign/images/highlight-1.webp": "Figure from Tutoring and curriculum design: should a tutor teach, test or wait?, page 1",
+      "papers/2026_TutoringCurriculumDesign/images/highlight-2.webp": "Figure from Tutoring and curriculum design: should a tutor teach, test or wait?, page 2",
+      "papers/2026_TutoringCurriculumDesign/images/highlight-3.webp": "Figure from Tutoring and curriculum design: should a tutor teach, test or wait?, page 3",
+      "papers/2026_TutoringCurriculumDesign/images/highlight-4.webp": "Figure from Tutoring and curriculum design: should a tutor teach, test or wait?, page 4"
+    },
+    "hashtags": [
+      "#Computational",
+      "#GeneralizedNotationNotation",
+      "#ActiveInference",
+      "#Reproducibility"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Tutoring%20and%20curriculum%20design%3A%20should%20a%20tutor%20teach%2C%20test%20or%20wait%3F%0A%0AThis%20study%20addresses%20Should%20a%20tutor%20teach%2C%20test%20or%20wait%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TutoringCurriculumDesignShould296.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-domain-tutoring",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TutoringCurriculumDesignShould296.html",
+      "x": "https://twitter.com/intent/tweet?text=Tutoring%20and%20curriculum%20design%3A%20should%20a%20tutor%20teach%2C%20test%20or%20wait%3F%0A%0AThis%20study%20addresses%20Should%20a%20tutor%20teach%2C%20test%20or%20wait%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TutoringCurriculumDesignShould296.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-domain-tutoring"
+    },
+    "platforms": {
+      "bluesky": "Tutoring and curriculum design: should a tutor teach, test or wait?\n\nThis study addresses Should a tutor teach, test or wait?\n\nhttps://danielarifriedman.com/works/Friedman2026TutoringCurriculumDesignShould296.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-domain-tutoring",
+      "linkedin": "Tutoring and curriculum design: should a tutor teach, test or wait?\n\nThis study addresses Should a tutor teach, test or wait? within the Active Inference Institute GNN program, field: Education.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TutoringCurriculumDesignShould296.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-tutoring\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+      "mastodon": "Tutoring and curriculum design: should a tutor teach, test or wait?\n\nThis study addresses Should a tutor teach, test or wait? within the Active Inference Institute GNN program, field: Education.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TutoringCurriculumDesignShould296.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-tutoring\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+      "x": "Tutoring and curriculum design: should a tutor teach, test or wait?\n\nThis study addresses Should a tutor teach, test or wait?\n\nhttps://danielarifriedman.com/works/Friedman2026TutoringCurriculumDesignShould296.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-domain-tutoring"
+    },
+    "post": "Tutoring and curriculum design: should a tutor teach, test or wait?\n\nThis study addresses Should a tutor teach, test or wait? within the Active Inference Institute GNN program, field: Education.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TutoringCurriculumDesignShould296.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-tutoring",
+    "short_post": "Tutoring and curriculum design: should a tutor teach, test or wait?\n\nThis study addresses Should a tutor teach, test or wait?\n\nhttps://danielarifriedman.com/works/Friedman2026TutoringCurriculumDesignShould296.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-domain-tutoring",
+    "summary": "Tutoring and curriculum design: should a tutor teach, test or wait? This study addresses Should a tutor teach, test or wait? within the Active Inference Institute GNN program, field: Education."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies",
+      "education",
+      "paired simulation",
+      "evidence registry"
+    ],
+    "methods": [],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-domain-tutoring"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026TutoringCurriculumDesignShould296",
+    "doi": "10.5281/zenodo.25580568",
+    "doi_url": "https://doi.org/10.5281/zenodo.25580568",
+    "domain_name": "Computational",
+    "num": 296,
+    "title": "Tutoring and curriculum design: should a tutor teach, test or wait?",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

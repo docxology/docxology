@@ -1,0 +1,7 @@
+Cumulative culture and technology: which social learning rules preserve an invention?
+
+This study addresses Which social learning rules preserve an invention? within the Active Inference Institute GNN program, field: Cultural evolution.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CumulativeCultureTechnologyWhich284.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-culture

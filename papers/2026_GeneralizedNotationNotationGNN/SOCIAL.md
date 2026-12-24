@@ -11,7 +11,7 @@
 ```text
 Generalized_Notation_Notation (GNN)
 
-A sensor reports a change in position. Did the object move, or did the sensor drift? A model that attributes both effects to one hidden variable can fit a reading while giving a misleading account of its cause. Sharing the model therefore requires a precise record of what changes over time, what the instrument measures and what the analyst conditions on.
+Generalized Notation Notation (GNN) is a text-based language designed to standardize the representation and communication of Active Inference generative models. It aims to enhance clarity, reproducibility, and interoperability in the field of Active Inference and cognitive modeling. GNN provides a structured way to describe complex models, making them human-readable and machine-parsable. It supports a "Triple Play" approach: text-based models, graphical model visualizations, and a blueprint for executable cognitive models.
 
 Implication: In the oscillator example, a second sample distinguishes initial states that yield the same first readings in the noiseless model. Noise leaves some uncertainty.
 
@@ -22,38 +22,34 @@ Code: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
 
 ## Platform drafts
 
-### Bluesky · 238 characters
+### Bluesky · 285 characters
 
 ~~~text
 Generalized_Notation_Notation (GNN)
 
-A sensor reports a change in position.
+Generalized Notation Notation (GNN) is a text-based language designed to standardize the representation and communication of Active Inference generative models.
 
 https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html
-
-https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
 ~~~
 
-### Mastodon · 368 characters
+### Mastodon · 496 characters
 
 ~~~text
 Generalized_Notation_Notation (GNN)
 
-A sensor reports a change in position. Did the object move, or did the sensor drift?
+Generalized Notation Notation (GNN) is a text-based language designed to standardize the representation and communication of Active Inference generative models. It aims to enhance clarity, reproducibility, and interoperability in the field of Active Inference and cognitive modeling.
 
 Paper: https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html
 
 Code: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
-
-#ActiveInference #GenerativeModels #CognitiveModeling #NotationSystem
 ~~~
 
-### LinkedIn · 816 characters
+### LinkedIn · 988 characters
 
 ~~~text
 Generalized_Notation_Notation (GNN)
 
-A sensor reports a change in position. Did the object move, or did the sensor drift? A model that attributes both effects to one hidden variable can fit a reading while giving a misleading account of its cause. Sharing the model therefore requires a precise record of what changes over time, what the instrument measures and what the analyst conditions on.
+Generalized Notation Notation (GNN) is a text-based language designed to standardize the representation and communication of Active Inference generative models. It aims to enhance clarity, reproducibility, and interoperability in the field of Active Inference and cognitive modeling. GNN provides a structured way to describe complex models, making them human-readable and machine-parsable. It supports a "Triple Play" approach: text-based models, graphical model visualizations, and a blueprint for executable cognitive models.
 
 Implication: In the oscillator example, a second sample distinguishes initial states that yield the same first readings in the noiseless model. Noise leaves some uncertainty.
 
@@ -64,16 +60,16 @@ Code: https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
 #ActiveInference #GenerativeModels #CognitiveModeling #NotationSystem
 ~~~
 
-### X · 238 characters
+### X · 269 characters
 
 ~~~text
 Generalized_Notation_Notation (GNN)
 
-A sensor reports a change in position.
-
 https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html
 
 https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation
+
+#ActiveInference #GenerativeModels #CognitiveModeling #NotationSystem
 ~~~
 
 ## Suggested hashtags

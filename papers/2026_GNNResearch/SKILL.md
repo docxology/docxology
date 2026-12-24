@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "What a reproducible experiment can establish about independent evidence"
-description: "The author models research histories in which two calculations can share an undisclosed input. Tracing recorded dependencies caught more errors than checking the final records alone, but concealed links still escaped detection. Across twenty studies ..."
+description: "Context and question. Reproducible computation is often read as evidence that two checks are independent, yet agreement can survive a shared hidden input, a reused expected value or a tie in the recorded score. We ask what a reproducible experiment c..."
 tags: ["generalized-notation-notation", "active-inference", "reproducibility", "simulation-studies"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2026). *What a reproducible experiment can establish about independent evidence*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25247793"
-artifact_doi: "10.5281/zenodo.25247794"
+artifact_doi: "10.5281/zenodo.25579761"
 ---
 
 # What a reproducible experiment can establish about independent evidence
@@ -44,10 +44,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25247793
-- PDF SHA-256: bc8c4245d51b24c1f331a2d90d6c27d42731fc3535caeec0362bb7e5eee5f63b
-- Pairing confidence: manually_reviewed
-- Last checked: 2026-12-16T22:22:11Z
-- Artifact DOI: 10.5281/zenodo.25247794
+- PDF SHA-256: d1dd4e66eb7495a7b802a1aa87ece1a221887c1c3e9acc37aef0458ac8f1638e
+- Pairing confidence: strong
+- Last checked: 2026-12-23T22:43:27Z
+- Artifact DOI: 10.5281/zenodo.25579761
 
 ## Prerequisites
 

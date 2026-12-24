@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainReplicationDesign275.html) | [PDF](https://zenodo.org/api/records/25247847/files/gnn-domain-replication-design.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design) | [DOI](https://doi.org/10.5281/zenodo.25247846) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainReplicationDesign275.html) | [PDF](https://zenodo.org/api/records/25581625/files/gnn-domain-replication-design.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design) | [DOI](https://doi.org/10.5281/zenodo.25247846) |
 
 ## Post
 
@@ -80,15 +80,15 @@ https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design
 
 - `papers/2026_GNNDomainReplicationDesign/images/cover.webp` — Cover page of Replication design under cohort overlap and selective disclosure
 - `papers/2026_GNNDomainReplicationDesign/images/highlight-1.webp` — Page 2 of Replication design under cohort overlap and selective disclosure
-- `papers/2026_GNNDomainReplicationDesign/images/highlight-2.webp` — Page 14 of Replication design under cohort overlap and selective disclosure
-- `papers/2026_GNNDomainReplicationDesign/images/highlight-3.webp` — Page 27 of Replication design under cohort overlap and selective disclosure
+- `papers/2026_GNNDomainReplicationDesign/images/highlight-2.webp` — Page 18 of Replication design under cohort overlap and selective disclosure
+- `papers/2026_GNNDomainReplicationDesign/images/highlight-3.webp` — Page 36 of Replication design under cohort overlap and selective disclosure
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainReplicationDesign/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainReplicationDesign/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainReplicationDesign/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainReplicationDesign/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 18](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainReplicationDesign/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 36](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainReplicationDesign/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

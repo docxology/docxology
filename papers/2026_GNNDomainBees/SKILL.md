@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Social evidence in honeybee nest choice and adaptive foraging"
-description: "The author separates two ways that a recruitment signal can mislead a colony. Several reports can describe one inspection, and a previously productive patch can lose value. In separate simulations, counting distinct inspections improved timely nest c..."
+description: "Honeybee colonies must combine social reports with noisy personal experience, and the same report can carry new information or merely repeat an older measurement. We ask two separate questions in paired synthetic worlds: does counting each founding i..."
 tags: ["generalized-notation-notation", "active-inference", "reproducibility", "simulation-studies"]
 domain: "Entomology"
 citation: "Daniel Ari Friedman (2026). *Social evidence in honeybee nest choice and adaptive foraging*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25247831"
-artifact_doi: "10.5281/zenodo.25247832"
+artifact_doi: "10.5281/zenodo.25581147"
 ---
 
 # Social evidence in honeybee nest choice and adaptive foraging
@@ -44,10 +44,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25247831
-- PDF SHA-256: 9ed29afe829f898987b4346b6782b2559c115495da22c20bf21dc3861981047b
-- Pairing confidence: manually_reviewed
-- Last checked: 2026-12-16T22:19:52Z
-- Artifact DOI: 10.5281/zenodo.25247832
+- PDF SHA-256: 42155003c904f9bd48a6052ed9cb143d1c091e6576799ac5f505f056f32c652c
+- Pairing confidence: strong
+- Last checked: 2026-12-23T22:43:27Z
+- Artifact DOI: 10.5281/zenodo.25581147
 
 ## Prerequisites
 

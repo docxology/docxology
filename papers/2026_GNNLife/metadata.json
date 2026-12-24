@@ -1,0 +1,153 @@
+{
+  "title": "GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)",
+  "version": "2026.12.17.post29",
+  "doi": "10.5281/zenodo.25578806",
+  "doi_url": "https://doi.org/10.5281/zenodo.25578806",
+  "zenodo_record": "https://zenodo.org/records/25578807",
+  "record_id": "25578807",
+  "publication_date": "2026-12-23",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Generalized Notation Notation (GNN) is a machine-parsable Markdown language for probabilistic state-space models. This release reports a GNN architecture for healthcare-record standards and phenotype ontologies across nine cumulative releases (Post21--Post29) on participant-disjoint NHANES waves.",
+  "keywords": [
+    "Generalized Notation Notation",
+    "FHIR R4",
+    "FHIR R5",
+    "LOINC",
+    "UCUM",
+    "Phenopackets v2",
+    "HPO",
+    "RxInfer.jl",
+    "conjugate inference",
+    "factor graphs",
+    "NHANES",
+    "reproducible research"
+  ],
+  "files": [
+    {
+      "name": "gnn-life-manuscript-post29-cover.png",
+      "size_bytes": 239213,
+      "checksum": "md5:19e0e90899e3eae2cc2c8da1e5fbd2b7",
+      "download_url": "https://zenodo.org/api/records/25578807/files/gnn-life-manuscript-post29-cover.png/content"
+    },
+    {
+      "name": "gnn-life-rxinfer-2026.12.17.post29.SHA256",
+      "size_bytes": 302,
+      "checksum": "md5:5b07ed26e66aab2752b76ada946412cc",
+      "download_url": "https://zenodo.org/api/records/25578807/files/gnn-life-rxinfer-2026.12.17.post29.SHA256/content"
+    },
+    {
+      "name": "gnn-life-manuscript-post29.pdf",
+      "size_bytes": 1465279,
+      "checksum": "md5:9d5f52235c5be5472c490c72205c3112",
+      "download_url": "https://zenodo.org/api/records/25578807/files/gnn-life-manuscript-post29.pdf/content"
+    },
+    {
+      "name": "gnn-life-manuscript-post29-receipt.json",
+      "size_bytes": 7533,
+      "checksum": "md5:b61065e9455925395015238da8549f52",
+      "download_url": "https://zenodo.org/api/records/25578807/files/gnn-life-manuscript-post29-receipt.json/content"
+    },
+    {
+      "name": "gnn-life-verification-post29.json",
+      "size_bytes": 9399,
+      "checksum": "md5:1d678b9ffd9fbd8c5c20330a9b1df2aa",
+      "download_url": "https://zenodo.org/api/records/25578807/files/gnn-life-verification-post29.json/content"
+    },
+    {
+      "name": "gnn-life-coverage-post29.html",
+      "size_bytes": 974195,
+      "checksum": "md5:6af3e3dedb50c34ab040c05261d98029",
+      "download_url": "https://zenodo.org/api/records/25578807/files/gnn-life-coverage-post29.html/content"
+    },
+    {
+      "name": "gnn-life-handoff-post29.md",
+      "size_bytes": 3343,
+      "checksum": "md5:00d58ef4985d532ce6f5fc9030b2ad72",
+      "download_url": "https://zenodo.org/api/records/25578807/files/gnn-life-handoff-post29.md/content"
+    },
+    {
+      "name": "gnn-life-handoff-post29.json",
+      "size_bytes": 21874,
+      "checksum": "md5:93c654493c1cc8c9a991f21bc1bb8722",
+      "download_url": "https://zenodo.org/api/records/25578807/files/gnn-life-handoff-post29.json/content"
+    },
+    {
+      "name": "gnn-life-qualification-post29.json",
+      "size_bytes": 119254,
+      "checksum": "md5:d39447604c38ea221a783ac5e971e656",
+      "download_url": "https://zenodo.org/api/records/25578807/files/gnn-life-qualification-post29.json/content"
+    },
+    {
+      "name": "gnn-life-rxinfer-2026.12.17.post29.zip",
+      "size_bytes": 171653444,
+      "checksum": "md5:1d14b6fb66cf2b3aa970ba7769c8b1fe",
+      "download_url": "https://zenodo.org/api/records/25578807/files/gnn-life-rxinfer-2026.12.17.post29.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-life"
+    },
+    {
+      "type": "release",
+      "label": "Release v2026.12.23",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-life/releases/tag/v2026.12.23"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-life",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-life/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "GNN Life Post29 (2026.12.17.post29)",
+  "pdf_sha256": "1b6be452cc01d9f2099e7d27d0a259fbb134236e2be3c43382398a6130517273",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked",
+    "title_overlap"
+  ],
+  "checked_at": "2026-12-23T22:43:28Z",
+  "artifact_doi": "10.5281/zenodo.25578807",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25578807",
+  "primary_pdf": "gnn-life-manuscript-post29.pdf",
+  "remote_primary_pdf": {
+    "name": "gnn-life-manuscript-post29.pdf",
+    "url": "https://zenodo.org/api/records/25578807/files/gnn-life-manuscript-post29.pdf/content",
+    "version": "2026.12.17.post29",
+    "record_id": "25578807",
+    "bytes": 1465279,
+    "sha256": "1b6be452cc01d9f2099e7d27d0a259fbb134236e2be3c43382398a6130517273"
+  },
+  "pages": 47,
+  "abstract": "Generalized Notation Notation (GNN) is a machine-parsable Markdown language for probabilistic state-space models. This release reports a GNN architecture for healthcare-record standards and phenotype ontologies across nine cumulative releases (Post21--Post29) on participant-disjoint NHANES waves. The registry holds 8,137 held-out outcome contexts across 141,189 variables, 2,229 strict GNN programs and 35,718 native Julia/RxInfer models replayed with identical receipts. Post21--Post26 establish trace-metal, fitness, smoking, weight, spirometry, medical-condition, kidney and sleep calibration. Post27--Post29 add six independent studies: measured body measures (40/40 contexts; 112,460 rows), urinary leakage (29/32; 63,492), oscillometric blood pressure (40/40; 116,840), depressive symptoms (47/48; 127,727), serum lipids (60/60; 122,090) and alcohol use (36/36; 65,628). Exact FHIR qualification remains 924 of 933 targets (R4 4.0.1 / R5 5.0.0), plus four official 5.4.1 successors and twelve molar LDL diagnostic pairs; nine targets are upstream-blocked. Field-compiler replay covers 28,239 fields (158,614 cases; max error 2.0e-12); MIMIC-IV and temporal replays add a conformant Bundle|4.0.1 timeline, 42 encounter queries and 492 temporal queries. Files include the Post29 verified archive (SHA-256 1dacc2625d0850c7c05755f1f6006572e956f89d36f8d58f608f4e7b7f0324bd), the 47-page manuscript PDF, cover, build receipt, qualification/verification/handoff artifacts and the hypertext evidence atlas. No raw participant-level records are included; only aggregate sufficient statistics, receipts, model parameters and synthetic examples are published. Code components are Apache-2.0; manuscript and aggregate evidence are CC BY 4.0.",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "venue": "Zenodo (preprint)",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-life"
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_GNNLife/full_text.md"
+    ],
+    "completed_at": "2026-12-23"
+  }
+}

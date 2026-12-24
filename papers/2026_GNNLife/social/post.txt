@@ -1,0 +1,7 @@
+GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)
+
+Generalized Notation Notation (GNN) is a machine-parsable Markdown language for probabilistic state-space models. This release reports a GNN architecture for healthcare-record standards and phenotype ontologies across nine cumulative releases (Post21--Post29) on participant-disjoint NHANES waves.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GNNLifeGeneralizedNotation278.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-life

@@ -1,12 +1,12 @@
 {
   "title": "Timing and tonal inference in changing musical ensembles",
-  "version": "2026.12.16",
+  "version": "2026.12.23.1",
   "doi_url": "https://doi.org/10.5281/zenodo.25247866",
-  "zenodo_record": "https://zenodo.org/records/25247867",
-  "record_id": "25247867",
-  "artifact_doi": "10.5281/zenodo.25247867",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247867",
-  "publication_date": "2026-12-16",
+  "zenodo_record": "https://zenodo.org/records/25580694",
+  "record_id": "25580694",
+  "artifact_doi": "10.5281/zenodo.25580694",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25580694",
+  "publication_date": "2026-12-23",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -21,7 +21,7 @@
   ],
   "description": "Two simulated ensemble tasks test how the age of a timing cue and the memory of earlier pitches affect beat forecasts and key identification.",
   "abstract": "The first model compares beat forecasts that measure the age of a report from when it was sent or when it arrived. The second compares long and short memories for pitches after an unannounced key change. Accounting for transmission delay reduced timing error, and discounting older pitch evidence improved key identification, especially with cleaner notes.",
-  "pages": 27,
+  "pages": 45,
   "methods": [
     {
       "name": "Cue timing",
@@ -60,7 +60,7 @@
     "simulation studies"
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-domain-music",
-  "pdf_sha256": "4821b7720c2c4c06060951c33a78966d24757e3416df9c3c7a9b3d12dccd4487",
+  "pdf_sha256": "6cdcf70be9f2c39491d40810ba964a9b13b1258af084afdfc1224b5f36e7bede",
   "license": "Apache-2.0",
   "summary_provenance": {
     "source": "full_text.md",
@@ -82,16 +82,16 @@
   },
   "files": [
     {
-      "name": "gnn-domain-music-v2026.12.16-source.zip",
-      "size_bytes": 10239062,
-      "checksum": "md5:0b39904c5097ea779435bef4ddbc4937",
-      "download_url": "https://zenodo.org/api/records/25247867/files/gnn-domain-music-v2026.12.16-source.zip/content"
+      "name": "gnn-domain-music-v2026.12.23.1-source.zip",
+      "size_bytes": 58933368,
+      "checksum": "md5:f97c0d254951b66a096f42aa63b209f7",
+      "download_url": "https://zenodo.org/api/records/25580694/files/gnn-domain-music-v2026.12.23.1-source.zip/content"
     },
     {
       "name": "gnn-domain-music.pdf",
-      "size_bytes": 874247,
-      "checksum": "md5:16b1f38e0cf1d44a6c5bb0cde920e9f8",
-      "download_url": "https://zenodo.org/api/records/25247867/files/gnn-domain-music.pdf/content"
+      "size_bytes": 2430104,
+      "checksum": "md5:3ec3f213a0b89b15de346cd522f72c90",
+      "download_url": "https://zenodo.org/api/records/25580694/files/gnn-domain-music.pdf/content"
     }
   ],
   "related_resources": [
@@ -103,17 +103,17 @@
     {
       "type": "source",
       "label": "Reviewed repository revision",
-      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-music/tree/c3ebb9e3c2f8abe099e0c3e35e05be97824aead8"
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-music/tree/f11ce2e9e7b1e1738bc26b0e4212b2212afb9e2f"
     }
   ],
-  "checked_at": "2026-12-16T22:20:56Z",
+  "checked_at": "2026-12-23T22:43:28Z",
   "remote_primary_pdf": {
     "name": "gnn-domain-music.pdf",
-    "url": "https://zenodo.org/api/records/25247867/files/gnn-domain-music.pdf/content",
-    "version": "2026.12.16",
-    "record_id": "25247867",
-    "bytes": 874247,
-    "sha256": "4821b7720c2c4c06060951c33a78966d24757e3416df9c3c7a9b3d12dccd4487"
+    "url": "https://zenodo.org/api/records/25580694/files/gnn-domain-music.pdf/content",
+    "version": "2026.12.23.1",
+    "record_id": "25580694",
+    "bytes": 2430104,
+    "sha256": "6cdcf70be9f2c39491d40810ba964a9b13b1258af084afdfc1224b5f36e7bede"
   },
   "document_title": "Timing and tonal inference in changing musical ensembles",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -122,6 +122,14 @@
   "related_software": [
     "ActiveInferenceInstitute/gnn-domain-music"
   ],
-  "pairing_confidence": "manually_reviewed",
-  "primary_pdf": "gnn-domain-music.pdf"
+  "pairing_confidence": "strong",
+  "primary_pdf": "gnn-domain-music-2026.12.23.1.pdf",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.23.1",
+  "release_tag": "v2026.12.23.1",
+  "release_name": "gnn-domain-music v2026.12.23.1",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ]
 }

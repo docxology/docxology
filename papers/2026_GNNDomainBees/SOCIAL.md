@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html) | [PDF](https://zenodo.org/api/records/25247832/files/gnn-domain-bees.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-bees) | [DOI](https://doi.org/10.5281/zenodo.25247831) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html) | [PDF](https://zenodo.org/api/records/25581147/files/gnn-domain-bees.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-bees) | [DOI](https://doi.org/10.5281/zenodo.25247831) |
 
 ## Post
 
@@ -80,15 +80,15 @@ https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html
 
 - `papers/2026_GNNDomainBees/images/cover.webp` — Cover page of Social evidence in honeybee nest choice and adaptive foraging
 - `papers/2026_GNNDomainBees/images/highlight-1.webp` — Page 2 of Social evidence in honeybee nest choice and adaptive foraging
-- `papers/2026_GNNDomainBees/images/highlight-2.webp` — Page 14 of Social evidence in honeybee nest choice and adaptive foraging
-- `papers/2026_GNNDomainBees/images/highlight-3.webp` — Page 27 of Social evidence in honeybee nest choice and adaptive foraging
+- `papers/2026_GNNDomainBees/images/highlight-2.webp` — Page 19 of Social evidence in honeybee nest choice and adaptive foraging
+- `papers/2026_GNNDomainBees/images/highlight-3.webp` — Page 37 of Social evidence in honeybee nest choice and adaptive foraging
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainBees/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainBees/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainBees/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainBees/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 19](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainBees/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 37](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainBees/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

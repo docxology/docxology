@@ -1,0 +1,100 @@
+{
+  "title": "Weather and adaptive observation: where would one more measurement help most?",
+  "version": "2026.12.23",
+  "doi": "10.5281/zenodo.25579884",
+  "doi_url": "https://doi.org/10.5281/zenodo.25579884",
+  "zenodo_record": "https://zenodo.org/records/25579885",
+  "record_id": "25579885",
+  "publication_date": "2026-12-23",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Context. Weather and adaptive observation: where would one more measurement help most? This study addresses Where would one more measurement help most? within the Active Inference Institute GNN program, field: Earth systems.",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies",
+    "earth systems",
+    "paired simulation",
+    "evidence registry"
+  ],
+  "files": [
+    {
+      "name": "gnn-domain-weather-v2026.12.23-source.zip",
+      "size_bytes": 1546170,
+      "checksum": "md5:a0a4d5e198b222c83aba1c90b46d07ef",
+      "download_url": "https://zenodo.org/api/records/25579885/files/gnn-domain-weather-v2026.12.23-source.zip/content"
+    },
+    {
+      "name": "gnn-domain-weather.pdf",
+      "size_bytes": 577805,
+      "checksum": "md5:bcbd877f6d5778780ce498975e190b88",
+      "download_url": "https://zenodo.org/api/records/25579885/files/gnn-domain-weather.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-weather"
+    },
+    {
+      "type": "release",
+      "label": "Release v2026.12.23",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-weather/releases/tag/v2026.12.23"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-weather",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-weather/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-domain-weather v2026.12.23",
+  "pdf_sha256": "6f0ca2944a13cd816a2634d3e1fd6766ae4c71c7549c18f13a7435d6df79417c",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-23T22:43:30Z",
+  "artifact_doi": "10.5281/zenodo.25579885",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25579885",
+  "primary_pdf": "gnn-domain-weather.pdf",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-weather.pdf",
+    "url": "https://zenodo.org/api/records/25579885/files/gnn-domain-weather.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25579885",
+    "bytes": 577805,
+    "sha256": "6f0ca2944a13cd816a2634d3e1fd6766ae4c71c7549c18f13a7435d6df79417c"
+  },
+  "pages": 12,
+  "abstract": "Context. Weather and adaptive observation: where would one more measurement help most? This study addresses Where would one more measurement help most? within the Active Inference Institute GNN program, field: Earth systems. Approach. - Synthetic 6×6 reanalysis-like field over three years (2019 development; 2020–2021 held out), 365 days/year, seeded AR/advection evolution with deterministic storm-day noise. - Persistence prior with dynamic per-cell volatility scale and Gaussian spatial covariance kernel; observations reveal 4 cells/day and update the full grid by exact Gaussian conditioning. - Policies under identical 4-cell budget: uniform , max_variance (largest error scale), ensemble_sensitivity (largest integrated covariance row sum), plus 0-observation persistence baseline. Score: mean cell log score and MSE, with a rare-regime top-decile subset. Findings. - 4,380 daily rows ; dev/eval years disjoint; all three observation policies use exactly 4 cells/day ; persistence baseline has 0 obs; forecasts finite; rare held-out days present. - Held-out means (lower log score/MSE better): uniform 0.65174 / 0.22924 ; max-variance 0.57733 / 0.19677 ; ensemble-sensitivity 0.63882 / 0.21220 ; persistence 0.68055 / 0.18739 . - Max-variance beats uniform log score by −0.0744 (lower on 506/730 days) and in rare regime by −0.1013 . Ensemble sensitivity beats uniform only slightly overall (−0.0129) and is worse in the rare regime (+0.0258). - Nuance: persistence has lower MSE than the observation policies even though its log score is worse overall; in the rare regime persistence has the best log score (1.040 vs 1.191 max-variance). The result demonstrates the score/regime dependence rather than uniform superiority. - Full tables: evidence/report.md ( evidence/report.md ), analysis.json ( evidence/analysis.json ). Scope. Synthetic spatial field and Gaussian forecast model; WeatherBench 2 and physical station data were not downloaded . Rare regime is a synthetic top-decile change set. No sensor deployment or physical weather claim follows. See docs/review.md ( docs/review.md ). Outlook. The verified pilot and manuscript provide a reproducible baseline for follow-up analyses under the stated gate and release boundary. See [@fig:design] , [@fig:results] , [@fig:sensitivity] and [@fig:checks] .",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "venue": "Zenodo (preprint)",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-weather"
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_WeatherAdaptiveObservation/full_text.md"
+    ],
+    "completed_at": "2026-12-23"
+  }
+}

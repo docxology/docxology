@@ -27,3 +27,6 @@ identifiers:
   - type: url
     value: "https://zenodo.org/records/25306355"
     description: "Version/download landing page (Zenodo artifact)"
+  - type: url
+    value: "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v2026.12.16"
+    description: "GitHub release"

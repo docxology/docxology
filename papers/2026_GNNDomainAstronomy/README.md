@@ -10,7 +10,11 @@
 
 ## Abstract
 
-> The author asks how to schedule a telescope before classification deadlines and how to estimate class prevalence when faint events receive less follow-up. The two schedules tied under tight deadlines. In a separate simulated survey, weighting observed counts by the chance of obtaining a spectrum reduced the error in estimated prevalence.
+> Selective observation couples what a transient survey chooses to follow with what it can infer afterwards. We ask two paired-simulation questions under a shared evidence discipline: when contingent telescope schedules diverge from rolling schedules under exposure caps and release deadlines, and whether calibrated spectroscopic follow-up propensities recover the rapid-transient population fraction. The preregistered replication uses 512 fresh synthetic labels per study across mechanism, stress and single-factor restored settings, with one paired difference per world and an independent generator, evaluator and exact finite enumeration providing separate checks. In the scheduling study, contingent and rolling policies tie on every prospective stress queue (paired gain 0, SE 0; 512/512 ties) and on the earlier 128 held-out worlds (0, SE 0; 128/128 ties); the prospective mechanism contrast is −0.0117 (SE 0.0123; 76 wins, 335 ties, 101 losses), while the independent validation gives +0.0259 (SE 0.0137) under its mechanism law. In the survey study, inverse-inclusion weighting lowers squared prevalence error under stress by 0.00641 (SE 0.00092; 433 wins, 4 ties, 75 losses; n=512) and under mechanism by 0.00638 (SE 0.00032; 431 wins, 0 ties, 81 losses), rising to 0.01227 (SE 0.00040) when faint-source coverage is restored; independent validation reproduces the direction. Formal results establish the shared-weather retry law, eligibility monotonicity, cell-mass recovery under positive inclusion and squared-error ranking boundaries. Both studies remain simulations: the scheduling tie is structural only within the tested action trees and weather laws, and the weighting gain depends on calibrated selection propensities. A prospective empirical replay with frozen catalog versions and randomized faint-source audit spectroscopy would test both mechanisms.
+>
+> This preprint reports controlled synthetic experiments. The supplementary sensitivity analyses reuse existing labels and are exploratory. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results.
+>
+> Source repository: https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy · Release v2026.12.23 (https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/releases/tag/v2026.12.23) · Zenodo record 25581070 (https://zenodo.org/records/25581070).
 
 ## Keywords
 
@@ -33,13 +37,15 @@ _Methods and findings are summarized from the full text; each item is backed by 
 ## Artifacts
 
 - GitHub repository: [ActiveInferenceInstitute/gnn-domain-astronomy](https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy)
+- GitHub release: [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/releases/tag/v2026.12.23)
 - DOI: [10.5281/zenodo.25247907](https://doi.org/10.5281/zenodo.25247907)
-- Artifact DOI: [10.5281/zenodo.25247908](https://doi.org/10.5281/zenodo.25247908)
-- Zenodo record: [https://zenodo.org/records/25247908](https://zenodo.org/records/25247908)
-- Verified local copy of the current edition: [gnn-domain-astronomy.pdf](gnn-domain-astronomy.pdf)
-- Current PDF (Zenodo, version 2026.12.16): [gnn-domain-astronomy.pdf](https://zenodo.org/api/records/25247908/files/gnn-domain-astronomy.pdf/content)
+- Artifact DOI: [10.5281/zenodo.25581070](https://doi.org/10.5281/zenodo.25581070)
+- Zenodo record: [https://zenodo.org/records/25581070](https://zenodo.org/records/25581070)
+- Verified local copy of the current edition: [gnn-domain-astronomy-2026.12.23.pdf](gnn-domain-astronomy-2026.12.23.pdf)
+- Historical local PDF: [gnn-domain-astronomy.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_GNNDomainAstronomy/gnn-domain-astronomy.pdf)
+- Current PDF (Zenodo, version 2026.12.23): [gnn-domain-astronomy.pdf](https://zenodo.org/api/records/25581070/files/gnn-domain-astronomy.pdf/content)
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
-- PDF SHA-256: 646f7b984ab0db4c26d9a352f93bb09bf17ada1d4943fe876d1610d4ea5c41cd
+- PDF SHA-256: a32ee923b4b6190e9522e989dd23ca270c1ab51e47ff5977aa1dab9c948234ef
 
 ## Citation
 

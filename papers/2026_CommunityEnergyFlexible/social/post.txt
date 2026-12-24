@@ -1,0 +1,7 @@
+Community energy and flexible demand: when do cooperating buildings create a new peak?
+
+Rooftop solar, batteries and flexible cooling loads make buildings individually responsive, yet a shared feeder couples their decisions. When buildings coordinate through a common forecast, they may lower a coincident peak or, if the shared signal is stale or wrong, amplify it.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CommunityEnergyFlexibleDemand280.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy

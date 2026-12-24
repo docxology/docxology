@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Distributed consensus under delay: what can a local observer know about agreement? Documentation — Daniel Ari Friedman</title>
+<meta name="description" content="Context. Distributed consensus under delay: what can a local observer know about agreement? This study addresses What can a local observer know about…">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://danielarifriedman.com/works/Friedman2026DistributedConsensusUnderDelay283.html">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="manifest" href="/manifest.json">
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Daniel Ari Friedman updates">
+<link rel="search" type="application/opensearchdescription+xml" href="/opensearch.xml" title="Daniel Ari Friedman">
+<link rel="stylesheet" href="../../style.css?v=site-20261103a">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self';">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="me" href="https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en">
+<link rel="me" href="https://orcid.org/0000-0001-6232-9096">
+<link rel="me" href="https://github.com/docxology">
+<link rel="me" href="https://linkedin.com/in/danielarifriedman">
+<link rel="me" href="https://youtube.com/@danielarifriedman">
+<link rel="me" href="https://www.wikidata.org/wiki/Q138781444">
+<link rel="me" href="https://bsky.app/profile/danielarifriedman.com" title="Bluesky">
+<link rel="me" href="https://www.flickr.com/photos/daniel_friedman/" title="Flickr">
+<link rel="alternate" type="application/json" href="/data/agent-index.json" title="Agent route manifest">
+<script src="/js/nav-toggle.js?v=nav-20261002"></script>
+<meta property="og:type" content="article">
+<meta property="og:title" content="Distributed consensus under delay: what can a local observer know about agreement? Documentation">
+<meta property="og:description" content="Context. Distributed consensus under delay: what can a local observer know about agreement? This study addresses What can a local observer know about…">
+<meta property="og:url" content="https://danielarifriedman.com/works/Friedman2026DistributedConsensusUnderDelay283.html">
+<meta property="og:image" content="https://danielarifriedman.com/assets/work-covers/Friedman2026DistributedConsensusUnderDelay283.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Distributed consensus under delay: what can a local observer know about agreement? Documentation">
+<meta name="twitter:description" content="Context. Distributed consensus under delay: what can a local observer know about agreement? This study addresses What can a local observer know about…">
+<meta name="twitter:image" content="https://danielarifriedman.com/assets/work-covers/Friedman2026DistributedConsensusUnderDelay283.webp">
+<meta name="twitter:image:alt" content="Distributed consensus under delay: what can a local observer know about agreement?">
+    <style>
+        .breadcrumb{position:fixed;top:74px;left:0;right:0;z-index:150;background:var(--bg-primary);border-bottom:1px solid var(--paper-line);box-shadow:none;height:auto;min-height:0;padding:0 2rem;display:block;align-items:flex-start;justify-content:flex-start;max-width:1180px;margin:0 auto}.breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0;font-size:.8rem;color:var(--text-muted)}.breadcrumb li+li::before{content:'\203A';margin-right:.4rem;color:var(--text-muted)}.breadcrumb a{color:var(--silver-bright);text-decoration:none}.breadcrumb a:hover{text-decoration:underline}.breadcrumb [aria-current=page]{color:var(--text-secondary)}
+    </style>
+</head>
+<body class="paper-page">
+<a href="#main" class="skip-link">Skip to main content</a>
+<nav aria-label="Main navigation">
+<a href="../../" class="nav-logo">Daniel Ari Friedman</a>
+<button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">☰</button>
+<ul class="nav-links" id="nav-menu">
+<li><a href="../../publications.html">Publications</a></li>
+<li><a href="../../works/" class="active" aria-current="page">Works</a></li>
+<li><a href="../../domains.html">Domains</a></li>
+<li><a href="../../software.html">Software</a></li>
+<li><a href="../../videos.html">Videos</a></li>
+<li><a href="../../art.html" class="nav-art-link">Art</a></li>
+<li>
+<details class="nav-more">
+<summary>More</summary>
+<ul class="nav-more-panel">
+<li><a href="../../start-here.html">Start Here</a></li>
+<li><a href="../../collections.html">Reading lists</a></li>
+<li><a href="../../trails.html">Research trails</a></li>
+<li><a href="../../research-map.html">Research map</a></li>
+<li><a href="../../lab.html">Probability lab</a></li>
+<li><a href="../../#about">About</a></li>
+<li><a href="../../#research">Research</a></li>
+<li><a href="../../media.html">Media</a></li>
+<li><a href="../../projections.html">Projections</a></li>
+<li><a href="../../collaborators.html">Collaborators</a></li>
+<li><a href="../../resume/resume.html">CV</a></li>
+<li><a href="../../search.html">Search</a></li>
+<li><a href="../../catalog.html">Data Catalog</a></li>
+<li><a href="../../evidence.html">Evidence</a></li>
+<li><a href="../../reproducibility.html">Reproducibility</a></li>
+<li><a href="../../cite-verify.html">Cite</a></li>
+<li><a href="../../discovery.html">Discovery</a></li>
+<li><a href="../../data/agent-index.json">Agent Map</a></li>
+</ul>
+</details>
+</li>
+</ul>
+</nav>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol><li><a href="../../">Home</a></li><li><a href="../../works/">Works</a></li><li aria-current="page">Distributed consensus under delay: what can a local observer know about agreement?</li></ol>
+    </nav>
+<header class="paper-hero">
+<div class="work-hero-grid">
+<div class="work-hero-copy">
+<p class="eyebrow"><a href="../../domain-computational.html">Computational</a> · Paper · 2026</p>
+<h1>Distributed consensus under delay: what can a local observer know about agreement?</h1>
+<p class="sub">Documentation folder for catalog row 283 · <a href="../../works/Friedman2026DistributedConsensusUnderDelay283.html">Canonical work page</a></p>
+<div class="work-actions" role="group" aria-label="Paper source files"><a class="btn btn-outline" href="https://github.com/docxology/docxology/tree/main/papers/2026_DistributedConsensusUnder">Paper folder on GitHub</a></div>
+</div>
+<figure class="work-cover-figure"><img src="../../assets/work-covers/Friedman2026DistributedConsensusUnderDelay283.webp" alt="Visual cover card for Distributed consensus under delay: what can a local observer know about agreement?" width="384" height="202" decoding="async"><figcaption>Visual cover · Paper Figure</figcaption></figure>
+</div>
+</header>
+<main id="main" class="main">
+<section class="section">
+<div class="artifact-grid">
+<div class="artifact-card"><strong>Primary Work Page</strong><a href="../../works/Friedman2026DistributedConsensusUnderDelay283.html">Friedman2026DistributedConsensusUnderDelay283</a></div>
+<div class="artifact-card"><strong>DOI / Source</strong><a href="https://doi.org/10.5281/zenodo.25579914">10.5281/zenodo.25579914</a></div>
+<div class="artifact-card"><strong>Folder</strong><span>papers/2026_DistributedConsensusUnder/</span></div>
+</div>
+</section>
+<section class="section section-alt">
+<div class="section-header"><h2>Overview</h2><p>Curated abstract when available.</p><div class="section-divider"></div></div>
+<div class="overview-box"><p>Context. Distributed consensus under delay: what can a local observer know about agreement? This study addresses What can a local observer know about agreement? within the Active Inference Institute GNN program, field: Distributed systems.</p><p>Approach. - Three-replica leader/follower timing abstraction (quorum 2/3, horizon 12 ticks, no-commit bin 13). Leader appends at tick 0 and commits at the earliest follower ack time; no follower ack within horizon is no-commit. - Reference replay uses leader-local observations only (own log + received acks) and is checked against known commit ((2,5)→2, (None,3)→3) and known no-commit ((None,None)). - Four delay patterns: fast development (uniform 1–3), held-out slow (uniform 4–7), burst_tail (80% 1–3, 20% 8–10), partition (both followers unavailable). 128 worlds per pattern × 4 patterns × 3 predictors = 1,536 rows. - Predictors: fixed_time (frozen development-fast distribution, 0 messages), empirical_poll2 (2 latency probes, smoothed empirical distribution, 2 messages), empirical_poll4 (4 probes, 4 messages). Score is negative log probability of the actual commit-time bin. - 7 tests, 5 evidence files, deterministic replay manifest.</p><p>Findings. - Gate passes: reference local check passes; all predictor distributions sum to 1 (max error 0.0); all log scores finite; development fast, held-out patterns slow, burst_tail, partition. - Held-out combined mean log score (lower is better): fixed_time 14.155 (0 msgs), empirical_poll2 2.069 (2 msgs), empirical_poll4 1.713 (4 msgs). - Per-pattern nuance: fixed-time is adequate on fast development (.900) and burst_tail (1.018, slightly better than poll4 1.686), but fails on slow (20.723) and partition (20.723). Empirical polling adapts: poll4 reaches 1.759 slow / 1.695 partition; poll2 1.956 / 2.448. Extra probes help most when outcomes are rare or out-of-development (partition), less when the frozen prior already matches. - Full tables: evidence/report.md (evidence/report.md), analysis.json (evidence/analysis.json).</p><p>Scope. Synthetic three-replica leader timing abstraction, not a full Raft/network protocol simulation; probes sample independent latency from the same pattern and do not inspect follower state. No safety or production consensus claim follows; protocol safety and truth-oracle consistency are checked only for the frozen replay cases. No real cluster trace was used. See docs/review.md (docs/review.md).</p><p>Outlook. The verified pilot and manuscript provide a reproducible baseline for follow-up analyses under the stated gate and release boundary. See [@fig:design], [@fig:results], [@fig:sensitivity] and [@fig:checks].</p><p>Keywords: distributed systems; paired simulation; evidence registry; reproducibility</p><p>This preprint reports controlled synthetic experiments. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results.</p><p>Source code and release: https://github.com/ActiveInferenceInstitute/gnn-domain-consensus · Release v2026.12.23.1 (https://github.com/ActiveInferenceInstitute/gnn-domain-consensus/releases/tag/v2026.12.23.1).</p><p class="summary-sources abstract-source">Overview source: <a href="../../papers/paper_metadata.json">Curated paper metadata</a>.</p></div>
+</section>
+<section class="section">
+<div class="section-header"><h2>Artifacts</h2><p>Tracked documentation and the selected Zenodo edition. Verified copies match its size and SHA-256.</p><div class="section-divider"></div></div>
+<div class="artifact-grid">
+<div class="artifact-card"><strong>Documentation</strong><p><a class="btn btn-outline" href="README.md">README</a>
+<a class="btn btn-outline" href="AGENTS.md">AGENTS</a>
+<a class="btn btn-outline" href="SKILL.md">SKILL</a>
+<a class="btn btn-outline" href="metadata.json">Metadata</a>
+<a class="btn btn-outline" href="full_text.md">Extracted text</a>
+<a class="btn btn-outline" href="CITATION.cff">Citation metadata</a></p></div>
+<div class="artifact-card"><strong>Document Files</strong><ul><li><a href="https://zenodo.org/api/records/25581604/files/gnn-domain-consensus.pdf/content" type="application/pdf">gnn-domain-consensus.pdf</a> <span class="muted">Zenodo version 2026.12.23 · 551,651 bytes</span></li>
+<li><a href="../../papers/2026_DistributedConsensusUnder/gnn-domain-consensus.pdf" download="gnn-domain-consensus.pdf" type="application/pdf">gnn-domain-consensus.pdf</a> <span class="muted">551,651 bytes · verified local copy of the current edition</span></li>
+<li class="muted">Current PDF version 2026.12.23 is hosted at Zenodo. Extracted text retains its own source provenance; a matching filename does not establish edition identity.</li></ul></div>
+<div class="artifact-card"><strong>Extracted Content</strong><p><a class="btn btn-outline" href="https://github.com/docxology/docxology/tree/main/papers/2026_DistributedConsensusUnder/images">Extracted Images (10) — GitHub</a> <span class="muted">+4 more</span><div class="image-thumbs"><a href="https://github.com/docxology/docxology/tree/main/papers/2026_DistributedConsensusUnder/images" class="thumb-link"><img src="https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_DistributedConsensusUnder/images/cover.webp" alt="Figure from Distributed consensus under delay: what can a local observer know about agreement? (cover)" loading="lazy" decoding="async"></a><a href="https://github.com/docxology/docxology/tree/main/papers/2026_DistributedConsensusUnder/images" class="thumb-link"><img src="https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_DistributedConsensusUnder/images/highlight-1.webp" alt="Figure from Distributed consensus under delay: what can a local observer know about agreement? (highlight-1)" loading="lazy" decoding="async"></a><a href="https://github.com/docxology/docxology/tree/main/papers/2026_DistributedConsensusUnder/images" class="thumb-link"><img src="https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_DistributedConsensusUnder/images/highlight-2.webp" alt="Figure from Distributed consensus under delay: what can a local observer know about agreement? (highlight-2)" loading="lazy" decoding="async"></a><a href="https://github.com/docxology/docxology/tree/main/papers/2026_DistributedConsensusUnder/images" class="thumb-link"><img src="https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_DistributedConsensusUnder/images/highlight-3.webp" alt="Figure from Distributed consensus under delay: what can a local observer know about agreement? (highlight-3)" loading="lazy" decoding="async"></a><a href="https://github.com/docxology/docxology/tree/main/papers/2026_DistributedConsensusUnder/images" class="thumb-link"><img src="https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_DistributedConsensusUnder/images/highlight-4.webp" alt="Figure from Distributed consensus under delay: what can a local observer know about agreement? (highlight-4)" loading="lazy" decoding="async"></a><a href="https://github.com/docxology/docxology/tree/main/papers/2026_DistributedConsensusUnder/images" class="thumb-link"><img src="https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_DistributedConsensusUnder/images/page1_img1.png" alt="Figure from Distributed consensus under delay: what can a local observer know about agreement?, page 1" loading="lazy" decoding="async"></a></div></p></div>
+</div>
+</section>
+</main>
+<footer role="contentinfo">
+<div class="footer-rule" aria-hidden="true"></div>
+<p>Daniel Ari Friedman, PhD · <a href="../../publications.html">Unified bibliography</a> · <a href="../../works/">Works index</a></p>
+<p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/c6ad027ec">build c6ad027ec 2026-12-22 · generated 2026-12-23T22:59:18Z</a></p>
+</footer>
+<script src="/js/search-utils.js?v=site-20261103a"></script>
+<script src="/js/tts-controls.js?v=20260813" defer></script>
+<script src="/js/interactive.js?v=site-20261103a" defer></script>
+<script src="/js/menu-esc.js?v=20260813" defer></script></body>
+</html>

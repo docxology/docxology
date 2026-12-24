@@ -6,181 +6,181 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:01:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:00:03 +0000</lastBuildDate>
     <item>
-      <title>What a reproducible experiment can establish about independent evidence</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNResearch266.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNResearch266</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
+      <title>Weather and adaptive observation: where would one more measurement help most?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026WeatherAdaptiveObservationWhere291.html</link>
+      <guid isPermaLink="false">work-Friedman2026WeatherAdaptiveObservationWhere291</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Warehouse fleet coordination: which local signal prevents congestion?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026WarehouseFleetCoordinationWhich298.html</link>
+      <guid isPermaLink="false">work-Friedman2026WarehouseFleetCoordinationWhich298</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Visual search and scene construction: which glance reveals the structure of a scene?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026VisualSearchSceneConstruction297.html</link>
+      <guid isPermaLink="false">work-Friedman2026VisualSearchSceneConstruction297</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Tutoring and curriculum design: should a tutor teach, test or wait?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026TutoringCurriculumDesignShould296.html</link>
+      <guid isPermaLink="false">work-Friedman2026TutoringCurriculumDesignShould296</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Team sport and collective anticipation: can local views explain a team&#x27;s next pass?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026TeamSportCollectiveAnticipation290.html</link>
+      <guid isPermaLink="false">work-Friedman2026TeamSportCollectiveAnticipation290</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Participatory budgeting: whose priorities remain uncertain after the vote?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026ParticipatoryBudgetingWhosePriorities299.html</link>
+      <guid isPermaLink="false">work-Friedman2026ParticipatoryBudgetingWhosePriorities299</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Open-source maintenance networks: which review prevents a queue from stalling?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026OpenSourceMaintenanceNetworks289.html</link>
+      <guid isPermaLink="false">work-Friedman2026OpenSourceMaintenanceNetworks289</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Motor learning and tool use: did the tool change, or did the movement drift?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026MotorLearningToolUse295.html</link>
+      <guid isPermaLink="false">work-Friedman2026MotorLearningToolUse295</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Migration and community science: did the birds move, or did the observers?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026MigrationCommunityScienceDid294.html</link>
+      <guid isPermaLink="false">work-Friedman2026MigrationCommunityScienceDid294</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Manufacturing and quality control: where is an inspection worth the delay?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026ManufacturingQualityControlWhere292.html</link>
+      <guid isPermaLink="false">work-Friedman2026ManufacturingQualityControlWhere292</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Irrigation commons and water rights: what keeps downstream users in a shared system?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026IrrigationCommonsWaterRights287.html</link>
+      <guid isPermaLink="false">work-Friedman2026IrrigationCommonsWaterRights287</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Hearable State-Space Music Inference in RxInfer.jl: exact GNN state-space inference, formal guarantees, exact three-seed statistics, and proof-bound MIDI clocks in a continuation program</title>
+      <link>https://danielarifriedman.com/works/Friedman2026HearableStateSpaceMusic279.html</link>
+      <guid isPermaLink="false">work-Friedman2026HearableStateSpaceMusic279</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Grounded language and conversational repair: when is a question better than a guess?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026GroundedLanguageConversationalRepair288.html</link>
+      <guid isPermaLink="false">work-Friedman2026GroundedLanguageConversationalRepair288</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)</title>
+      <link>https://danielarifriedman.com/works/Friedman2026GNNLifeGeneralizedNotation278.html</link>
+      <guid isPermaLink="false">work-Friedman2026GNNLifeGeneralizedNotation278</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
       <title>Transfer protection and headway regulation in stochastic transit networks</title>
       <link>https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html</link>
       <guid isPermaLink="false">work-Friedman2026GNNDomainTransit277</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
     </item>
     <item>
       <title>The value of demand reports and substitution in inventory control</title>
       <link>https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html</link>
       <guid isPermaLink="false">work-Friedman2026GNNDomainSupplyChains276</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
     </item>
     <item>
       <title>Replication design under cohort overlap and selective disclosure</title>
       <link>https://danielarifriedman.com/works/Friedman2026GNNDomainReplicationDesign275.html</link>
       <guid isPermaLink="false">work-Friedman2026GNNDomainReplicationDesign275</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
     </item>
     <item>
-      <title>Stale diagnostics and dependency-aware maintenance of Lean proofs</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNDomainProofRepair274</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
-    </item>
-    <item>
-      <title>Timing and tonal inference in changing musical ensembles</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNDomainMusic273</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
-    </item>
-    <item>
-      <title>Experimental identification under incomplete compliance and confounding</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNDomainCausalDiscovery272</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
-    </item>
-    <item>
-      <title>Retrieval and temporal validity in a synthetic case-law archive</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNDomainCaseLaw271</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
-    </item>
-    <item>
-      <title>Social evidence in honeybee nest choice and adaptive foraging</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNDomainBees270</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Entomology · 2026</description>
-    </item>
-    <item>
-      <title>Transient follow-up and population inference under selective observation</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNDomainAstronomy269</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
-    </item>
-    <item>
-      <title>Contact reliability and adaptive allocation in simulated ant colonies</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNDomainAnts268.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNDomainAnts268</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Entomology · 2026</description>
-    </item>
-    <item>
-      <title>Independent checks for generative models under changing observation laws</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNBenchmarks267</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
-    </item>
-    <item>
-      <title>FourCast — What a cut can tell us about a live stream</title>
-      <link>https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html</link>
-      <guid isPermaLink="false">work-Friedman2026FourCastRecoveringFromUncertain265</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (working paper) · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Active Inference Skills</title>
-      <link>https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html</link>
-      <guid isPermaLink="false">work-Friedman2026ActiveInferenceSkills263</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Active Inference · 2026</description>
-    </item>
-    <item>
-      <title>Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes</title>
-      <link>https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html</link>
-      <guid isPermaLink="false">work-Friedman2026InferenceCooperativeOpenRouterPrice264</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Report · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions</title>
-      <link>https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html</link>
-      <guid isPermaLink="false">work-Friedman2026LeanScriptureFiveLayer262</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Fisheries and changing ecosystems: when should a manager buy a better survey?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026FisheriesChangingEcosystemsWhen285.html</link>
+      <guid isPermaLink="false">work-Friedman2026FisheriesChangingEcosystemsWhen285</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>Active Computeference: Bayesian Generative Models of the Computer Stack</title>
-      <link>https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html</link>
-      <guid isPermaLink="false">work-Friedman2026ActiveComputeference257</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Reading Declared Resource Use and Commitments with Copper Line</title>
-      <link>https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html</link>
-      <guid isPermaLink="false">work-Friedman2026ReadingDeclaredResourceUse255</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Distributed consensus under delay: what can a local observer know about agreement?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026DistributedConsensusUnderDelay283.html</link>
+      <guid isPermaLink="false">work-Friedman2026DistributedConsensusUnderDelay283</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets</title>
-      <link>https://danielarifriedman.com/works/Friedman2026IronLineComparingRecorded256.html</link>
-      <guid isPermaLink="false">work-Friedman2026IronLineComparingRecorded256</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Cumulative culture and technology: which social learning rules preserve an invention?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026CumulativeCultureTechnologyWhich284.html</link>
+      <guid isPermaLink="false">work-Friedman2026CumulativeCultureTechnologyWhich284</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>A Local-First Visual Archive of Pen-and-Ink Science Art: Metadata, High-Resolution Renditions, and On-Device Embedding Analysis</title>
-      <link>https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html</link>
-      <guid isPermaLink="false">work-Friedman2026LocalFirstVisualArchive254</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Community energy and flexible demand: when do cooperating buildings create a new peak?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026CommunityEnergyFlexibleDemand280.html</link>
+      <guid isPermaLink="false">work-Friedman2026CommunityEnergyFlexibleDemand280</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>Entomology Technology (EntoTech): A Quantitative Cross-Sector Analysis and Business-Diligence Framework</title>
-      <link>https://danielarifriedman.com/works/Friedman2026EntomologyTechnologyEntoTechQuantitative258.html</link>
-      <guid isPermaLink="false">work-Friedman2026EntomologyTechnologyEntoTechQuantitative258</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Report · Zenodo · Entomology · 2026</description>
-    </item>
-    <item>
-      <title>An Agentic Energy and Information Ledger</title>
-      <link>https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html</link>
-      <guid isPermaLink="false">work-Friedman2026AgenticEnergyInformationLedger259</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Collaborative maps and spatial memory: which part of a map needs another observation?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026CollaborativeMapsSpatialMemory293.html</link>
+      <guid isPermaLink="false">work-Friedman2026CollaborativeMapsSpatialMemory293</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>Persistence-linkage model: code and results</title>
-      <link>https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html</link>
-      <guid isPermaLink="false">work-Friedman2026PersistenceLinkageModel253</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Active Inference · 2026</description>
+      <title>The city as coupled infrastructure: when should the bus fleet and the grid plan together?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026CityAsCoupledInfrastructure282.html</link>
+      <guid isPermaLink="false">work-Friedman2026CityAsCoupledInfrastructure282</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres</title>
-      <link>https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html</link>
-      <guid isPermaLink="false">work-Friedman2026ReproducibleMultiPhaseLiterature261</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Paper · GitHub Releases · Computational · 2026</description>
+      <title>Auctions and preference discovery: how many bundle valuations must a market ask for?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026AuctionsPreferenceDiscoveryHow281.html</link>
+      <guid isPermaLink="false">work-Friedman2026AuctionsPreferenceDiscoveryHow281</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>Recognizing Mind Wandering: A Computational Phenomenology of Focused-Attention Meditation</title>
-      <link>https://danielarifriedman.com/works/Friedman2026RecognizingMindWanderingComputational260.html</link>
-      <guid isPermaLink="false">work-Friedman2026RecognizingMindWanderingComputational260</guid>
-      <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
-      <description>Paper · arXiv (preprint) · Active Inference · 2026</description>
+      <title>Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?</title>
+      <link>https://danielarifriedman.com/works/Friedman2026AncientInscriptionsDamagedTexts286.html</link>
+      <guid isPermaLink="false">work-Friedman2026AncientInscriptionsDamagedTexts286</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
       <title>Repository inventory and evidence layer refreshed</title>

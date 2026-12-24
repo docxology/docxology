@@ -1,0 +1,100 @@
+{
+  "title": "Fisheries and changing ecosystems: when should a manager buy a better survey?",
+  "version": "2026.12.23",
+  "doi": "10.5281/zenodo.25579918",
+  "doi_url": "https://doi.org/10.5281/zenodo.25579918",
+  "zenodo_record": "https://zenodo.org/records/25581605",
+  "record_id": "25581605",
+  "publication_date": "2026-12-23",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Context. Fisheries and changing ecosystems: when should a manager buy a better survey? This study addresses When should a manager buy a better survey? within the Active Inference Institute GNN program, field: Ecological governance.",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies",
+    "ecological governance",
+    "paired simulation",
+    "evidence registry"
+  ],
+  "files": [
+    {
+      "name": "gnn-domain-fisheries-v2026.12.23.1-source.zip",
+      "size_bytes": 1464188,
+      "checksum": "md5:665d6cf709807c2f8270f4e5099871ce",
+      "download_url": "https://zenodo.org/api/records/25581605/files/gnn-domain-fisheries-v2026.12.23.1-source.zip/content"
+    },
+    {
+      "name": "gnn-domain-fisheries.pdf",
+      "size_bytes": 589072,
+      "checksum": "md5:3029924adb899ab9463ecd88e6bb476a",
+      "download_url": "https://zenodo.org/api/records/25581605/files/gnn-domain-fisheries.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries"
+    },
+    {
+      "type": "release",
+      "label": "Release v2026.12.23.1",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries/releases/tag/v2026.12.23.1"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-fisheries",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries/releases/tag/v2026.12.23.1",
+  "release_tag": "v2026.12.23.1",
+  "release_name": "gnn-domain-fisheries v2026.12.23.1",
+  "pdf_sha256": "ad8e00f9251b2b2966ff1c2cb4600730beb86042bd1ee4afa89b10181d21022f",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-23T22:43:30Z",
+  "artifact_doi": "10.5281/zenodo.25581605",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25581605",
+  "primary_pdf": "gnn-domain-fisheries.pdf",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-fisheries.pdf",
+    "url": "https://zenodo.org/api/records/25581605/files/gnn-domain-fisheries.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25581605",
+    "bytes": 589072,
+    "sha256": "ad8e00f9251b2b2966ff1c2cb4600730beb86042bd1ee4afa89b10181d21022f"
+  },
+  "pages": 12,
+  "abstract": "Context. Fisheries and changing ecosystems: when should a manager buy a better survey? This study addresses When should a manager buy a better survey? within the Active Inference Institute GNN program, field: Ecological governance. Approach. - 40-year synthetic stock with logistic growth (initial biomass 80, carrying capacity 100, intrinsic growth 0.45, reference point 40). Survey index is q_t · B · survey_noise ; CPUE proxy is B · cpue_noise (idealized unbiased proxy; sd 0.08 and 0.10). - Three deterministic catchability regimes: stable ( q=1 ), rising ( q_t = 1 + 0.025·year , e.g. technology/catchability increase), and falling ( q_t = max(0.35, 1 − 0.020·year) ). - 16 seeds × 3 regimes × 3 policies = 144 trajectories : fixed survey threshold (assumes q=1 ), precautionary survey threshold ( q=1 , conservative harvest rule), and joint monitoring (compares survey with CPUE; uses CPUE proxy when |log(q_hat)| > 0.12 ; 2× monitoring cost). - 7 tests, 5 evidence files, deterministic replay manifest. Findings. - Gate passes: known fixed-survey trajectory reproduced (max error 0.0); catchability diagnostic holds true biomass fixed at 100 while survey index moves (147.5 rising / 62.0 falling) and joint monitoring recovers q exactly noise-free; all trajectory values finite. - Rising catchability (mean 16 seeds): fixed survey policy spends 0.06 mean years below the reference point and ends at 41.1 biomass vs 0.00 years and 56.3–57.8 final biomass under precautionary/joint policies; fixed policy reports the highest total yield (478.3) because it harvests harder on the inflated survey index. Joint monitoring matches fixed yield with 2× monitoring cost; precautionary policy trades yield (435.1) for lower biomass risk. - Falling catchability: fixed survey ends at 83.2 biomass (357.3 yield), precautionary at 93.2 (228.9 yield), joint at 57.8 (456.0 yield, 2× cost). - Stable: all policies have 0 years below reference; fixed and joint ~456 total yield, precautionary 368.0 with higher final biomass (72.2). - Full tables: evidence/report.md ( evidence/report.md ), analysis.json ( evidence/analysis.json ). Scope. Synthetic stock dynamics, deterministic catchability regimes and an idealized CPUE proxy; openMSE and real licensed surveys were not downloaded . The diagnostic shows an easier observation can look like biomass growth when catchability is assumed fixed; no real stock-management or fisheries claim follows. See docs/review.md ( docs/review.md ). Outlook. The verified pilot and manuscript provide a reproducible baseline for follow-up analyses under the stated gate and release boundary. See [@fig:design] , [@fig:results] , [@fig:sensitivity] and [@fig:checks] .",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "venue": "Zenodo (preprint)",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-fisheries"
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_FisheriesChangingEcosystems/full_text.md"
+    ],
+    "completed_at": "2026-12-23"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-23T22:58:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries",
+    "full_text": "https://danielarifriedman.com/papers/2026_FisheriesChangingEcosystems/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_FisheriesChangingEcosystems",
+    "pdf": "https://zenodo.org/api/records/25581605/files/gnn-domain-fisheries.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-domain-fisheries.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026FisheriesChangingEcosystemsWhen285.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_FisheriesChangingEcosystems/images/cover.webp",
+      "papers/2026_FisheriesChangingEcosystems/images/highlight-1.webp",
+      "papers/2026_FisheriesChangingEcosystems/images/highlight-2.webp",
+      "papers/2026_FisheriesChangingEcosystems/images/highlight-3.webp",
+      "papers/2026_FisheriesChangingEcosystems/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Fisheries and changing ecosystems: when should a manager buy a better survey?",
+      "caption": "Cover page",
+      "path": "papers/2026_FisheriesChangingEcosystems/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from Fisheries and changing ecosystems: when should a manager buy a better survey?, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_FisheriesChangingEcosystems/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from Fisheries and changing ecosystems: when should a manager buy a better survey?, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2026_FisheriesChangingEcosystems/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from Fisheries and changing ecosystems: when should a manager buy a better survey?, page 3",
+        "caption": "Highlight figure · page 3",
+        "path": "papers/2026_FisheriesChangingEcosystems/images/highlight-3.webp",
+        "source_page": 3
+      },
+      {
+        "alt": "Figure from Fisheries and changing ecosystems: when should a manager buy a better survey?, page 4",
+        "caption": "Highlight figure · page 4",
+        "path": "papers/2026_FisheriesChangingEcosystems/images/highlight-4.webp",
+        "source_page": 4
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_FisheriesChangingEcosystems/images/cover.webp": "Cover page of Fisheries and changing ecosystems: when should a manager buy a better survey?",
+      "papers/2026_FisheriesChangingEcosystems/images/highlight-1.webp": "Figure from Fisheries and changing ecosystems: when should a manager buy a better survey?, page 1",
+      "papers/2026_FisheriesChangingEcosystems/images/highlight-2.webp": "Figure from Fisheries and changing ecosystems: when should a manager buy a better survey?, page 2",
+      "papers/2026_FisheriesChangingEcosystems/images/highlight-3.webp": "Figure from Fisheries and changing ecosystems: when should a manager buy a better survey?, page 3",
+      "papers/2026_FisheriesChangingEcosystems/images/highlight-4.webp": "Figure from Fisheries and changing ecosystems: when should a manager buy a better survey?, page 4"
+    },
+    "hashtags": [
+      "#Computational",
+      "#GeneralizedNotationNotation",
+      "#ActiveInference",
+      "#Reproducibility"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Fisheries%20and%20changing%20ecosystems%3A%20when%20should%20a%20manager%20buy%20a%20better%20survey%3F%0A%0AThis%20study%20addresses%20When%20should%20a%20manager%20buy%20a%20better%20survey%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FisheriesChangingEcosystemsWhen285.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-domain-fisheries",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FisheriesChangingEcosystemsWhen285.html",
+      "x": "https://twitter.com/intent/tweet?text=Fisheries%20and%20changing%20ecosystems%3A%20when%20should%20a%20manager%20buy%20a%20better%20survey%3F%0A%0AThis%20study%20addresses%20When%20should%20a%20manager%20buy%20a%20better%20survey%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026FisheriesChangingEcosystemsWhen285.html"
+    },
+    "platforms": {
+      "bluesky": "Fisheries and changing ecosystems: when should a manager buy a better survey?\n\nThis study addresses When should a manager buy a better survey?\n\nhttps://danielarifriedman.com/works/Friedman2026FisheriesChangingEcosystemsWhen285.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-domain-fisheries",
+      "linkedin": "Fisheries and changing ecosystems: when should a manager buy a better survey?\n\nThis study addresses When should a manager buy a better survey? within the Active Inference Institute GNN program, field: Ecological governance.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FisheriesChangingEcosystemsWhen285.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+      "mastodon": "Fisheries and changing ecosystems: when should a manager buy a better survey?\n\nThis study addresses When should a manager buy a better survey? within the Active Inference Institute GNN program, field: Ecological governance.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FisheriesChangingEcosystemsWhen285.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+      "x": "Fisheries and changing ecosystems: when should a manager buy a better survey?\n\nThis study addresses When should a manager buy a better survey?\n\nhttps://danielarifriedman.com/works/Friedman2026FisheriesChangingEcosystemsWhen285.html"
+    },
+    "post": "Fisheries and changing ecosystems: when should a manager buy a better survey?\n\nThis study addresses When should a manager buy a better survey? within the Active Inference Institute GNN program, field: Ecological governance.\n\nPaper: https://danielarifriedman.com/works/Friedman2026FisheriesChangingEcosystemsWhen285.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries",
+    "short_post": "Fisheries and changing ecosystems: when should a manager buy a better survey?\n\nThis study addresses When should a manager buy a better survey?\n\nhttps://danielarifriedman.com/works/Friedman2026FisheriesChangingEcosystemsWhen285.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-domain-fisheries",
+    "summary": "Fisheries and changing ecosystems: when should a manager buy a better survey? This study addresses When should a manager buy a better survey? within the Active Inference Institute GNN program, field: Ecological governance."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "simulation studies",
+      "ecological governance",
+      "paired simulation",
+      "evidence registry"
+    ],
+    "methods": [],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-domain-fisheries"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026FisheriesChangingEcosystemsWhen285",
+    "doi": "10.5281/zenodo.25579918",
+    "doi_url": "https://doi.org/10.5281/zenodo.25579918",
+    "domain_name": "Computational",
+    "num": 285,
+    "title": "Fisheries and changing ecosystems: when should a manager buy a better survey?",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

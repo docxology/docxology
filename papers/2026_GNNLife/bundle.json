@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-12-23T22:58:26Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-life",
+    "full_text": "https://danielarifriedman.com/papers/2026_GNNLife/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GNNLife",
+    "pdf": "https://zenodo.org/api/records/25578807/files/gnn-life-manuscript-post29.pdf/content",
+    "pdf_source": "remote",
+    "software_page": "software/activeinferenceinstitute--gnn-life.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GNNLifeGeneralizedNotation278.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GNNLife/images/cover.webp",
+      "papers/2026_GNNLife/images/highlight-1.webp",
+      "papers/2026_GNNLife/images/highlight-2.webp",
+      "papers/2026_GNNLife/images/highlight-3.webp",
+      "papers/2026_GNNLife/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)",
+      "caption": "Cover page",
+      "path": "papers/2026_GNNLife/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29), page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_GNNLife/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Page 2 of GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GNNLife/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 24 of GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)",
+        "caption": "Page screenshot · page 24",
+        "path": "papers/2026_GNNLife/images/highlight-3.webp",
+        "source_page": 24
+      },
+      {
+        "alt": "Page 47 of GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)",
+        "caption": "Page screenshot · page 47",
+        "path": "papers/2026_GNNLife/images/highlight-4.webp",
+        "source_page": 47
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GNNLife/images/cover.webp": "Cover page of GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)",
+      "papers/2026_GNNLife/images/highlight-1.webp": "Figure from GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29), page 1",
+      "papers/2026_GNNLife/images/highlight-2.webp": "Page 2 of GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)",
+      "papers/2026_GNNLife/images/highlight-3.webp": "Page 24 of GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)",
+      "papers/2026_GNNLife/images/highlight-4.webp": "Page 47 of GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)"
+    },
+    "hashtags": [
+      "#Computational",
+      "#GeneralizedNotationNotation",
+      "#FHIRR4",
+      "#FHIRR5"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=GNN%20Life%3A%20Generalized%20Notation%20Notation%20Models%20for%20Healthcare%20Records%20and%20Phenotypes%20%28Release%202026.12.17.post29%29%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNLifeGeneralizedNotation278.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-life",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNLifeGeneralizedNotation278.html",
+      "x": "https://twitter.com/intent/tweet?text=GNN%20Life%3A%20Generalized%20Notation%20Notation%20Models%20for%20Healthcare%20Records%20and%20Phenotypes%20%28Release%202026.12.17.post29%29%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GNNLifeGeneralizedNotation278.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-life"
+    },
+    "platforms": {
+      "bluesky": "GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)\n\nhttps://danielarifriedman.com/works/Friedman2026GNNLifeGeneralizedNotation278.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-life",
+      "linkedin": "GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)\n\nGeneralized Notation Notation (GNN) is a machine-parsable Markdown language for probabilistic state-space models. This release reports a GNN architecture for healthcare-record standards and phenotype ontologies across nine cumulative releases (Post21--Post29) on participant-disjoint NHANES waves.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNLifeGeneralizedNotation278.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-life\n\n#Computational #GeneralizedNotationNotation #FHIRR4 #FHIRR5",
+      "mastodon": "GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)\n\nGeneralized Notation Notation (GNN) is a machine-parsable Markdown language for probabilistic state-space models.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNLifeGeneralizedNotation278.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-life\n\n#Computational #GeneralizedNotationNotation #FHIRR4 #FHIRR5",
+      "x": "GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)\n\nhttps://danielarifriedman.com/works/Friedman2026GNNLifeGeneralizedNotation278.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-life"
+    },
+    "post": "GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)\n\nGeneralized Notation Notation (GNN) is a machine-parsable Markdown language for probabilistic state-space models. This release reports a GNN architecture for healthcare-record standards and phenotype ontologies across nine cumulative releases (Post21--Post29) on participant-disjoint NHANES waves.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GNNLifeGeneralizedNotation278.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-life",
+    "short_post": "GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)\n\nhttps://danielarifriedman.com/works/Friedman2026GNNLifeGeneralizedNotation278.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-life",
+    "summary": "Generalized Notation Notation (GNN) is a machine-parsable Markdown language for probabilistic state-space models. This release reports a GNN architecture for healthcare-record standards and phenotype ontologies across nine cumulative releases (Post21--Post29) on participant-disjoint NHANES waves."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "Generalized Notation Notation",
+      "FHIR R4",
+      "FHIR R5",
+      "LOINC",
+      "UCUM",
+      "Phenopackets v2",
+      "HPO",
+      "RxInfer.jl",
+      "conjugate inference",
+      "factor graphs",
+      "NHANES",
+      "reproducible research"
+    ],
+    "methods": [],
+    "related_software": [
+      "ActiveInferenceInstitute/gnn-life"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GNNLifeGeneralizedNotation278",
+    "doi": "10.5281/zenodo.25578806",
+    "doi_url": "https://doi.org/10.5281/zenodo.25578806",
+    "domain_name": "Computational",
+    "num": 278,
+    "title": "GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

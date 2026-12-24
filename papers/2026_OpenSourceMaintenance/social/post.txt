@@ -1,0 +1,7 @@
+Open-source maintenance networks: which review prevents a queue from stalling?
+
+This study addresses Which review prevents a queue from stalling? within the Active Inference Institute GNN program, field: Software ecosystems.
+
+Paper: https://danielarifriedman.com/works/Friedman2026OpenSourceMaintenanceNetworks289.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-maintenance

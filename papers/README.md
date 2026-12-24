@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (272)
+## Papers (294)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -287,6 +287,28 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 270 | [2026_GNNDomainReplicationDesign](2026_GNNDomainReplicationDesign/) | [Zenodo PDF](https://zenodo.org/api/records/25247847/files/gnn-domain-replication-design.pdf/content) | 2026 | GNNDomainReplicationDesign |
 | 271 | [2026_GNNDomainSupplyChains](2026_GNNDomainSupplyChains/) | [Zenodo PDF](https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains.pdf/content) | 2026 | GNNDomainSupplyChains |
 | 272 | [2026_GNNDomainTransit](2026_GNNDomainTransit/) | [Zenodo PDF](https://zenodo.org/api/records/25247929/files/gnn-domain-transit.pdf/content) | 2026 | GNNDomainTransit |
+| 273 | [2026_GNNLife](2026_GNNLife/) | ✅ | 2026 | GNNLife |
+| 274 | [2026_HearableStateSpace](2026_HearableStateSpace/) | ✅ | 2026 | HearableStateSpace |
+| 275 | [2026_CommunityEnergyFlexible](2026_CommunityEnergyFlexible/) | ✅ | 2026 | CommunityEnergyFlexible |
+| 276 | [2026_AuctionsPreferenceDiscovery](2026_AuctionsPreferenceDiscovery/) | ✅ | 2026 | AuctionsPreferenceDiscovery |
+| 277 | [2026_CityAsCoupled](2026_CityAsCoupled/) | ✅ | 2026 | CityAsCoupled |
+| 278 | [2026_DistributedConsensusUnder](2026_DistributedConsensusUnder/) | ✅ | 2026 | DistributedConsensusUnder |
+| 279 | [2026_CumulativeCultureTechnology](2026_CumulativeCultureTechnology/) | ✅ | 2026 | CumulativeCultureTechnology |
+| 280 | [2026_FisheriesChangingEcosystems](2026_FisheriesChangingEcosystems/) | ✅ | 2026 | FisheriesChangingEcosystems |
+| 281 | [2026_AncientInscriptionsDamaged](2026_AncientInscriptionsDamaged/) | ✅ | 2026 | AncientInscriptionsDamaged |
+| 282 | [2026_IrrigationCommonsWater](2026_IrrigationCommonsWater/) | ✅ | 2026 | IrrigationCommonsWater |
+| 283 | [2026_GroundedLanguageConversational](2026_GroundedLanguageConversational/) | ✅ | 2026 | GroundedLanguageConversational |
+| 284 | [2026_OpenSourceMaintenance](2026_OpenSourceMaintenance/) | ✅ | 2026 | OpenSourceMaintenance |
+| 285 | [2026_TeamSportCollective](2026_TeamSportCollective/) | ✅ | 2026 | TeamSportCollective |
+| 286 | [2026_WeatherAdaptiveObservation](2026_WeatherAdaptiveObservation/) | ✅ | 2026 | WeatherAdaptiveObservation |
+| 287 | [2026_ManufacturingQualityControl](2026_ManufacturingQualityControl/) | ✅ | 2026 | ManufacturingQualityControl |
+| 288 | [2026_CollaborativeMapsSpatial](2026_CollaborativeMapsSpatial/) | ✅ | 2026 | CollaborativeMapsSpatial |
+| 289 | [2026_MigrationCommunityScience](2026_MigrationCommunityScience/) | ✅ | 2026 | MigrationCommunityScience |
+| 290 | [2026_MotorLearningTool](2026_MotorLearningTool/) | ✅ | 2026 | MotorLearningTool |
+| 291 | [2026_TutoringCurriculumDesign](2026_TutoringCurriculumDesign/) | ✅ | 2026 | TutoringCurriculumDesign |
+| 292 | [2026_VisualSearchScene](2026_VisualSearchScene/) | ✅ | 2026 | VisualSearchScene |
+| 293 | [2026_WarehouseFleetCoordination](2026_WarehouseFleetCoordination/) | ✅ | 2026 | WarehouseFleetCoordination |
+| 294 | [2026_ParticipatoryBudgeting](2026_ParticipatoryBudgeting/) | ✅ | 2026 | ParticipatoryBudgeting |
 
 ## Scripts
 

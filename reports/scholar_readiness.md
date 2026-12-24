@@ -6,7 +6,7 @@ Per-work source/content/rights reviews are recorded separately from local placem
 Source: [Google Scholar inclusion guidance](https://scholar.google.com/intl/en/scholar/inclusion.html).
 See [the placement policy](../docs/seo/scholar-inclusion.md) and [machine-readable results](../data/scholar-readiness.json).
 
-Audited works: 273. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
+Audited works: 295. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 
 | Local blocker | Works |
 | --- | ---: |
@@ -14,7 +14,7 @@ Audited works: 273. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_author | 5 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 70 |
+| no_selected_local_pdf | 92 |
 | pdf_directory_differs_from_abstract | 198 |
 | pdf_exceeds_byte_limit | 43 |
 
@@ -297,3 +297,25 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Replication design under cohort overlap and selective disclosure](../works/Friedman2026GNNDomainReplicationDesign275.html) | individual work | — | no_selected_local_pdf |
 | [The value of demand reports and substitution in inventory control](../works/Friedman2026GNNDomainSupplyChains276.html) | individual work | — | no_selected_local_pdf |
 | [Transfer protection and headway regulation in stochastic transit networks](../works/Friedman2026GNNDomainTransit277.html) | individual work | — | no_selected_local_pdf |
+| [GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)](../works/Friedman2026GNNLifeGeneralizedNotation278.html) | individual work | — | no_selected_local_pdf |
+| [Hearable State-Space Music Inference in RxInfer.jl: exact GNN state-space inference, formal guarantees, exact three-seed statistics, and proof-bound MIDI clocks in a continuation program](../works/Friedman2026HearableStateSpaceMusic279.html) | individual work | — | no_selected_local_pdf |
+| [Community energy and flexible demand: when do cooperating buildings create a new peak?](../works/Friedman2026CommunityEnergyFlexibleDemand280.html) | individual work | — | no_selected_local_pdf |
+| [Auctions and preference discovery: how many bundle valuations must a market ask for?](../works/Friedman2026AuctionsPreferenceDiscoveryHow281.html) | individual work | — | no_selected_local_pdf |
+| [The city as coupled infrastructure: when should the bus fleet and the grid plan together?](../works/Friedman2026CityAsCoupledInfrastructure282.html) | individual work | — | no_selected_local_pdf |
+| [Distributed consensus under delay: what can a local observer know about agreement?](../works/Friedman2026DistributedConsensusUnderDelay283.html) | individual work | — | no_selected_local_pdf |
+| [Cumulative culture and technology: which social learning rules preserve an invention?](../works/Friedman2026CumulativeCultureTechnologyWhich284.html) | individual work | — | no_selected_local_pdf |
+| [Fisheries and changing ecosystems: when should a manager buy a better survey?](../works/Friedman2026FisheriesChangingEcosystemsWhen285.html) | individual work | — | no_selected_local_pdf |
+| [Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?](../works/Friedman2026AncientInscriptionsDamagedTexts286.html) | individual work | — | no_selected_local_pdf |
+| [Irrigation commons and water rights: what keeps downstream users in a shared system?](../works/Friedman2026IrrigationCommonsWaterRights287.html) | individual work | — | no_selected_local_pdf |
+| [Grounded language and conversational repair: when is a question better than a guess?](../works/Friedman2026GroundedLanguageConversationalRepair288.html) | individual work | — | no_selected_local_pdf |
+| [Open-source maintenance networks: which review prevents a queue from stalling?](../works/Friedman2026OpenSourceMaintenanceNetworks289.html) | individual work | — | no_selected_local_pdf |
+| [Team sport and collective anticipation: can local views explain a team's next pass?](../works/Friedman2026TeamSportCollectiveAnticipation290.html) | individual work | — | no_selected_local_pdf |
+| [Weather and adaptive observation: where would one more measurement help most?](../works/Friedman2026WeatherAdaptiveObservationWhere291.html) | individual work | — | no_selected_local_pdf |
+| [Manufacturing and quality control: where is an inspection worth the delay?](../works/Friedman2026ManufacturingQualityControlWhere292.html) | individual work | — | no_selected_local_pdf |
+| [Collaborative maps and spatial memory: which part of a map needs another observation?](../works/Friedman2026CollaborativeMapsSpatialMemory293.html) | individual work | — | no_selected_local_pdf |
+| [Migration and community science: did the birds move, or did the observers?](../works/Friedman2026MigrationCommunityScienceDid294.html) | individual work | — | no_selected_local_pdf |
+| [Motor learning and tool use: did the tool change, or did the movement drift?](../works/Friedman2026MotorLearningToolUse295.html) | individual work | — | no_selected_local_pdf |
+| [Tutoring and curriculum design: should a tutor teach, test or wait?](../works/Friedman2026TutoringCurriculumDesignShould296.html) | individual work | — | no_selected_local_pdf |
+| [Visual search and scene construction: which glance reveals the structure of a scene?](../works/Friedman2026VisualSearchSceneConstruction297.html) | individual work | — | no_selected_local_pdf |
+| [Warehouse fleet coordination: which local signal prevents congestion?](../works/Friedman2026WarehouseFleetCoordinationWhich298.html) | individual work | — | no_selected_local_pdf |
+| [Participatory budgeting: whose priorities remain uncertain after the vote?](../works/Friedman2026ParticipatoryBudgetingWhosePriorities299.html) | individual work | — | no_selected_local_pdf |

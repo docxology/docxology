@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-manufacturing.pdf",
+    "url": "https://zenodo.org/api/records/25580539/files/gnn-domain-manufacturing.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580539",
+    "bytes": 569142,
+    "sha256": "069bfa2eeb8af4f7b96920561381d5995da9cc0e5fd1c1eaa0bfd210000b88e5",
+    "concept_doi": "10.5281/zenodo.25580538",
+    "artifact_doi": "10.5281/zenodo.25580539",
+    "md5": "28f99f65f147bd45e690f1db640cfd12",
+    "pages": 13,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-manufacturing.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "6fd168aaadd2b3f3df5b266863321afd65b1b2640a5ffa7cf6adcfda5b09e985",
+    "source_pdf_sha256": "069bfa2eeb8af4f7b96920561381d5995da9cc0e5fd1c1eaa0bfd210000b88e5",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25580539",
+    "record_id": "25580539",
+    "doi": "10.5281/zenodo.25580539",
+    "conceptdoi": "10.5281/zenodo.25580538",
+    "title": "Manufacturing and quality control: where is an inspection worth the delay?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-manufacturing.pdf",
+        "size": 569142,
+        "checksum": "md5:28f99f65f147bd45e690f1db640cfd12"
+      },
+      {
+        "key": "gnn-domain-manufacturing-v2026.12.23-source.zip",
+        "size": 1401720,
+        "checksum": "md5:174e670eb0dfc6dbd9d3e0d0340a6880"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

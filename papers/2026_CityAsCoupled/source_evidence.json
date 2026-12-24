@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-coupled-city.pdf",
+    "url": "https://zenodo.org/api/records/25579913/files/gnn-domain-coupled-city.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25579913",
+    "bytes": 671223,
+    "sha256": "ffc3e3b9dfd87b1b0463cacc5fb3e570a298d487a4848e606bc848162523147b",
+    "concept_doi": "10.5281/zenodo.25579912",
+    "artifact_doi": "10.5281/zenodo.25579913",
+    "md5": "1a344289e4fdcd53419e13a700b52ee6",
+    "pages": 14,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-coupled-city.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "c36e4f12f0c81d74cebb7d22810c808abdab764383996ada26192344a9d7137a",
+    "source_pdf_sha256": "ffc3e3b9dfd87b1b0463cacc5fb3e570a298d487a4848e606bc848162523147b",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25579913",
+    "record_id": "25579913",
+    "doi": "10.5281/zenodo.25579913",
+    "conceptdoi": "10.5281/zenodo.25579912",
+    "title": "The city as coupled infrastructure: when should the bus fleet and the grid plan together?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-coupled-city-v2026.12.23.1-source.zip",
+        "size": 4488348,
+        "checksum": "md5:d56957c83bc94c7cdc00456caac60ac4"
+      },
+      {
+        "key": "gnn-domain-coupled-city.pdf",
+        "size": 671223,
+        "checksum": "md5:1a344289e4fdcd53419e13a700b52ee6"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

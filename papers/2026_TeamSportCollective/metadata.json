@@ -1,0 +1,100 @@
+{
+  "title": "Team sport and collective anticipation: can local views explain a team's next pass?",
+  "version": "2026.12.23",
+  "doi": "10.5281/zenodo.25580184",
+  "doi_url": "https://doi.org/10.5281/zenodo.25580184",
+  "zenodo_record": "https://zenodo.org/records/25580185",
+  "record_id": "25580185",
+  "publication_date": "2026-12-23",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Context. Team sport and collective anticipation: can local views explain a team's next pass? This study addresses Can local views explain a team's next pass? within the Active Inference Institute GNN program, field: Joint action.",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies",
+    "joint action",
+    "paired simulation",
+    "evidence registry"
+  ],
+  "files": [
+    {
+      "name": "gnn-domain-sport.pdf",
+      "size_bytes": 523520,
+      "checksum": "md5:24d7fa929422d5dd6a76365a2ae2fbe3",
+      "download_url": "https://zenodo.org/api/records/25580185/files/gnn-domain-sport.pdf/content"
+    },
+    {
+      "name": "gnn-domain-sport-v2026.12.23-source.zip",
+      "size_bytes": 1319469,
+      "checksum": "md5:c685272b6add1283941fd60c1fd5ff53",
+      "download_url": "https://zenodo.org/api/records/25580185/files/gnn-domain-sport-v2026.12.23-source.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-sport"
+    },
+    {
+      "type": "release",
+      "label": "Release v2026.12.23",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-sport/releases/tag/v2026.12.23"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-sport",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-sport/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-domain-sport v2026.12.23",
+  "pdf_sha256": "6d87c03cdbe1f608b11f769a2e26f44a824a343f4d6f098c2764ae39e667fbe4",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-23T22:43:31Z",
+  "artifact_doi": "10.5281/zenodo.25580185",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25580185",
+  "primary_pdf": "gnn-domain-sport.pdf",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-sport.pdf",
+    "url": "https://zenodo.org/api/records/25580185/files/gnn-domain-sport.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580185",
+    "bytes": 523520,
+    "sha256": "6d87c03cdbe1f608b11f769a2e26f44a824a343f4d6f098c2764ae39e667fbe4"
+  },
+  "pages": 12,
+  "abstract": "Context. Team sport and collective anticipation: can local views explain a team's next pass? This study addresses Can local views explain a team's next pass? within the Active Inference Institute GNN program, field: Joint action. Approach. - Pinned synthetic pass-event fixture: 6 matches (4 development, 2 held-out), 10 events per match ( 60 events ), each with carrier, 4 visible teammates, visible opponents, match/possession IDs and monotonic clocks. Visibility mask radius 16: entities beyond the radius are stored only as hidden_entities and never read by predictors. - Ground-truth next receiver sampled from a softmax (temperature 0.55) over visible teammates with utility 0.45·openness/20 + 0.35·lane/20 + 0.5·trajectory_lead . - Three predictors sharing identical masked observations, temperature fit per predictor on development matches via deterministic grid: - nearest_player : score −distance/10 . - geometry_only : 0.6·openness/20 + 0.4·lane/20 . - trajectory_based : 0.35·openness/20 + 0.3·lane/20 + 0.55·trajectory_lead . - Held-out scoring: next-receiver log loss, top-1 accuracy, multiclass Brier, top-1 confidence and 5-bin ECE. - Deterministic action simulator on held-out events only: model_pass (trajectory top teammate), carry and delay scored by retention probability, progress and expected value retention·progress − (1−retention)·8 . - 7 tests, 5 evidence files (protocol, match data, evaluation results, analysis, report), deterministic replay manifest. Findings. - Gate passes: 6 matches / 60 events; match split disjoint with alignment checked at pass events (monotonic clocks, tamper rejections); shared visibility masks and hidden-entity exclusion audited; held-out evaluations complete; trajectory predictor best log loss; action simulator evaluated. - Held-out next-receiver prediction (20 events): - nearest_player (T=12.0): log loss 1.3932 , accuracy 0.050, Brier 0.7535, ECE 0.206. - geometry_only (T=0.5): log loss 1.4353 , accuracy 0.250, Brier 0.7667, ECE 0.089. - trajectory_based (T=0.5): log loss 1.2150 , accuracy 0.450 , Brier 0.6756 , ECE 0.028 . - Action simulator (held-out events, simulator only): model_pass retention 0.814 / progress −1.80 / expected −3.030; carry 0.747 / 2.50 / −0.155 ; delay 0.858 / −1.00 / −1.994. The top-probability pass is not progress-aware in this fixture and carry has the best simulated expected value; this is a simulator trade-off only. - Full tables: evidence/report.md ( evidence/report.md ), analysis.json ( evidence/analysis.json ). Scope. Synthetic 6-match, 60-event pass snapshot fixture with a separately stored visibility mask; no Metrica sample tracking/event files, real player trajectories, gaze or mental states were downloaded . Predictors share masked observations and trajectory features improve held-out log loss; alternative actions are evaluated only in a deterministic simulator. Real intent and action-effect claims remain out of scope. See docs/review.md ( docs/review.md ). Outlook. The verified pilot and manuscript provide a reproducible baseline for follow-up analyses under the stated gate and release boundary. See [@fig:design] , [@fig:results] , [@fig:sensitivity] and [@fig:checks] .",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "venue": "Zenodo (preprint)",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-sport"
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_TeamSportCollective/full_text.md"
+    ],
+    "completed_at": "2026-12-23"
+  }
+}

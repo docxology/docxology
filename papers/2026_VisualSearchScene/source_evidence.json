@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-vision.pdf",
+    "url": "https://zenodo.org/api/records/25580573/files/gnn-domain-vision.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580573",
+    "bytes": 512275,
+    "sha256": "54366e325f77312b30d35663b2f5e6fcf26c8d1271fab0c482399d4a9afcde61",
+    "concept_doi": "10.5281/zenodo.25580572",
+    "artifact_doi": "10.5281/zenodo.25580573",
+    "md5": "dac3ec77edc5ff0d90659fd8f79ffc42",
+    "pages": 12,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-vision.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "60a66ec3d3e7508ea54a539f3b44188875eba481a02428cf1885d1095bc7c7b7",
+    "source_pdf_sha256": "54366e325f77312b30d35663b2f5e6fcf26c8d1271fab0c482399d4a9afcde61",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25580573",
+    "record_id": "25580573",
+    "doi": "10.5281/zenodo.25580573",
+    "conceptdoi": "10.5281/zenodo.25580572",
+    "title": "Visual search and scene construction: which glance reveals the structure of a scene?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-vision.pdf",
+        "size": 512275,
+        "checksum": "md5:dac3ec77edc5ff0d90659fd8f79ffc42"
+      },
+      {
+        "key": "gnn-domain-vision-v2026.12.23-source.zip",
+        "size": 1246218,
+        "checksum": "md5:c156beb2c7ad6178c70a21f2cef22aea"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

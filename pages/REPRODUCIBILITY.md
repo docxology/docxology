@@ -15,7 +15,7 @@ keywords: "Daniel Ari Friedman, reproducibility, open science, verification, res
 
 ---
 
-What a third party can check about each of 273 cataloged works without asking the author for anything.
+What a third party can check about each of 295 cataloged works without asking the author for anything.
 
 This ledger scores **artifact availability, not correctness**. A work can hold a perfect
 score and still be wrong; an important result published before persistent identifiers
@@ -28,21 +28,21 @@ from that computation.
 
 | Signal | Works | Share | What it lets a reader do |
 | --- | --- | --- | --- |
-| Persistent identifier | 256 / 273 | 94% | Resolve a DOI instead of trusting a live URL. |
-| Public archive | 214 / 273 | 78% | Fetch a deposited copy from a third-party archive. |
-| Open full text | 258 / 273 | 95% | Read the full text without a paywall or request. |
-| Source documents | 273 / 273 | 100% | Inspect the working folder behind the entry. |
-| Executable code | 138 / 273 | 51% | Run the software that produced or accompanies it. |
-| Agent-readable guidance | 273 / 273 | 100% | Parse structured guidance without scraping prose. |
+| Persistent identifier | 278 / 295 | 94% | Resolve a DOI instead of trusting a live URL. |
+| Public archive | 236 / 295 | 80% | Fetch a deposited copy from a third-party archive. |
+| Open full text | 280 / 295 | 95% | Read the full text without a paywall or request. |
+| Source documents | 295 / 295 | 100% | Inspect the working folder behind the entry. |
+| Executable code | 159 / 295 | 54% | Run the software that produced or accompanies it. |
+| Agent-readable guidance | 295 / 295 | 100% | Parse structured guidance without scraping prose. |
 
-Mean score 5.172 of 6.
+Mean score 5.231 of 6.
 
 ## Bands
 
 | Band | Works | Share | Meaning |
 | --- | --- | --- | --- |
-| independently reproducible | 216 | 79% | Code, archive, and text are all reachable without contacting the author. |
-| independently checkable | 49 | 18% | Enough is public to confirm the record and read the argument. |
+| independently reproducible | 238 | 81% | Code, archive, and text are all reachable without contacting the author. |
+| independently checkable | 49 | 17% | Enough is public to confirm the record and read the argument. |
 | citable only | 8 | 3% | The record resolves, but little beyond it is machine-checkable. |
 | unverified | 0 | 0% | Nothing here is independently checkable from this site alone. |
 

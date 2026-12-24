@@ -1,0 +1,7 @@
+Fisheries and changing ecosystems: when should a manager buy a better survey?
+
+This study addresses When should a manager buy a better survey? within the Active Inference Institute GNN program, field: Ecological governance.
+
+Paper: https://danielarifriedman.com/works/Friedman2026FisheriesChangingEcosystemsWhen285.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-fisheries

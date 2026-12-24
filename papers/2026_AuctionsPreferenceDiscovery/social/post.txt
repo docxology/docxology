@@ -1,0 +1,7 @@
+Auctions and preference discovery: how many bundle valuations must a market ask for?
+
+Combinatorial auctions allocate indivisible goods when bidders value bundles non-additively. Eliciting every bundle valuation is costly, so a market needs to choose which bundle valuations to ask for and how many queries are enough.
+
+Paper: https://danielarifriedman.com/works/Friedman2026AuctionsPreferenceDiscoveryHow281.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-auctions

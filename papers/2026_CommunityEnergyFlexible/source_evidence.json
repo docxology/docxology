@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-community-energy.pdf",
+    "url": "https://zenodo.org/api/records/25580517/files/gnn-domain-community-energy.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580517",
+    "bytes": 641807,
+    "sha256": "74124c48eb81171c838f368746a11f00deea6af4fee2962136fcce5fcae7b0d9",
+    "concept_doi": "10.5281/zenodo.25579646",
+    "artifact_doi": "10.5281/zenodo.25580517",
+    "md5": "3b149fdfb27a3a938b5024a988d98262",
+    "pages": 14,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-community-energy.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "c35123757ae61875bfeeb58bad4c8770991aa7f16e802b2a6917983f0677b7c5",
+    "source_pdf_sha256": "74124c48eb81171c838f368746a11f00deea6af4fee2962136fcce5fcae7b0d9",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25580517",
+    "record_id": "25580517",
+    "doi": "10.5281/zenodo.25580517",
+    "conceptdoi": "10.5281/zenodo.25579646",
+    "title": "Community energy and flexible demand: when do cooperating buildings create a new peak?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-community-energy-v2026.12.23.2-source.zip",
+        "size": 3824498,
+        "checksum": "md5:3dffcb089ca3a52d04994b5e61b5b125"
+      },
+      {
+        "key": "gnn-domain-community-energy.pdf",
+        "size": 641807,
+        "checksum": "md5:3b149fdfb27a3a938b5024a988d98262"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

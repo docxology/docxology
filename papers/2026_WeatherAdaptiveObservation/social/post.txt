@@ -1,0 +1,7 @@
+Weather and adaptive observation: where would one more measurement help most?
+
+This study addresses Where would one more measurement help most? within the Active Inference Institute GNN program, field: Earth systems.
+
+Paper: https://danielarifriedman.com/works/Friedman2026WeatherAdaptiveObservationWhere291.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-weather
