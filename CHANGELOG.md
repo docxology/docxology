@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-24 — Software catalog budget, release refresh, and test portability
+
+- Compact the software catalog's inline/exported `CollectionPage` JSON-LD by clipping per-project descriptions to the 160-character SERP budget and removing redundant collection-level `mainEntityOfPage` fields; `software.html` returns below its 500 KB asset budget (492.7 KB) while all 292 project entities remain present.
+- Advance the `fep_formal` software catalog row to release v2.2.0 and its Zenodo software artifact record (10.5281/zenodo.25609060), preserving the earlier v2.1.0 release and artifact links.
+- Make the git-ignore fixtures create `.git/info` explicitly so the test suite is portable across Git versions that omit the default exclude file.
+
 ## 2026-12-24 — SEO, indexability, and structured-data hardening
 
 - Expose curated publication related-resource links (including alphaXiv AI Track discussion pages) in work-page `ScholarlyArticle` JSON-LD (`relatedLink`) using a shared HTTPS-only validator, so visible and machine-readable related links stay identical.

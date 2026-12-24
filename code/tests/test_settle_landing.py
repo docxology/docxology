@@ -429,6 +429,7 @@ def test_review_replay_rejects_links_to_ignored_private_sentinels_before_read_or
     link_kind: str,
 ) -> None:
     calls = binder_fixture(repo, monkeypatch)
+    (repo / ".git" / "info").mkdir(parents=True, exist_ok=True)
     (repo / ".git" / "info" / "exclude").write_text("private/\n")
     sentinel = repo / "private" / "sentinel.json"
     write(
@@ -468,6 +469,7 @@ def test_review_replay_rejects_linked_ancestors_before_reading_private_files(
     repo: Path, monkeypatch, ancestor: str
 ) -> None:
     calls = binder_fixture(repo, monkeypatch)
+    (repo / ".git" / "info").mkdir(parents=True, exist_ok=True)
     (repo / ".git" / "info" / "exclude").write_text("private/\n")
     private = repo / "private"
     private.mkdir()
@@ -500,6 +502,7 @@ def test_review_replay_rejects_linked_ancestors_before_reading_private_files(
 def test_commit_refuses_hardlinked_source_before_staging_private_sentinel(
     repo: Path,
 ) -> None:
+    (repo / ".git" / "info").mkdir(parents=True, exist_ok=True)
     (repo / ".git" / "info" / "exclude").write_text("private/\n")
     write(repo, "private/sentinel.txt", "synthetic private sentinel\n")
     sentinel = repo / "private/sentinel.txt"

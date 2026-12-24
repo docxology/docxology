@@ -641,6 +641,7 @@ def test_git_ignored_files_never_protect_a_report(tmp_path: Path):
     (cache / "card.md").write_text(f"indexes {target}", encoding="utf-8")
     assert target in report_references.referenced_report_paths(tmp_path)
 
+    (tmp_path / ".git" / "info").mkdir(parents=True, exist_ok=True)
     (tmp_path / ".git" / "info" / "exclude").write_text(
         "/localcache/\n", encoding="utf-8"
     )

@@ -14,7 +14,7 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: software-consulting
-Generated: 2026-12-23T23:12:22Z
+Generated: 2026-12-24T21:36:05Z
 
 Current public metrics: 295 curated works; 292 cataloged software repositories (195 owned + 97 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 206 docxology + 101 AII public repositories (296 primary, 11 forks).
 
@@ -594,7 +594,7 @@ ActiveInferenceInstitute/Research-Discovery-Engine | HTML | https://github.com/A
 ActiveInferenceInstitute/Start | Python | https://github.com/ActiveInferenceInstitute/Start | Institute onboarding hub — getting-started guides, contributor pathways, project index, and orientation materials for new participants · Repository version DOI | zenodo: https://doi.org/10.5281/zenodo.17047617
 ActiveInferenceInstitute/act_inf_metaanalysis | Python | https://github.com/ActiveInferenceInstitute/act_inf_metaanalysis | A computational meta-analysis of the Active Inference literature. An automated LLM pipeline extracts assertions from 849 papers across theory, tools, and domains, structuring them as nanopublications. By mapping these into a citation-weighted knowledge graph, this project provides a reproducible, living review of hypothesis-level consensus. · Software DOI | zenodo: https://doi.org/10.5281/zenodo.19461934
 ActiveInferenceInstitute/Knowledge-Engineering | Python | https://github.com/ActiveInferenceInstitute/Knowledge-Engineering | Knowledge engineering tools and workflows — ontology alignment, concept mapping, and structured knowledge-base construction for Active Inference · Repository version DOI · GitHub release 2022.1 | zenodo: https://doi.org/10.5281/zenodo.7449027
-ActiveInferenceInstitute/fep_formal | Python | https://github.com/ActiveInferenceInstitute/fep_formal | Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Release v2.1.0 · Zenodo artifact v2.1.0 · Citation DOI · Zenodo software archive · Software artifact v2.1.0 | paper: papers/2026_FEPLean/ | zenodo: https://doi.org/10.5281/zenodo.19699233
+ActiveInferenceInstitute/fep_formal | Python | https://github.com/ActiveInferenceInstitute/fep_formal | Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Release v2.2.0 · Software artifact v2.2.0 · Citation DOI · Zenodo software archive · Earlier release v2.1.0 · Earlier software artifact v2.1.0 | paper: papers/2026_FEPLean/ | zenodo: https://doi.org/10.5281/zenodo.19699233
 ActiveInferenceInstitute/Biofirm | Python | https://github.com/ActiveInferenceInstitute/Biofirm | Bioregional Active Inference for organizational stewardship — applying free energy minimization to ecological and community governance systems
 ActiveInferenceInstitute/pymcp | Python | https://github.com/ActiveInferenceInstitute/pymcp | PyMCP — Model Context Protocol bridge for PyMDP, enabling Active Inference agents to interoperate with MCP-compatible AI tooling · GitHub release v1.0.3
 ActiveInferenceInstitute/policy_entanglement | Python | https://github.com/ActiveInferenceInstitute/policy_entanglement | Policy Entanglement in Active Inference v1.0.0 · Zenodo · GitHub release v1.0.0 | paper: papers/2026_PolicyEntanglementActive/ | zenodo: https://doi.org/10.5281/zenodo.20418904
