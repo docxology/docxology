@@ -30,3 +30,6 @@ identifiers:
   - type: url
     value: "https://github.com/ActiveInferenceInstitute/gnn-domain-maintenance/releases/tag/v2026.12.23"
     description: "GitHub release"
+  - type: url
+    value: "https://www.alphaxiv.org/abs/2612.open-source-maintenance-review-queues"
+    description: "alphaXiv AI Track discussion"

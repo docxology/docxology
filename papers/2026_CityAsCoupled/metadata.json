@@ -56,6 +56,11 @@
       "type": "release",
       "label": "Release v2026.12.23.1",
       "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city/releases/tag/v2026.12.23.1"
+    },
+    {
+      "type": "discussion",
+      "label": "alphaXiv AI Track discussion",
+      "url": "https://www.alphaxiv.org/abs/2612.bus-fleet-grid-joint-planning"
     }
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-domain-coupled-city",

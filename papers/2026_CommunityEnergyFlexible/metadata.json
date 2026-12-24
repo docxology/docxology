@@ -55,6 +55,11 @@
       "type": "release",
       "label": "Release v2026.12.23.2",
       "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-community-energy/releases/tag/v2026.12.23.2"
+    },
+    {
+      "type": "discussion",
+      "label": "alphaXiv AI Track discussion",
+      "url": "https://www.alphaxiv.org/abs/2612.community-energy-flexible-demand-peaks"
     }
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-domain-community-energy",

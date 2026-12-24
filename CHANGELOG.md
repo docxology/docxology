@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24 — alphaXiv AI Track links for GNN research preprints
+
+- Add alphaXiv AI Track discussion links to the publication metadata and `CITATION.cff` records for all 33 GNN research preprints (32 GNN research and domain preprints plus GNN Life), while keeping each Zenodo DOI and GitHub release as the primary citation and release record.
+- Regenerate the related-resource sections of the affected permanent work pages and refresh generated indexes and integrity controls.
+
 ## 2026-12-23 — GNN domain series, GNN Life, and edition refresh
 
 - Add 20 new Active Inference Institute GNN domain preprints with paper folders, verified PDFs and full-text extractions, plus GNN Life (*Generalized Notation Notation Models for Healthcare Records and Phenotypes*) and the Hearable State-Space Music Inference continuation work (22 new bibliography works, rows 278–299). Link each work to its version DOI, GitHub release and software entry.

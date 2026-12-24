@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:20:54Z",
+  "generated_at": "2026-12-24T16:15:29Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -200,8 +200,8 @@
       "name": "Source coverage exceptions",
       "outputs": [
         "data/coverage-exceptions.json",
-        "reports/source_coverage_2026-12-23.json",
-        "reports/source_coverage_2026-12-23.md"
+        "reports/source_coverage_2026-12-24.json",
+        "reports/source_coverage_2026-12-24.md"
       ],
       "sources": [
         "data/works.json",

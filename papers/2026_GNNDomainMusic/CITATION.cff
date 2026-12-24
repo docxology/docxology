@@ -30,3 +30,6 @@ identifiers:
   - type: url
     value: "https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.23.1"
     description: "GitHub release"
+  - type: url
+    value: "https://www.alphaxiv.org/abs/2612.timing-tonal-inference-musical-ensembles"
+    description: "alphaXiv AI Track discussion"
