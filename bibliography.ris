@@ -3786,3 +3786,267 @@ KW  - Active Inference
 KW  - Paper
 N1  - Catalog row 277; docs: papers/2026_GNNDomainTransit/
 ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)
+T2  - Zenodo
+DO  - 10.5281/zenodo.25578806
+UR  - https://doi.org/10.5281/zenodo.25578806
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 278; docs: papers/2026_GNNLife/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Hearable State-Space Music Inference in RxInfer.jl: exact GNN state-space inference, formal guarantees, exact three-seed statistics, and proof-bound MIDI clocks in a continuation program
+T2  - Zenodo
+DO  - 10.5281/zenodo.25579146
+UR  - https://doi.org/10.5281/zenodo.25579146
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 279; docs: papers/2026_HearableStateSpace/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Community energy and flexible demand: when do cooperating buildings create a new peak?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25579646
+UR  - https://doi.org/10.5281/zenodo.25579646
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 280; docs: papers/2026_CommunityEnergyFlexible/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Auctions and preference discovery: how many bundle valuations must a market ask for?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25579822
+UR  - https://doi.org/10.5281/zenodo.25579822
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 281; docs: papers/2026_AuctionsPreferenceDiscovery/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - The city as coupled infrastructure: when should the bus fleet and the grid plan together?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25579912
+UR  - https://doi.org/10.5281/zenodo.25579912
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 282; docs: papers/2026_CityAsCoupled/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Distributed consensus under delay: what can a local observer know about agreement?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25579914
+UR  - https://doi.org/10.5281/zenodo.25579914
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 283; docs: papers/2026_DistributedConsensusUnder/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Cumulative culture and technology: which social learning rules preserve an invention?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25579916
+UR  - https://doi.org/10.5281/zenodo.25579916
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 284; docs: papers/2026_CumulativeCultureTechnology/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Fisheries and changing ecosystems: when should a manager buy a better survey?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25579918
+UR  - https://doi.org/10.5281/zenodo.25579918
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 285; docs: papers/2026_FisheriesChangingEcosystems/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25579981
+UR  - https://doi.org/10.5281/zenodo.25579981
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 286; docs: papers/2026_AncientInscriptionsDamaged/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Irrigation commons and water rights: what keeps downstream users in a shared system?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25580006
+UR  - https://doi.org/10.5281/zenodo.25580006
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 287; docs: papers/2026_IrrigationCommonsWater/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Grounded language and conversational repair: when is a question better than a guess?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25580010
+UR  - https://doi.org/10.5281/zenodo.25580010
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 288; docs: papers/2026_GroundedLanguageConversational/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Open-source maintenance networks: which review prevents a queue from stalling?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25580016
+UR  - https://doi.org/10.5281/zenodo.25580016
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 289; docs: papers/2026_OpenSourceMaintenance/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Team sport and collective anticipation: can local views explain a team's next pass?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25580184
+UR  - https://doi.org/10.5281/zenodo.25580184
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 290; docs: papers/2026_TeamSportCollective/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Weather and adaptive observation: where would one more measurement help most?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25579884
+UR  - https://doi.org/10.5281/zenodo.25579884
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 291; docs: papers/2026_WeatherAdaptiveObservation/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Manufacturing and quality control: where is an inspection worth the delay?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25580538
+UR  - https://doi.org/10.5281/zenodo.25580538
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 292; docs: papers/2026_ManufacturingQualityControl/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Collaborative maps and spatial memory: which part of a map needs another observation?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25580543
+UR  - https://doi.org/10.5281/zenodo.25580543
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 293; docs: papers/2026_CollaborativeMapsSpatial/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Migration and community science: did the birds move, or did the observers?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25580545
+UR  - https://doi.org/10.5281/zenodo.25580545
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 294; docs: papers/2026_MigrationCommunityScience/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Motor learning and tool use: did the tool change, or did the movement drift?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25580562
+UR  - https://doi.org/10.5281/zenodo.25580562
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 295; docs: papers/2026_MotorLearningTool/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Tutoring and curriculum design: should a tutor teach, test or wait?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25580568
+UR  - https://doi.org/10.5281/zenodo.25580568
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 296; docs: papers/2026_TutoringCurriculumDesign/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Visual search and scene construction: which glance reveals the structure of a scene?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25580572
+UR  - https://doi.org/10.5281/zenodo.25580572
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 297; docs: papers/2026_VisualSearchScene/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Warehouse fleet coordination: which local signal prevents congestion?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25580578
+UR  - https://doi.org/10.5281/zenodo.25580578
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 298; docs: papers/2026_WarehouseFleetCoordination/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Participatory budgeting: whose priorities remain uncertain after the vote?
+T2  - Zenodo
+DO  - 10.5281/zenodo.25581001
+UR  - https://doi.org/10.5281/zenodo.25581001
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 299; docs: papers/2026_ParticipatoryBudgeting/
+ER  -

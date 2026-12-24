@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html) | [PDF](https://zenodo.org/api/records/25247908/files/gnn-domain-astronomy.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy) | [DOI](https://doi.org/10.5281/zenodo.25247907) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html) | [PDF](https://zenodo.org/api/records/25581070/files/gnn-domain-astronomy.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy) | [DOI](https://doi.org/10.5281/zenodo.25247907) |
 
 ## Post
 
@@ -82,15 +82,15 @@ https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy
 
 - `papers/2026_GNNDomainAstronomy/images/cover.webp` — Cover page of Transient follow-up and population inference under selective observation
 - `papers/2026_GNNDomainAstronomy/images/highlight-1.webp` — Page 2 of Transient follow-up and population inference under selective observation
-- `papers/2026_GNNDomainAstronomy/images/highlight-2.webp` — Page 11 of Transient follow-up and population inference under selective observation
-- `papers/2026_GNNDomainAstronomy/images/highlight-3.webp` — Page 22 of Transient follow-up and population inference under selective observation
+- `papers/2026_GNNDomainAstronomy/images/highlight-2.webp` — Page 17 of Transient follow-up and population inference under selective observation
+- `papers/2026_GNNDomainAstronomy/images/highlight-3.webp` — Page 33 of Transient follow-up and population inference under selective observation
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAstronomy/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAstronomy/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAstronomy/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAstronomy/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 17](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAstronomy/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 33](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAstronomy/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

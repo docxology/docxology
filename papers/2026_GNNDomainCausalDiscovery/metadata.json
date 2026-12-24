@@ -1,12 +1,12 @@
 {
   "title": "Experimental identification under incomplete compliance and confounding",
-  "version": "2026.12.16",
+  "version": "2026.12.23",
   "doi_url": "https://doi.org/10.5281/zenodo.25247922",
-  "zenodo_record": "https://zenodo.org/records/25247923",
-  "record_id": "25247923",
-  "artifact_doi": "10.5281/zenodo.25247923",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247923",
-  "publication_date": "2026-12-16",
+  "zenodo_record": "https://zenodo.org/records/25581505",
+  "record_id": "25581505",
+  "artifact_doi": "10.5281/zenodo.25581505",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25581505",
+  "publication_date": "2026-12-23",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -21,7 +21,7 @@
   ],
   "description": "Two simulation studies test how incomplete compliance affects the choice between causal graphs and the estimation of a treatment effect.",
   "abstract": "The first study asks whether a noisy audit helps distinguish a chain from a fork in a causal graph. The estimated effect changed direction as the audit became more accurate. The second study uses randomized encouragement to estimate the effect of receiving treatment. Under weak encouragement the advantage over a direct comparison by treatment receipt depended on confounding.",
-  "pages": 22,
+  "pages": 33,
   "methods": [
     {
       "name": "Compliance audit",
@@ -60,7 +60,7 @@
     "simulation studies"
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-domain-causal-discovery",
-  "pdf_sha256": "c0767b4f9baa2b052904e3a3ec0c8151b79fdff059e6168a232e7b3b7dae88a7",
+  "pdf_sha256": "4055949b9b1dd025e3632420f163e0f08dc5f6c28082e0ebe13126dc2fa3087a",
   "license": "Apache-2.0",
   "summary_provenance": {
     "source": "full_text.md",
@@ -82,16 +82,16 @@
   },
   "files": [
     {
-      "name": "gnn-domain-causal-discovery-v2026.12.16-source.zip",
-      "size_bytes": 6828951,
-      "checksum": "md5:65edb6a6c69b53689bf6e9fafdafdb56",
-      "download_url": "https://zenodo.org/api/records/25247923/files/gnn-domain-causal-discovery-v2026.12.16-source.zip/content"
+      "name": "gnn-domain-causal-discovery-v2026.12.23-source.zip",
+      "size_bytes": 20088307,
+      "checksum": "md5:6ba483d4d43c0b64c4125500df4dd5c2",
+      "download_url": "https://zenodo.org/api/records/25581505/files/gnn-domain-causal-discovery-v2026.12.23-source.zip/content"
     },
     {
       "name": "gnn-domain-causal-discovery.pdf",
-      "size_bytes": 865832,
-      "checksum": "md5:422992f37ffc1cbe5e3bd2ce52a11146",
-      "download_url": "https://zenodo.org/api/records/25247923/files/gnn-domain-causal-discovery.pdf/content"
+      "size_bytes": 2229964,
+      "checksum": "md5:7b15b49b8f3637a84045cb1ec4cc671a",
+      "download_url": "https://zenodo.org/api/records/25581505/files/gnn-domain-causal-discovery.pdf/content"
     }
   ],
   "related_resources": [
@@ -103,17 +103,17 @@
     {
       "type": "source",
       "label": "Reviewed repository revision",
-      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/tree/6ccdc8a5524216ef2c842bcf898ef94c5a37df51"
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/tree/61269bf66660c1278564c4fe430f928ff7484ef3"
     }
   ],
-  "checked_at": "2026-12-16T22:20:32Z",
+  "checked_at": "2026-12-23T22:43:28Z",
   "remote_primary_pdf": {
     "name": "gnn-domain-causal-discovery.pdf",
-    "url": "https://zenodo.org/api/records/25247923/files/gnn-domain-causal-discovery.pdf/content",
-    "version": "2026.12.16",
-    "record_id": "25247923",
-    "bytes": 865832,
-    "sha256": "c0767b4f9baa2b052904e3a3ec0c8151b79fdff059e6168a232e7b3b7dae88a7"
+    "url": "https://zenodo.org/api/records/25581505/files/gnn-domain-causal-discovery.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25581505",
+    "bytes": 2229964,
+    "sha256": "4055949b9b1dd025e3632420f163e0f08dc5f6c28082e0ebe13126dc2fa3087a"
   },
   "document_title": "Experimental identification under incomplete compliance and confounding",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -122,6 +122,14 @@
   "related_software": [
     "ActiveInferenceInstitute/gnn-domain-causal-discovery"
   ],
-  "pairing_confidence": "manually_reviewed",
-  "primary_pdf": "gnn-domain-causal-discovery.pdf"
+  "pairing_confidence": "strong",
+  "primary_pdf": "gnn-domain-causal-discovery-2026.12.23.pdf",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-domain-causal-discovery v2026.12.23",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ]
 }

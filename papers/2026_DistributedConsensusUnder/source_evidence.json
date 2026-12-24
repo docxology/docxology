@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-consensus.pdf",
+    "url": "https://zenodo.org/api/records/25581604/files/gnn-domain-consensus.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25581604",
+    "bytes": 551651,
+    "sha256": "9c67739e39cd1a9d1efc7c354770efbf6fc568ed3b601ec17dc995d57d1b7130",
+    "concept_doi": "10.5281/zenodo.25579914",
+    "artifact_doi": "10.5281/zenodo.25581604",
+    "md5": "570f18e878250c50a1cb71b66f9b8935",
+    "pages": 12,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-consensus.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "3c8207cfd3851a5888bb8d98ec469f1628ef0f458343cf10cb1352e979a062aa",
+    "source_pdf_sha256": "9c67739e39cd1a9d1efc7c354770efbf6fc568ed3b601ec17dc995d57d1b7130",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25581604",
+    "record_id": "25581604",
+    "doi": "10.5281/zenodo.25581604",
+    "conceptdoi": "10.5281/zenodo.25579914",
+    "title": "Distributed consensus under delay: what can a local observer know about agreement?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-consensus.pdf",
+        "size": 551651,
+        "checksum": "md5:570f18e878250c50a1cb71b66f9b8935"
+      },
+      {
+        "key": "gnn-domain-consensus-v2026.12.23.1-source.zip",
+        "size": 1355297,
+        "checksum": "md5:a84442b56bd774f7254d7b0e0d70e233"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

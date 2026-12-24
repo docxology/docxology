@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Independent checks for generative models under changing observation laws"
-description: "The benchmark recalculates paired scores and checks whether equal scores hide different recorded outputs. In a separate experiment, a flag tells the reader whether the second of two reports might copy the first. When flag errors and missing reports c..."
+description: "Numerical receipts can be checked for arithmetic, but an evaluator that sees only recorded outcomes may accept a score computed from an impossible action. We ask what independent recalculation, paired replay and explicit observation models can establ..."
 tags: ["generalized-notation-notation", "active-inference", "reproducibility", "simulation-studies"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2026). *Independent checks for generative models under changing observation laws*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25247819"
-artifact_doi: "10.5281/zenodo.25247820"
+artifact_doi: "10.5281/zenodo.25580284"
 ---
 
 # Independent checks for generative models under changing observation laws
@@ -44,10 +44,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25247819
-- PDF SHA-256: e27de5c9adc787ab4a8fedd57ef547515d2df232ca5860a680f60c27e9cde4bf
-- Pairing confidence: manually_reviewed
-- Last checked: 2026-12-16T22:19:08Z
-- Artifact DOI: 10.5281/zenodo.25247820
+- PDF SHA-256: 80bd73dca9c99fc71ecdf8c269adb53dd5a36cef6ac072ad748a52abaa66c7f0
+- Pairing confidence: strong
+- Last checked: 2026-12-23T22:43:27Z
+- Artifact DOI: 10.5281/zenodo.25580284
 
 ## Prerequisites
 

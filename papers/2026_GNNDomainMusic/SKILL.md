@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Timing and tonal inference in changing musical ensembles"
-description: "The first model compares beat forecasts that measure the age of a report from when it was sent or when it arrived. The second compares long and short memories for pitches after an unannounced key change. Accounting for transmission delay reduced timi..."
+description: "Musical ensembles must infer a shared beat and tonal center from observations that arrive late, drop out, or become obsolete after an abrupt change. We asked whether dating a cue by its emission beat rather than its arrival beat improves next-beat te..."
 tags: ["generalized-notation-notation", "active-inference", "reproducibility", "simulation-studies"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2026). *Timing and tonal inference in changing musical ensembles*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25247866"
-artifact_doi: "10.5281/zenodo.25247867"
+artifact_doi: "10.5281/zenodo.25580694"
 ---
 
 # Timing and tonal inference in changing musical ensembles
@@ -44,10 +44,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25247866
-- PDF SHA-256: 4821b7720c2c4c06060951c33a78966d24757e3416df9c3c7a9b3d12dccd4487
-- Pairing confidence: manually_reviewed
-- Last checked: 2026-12-16T22:20:56Z
-- Artifact DOI: 10.5281/zenodo.25247867
+- PDF SHA-256: 6cdcf70be9f2c39491d40810ba964a9b13b1258af084afdfc1224b5f36e7bede
+- Pairing confidence: strong
+- Last checked: 2026-12-23T22:43:28Z
+- Artifact DOI: 10.5281/zenodo.25580694
 
 ## Prerequisites
 

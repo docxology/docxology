@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-life-manuscript-post29.pdf",
+    "url": "https://zenodo.org/api/records/25578807/files/gnn-life-manuscript-post29.pdf/content",
+    "version": "2026.12.17.post29",
+    "record_id": "25578807",
+    "bytes": 1465279,
+    "sha256": "1b6be452cc01d9f2099e7d27d0a259fbb134236e2be3c43382398a6130517273",
+    "concept_doi": "10.5281/zenodo.25578806",
+    "artifact_doi": "10.5281/zenodo.25578807",
+    "md5": "9d5f52235c5be5472c490c72205c3112",
+    "pages": 47,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-life-manuscript-post29.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "0bb9b44fb1e49ba166bd8ac202bf0c3d2ccdba7c2edb3dd0c0f672d7ebec9b3e",
+    "source_pdf_sha256": "1b6be452cc01d9f2099e7d27d0a259fbb134236e2be3c43382398a6130517273",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25578807",
+    "record_id": "25578807",
+    "doi": "10.5281/zenodo.25578807",
+    "conceptdoi": "10.5281/zenodo.25578806",
+    "title": "GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.17.post29",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-life-manuscript-post29-cover.png",
+        "size": 239213,
+        "checksum": "md5:19e0e90899e3eae2cc2c8da1e5fbd2b7"
+      },
+      {
+        "key": "gnn-life-rxinfer-2026.12.17.post29.SHA256",
+        "size": 302,
+        "checksum": "md5:5b07ed26e66aab2752b76ada946412cc"
+      },
+      {
+        "key": "gnn-life-manuscript-post29.pdf",
+        "size": 1465279,
+        "checksum": "md5:9d5f52235c5be5472c490c72205c3112"
+      },
+      {
+        "key": "gnn-life-manuscript-post29-receipt.json",
+        "size": 7533,
+        "checksum": "md5:b61065e9455925395015238da8549f52"
+      },
+      {
+        "key": "gnn-life-verification-post29.json",
+        "size": 9399,
+        "checksum": "md5:1d678b9ffd9fbd8c5c20330a9b1df2aa"
+      },
+      {
+        "key": "gnn-life-coverage-post29.html",
+        "size": 974195,
+        "checksum": "md5:6af3e3dedb50c34ab040c05261d98029"
+      },
+      {
+        "key": "gnn-life-handoff-post29.md",
+        "size": 3343,
+        "checksum": "md5:00d58ef4985d532ce6f5fc9030b2ad72"
+      },
+      {
+        "key": "gnn-life-handoff-post29.json",
+        "size": 21874,
+        "checksum": "md5:93c654493c1cc8c9a991f21bc1bb8722"
+      },
+      {
+        "key": "gnn-life-qualification-post29.json",
+        "size": 119254,
+        "checksum": "md5:d39447604c38ea221a783ac5e971e656"
+      },
+      {
+        "key": "gnn-life-rxinfer-2026.12.17.post29.zip",
+        "size": 171653444,
+        "checksum": "md5:1d14b6fb66cf2b3aa970ba7769c8b1fe"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

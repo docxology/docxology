@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-irrigation.pdf",
+    "url": "https://zenodo.org/api/records/25580007/files/gnn-domain-irrigation.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580007",
+    "bytes": 659799,
+    "sha256": "31df82fd713e1031c0a38a61324312232a12192f2346dffa797d73aa0cd13629",
+    "concept_doi": "10.5281/zenodo.25580006",
+    "artifact_doi": "10.5281/zenodo.25580007",
+    "md5": "625cfd92c6622614940f6e6ccbe9dff5",
+    "pages": 12,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-irrigation.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "b14d382ab59b4904cd45dc71b851572396c8ae3a436862ef99b067f9dc95a9f2",
+    "source_pdf_sha256": "31df82fd713e1031c0a38a61324312232a12192f2346dffa797d73aa0cd13629",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25580007",
+    "record_id": "25580007",
+    "doi": "10.5281/zenodo.25580007",
+    "conceptdoi": "10.5281/zenodo.25580006",
+    "title": "Irrigation commons and water rights: what keeps downstream users in a shared system?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-irrigation-v2026.12.23-source.zip",
+        "size": 1649534,
+        "checksum": "md5:deb6eb36d12051a47d3b231cf461179e"
+      },
+      {
+        "key": "gnn-domain-irrigation.pdf",
+        "size": 659799,
+        "checksum": "md5:625cfd92c6622614940f6e6ccbe9dff5"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

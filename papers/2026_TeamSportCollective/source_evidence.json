@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-sport.pdf",
+    "url": "https://zenodo.org/api/records/25580185/files/gnn-domain-sport.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580185",
+    "bytes": 523520,
+    "sha256": "6d87c03cdbe1f608b11f769a2e26f44a824a343f4d6f098c2764ae39e667fbe4",
+    "concept_doi": "10.5281/zenodo.25580184",
+    "artifact_doi": "10.5281/zenodo.25580185",
+    "md5": "24d7fa929422d5dd6a76365a2ae2fbe3",
+    "pages": 12,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-sport.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "ea9517472dfbde4376be18ff70b94248c3cc17b2b5952146b01cb50c47fe01ad",
+    "source_pdf_sha256": "6d87c03cdbe1f608b11f769a2e26f44a824a343f4d6f098c2764ae39e667fbe4",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25580185",
+    "record_id": "25580185",
+    "doi": "10.5281/zenodo.25580185",
+    "conceptdoi": "10.5281/zenodo.25580184",
+    "title": "Team sport and collective anticipation: can local views explain a team's next pass?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-sport.pdf",
+        "size": 523520,
+        "checksum": "md5:24d7fa929422d5dd6a76365a2ae2fbe3"
+      },
+      {
+        "key": "gnn-domain-sport-v2026.12.23-source.zip",
+        "size": 1319469,
+        "checksum": "md5:c685272b6add1283941fd60c1fd5ff53"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

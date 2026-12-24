@@ -1,0 +1,7 @@
+Participatory budgeting: whose priorities remain uncertain after the vote?
+
+Participatory budgeting lets residents allocate a public budget by approving project bundles. When ballots are incomplete or only partially observed, a planner must decide which voter cells to query and whether the resulting allocation still represents small or rare preference groups.
+
+Paper: https://danielarifriedman.com/works/Friedman2026ParticipatoryBudgetingWhosePriorities299.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-participatory-budgeting

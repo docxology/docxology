@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-language.pdf",
+    "url": "https://zenodo.org/api/records/25580011/files/gnn-domain-language.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580011",
+    "bytes": 542270,
+    "sha256": "a5d4ba8d1856e589a9cde5582347971d8b285e8292935f3033fdc6ea7709730d",
+    "concept_doi": "10.5281/zenodo.25580010",
+    "artifact_doi": "10.5281/zenodo.25580011",
+    "md5": "7531464704659913d4bfadcf74006637",
+    "pages": 12,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-language.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "5656c692a34c2b36d879e2a04317102a557faa168ce881f659ea0ed7b89b9474",
+    "source_pdf_sha256": "a5d4ba8d1856e589a9cde5582347971d8b285e8292935f3033fdc6ea7709730d",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25580011",
+    "record_id": "25580011",
+    "doi": "10.5281/zenodo.25580011",
+    "conceptdoi": "10.5281/zenodo.25580010",
+    "title": "Grounded language and conversational repair: when is a question better than a guess?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-language.pdf",
+        "size": 542270,
+        "checksum": "md5:7531464704659913d4bfadcf74006637"
+      },
+      {
+        "key": "gnn-domain-language-v2026.12.23-source.zip",
+        "size": 1330921,
+        "checksum": "md5:87977020601341238db1a0f15f66992d"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

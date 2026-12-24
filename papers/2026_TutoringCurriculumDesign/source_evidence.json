@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-tutoring.pdf",
+    "url": "https://zenodo.org/api/records/25580569/files/gnn-domain-tutoring.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580569",
+    "bytes": 557281,
+    "sha256": "d0d602525892efbcc69a7487bd8168e7b82fc0dd3a27889dd5a0e98295c1929c",
+    "concept_doi": "10.5281/zenodo.25580568",
+    "artifact_doi": "10.5281/zenodo.25580569",
+    "md5": "eb12f4fb72cc8660ad569fa97bb61ae9",
+    "pages": 14,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-tutoring.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "f4903dd746ea29824960b0d3f05c675521bf38bcd1287cb051849a23f9cd4d82",
+    "source_pdf_sha256": "d0d602525892efbcc69a7487bd8168e7b82fc0dd3a27889dd5a0e98295c1929c",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25580569",
+    "record_id": "25580569",
+    "doi": "10.5281/zenodo.25580569",
+    "conceptdoi": "10.5281/zenodo.25580568",
+    "title": "Tutoring and curriculum design: should a tutor teach, test or wait?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-tutoring-v2026.12.23-source.zip",
+        "size": 1396626,
+        "checksum": "md5:5742daf1192d3b89afc5149dcf51fc2b"
+      },
+      {
+        "key": "gnn-domain-tutoring.pdf",
+        "size": 557281,
+        "checksum": "md5:eb12f4fb72cc8660ad569fa97bb61ae9"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

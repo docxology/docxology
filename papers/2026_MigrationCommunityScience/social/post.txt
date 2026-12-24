@@ -1,0 +1,7 @@
+Migration and community science: did the birds move, or did the observers?
+
+This study addresses Did the birds move, or did the observers? within the Active Inference Institute GNN program, field: Earth systems.
+
+Paper: https://danielarifriedman.com/works/Friedman2026MigrationCommunityScienceDid294.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-migration

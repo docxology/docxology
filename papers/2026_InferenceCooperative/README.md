@@ -18,31 +18,32 @@
 
 ## Methods
 
-- **Sequential calls in shuffled rounds** — Each of 13 rounds visited every combination of route and task in a shuffled order.
-- **Matched route comparisons** — The report compares the costs and times of two routes serving the same named model.
-- **Task selection for cost and timing** — The analysis excludes a task from the cost and time ratios when the routes differ in whether the model performs reasoning.
-- **Scoring completed tasks** — Mean score comparisons include the tasks that both routes completed.
+- **Seven graded tasks** — Each of the 7 tasks stands for a kind of everyday agent work (tbl. 3).
+- **Matched route comparisons** — A comparison sets route B against route A for the same model and divides B by A.
+- **Endpoint price attribution** — For non-cached turns, the median call paid 1.00× of the route headline and the billed cost matched a serving endpoint list price on 98.9% of turns.
+- **Round bootstrap uncertainty** — Uncertainty over rounds was estimated by a nonparametric bootstrap of the 13 rounds.
 
 ## Key Findings
 
-- The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.
-- OpenRouter had the lower overall cost per call in each of the 11 direct comparisons.
-- Under the stricter rule requiring a lead in every round, OpenRouter led on cost in ten comparisons.
-- Neither route consistently led on model time in eight comparisons or on mean score in ten.
+- On 2026-12-22, 1,931 calls ran one at a time through one agent harness, across 22 routes for 8 models and 7 kinds of ordinary agent work; 1,907 succeeded.
+- Against OpenRouter’s ordinary route for the same weights, the co-op’s green routes cost 1.12× to 3.09× as much per call across 4 models, with model time from 0.88× to 2.40× and a mean score difference of -0.02.
+- Its enclave routes cost 1.63× to 3.40× as much across 4 models.
+- Recording each OpenRouter call’s serving provider showed 46 providers across 998 of 998 successful calls; the billed cost matched a listed endpoint price on 98.9% of non-cached turns.
 
 _Methods and findings are summarized from the full text; each item is backed by a verbatim quote recorded in `metadata.json` (`evidence`, `key_findings_evidence`)._
 
 ## Artifacts
 
 - GitHub repository: [docxology/inference-coop-study](https://github.com/docxology/inference-coop-study)
-- GitHub release: [v2026.12.14](https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.14)
+- GitHub release: [v2026.12.22](https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.22)
 - DOI: [10.5281/zenodo.25219739](https://doi.org/10.5281/zenodo.25219739)
-- Artifact DOI: [10.5281/zenodo.25219740](https://doi.org/10.5281/zenodo.25219740)
-- Zenodo record: [https://zenodo.org/records/25219740](https://zenodo.org/records/25219740)
-- Verified local copy of the current edition: [inference-coop-study.pdf](https://docxology.github.io/media/papers/2026_InferenceCooperative/inference-coop-study.pdf)
-- Current PDF (Zenodo, version 2026.12.14): [inference-coop-study.pdf](https://zenodo.org/api/records/25219740/files/inference-coop-study.pdf/content)
+- Artifact DOI: [10.5281/zenodo.25554775](https://doi.org/10.5281/zenodo.25554775)
+- Zenodo record: [https://zenodo.org/records/25554775](https://zenodo.org/records/25554775)
+- Verified local copy of the current edition: [inference-coop-study-2026.12.22.pdf](inference-coop-study-2026.12.22.pdf)
+- Historical local PDF: [inference-coop-study.pdf](https://docxology.github.io/media/papers/2026_InferenceCooperative/inference-coop-study.pdf)
+- Current PDF (Zenodo, version 2026.12.22): [inference-coop-study.pdf](https://zenodo.org/api/records/25554775/files/inference-coop-study.pdf/content)
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
-- PDF SHA-256: 45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d
+- PDF SHA-256: 5873b85cb96cf172bbf622e9ebfd12358fb163e1dfd4e9500cdb83dfc529e435
 
 ## Citation
 

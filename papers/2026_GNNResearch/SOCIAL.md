@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GNNResearch266.html) | [PDF](https://zenodo.org/api/records/25247794/files/gnn-research.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-research) | [DOI](https://doi.org/10.5281/zenodo.25247793) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GNNResearch266.html) | [PDF](https://zenodo.org/api/records/25579761/files/gnn-research.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-research) | [DOI](https://doi.org/10.5281/zenodo.25247793) |
 
 ## Post
 
@@ -80,15 +80,15 @@ https://github.com/ActiveInferenceInstitute/gnn-research
 
 - `papers/2026_GNNResearch/images/cover.webp` — Cover page of What a reproducible experiment can establish about independent evidence
 - `papers/2026_GNNResearch/images/highlight-1.webp` — Page 2 of What a reproducible experiment can establish about independent evidence
-- `papers/2026_GNNResearch/images/highlight-2.webp` — Page 11 of What a reproducible experiment can establish about independent evidence
-- `papers/2026_GNNResearch/images/highlight-3.webp` — Page 21 of What a reproducible experiment can establish about independent evidence
+- `papers/2026_GNNResearch/images/highlight-2.webp` — Page 17 of What a reproducible experiment can establish about independent evidence
+- `papers/2026_GNNResearch/images/highlight-3.webp` — Page 33 of What a reproducible experiment can establish about independent evidence
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNResearch/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNResearch/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_GNNResearch/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 21](https://github.com/docxology/docxology/blob/main/papers/2026_GNNResearch/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 17](https://github.com/docxology/docxology/blob/main/papers/2026_GNNResearch/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 33](https://github.com/docxology/docxology/blob/main/papers/2026_GNNResearch/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

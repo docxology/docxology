@@ -1,13 +1,13 @@
 {
   "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
-  "version": "2026.12.14",
+  "version": "2026.12.22",
   "doi": "10.5281/zenodo.25219739",
   "doi_url": "https://doi.org/10.5281/zenodo.25219739",
-  "zenodo_record": "https://zenodo.org/records/25219740",
-  "record_id": "25219740",
-  "artifact_doi": "10.5281/zenodo.25219740",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25219740",
-  "publication_date": "2026-12-14",
+  "zenodo_record": "https://zenodo.org/records/25554775",
+  "record_id": "25554775",
+  "artifact_doi": "10.5281/zenodo.25554775",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25554775",
+  "publication_date": "2026-12-22",
   "resource_type": {
     "title": "Report",
     "type": "publication",
@@ -20,8 +20,8 @@
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "The report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter.",
-  "abstract": "The author ran 2,002 calls across 22 routes on December 14, 2026. Of those calls, 1,999 succeeded. OpenRouter had a lower overall cost per call in all 11 direct comparisons with cooperative routes. It kept that advantage in every round in ten comparisons. In ten comparisons, neither route consistently led on mean task score. The study measured the prices users paid. It did not measure power use, emissions, or the security guarantees of hardware enclaves.",
+  "description": "The report compares price per call, response time, and task scores of eight open-weight models across 22 routes served through the Inference Cooperative and OpenRouter under zero-data-retention settings.",
+  "abstract": "The Inference Cooperative serves open-weight models to its members through upstream providers it describes as running on renewable power or inside hardware enclaves; OpenRouter serves many of the same weights through a marketplace of provider endpoints. On 2026-12-22, 1,931 calls ran across 22 routes for 8 models and 7 kinds of ordinary agent work, and 1,907 succeeded. Against OpenRouter's ordinary route for the same weights, the co-op's green routes cost 1.12× to 3.09× as much per call across 4 models, and its enclave routes cost 1.63× to 3.40× as much across 4 models. The study measures route price, time and scores under zero-data-retention settings; it does not measure energy, emissions or enclave attestation.",
   "keywords": [
     "LLM inference",
     "inference pricing",
@@ -34,42 +34,41 @@
   ],
   "files": [
     {
-      "name": "inference-coop-study-v2026.12.14.zip",
-      "size_bytes": 945366,
-      "checksum": "md5:da8cef4eb8f2762cbc73bed57bf5ce21",
-      "download_url": "https://zenodo.org/api/records/25219740/files/inference-coop-study-v2026.12.14.zip/content"
+      "name": "inference-coop-study.pdf",
+      "size_bytes": 1190120,
+      "checksum": "md5:4c6ed20a41b04d1bb64e43af9a8b1ee5",
+      "download_url": "https://zenodo.org/api/records/25554775/files/inference-coop-study.pdf/content"
     },
     {
-      "name": "inference-coop-study.pdf",
-      "size_bytes": 988194,
-      "checksum": "md5:3b126c485081a2fa78f958b22682bc0d",
-      "download_url": "https://zenodo.org/api/records/25219740/files/inference-coop-study.pdf/content"
+      "name": "inference-coop-study-v2026.12.22.zip",
+      "size_bytes": 1171216,
+      "checksum": "md5:3135546c1d59bf0656814a3f2b8ac172",
+      "download_url": "https://zenodo.org/api/records/25554775/files/inference-coop-study-v2026.12.22.zip/content"
     }
   ],
   "related_resources": [
     {
       "type": "repository",
-      "label": "Source repository",
       "url": "https://github.com/docxology/inference-coop-study"
     },
     {
       "type": "release",
-      "label": "Report release v2026.12.14",
-      "url": "https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.14"
+      "label": "Report release v2026.12.22",
+      "url": "https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.22"
     }
   ],
   "github_repo": "docxology/inference-coop-study",
   "checked_at": "2026-12-15T23:54:03Z",
   "remote_primary_pdf": {
     "name": "inference-coop-study.pdf",
-    "url": "https://zenodo.org/api/records/25219740/files/inference-coop-study.pdf/content",
-    "version": "2026.12.14",
-    "record_id": "25219740",
-    "bytes": 988194,
-    "sha256": "45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d"
+    "url": "https://zenodo.org/api/records/25554775/files/inference-coop-study.pdf/content",
+    "version": "2026.12.22",
+    "record_id": "25554775",
+    "bytes": 1190120,
+    "sha256": "5873b85cb96cf172bbf622e9ebfd12358fb163e1dfd4e9500cdb83dfc529e435"
   },
-  "pages": 30,
-  "pdf_sha256": "45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d",
+  "pages": 38,
+  "pdf_sha256": "5873b85cb96cf172bbf622e9ebfd12358fb163e1dfd4e9500cdb83dfc529e435",
   "domain": "Computational",
   "document_title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
   "license": "CC-BY-4.0",
@@ -77,52 +76,52 @@
   "rights_note": "The report, figures, and data carry a CC BY 4.0 license. The repository identifies the code license as MIT.",
   "type": "Report",
   "venue": "Zenodo",
-  "release_tag": "v2026.12.14",
-  "release_name": "Report version 2026.12.14",
-  "github_release_url": "https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.14",
+  "release_tag": "v2026.12.22",
+  "release_name": "Report version 2026.12.22",
+  "github_release_url": "https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.22",
   "methods": [
     {
-      "name": "Sequential calls in shuffled rounds",
-      "description": "Each of 13 rounds visited every combination of route and task in a shuffled order.",
-      "evidence": "The run had 13 rounds, and each round visited every route and task once, in a shuffled order"
+      "name": "Seven graded tasks",
+      "description": "Each of the 7 tasks stands for a kind of everyday agent work (tbl. 3).",
+      "evidence": "Each of the 7 tasks stands for a kind of everyday agent work (tbl. 3)."
     },
     {
       "name": "Matched route comparisons",
-      "description": "The report compares the costs and times of two routes serving the same named model.",
-      "evidence": "A comparison sets route B against route A for the same model and divides B by A"
+      "description": "A comparison sets route B against route A for the same model and divides B by A.",
+      "evidence": "A comparison sets route B against route A for the same model and divides B by A, so a ratio of two means B cost, or took, twice as much as A."
     },
     {
-      "name": "Task selection for cost and timing",
-      "description": "The analysis excludes a task from the cost and time ratios when the routes differ in whether the model performs reasoning.",
-      "evidence": "Where one route of a pair reasoned on a task and the other did not, the two did different work, so that task stays out of the pair’s cost and time ratios."
+      "name": "Endpoint price attribution",
+      "description": "For non-cached turns, the median call paid 1.00× of the route headline and the billed cost matched a serving endpoint list price on 98.9% of turns.",
+      "evidence": "For non-cached turns, the median call paid 1.00× of the route headline (range 0.00×–10.03×), while the listed endpoint prices for the same tokens ranged from 1.00× to 1.00× of the headline (median 1.00×)."
     },
     {
-      "name": "Scoring completed tasks",
-      "description": "Mean score comparisons include the tasks that both routes completed.",
-      "evidence": "a score compares every task both routes completed."
+      "name": "Round bootstrap uncertainty",
+      "description": "Uncertainty over rounds was estimated by a nonparametric bootstrap of the 13 rounds.",
+      "evidence": "Uncertainty is estimated with a nonparametric bootstrap over rounds [Efron and Tibshirani, 1993]."
     }
   ],
   "key_findings": [
-    "The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.",
-    "OpenRouter had the lower overall cost per call in each of the 11 direct comparisons.",
-    "Under the stricter rule requiring a lead in every round, OpenRouter led on cost in ten comparisons.",
-    "Neither route consistently led on model time in eight comparisons or on mean score in ten."
+    "On 2026-12-22, 1,931 calls ran one at a time through one agent harness, across 22 routes for 8 models and 7 kinds of ordinary agent work; 1,907 succeeded.",
+    "Against OpenRouter’s ordinary route for the same weights, the co-op’s green routes cost 1.12× to 3.09× as much per call across 4 models, with model time from 0.88× to 2.40× and a mean score difference of -0.02.",
+    "Its enclave routes cost 1.63× to 3.40× as much across 4 models.",
+    "Recording each OpenRouter call’s serving provider showed 46 providers across 998 of 998 successful calls; the billed cost matched a listed endpoint price on 98.9% of non-cached turns."
   ],
   "key_findings_evidence": [
-    "2,002 calls ran one at a time through one agent harness, across 22 routes for 8 models and 7 kinds of ordinary agent work; 1,999 succeeded.",
-    "The co-op route cost more per call than the OpenRouter route it was set against in 11 of 11 comparisons.",
-    "Across the 11 comparisons of a co-op route with an OpenRouter route, OpenRouter’s route led on cost in 10 and the co-op’s in none.",
-    "neither led on model time in 8 or on mean score in 10."
+    "On 2026-12-22, 1,931 calls ran one at a time through one agent harness, across 22 routes for 8 models and 7 kinds of ordinary agent work; 1,907 succeeded.",
+    "Against OpenRouter’s ordinary route for the same weights, the co-op’s green routes cost 1.12× to 3.09× as much per call across 4 models, with model time from 0.88× to 2.40× and a mean score difference of -0.02.",
+    "Its enclave routes cost 1.63× to 3.40× as much across 4 models.",
+    "Recording each OpenRouter call’s serving provider showed 46 providers across 998 of 998 successful calls; the billed cost matched a listed endpoint price on 98.9% of non-cached turns, and against that serving endpoint’s list price the median call paid 1.000× (range 1.000×–1.001×)."
   ],
   "summary_provenance": {
     "source": "full_text.md",
-    "date": "2026-12-15",
+    "date": "2026-12-22",
     "work_kind": "Benchmark report",
     "method": "Each quotation matches the cited PDF page and extracted text after whitespace and ligature normalization.",
-    "notes": "The Kimi K3.1 Pro cost and time comparisons rely on one task. Section 7 discusses caching and uncertainty about model weights. The study did not measure energy, emissions, or enclave attestation.",
-    "source_pdf_sha256": "45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d",
-    "source_text_sha256": "8c6803faa19085424292897783ad9415f39b9173d3d683edc49788f78e5ff72e",
-    "selected_record_id": "25219740"
+    "notes": "The study reports observed route prices, times, and scores for one run under zero-data-retention settings. It did not measure energy, emissions, or enclave attestation.",
+    "source_pdf_sha256": "5873b85cb96cf172bbf622e9ebfd12358fb163e1dfd4e9500cdb83dfc529e435",
+    "source_text_sha256": "03e8293108804686c10bd427c36656495d648d4d8828cf87f5569f6ad9e34524",
+    "selected_record_id": "25554775"
   },
   "content_completion": {
     "status": "verified",
@@ -130,10 +129,11 @@
     "evidence": [
       "papers/2026_InferenceCooperative/full_text.md"
     ],
-    "completed_at": "2026-12-15"
+    "completed_at": "2026-12-23"
   },
   "related_software": [
     "docxology/inference-coop-study"
   ],
-  "pairing_confidence": "manually_reviewed"
+  "pairing_confidence": "manually_reviewed",
+  "primary_pdf": "inference-coop-study-2026.12.22.pdf"
 }

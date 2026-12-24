@@ -2,33 +2,33 @@
   "schema_version": "1.0",
   "source_pdf": {
     "name": "inference-coop-study.pdf",
-    "url": "https://zenodo.org/api/records/25219740/files/inference-coop-study.pdf/content",
-    "version": "2026.12.14",
-    "record_id": "25219740",
-    "bytes": 988194,
-    "sha256": "45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d",
+    "url": "https://zenodo.org/api/records/25554775/files/inference-coop-study.pdf/content",
+    "version": "2026.12.22",
+    "record_id": "25554775",
+    "bytes": 1190120,
+    "sha256": "5873b85cb96cf172bbf622e9ebfd12358fb163e1dfd4e9500cdb83dfc529e435",
     "concept_doi": "10.5281/zenodo.25219739",
-    "artifact_doi": "10.5281/zenodo.25219740",
-    "md5": "3b126c485081a2fa78f958b22682bc0d",
-    "pages": 30,
-    "storage": "Versioned PDF hosted by Zenodo.",
-    "review_scope": "Verified the byte count and MD5 against the deposit. Reviewed the title page and supporting passages. The reported results were not independently reproduced."
+    "artifact_doi": "10.5281/zenodo.25554775",
+    "md5": "4c6ed20a41b04d1bb64e43af9a8b1ee5",
+    "pages": 38,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at inference-coop-study-2026.12.22.pdf while the prior 2026.12.14 edition remains at inference-coop-study.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the deposit. Reviewed the title page, abstract, methods and supporting passages. The reported results were not independently reproduced."
   },
   "extraction": {
     "file": "full_text.md",
-    "sha256": "8c6803faa19085424292897783ad9415f39b9173d3d683edc49788f78e5ff72e",
-    "source_pdf_sha256": "45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d",
-    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "sha256": "03e8293108804686c10bd427c36656495d648d4d8828cf87f5569f6ad9e34524",
+    "source_pdf_sha256": "5873b85cb96cf172bbf622e9ebfd12358fb163e1dfd4e9500cdb83dfc529e435",
+    "tool": "code/orchestrators/extract_paper_texts.py (pypdf 7.2.0)",
     "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
   },
   "registry_observation": {
-    "url": "https://zenodo.org/api/records/25219740",
-    "record_id": "25219740",
-    "doi": "10.5281/zenodo.25219740",
+    "url": "https://zenodo.org/api/records/25554775",
+    "record_id": "25554775",
+    "doi": "10.5281/zenodo.25554775",
     "conceptdoi": "10.5281/zenodo.25219739",
     "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
-    "publication_date": "2026-12-14",
-    "version": "2026.12.14",
+    "publication_date": "2026-12-22",
+    "version": "2026.12.22",
     "creators": [
       {
         "name": "Friedman, Daniel Ari",
@@ -46,7 +46,7 @@
     },
     "related_identifiers": [
       {
-        "identifier": "https://github.com/docxology/inference-coop-study/tree/v2026.12.14",
+        "identifier": "https://github.com/docxology/inference-coop-study/tree/v2026.12.22",
         "relation": "isSupplementedBy",
         "resource_type": "software",
         "scheme": "url"
@@ -60,107 +60,34 @@
     ],
     "files": [
       {
-        "key": "inference-coop-study-v2026.12.14.zip",
-        "size": 945366,
-        "checksum": "md5:da8cef4eb8f2762cbc73bed57bf5ce21"
+        "key": "inference-coop-study.pdf",
+        "size": 1190120,
+        "checksum": "md5:4c6ed20a41b04d1bb64e43af9a8b1ee5"
       },
       {
-        "key": "inference-coop-study.pdf",
-        "size": 988194,
-        "checksum": "md5:3b126c485081a2fa78f958b22682bc0d"
+        "key": "inference-coop-study-v2026.12.22.zip",
+        "size": 1171216,
+        "checksum": "md5:3135546c1d59bf0656814a3f2b8ac172"
       }
     ],
-    "observed": "2026-12-15",
-    "observed_at": "2026-12-15T23:54:03Z",
-    "published_at": "2026-12-15T23:38:11.647551+00:00",
-    "datacite": [
-      {
-        "url": "https://api.datacite.org/dois/10.5281/zenodo.25219739",
-        "doi": "10.5281/zenodo.25219739",
-        "state": "findable",
-        "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
-        "creators": [
-          {
-            "name": "Friedman, Daniel Ari",
-            "nameType": "Personal",
-            "givenName": "Daniel Ari",
-            "familyName": "Friedman",
-            "nameIdentifiers": [
-              {
-                "nameIdentifier": "0000-0001-6232-9096",
-                "nameIdentifierScheme": "ORCID"
-              }
-            ],
-            "affiliation": []
-          }
-        ],
-        "types": {
-          "ris": "RRPT",
-          "bibtex": "misc",
-          "citeproc": "report",
-          "schemaOrg": "Report",
-          "resourceType": "",
-          "resourceTypeGeneral": "Report"
-        }
-      },
-      {
-        "url": "https://api.datacite.org/dois/10.5281/zenodo.25219740",
-        "doi": "10.5281/zenodo.25219740",
-        "state": "findable",
-        "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
-        "creators": [
-          {
-            "name": "Friedman, Daniel Ari",
-            "nameType": "Personal",
-            "givenName": "Daniel Ari",
-            "familyName": "Friedman",
-            "nameIdentifiers": [
-              {
-                "nameIdentifier": "0000-0001-6232-9096",
-                "nameIdentifierScheme": "ORCID"
-              }
-            ],
-            "affiliation": []
-          }
-        ],
-        "types": {
-          "ris": "RRPT",
-          "bibtex": "misc",
-          "citeproc": "report",
-          "schemaOrg": "Report",
-          "resourceType": "",
-          "resourceTypeGeneral": "Report"
-        }
-      }
-    ]
+    "observed": "2026-12-23",
+    "observed_at": "2026-12-23T21:27:00Z",
+    "published_at": "2026-12-23T06:42:44.463344+00:00"
   },
   "document_observation": {
-    "title": "Inference Cooperative and OpenRouter",
-    "subtitle": "Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+    "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
     "byline": [
       "Friedman, Daniel Ari"
     ],
-    "orcid": "0000-0001-6232-9096",
-    "printed_doi": "10.5281/zenodo.25219740",
-    "review_scope": "The rendered first page shows the title, subtitle, sole author, ORCID, and version DOI."
+    "printed_doi": "10.5281/zenodo.25554775",
+    "review_scope": "The title page prints the version DOI 10.5281/zenodo.25554775 and the date December 22, 2026."
   },
   "repository_observation": {
     "repository": "https://github.com/docxology/inference-coop-study",
-    "release": "https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.14",
-    "tag": "v2026.12.14",
-    "tag_object": "7e021db8081f1c9f1bfa490afe06b24c320b2561",
-    "source_commit": "065583267666c94f6e81c594edf5261441b8aa67",
-    "citation": "https://github.com/docxology/inference-coop-study/blob/v2026.12.14/CITATION.cff",
-    "pdf": "https://github.com/docxology/inference-coop-study/blob/065583267666c94f6e81c594edf5261441b8aa67/output/pdf/inference-coop-study.pdf",
-    "pdf_git_blob_sha1": "19bc3e7360995c2375f4019d0726c310a2030ebe",
-    "deposit_archive": {
-      "name": "inference-coop-study-v2026.12.14.zip",
-      "bytes": 945366,
-      "sha256": "c18ed4e114b2dfbef5ed36970f87886dddc757ce9a6daa16351f4674205457b7",
-      "member": "inference-coop-study-v2026.12.14/output/pdf/inference-coop-study.pdf",
-      "member_sha256": "45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d"
-    },
-    "scope": "GitHub reports the same Git blob ID as the Zenodo PDF bytes. The report inside the deposited source archive also matches the separate PDF by SHA-256. The release and preferred citation identify the version DOI."
+    "source_commit": "a1ef4152025cb7bba4928382c2c5dbaf44f15a27",
+    "readme": "https://github.com/docxology/inference-coop-study/blob/a1ef4152025cb7bba4928382c2c5dbaf44f15a27/README.md",
+    "release": "https://github.com/docxology/inference-coop-study/releases/tag/v2026.12.22",
+    "scope": "The release v2026.12.22 attaches the same PDF and source ZIP names recorded by Zenodo and identifies the version DOI 10.5281/zenodo.25554775."
   },
   "current_summary_review": {
     "method_evidence_pages": [
@@ -171,10 +98,10 @@
         10
       ],
       [
-        10
+        25
       ],
       [
-        11
+        12
       ]
     ],
     "finding_evidence_pages": [
@@ -182,10 +109,10 @@
         3
       ],
       [
-        12
+        3
       ],
       [
-        12
+        3
       ],
       [
         3
@@ -194,7 +121,26 @@
   },
   "rights_observation": {
     "status": "open_license_verified",
-    "note": "The report, figures, and data carry a CC BY 4.0 license. The repository identifies the code license as MIT.",
-    "observed": "2026-12-15"
-  }
+    "note": "Zenodo and DataCite list the report deposit under CC BY 4.0; the repository identifies the code license as MIT.",
+    "observed": "2026-12-23"
+  },
+  "historical_sources": [
+    {
+      "file": "full_text_before_2026-12-22.md",
+      "sha256": "8c6803faa19085424292897783ad9415f39b9173d3d683edc49788f78e5ff72e",
+      "edition": "2026.12.14",
+      "source_pdf": "inference-coop-study.pdf",
+      "source_pdf_sha256": "45f17efaf44ed561ed622a383d29c05e035eb4adb03593c2a9da2033b5f8889d",
+      "source_pdf_bytes": 988194,
+      "source_pdf_md5": "3b126c485081a2fa78f958b22682bc0d",
+      "record_id": "25219740",
+      "title": "Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes",
+      "publication_date": "2026-12-14",
+      "artifact_doi": "10.5281/zenodo.25219740",
+      "source_provenance": {
+        "source": "Zenodo record 25219740, report version 2026.12.14",
+        "note": "Prior extracted text retained byte-for-byte; the prior local PDF remains at inference-coop-study.pdf."
+      }
+    }
+  ]
 }

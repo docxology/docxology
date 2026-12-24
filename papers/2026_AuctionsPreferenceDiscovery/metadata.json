@@ -1,0 +1,102 @@
+{
+  "title": "Auctions and preference discovery: how many bundle valuations must a market ask for?",
+  "version": "2026.12.23",
+  "doi": "10.5281/zenodo.25579822",
+  "doi_url": "https://doi.org/10.5281/zenodo.25579822",
+  "zenodo_record": "https://zenodo.org/records/25581516",
+  "record_id": "25581516",
+  "publication_date": "2026-12-23",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "Context. Combinatorial auctions allocate indivisible goods when bidders value bundles non-additively. Eliciting every bundle valuation is costly, so a market needs to choose which bundle valuations to ask for and how many queries are enough. Small instances with an exact oracle make it possible to measure the welfare cost of partial information without...",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "simulation studies",
+    "combinatorial auctions",
+    "preference elicitation",
+    "value of information",
+    "exact oracle",
+    "paired simulation"
+  ],
+  "files": [
+    {
+      "name": "gnn-domain-auctions-v2026.12.23.1-source.zip",
+      "size_bytes": 1860773,
+      "checksum": "md5:9a2e4c5e7065703823742a8ab1336229",
+      "download_url": "https://zenodo.org/api/records/25581516/files/gnn-domain-auctions-v2026.12.23.1-source.zip/content"
+    },
+    {
+      "name": "gnn-domain-auctions.pdf",
+      "size_bytes": 695010,
+      "checksum": "md5:824c806a06ebba655e5311a6bee1abc3",
+      "download_url": "https://zenodo.org/api/records/25581516/files/gnn-domain-auctions.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "label": "Source repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-auctions"
+    },
+    {
+      "type": "release",
+      "label": "Release v2026.12.23.1",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-auctions/releases/tag/v2026.12.23.1"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-domain-auctions",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-auctions/releases/tag/v2026.12.23.1",
+  "release_tag": "v2026.12.23.1",
+  "release_name": "gnn-domain-auctions v2026.12.23.1",
+  "pdf_sha256": "cb80b337d713d90571077a402f6c0748a08fcb2a6b9c501d6bbe6f8d9febeffd",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-23T22:43:28Z",
+  "artifact_doi": "10.5281/zenodo.25581516",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25581516",
+  "primary_pdf": "gnn-domain-auctions.pdf",
+  "remote_primary_pdf": {
+    "name": "gnn-domain-auctions.pdf",
+    "url": "https://zenodo.org/api/records/25581516/files/gnn-domain-auctions.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25581516",
+    "bytes": 695010,
+    "sha256": "cb80b337d713d90571077a402f6c0748a08fcb2a6b9c501d6bbe6f8d9febeffd"
+  },
+  "pages": 13,
+  "abstract": "Context. Combinatorial auctions allocate indivisible goods when bidders value bundles non-additively. Eliciting every bundle valuation is costly, so a market needs to choose which bundle valuations to ask for and how many queries are enough. Small instances with an exact oracle make it possible to measure the welfare cost of partial information without confusing optimizer error with ill-posed scoring. Approach. We construct 192 synthetic instances with three indivisible goods, two bidders and seven nonempty bundles per bidder, 64 seeded instances in each of three valuation families: additive, complements and substitutes. An exact oracle enumerates all eight splits of the goods and is independently cross-checked against all 27 assignments of each good to bidder 1, bidder 2 or unallocated. Three truthful-query policies — random, uncertainty-directed under an additive Bayesian surrogate and one-step worst-case regret — reveal one sealed valuation per query across fixed budgets up to full revelation. The primary outcome is welfare gap: oracle welfare minus the true welfare of the allocation chosen from posterior means. Findings. The independent oracle check agrees on all 192 instances, full revelation recovers the exact split for every policy and instance, and query paths contain no duplicate cells. At four truthful bundle queries, uncertainty-directed elicitation lowers mean welfare gap relative to random in every family: additive 2.016 versus 7.781 , complements 7.266 versus 21.750 and substitutes 4.578 versus 8.328 . Under complements, however, one-step regret is worse than uncertainty at four queries ( 14.312 versus 7.266 ; paired difference +7.047 , 95% interval [+2.167, +11.927] ), exposing a misspecified-surrogate trade-off even though both value-directed policies reach tolerance and exact splits with fewer queries than random. Scope. Three goods, two bidders, synthetic seeded valuation generators and truthful queries only. No strategic bidding, incentive compatibility, equilibrium or empirical auction claim is made. Full valuation tables are locally regenerable from published seeds; the sealed interface is an interface control, not a blind custodian. The additive Bayesian surrogate is deliberately misspecified for complements and substitutes. Outlook. Exact-oracle small instances provide a testing ground for elicitation policies before strategic-response models or larger exchange networks are introduced.",
+  "domain": "Active Inference",
+  "type": "Paper",
+  "venue": "Zenodo (preprint)",
+  "license": "Apache-2.0",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "rights_note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+  "source": "zenodo-only",
+  "related_software": [
+    "ActiveInferenceInstitute/gnn-domain-auctions"
+  ],
+  "content_completion": {
+    "status": "verified",
+    "source": "full_text",
+    "evidence": [
+      "papers/2026_AuctionsPreferenceDiscovery/full_text.md"
+    ],
+    "completed_at": "2026-12-23"
+  }
+}

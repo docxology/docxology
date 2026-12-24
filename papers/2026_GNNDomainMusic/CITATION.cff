@@ -19,11 +19,14 @@ identifiers:
     value: "https://doi.org/10.5281/zenodo.25247866"
     description: "Canonical citation DOI resolver"
   - type: doi
-    value: "10.5281/zenodo.25247867"
+    value: "10.5281/zenodo.25580694"
     description: "Version/download DOI (Zenodo artifact)"
   - type: url
-    value: "https://doi.org/10.5281/zenodo.25247867"
+    value: "https://doi.org/10.5281/zenodo.25580694"
     description: "Version/download DOI resolver (Zenodo artifact)"
   - type: url
-    value: "https://zenodo.org/records/25247867"
+    value: "https://zenodo.org/records/25580694"
     description: "Version/download landing page (Zenodo artifact)"
+  - type: url
+    value: "https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.23.1"
+    description: "GitHub release"

@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html) | [PDF](https://zenodo.org/api/records/25247851/files/gnn-domain-proof-repair.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair) | [DOI](https://doi.org/10.5281/zenodo.25247850) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html) | [PDF](https://zenodo.org/api/records/25580379/files/gnn-domain-proof-repair.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair) | [DOI](https://doi.org/10.5281/zenodo.25247850) |
 
 ## Post
 
@@ -80,15 +80,15 @@ https://danielarifriedman.com/works/Friedman2026GNNDomainProofRepair274.html
 
 - `papers/2026_GNNDomainProofRepair/images/cover.webp` — Cover page of Stale diagnostics and dependency-aware maintenance of Lean proofs
 - `papers/2026_GNNDomainProofRepair/images/highlight-1.webp` — Page 2 of Stale diagnostics and dependency-aware maintenance of Lean proofs
-- `papers/2026_GNNDomainProofRepair/images/highlight-2.webp` — Page 13 of Stale diagnostics and dependency-aware maintenance of Lean proofs
-- `papers/2026_GNNDomainProofRepair/images/highlight-3.webp` — Page 26 of Stale diagnostics and dependency-aware maintenance of Lean proofs
+- `papers/2026_GNNDomainProofRepair/images/highlight-2.webp` — Page 17 of Stale diagnostics and dependency-aware maintenance of Lean proofs
+- `papers/2026_GNNDomainProofRepair/images/highlight-3.webp` — Page 34 of Stale diagnostics and dependency-aware maintenance of Lean proofs
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainProofRepair/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainProofRepair/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 13](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainProofRepair/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 26](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainProofRepair/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 17](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainProofRepair/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 34](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainProofRepair/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

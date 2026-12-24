@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html) | [PDF](https://zenodo.org/api/records/25247896/files/gnn-domain-supply-chains.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains) | [DOI](https://doi.org/10.5281/zenodo.25247895) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html) | [PDF](https://zenodo.org/api/records/25581784/files/gnn-domain-supply-chains.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains) | [DOI](https://doi.org/10.5281/zenodo.25247895) |
 
 ## Post
 
@@ -80,15 +80,15 @@ https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html
 
 - `papers/2026_GNNDomainSupplyChains/images/cover.webp` — Cover page of The value of demand reports and substitution in inventory control
 - `papers/2026_GNNDomainSupplyChains/images/highlight-1.webp` — Page 2 of The value of demand reports and substitution in inventory control
-- `papers/2026_GNNDomainSupplyChains/images/highlight-2.webp` — Page 11 of The value of demand reports and substitution in inventory control
-- `papers/2026_GNNDomainSupplyChains/images/highlight-3.webp` — Page 22 of The value of demand reports and substitution in inventory control
+- `papers/2026_GNNDomainSupplyChains/images/highlight-2.webp` — Page 16 of The value of demand reports and substitution in inventory control
+- `papers/2026_GNNDomainSupplyChains/images/highlight-3.webp` — Page 31 of The value of demand reports and substitution in inventory control
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainSupplyChains/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainSupplyChains/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainSupplyChains/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainSupplyChains/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 16](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainSupplyChains/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 31](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainSupplyChains/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

@@ -1,12 +1,12 @@
 {
   "title": "Contact reliability and adaptive allocation in simulated ant colonies",
-  "version": "2026.12.16",
+  "version": "2026.12.23",
   "doi_url": "https://doi.org/10.5281/zenodo.25247914",
-  "zenodo_record": "https://zenodo.org/records/25247915",
-  "record_id": "25247915",
-  "artifact_doi": "10.5281/zenodo.25247915",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25247915",
-  "publication_date": "2026-12-16",
+  "zenodo_record": "https://zenodo.org/records/25580919",
+  "record_id": "25580919",
+  "artifact_doi": "10.5281/zenodo.25580919",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25580919",
+  "publication_date": "2026-12-23",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -21,7 +21,7 @@
   ],
   "description": "Two simulated ant colony tasks test when workers benefit from weighing contacts by reliability or inspecting a route after a trail becomes obsolete.",
   "abstract": "The author compares how workers allocate effort after removals and how they choose routes after an obstruction. In a replication with 512 new pairs of worlds per study, reliability weighting reduced allocation costs and route inspection reduced resource losses under stress. The value of inspection fell when old trails faded sooner.",
-  "pages": 22,
+  "pages": 30,
   "methods": [
     {
       "name": "Worker allocation",
@@ -60,7 +60,7 @@
     "simulation studies"
   ],
   "github_repo": "ActiveInferenceInstitute/gnn-domain-ants",
-  "pdf_sha256": "f8af887765fc54c76425c4db642835227ca6158252b6f23212dbdd2871bdce37",
+  "pdf_sha256": "e03a4d98782efdb00f2b1ce16b3f0c690492ca2c3656d228a6eacc886565d0de",
   "license": "Apache-2.0",
   "summary_provenance": {
     "source": "full_text.md",
@@ -82,16 +82,16 @@
   },
   "files": [
     {
-      "name": "gnn-domain-ants.pdf",
-      "size_bytes": 802332,
-      "checksum": "md5:b2d1cc588526d6bc795778ab9fc28358",
-      "download_url": "https://zenodo.org/api/records/25247915/files/gnn-domain-ants.pdf/content"
+      "name": "gnn-domain-ants-v2026.12.23-source.zip",
+      "size_bytes": 19134699,
+      "checksum": "md5:2253a357628007bef65ab0ee4695df38",
+      "download_url": "https://zenodo.org/api/records/25580919/files/gnn-domain-ants-v2026.12.23-source.zip/content"
     },
     {
-      "name": "gnn-domain-ants-v2026.12.16-source.zip",
-      "size_bytes": 7000817,
-      "checksum": "md5:19dbed421cb44659ab08bdc6f020a749",
-      "download_url": "https://zenodo.org/api/records/25247915/files/gnn-domain-ants-v2026.12.16-source.zip/content"
+      "name": "gnn-domain-ants.pdf",
+      "size_bytes": 1943563,
+      "checksum": "md5:c2d14136044d81292e22230cea2a7998",
+      "download_url": "https://zenodo.org/api/records/25580919/files/gnn-domain-ants.pdf/content"
     }
   ],
   "related_resources": [
@@ -103,17 +103,17 @@
     {
       "type": "source",
       "label": "Reviewed repository revision",
-      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants/tree/e53381282534d62237a3ec4a3694c1277d823112"
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants/tree/235a43c00e8e52a20f433d9fa8ea5e3589c8743d"
     }
   ],
-  "checked_at": "2026-12-16T22:19:23Z",
+  "checked_at": "2026-12-23T22:43:28Z",
   "remote_primary_pdf": {
     "name": "gnn-domain-ants.pdf",
-    "url": "https://zenodo.org/api/records/25247915/files/gnn-domain-ants.pdf/content",
-    "version": "2026.12.16",
-    "record_id": "25247915",
-    "bytes": 802332,
-    "sha256": "f8af887765fc54c76425c4db642835227ca6158252b6f23212dbdd2871bdce37"
+    "url": "https://zenodo.org/api/records/25580919/files/gnn-domain-ants.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25580919",
+    "bytes": 1943563,
+    "sha256": "e03a4d98782efdb00f2b1ce16b3f0c690492ca2c3656d228a6eacc886565d0de"
   },
   "document_title": "Contact reliability and adaptive allocation in simulated ant colonies",
   "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -122,6 +122,14 @@
   "related_software": [
     "ActiveInferenceInstitute/gnn-domain-ants"
   ],
-  "pairing_confidence": "manually_reviewed",
-  "primary_pdf": "gnn-domain-ants.pdf"
+  "pairing_confidence": "strong",
+  "primary_pdf": "gnn-domain-ants-2026.12.23.pdf",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants/releases/tag/v2026.12.23",
+  "release_tag": "v2026.12.23",
+  "release_name": "gnn-domain-ants v2026.12.23",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ]
 }

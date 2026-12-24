@@ -1,8 +1,8 @@
 Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes
 
-The report compares the price per call, response time, and task scores of eight open-weight models served through the Inference Cooperative and OpenRouter.
+The report compares price per call, response time, and task scores of eight open-weight models across 22 routes served through the Inference Cooperative and OpenRouter under zero-data-retention settings.
 
-Implication: The study recorded 1,999 successful calls out of 2,002 across eight models, 22 routes, and seven tasks.
+Implication: On 2026-12-22, 1,931 calls ran one at a time through one agent harness, across 22 routes for 8 models and 7 kinds of ordinary agent work; 1,907 succeeded.
 
 Paper: https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html
 

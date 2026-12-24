@@ -1,0 +1,7 @@
+Collaborative maps and spatial memory: which part of a map needs another observation?
+
+This study addresses Which part of a map needs another observation? within the Active Inference Institute GNN program, field: Spatial knowledge.
+
+Paper: https://danielarifriedman.com/works/Friedman2026CollaborativeMapsSpatialMemory293.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-domain-maps

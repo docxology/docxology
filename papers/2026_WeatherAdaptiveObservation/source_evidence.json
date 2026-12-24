@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-weather.pdf",
+    "url": "https://zenodo.org/api/records/25579885/files/gnn-domain-weather.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25579885",
+    "bytes": 577805,
+    "sha256": "6f0ca2944a13cd816a2634d3e1fd6766ae4c71c7549c18f13a7435d6df79417c",
+    "concept_doi": "10.5281/zenodo.25579884",
+    "artifact_doi": "10.5281/zenodo.25579885",
+    "md5": "bcbd877f6d5778780ce498975e190b88",
+    "pages": 12,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-weather.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "a8dd7ea176752a7172245986a7832b7804a19581abc947335317ec2bb3b99e9b",
+    "source_pdf_sha256": "6f0ca2944a13cd816a2634d3e1fd6766ae4c71c7549c18f13a7435d6df79417c",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25579885",
+    "record_id": "25579885",
+    "doi": "10.5281/zenodo.25579885",
+    "conceptdoi": "10.5281/zenodo.25579884",
+    "title": "Weather and adaptive observation: where would one more measurement help most?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-weather-v2026.12.23-source.zip",
+        "size": 1546170,
+        "checksum": "md5:a0a4d5e198b222c83aba1c90b46d07ef"
+      },
+      {
+        "key": "gnn-domain-weather.pdf",
+        "size": 577805,
+        "checksum": "md5:bcbd877f6d5778780ce498975e190b88"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

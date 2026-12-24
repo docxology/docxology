@@ -141,16 +141,17 @@
       "id": "public-source-observation:GitHub user docxology",
       "label": "GitHub user docxology",
       "previous_sha256": "5caa2675d7cb33c96df69339b667e42cc126c0854df61103e02a50bc18402c2c",
-      "current_sha256": "8c8772e02e29ca6158bf98a94fc3eb9c411de80b68110de17ed5e7b5c53738b2",
+      "current_sha256": "0296ae124114bf1e5644cd0bf76f2e24eb736c3293c9ecf6e9720c574939ce21",
       "decision": "acknowledged",
-      "decided_by": "Codex public-source curation (owner-authorized, DAF 2026-12-22 \"Yes vastly proceed with all\")",
-      "decided_at": "2026-12-22T23:59:41Z",
-      "rationale": "The public repository count rose from 204 to 205. The refreshed inventory adds docxology/template_organetic_yuce and loses no repositories; account identity is unchanged. The new primary template repository was individually reviewed and cataloged as curated software.",
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-23T23:05:31Z",
+      "rationale": "The public repository count rose from 204 to 206. The refreshed inventory adds the reviewed template_organetic_yuce repository and the public fork docxology/bmel; the fork is acknowledged under the standing fork_not_curated policy with exact GitHub identities. Account identity is unchanged.",
       "curated_targets": [
         "data/github-repositories.json",
+        "data/repository-exclusions.json",
         "data/repository-classification.json",
         "pages/SOFTWARE.md",
-        "reports/public_source_drift_review_2026-12-22.md"
+        "reports/public_source_review_2026-12-23.md"
       ]
     },
     {
@@ -171,45 +172,49 @@
     {
       "id": "public-source-observation:GitHub user ActiveInferenceInstitute",
       "label": "GitHub user ActiveInferenceInstitute",
-      "previous_sha256": "5b9753de482267921893e064ccd3f7dd21cfcf945a5c840e42eefc5c18f0e7ed",
-      "current_sha256": "7dc0723bf9821f975c85bf0dbbd8bd998868d79d6f97327a1f6b246148f61d2a",
+      "previous_sha256": "7dc0723bf9821f975c85bf0dbbd8bd998868d79d6f97327a1f6b246148f61d2a",
+      "current_sha256": "9b490304a49465de35a17ad513c421e4093e12a8e278b29a1eae8ae1b61705d3",
       "decision": "acknowledged",
       "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-16T22:30:30Z",
-      "rationale": "The account timestamp changed. The 78 public repositories agree with the GitHub inventory. The owner confirmed inclusion of twelve individually reviewed GNN repositories in the curated software catalog.",
+      "decided_at": "2026-12-23T23:05:31Z",
+      "rationale": "The public repository count rose from 78 to 101 after 23 new Active Inference Institute GNN repositories appeared. All 23 were individually reviewed and cataloged in the curated software table; the two GNN Life domain packages link to the GNN Life work and the remaining repositories are published or documented GNN projects. Account identity is unchanged.",
       "curated_targets": [
         "data/github-repositories.json",
-        "pages/SOFTWARE.md"
+        "pages/SOFTWARE.md",
+        "pages/BIBLIOGRAPHY.md",
+        "reports/public_source_review_2026-12-23.md"
       ]
     },
     {
       "id": "public-source-observation:Zenodo ORCID-linked records",
       "label": "Zenodo ORCID-linked records",
-      "previous_sha256": "4f0ec0e7317d7098cc8c4cd2170c1eec0098a0bbc5ef1518aab274bee4a2a31a",
-      "current_sha256": "2ee331b077da08fb8d5751d5dfaa5434bb5bdcd5ff8730dc16787bdfce371907",
+      "previous_sha256": "2ee331b077da08fb8d5751d5dfaa5434bb5bdcd5ff8730dc16787bdfce371907",
+      "current_sha256": "68b0118d6605f8df16b5eea61a17e34f27c0969108112f8c19a799848ad09b97",
       "decision": "acknowledged",
       "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-16T22:30:30Z",
-      "rationale": "The complete Zenodo ORCID-linked records search returned 248 records. The twelve GNN preprints are distinct works. The core GNN deposit 25306355 is a software update. The new Categorical GNN record 25308160 contains software packages and source code and belongs in its existing software entry. Search totals do not count distinct papers.",
+      "decided_at": "2026-12-23T23:05:31Z",
+      "rationale": "The complete Zenodo ORCID-linked records search returned 270 records. The increase reflects the 2026-12-23 GNN domain releases and GNN Life records (22 new works) plus updated versions of the existing GNN works, all represented in the bibliography or software catalog with approved decisions. Search totals do not count distinct papers.",
       "curated_targets": [
-        "pages/SOFTWARE.md",
         "pages/BIBLIOGRAPHY.md",
-        "data/work-publication-history.json"
+        "pages/SOFTWARE.md",
+        "data/paired-publication-decisions.json",
+        "reports/paired_publications_2026-12-23.json"
       ]
     },
     {
       "id": "public-source-observation:Zenodo exact-name creator records",
       "label": "Zenodo exact-name creator records",
-      "previous_sha256": "3c00d8f86b98a54371cffa0bea68ed729221c6dae1ccf51dec7ef11cba186d50",
-      "current_sha256": "717b314c059956081ca183b4b0a6523120e2fe8d863b7e52c3a24f7b9b20b35b",
+      "previous_sha256": "717b314c059956081ca183b4b0a6523120e2fe8d863b7e52c3a24f7b9b20b35b",
+      "current_sha256": "d750358471706855c59ef16c87780f541698726bd82a57458ab46b996e06d101",
       "decision": "acknowledged",
-      "decided_by": "Codex public-source review",
-      "decided_at": "2026-12-20T03:01:00Z",
-      "rationale": "The exact-name query still returns 158 records. Its first result is the v5.3.0 source-only Template software edition under the existing concept DOI. The software catalog records the exact version and the bibliography retains its existing work and concept DOI.",
+      "decided_by": "Codex public-source curation (owner-authorized)",
+      "decided_at": "2026-12-23T23:05:31Z",
+      "rationale": "The exact-name creator query returned 180 records. Its first result is the Collaborative maps and spatial memory GNN preprint (record 25580544), which is cataloged with its version record, source release and paper folder. All 22 new works from this release batch are represented; search totals do not count distinct papers.",
       "curated_targets": [
+        "pages/BIBLIOGRAPHY.md",
         "pages/SOFTWARE.md",
         "data/paired-publication-decisions.json",
-        "reports/publication_intake_2026-12-20_template_v5_3_0.json"
+        "reports/publication_intake_2026-12-23.json"
       ]
     }
   ],
@@ -601,6 +606,73 @@
             "pages/LINKS.md",
             "pages/DISCOVERY.md",
             "discovery.html"
+          ]
+        }
+      ]
+    },
+    {
+      "reviewed_at": "2026-12-23T23:05:31Z",
+      "prior_ledger_sha256": "d5e0de7da30f321b0d2c083f530702ce37ad04f1c33899338fd7ba5b1644c7e3",
+      "prior_ledger_url": "https://github.com/docxology/docxology/blob/4b3d3521466cb500fe1d0c221b5355015608e4e0/data/public-source-observation-decisions.json",
+      "superseded_active_decisions": [
+        {
+          "id": "public-source-observation:GitHub user docxology",
+          "label": "GitHub user docxology",
+          "previous_sha256": "5caa2675d7cb33c96df69339b667e42cc126c0854df61103e02a50bc18402c2c",
+          "current_sha256": "8c8772e02e29ca6158bf98a94fc3eb9c411de80b68110de17ed5e7b5c53738b2",
+          "decision": "acknowledged",
+          "decided_by": "Codex public-source curation (owner-authorized, DAF 2026-12-22 \"Yes vastly proceed with all\")",
+          "decided_at": "2026-12-22T23:59:41Z",
+          "rationale": "The public repository count rose from 204 to 205. The refreshed inventory adds docxology/template_organetic_yuce and loses no repositories; account identity is unchanged. The new primary template repository was individually reviewed and cataloged as curated software.",
+          "curated_targets": [
+            "data/github-repositories.json",
+            "data/repository-classification.json",
+            "pages/SOFTWARE.md",
+            "reports/public_source_drift_review_2026-12-22.md"
+          ]
+        },
+        {
+          "id": "public-source-observation:GitHub user ActiveInferenceInstitute",
+          "label": "GitHub user ActiveInferenceInstitute",
+          "previous_sha256": "5b9753de482267921893e064ccd3f7dd21cfcf945a5c840e42eefc5c18f0e7ed",
+          "current_sha256": "7dc0723bf9821f975c85bf0dbbd8bd998868d79d6f97327a1f6b246148f61d2a",
+          "decision": "acknowledged",
+          "decided_by": "Codex public-source curation (owner-authorized)",
+          "decided_at": "2026-12-16T22:30:30Z",
+          "rationale": "The account timestamp changed. The 78 public repositories agree with the GitHub inventory. The owner confirmed inclusion of twelve individually reviewed GNN repositories in the curated software catalog.",
+          "curated_targets": [
+            "data/github-repositories.json",
+            "pages/SOFTWARE.md"
+          ]
+        },
+        {
+          "id": "public-source-observation:Zenodo ORCID-linked records",
+          "label": "Zenodo ORCID-linked records",
+          "previous_sha256": "4f0ec0e7317d7098cc8c4cd2170c1eec0098a0bbc5ef1518aab274bee4a2a31a",
+          "current_sha256": "2ee331b077da08fb8d5751d5dfaa5434bb5bdcd5ff8730dc16787bdfce371907",
+          "decision": "acknowledged",
+          "decided_by": "Codex public-source curation (owner-authorized)",
+          "decided_at": "2026-12-16T22:30:30Z",
+          "rationale": "The complete Zenodo ORCID-linked records search returned 248 records. The twelve GNN preprints are distinct works. The core GNN deposit 25306355 is a software update. The new Categorical GNN record 25308160 contains software packages and source code and belongs in its existing software entry. Search totals do not count distinct papers.",
+          "curated_targets": [
+            "pages/SOFTWARE.md",
+            "pages/BIBLIOGRAPHY.md",
+            "data/work-publication-history.json"
+          ]
+        },
+        {
+          "id": "public-source-observation:Zenodo exact-name creator records",
+          "label": "Zenodo exact-name creator records",
+          "previous_sha256": "3c00d8f86b98a54371cffa0bea68ed729221c6dae1ccf51dec7ef11cba186d50",
+          "current_sha256": "717b314c059956081ca183b4b0a6523120e2fe8d863b7e52c3a24f7b9b20b35b",
+          "decision": "acknowledged",
+          "decided_by": "Codex public-source review",
+          "decided_at": "2026-12-20T03:01:00Z",
+          "rationale": "The exact-name query still returns 158 records. Its first result is the v5.3.0 source-only Template software edition under the existing concept DOI. The software catalog records the exact version and the bibliography retains its existing work and concept DOI.",
+          "curated_targets": [
+            "pages/SOFTWARE.md",
+            "data/paired-publication-decisions.json",
+            "reports/publication_intake_2026-12-20_template_v5_3_0.json"
           ]
         }
       ]

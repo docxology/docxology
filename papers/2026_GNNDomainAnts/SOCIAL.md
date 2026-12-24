@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainAnts268.html) | [PDF](https://zenodo.org/api/records/25247915/files/gnn-domain-ants.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-ants) | [DOI](https://doi.org/10.5281/zenodo.25247914) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainAnts268.html) | [PDF](https://zenodo.org/api/records/25580919/files/gnn-domain-ants.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-ants) | [DOI](https://doi.org/10.5281/zenodo.25247914) |
 
 ## Post
 
@@ -82,15 +82,15 @@ https://github.com/ActiveInferenceInstitute/gnn-domain-ants
 
 - `papers/2026_GNNDomainAnts/images/cover.webp` — Cover page of Contact reliability and adaptive allocation in simulated ant colonies
 - `papers/2026_GNNDomainAnts/images/highlight-1.webp` — Page 2 of Contact reliability and adaptive allocation in simulated ant colonies
-- `papers/2026_GNNDomainAnts/images/highlight-2.webp` — Page 11 of Contact reliability and adaptive allocation in simulated ant colonies
-- `papers/2026_GNNDomainAnts/images/highlight-3.webp` — Page 22 of Contact reliability and adaptive allocation in simulated ant colonies
+- `papers/2026_GNNDomainAnts/images/highlight-2.webp` — Page 15 of Contact reliability and adaptive allocation in simulated ant colonies
+- `papers/2026_GNNDomainAnts/images/highlight-3.webp` — Page 30 of Contact reliability and adaptive allocation in simulated ant colonies
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAnts/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAnts/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 11](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAnts/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 22](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAnts/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 15](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAnts/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 30](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainAnts/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

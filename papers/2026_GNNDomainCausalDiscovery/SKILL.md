@@ -1,12 +1,12 @@
 ---
 # docxology:generated-document SKILL.md; ownership=explicit-manifest
 name: "Experimental identification under incomplete compliance and confounding"
-description: "The first study asks whether a noisy audit helps distinguish a chain from a fork in a causal graph. The estimated effect changed direction as the audit became more accurate. The second study uses randomized encouragement to estimate the effect of rec..."
+description: "Context. Experiments and causal-discovery campaigns often observe only a partial or noisy record of whether an intervention was delivered, while an observational contrast can be distorted by an unmeasured common cause. Two linked synthetic studies as..."
 tags: ["generalized-notation-notation", "active-inference", "reproducibility", "simulation-studies"]
 domain: "Active Inference"
 citation: "Daniel Ari Friedman (2026). *Experimental identification under incomplete compliance and confounding*. Zenodo (preprint)."
 doi: "10.5281/zenodo.25247922"
-artifact_doi: "10.5281/zenodo.25247923"
+artifact_doi: "10.5281/zenodo.25581505"
 ---
 
 # Experimental identification under incomplete compliance and confounding
@@ -44,10 +44,10 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.25247922
-- PDF SHA-256: c0767b4f9baa2b052904e3a3ec0c8151b79fdff059e6168a232e7b3b7dae88a7
-- Pairing confidence: manually_reviewed
-- Last checked: 2026-12-16T22:20:32Z
-- Artifact DOI: 10.5281/zenodo.25247923
+- PDF SHA-256: 4055949b9b1dd025e3632420f163e0f08dc5f6c28082e0ebe13126dc2fa3087a
+- Pairing confidence: strong
+- Last checked: 2026-12-23T22:43:28Z
+- Artifact DOI: 10.5281/zenodo.25581505
 
 ## Prerequisites
 

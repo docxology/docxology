@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html) | [PDF](https://zenodo.org/api/records/25247936/files/gnn-domain-case-law.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-case-law) | [DOI](https://doi.org/10.5281/zenodo.25247935) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html) | [PDF](https://zenodo.org/api/records/25581338/files/gnn-domain-case-law.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-case-law) | [DOI](https://doi.org/10.5281/zenodo.25247935) |
 
 ## Post
 
@@ -80,15 +80,15 @@ https://danielarifriedman.com/works/Friedman2026GNNDomainCaseLaw271.html
 
 - `papers/2026_GNNDomainCaseLaw/images/cover.webp` — Cover page of Retrieval and temporal validity in a synthetic case-law archive
 - `papers/2026_GNNDomainCaseLaw/images/highlight-1.webp` — Page 2 of Retrieval and temporal validity in a synthetic case-law archive
-- `papers/2026_GNNDomainCaseLaw/images/highlight-2.webp` — Page 14 of Retrieval and temporal validity in a synthetic case-law archive
-- `papers/2026_GNNDomainCaseLaw/images/highlight-3.webp` — Page 27 of Retrieval and temporal validity in a synthetic case-law archive
+- `papers/2026_GNNDomainCaseLaw/images/highlight-2.webp` — Page 18 of Retrieval and temporal validity in a synthetic case-law archive
+- `papers/2026_GNNDomainCaseLaw/images/highlight-3.webp` — Page 36 of Retrieval and temporal validity in a synthetic case-law archive
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCaseLaw/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCaseLaw/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCaseLaw/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCaseLaw/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 18](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCaseLaw/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 36](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainCaseLaw/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

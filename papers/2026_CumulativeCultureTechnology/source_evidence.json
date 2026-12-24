@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": {
+    "name": "gnn-domain-culture.pdf",
+    "url": "https://zenodo.org/api/records/25579917/files/gnn-domain-culture.pdf/content",
+    "version": "2026.12.23",
+    "record_id": "25579917",
+    "bytes": 545286,
+    "sha256": "9b446ce01b4933c6a0a3694eed65be5ac932e02a2dfcee65c3cdc2b0f4c87964",
+    "concept_doi": "10.5281/zenodo.25579916",
+    "artifact_doi": "10.5281/zenodo.25579917",
+    "md5": "9580da8e5e0fab17857f5cab415f0b4a",
+    "pages": 12,
+    "storage": "Versioned PDF hosted by Zenodo; current local copy preserved at gnn-domain-culture.pdf.",
+    "review_scope": "Verified the byte count, MD5 and SHA-256 against the Zenodo deposit. Extracted text for discovery; reported results were not independently reproduced."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "2140153e3e341a28d95db4eeb7401f35f67c70bfede476a2e6867af8b25cd2dc",
+    "source_pdf_sha256": "9b446ce01b4933c6a0a3694eed65be5ac932e02a2dfcee65c3cdc2b0f4c87964",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
+    "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."
+  },
+  "registry_observation": {
+    "url": "https://zenodo.org/api/records/25579917",
+    "record_id": "25579917",
+    "doi": "10.5281/zenodo.25579917",
+    "conceptdoi": "10.5281/zenodo.25579916",
+    "title": "Cumulative culture and technology: which social learning rules preserve an invention?",
+    "publication_date": "2026-12-23",
+    "version": "2026.12.23",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "files": [
+      {
+        "key": "gnn-domain-culture-v2026.12.23.1-source.zip",
+        "size": 1328648,
+        "checksum": "md5:308e106261341450d0dd33e4da9b7ce9"
+      },
+      {
+        "key": "gnn-domain-culture.pdf",
+        "size": 545286,
+        "checksum": "md5:9580da8e5e0fab17857f5cab415f0b4a"
+      }
+    ],
+    "observed": "2026-12-23"
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "note": "Zenodo and DataCite list the preprint deposit under the Apache License 2.0.",
+    "observed": "2026-12-23"
+  }
+}

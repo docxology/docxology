@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html) | [PDF](https://zenodo.org/api/records/25247867/files/gnn-domain-music.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-music) | [DOI](https://doi.org/10.5281/zenodo.25247866) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html) | [PDF](https://zenodo.org/api/records/25580694/files/gnn-domain-music.pdf/content) | [Code](https://github.com/ActiveInferenceInstitute/gnn-domain-music) | [DOI](https://doi.org/10.5281/zenodo.25247866) |
 
 ## Post
 
@@ -80,15 +80,15 @@ https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html
 
 - `papers/2026_GNNDomainMusic/images/cover.webp` — Cover page of Timing and tonal inference in changing musical ensembles
 - `papers/2026_GNNDomainMusic/images/highlight-1.webp` — Page 2 of Timing and tonal inference in changing musical ensembles
-- `papers/2026_GNNDomainMusic/images/highlight-2.webp` — Page 14 of Timing and tonal inference in changing musical ensembles
-- `papers/2026_GNNDomainMusic/images/highlight-3.webp` — Page 27 of Timing and tonal inference in changing musical ensembles
+- `papers/2026_GNNDomainMusic/images/highlight-2.webp` — Page 23 of Timing and tonal inference in changing musical ensembles
+- `papers/2026_GNNDomainMusic/images/highlight-3.webp` — Page 45 of Timing and tonal inference in changing musical ensembles
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainMusic/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainMusic/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 14](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainMusic/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 27](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainMusic/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 23](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainMusic/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 45](https://github.com/docxology/docxology/blob/main/papers/2026_GNNDomainMusic/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 
