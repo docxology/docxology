@@ -21016,18 +21016,10 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "be4a819decfcea29d28dac76aee3f0458c418b8c",
-  "source_tree_sha": "19998ba11559075a1f68c7725378ffe232af9889",
-  "source_worktree_clean": false,
-  "source_worktree_dirty_paths": [
-    ".well-known/security.txt",
-    "canary.txt",
-    "docs/README.md",
-    "docs/security/security-posture.md",
-    "netlify-stripe-webhook/netlify/functions/stripe-webhook.js",
-    "netlify-stripe-webhook/tests/stripe-webhook.test.js",
-    "security.txt"
-  ],
+  "source_commit": "e01ed55a3d5811987efed2c95103bd5adb451a63",
+  "source_tree_sha": "45892737a75abf8e2627164ef5e11b5033610c16",
+  "source_worktree_clean": true,
+  "source_worktree_dirty_paths": [],
   "summary": {
     "applied": 489,
     "categories": {
