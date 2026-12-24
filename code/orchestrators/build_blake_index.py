@@ -31,8 +31,8 @@ from docxology_tools.site_nav import (  # noqa: E402
 
 _PAGE_TITLE = "William Blake Publication Pathway — Daniel Ari Friedman"
 _DESCRIPTION = (
-    "Source-bound reading pathway through William Blake treatments, quotations, and citations "
-    "across the public bibliography, with DOI roles, edition caveats, and extraction coverage limits."
+    "Source-bound reading pathway through William Blake treatments, quotations, and citations, "
+    "with DOI roles, edition caveats, and extraction limits."
 )
 _BREADCRUMB = [("Home", ""), ("Blake pathway", "blake-pathway.html")]
 

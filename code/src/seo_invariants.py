@@ -280,14 +280,23 @@ def _meta_description(html: str) -> str | None:
     return _name_meta(html, "description")
 
 
+def _indexable_public_html(repo_root: Path) -> list[Path]:
+    """Return public HTML files that are allowed to be indexed."""
+    from deploy_seo_security import EXCLUDED_HTML_PATH_PARTS, SKIP_PAGES
+
+    return [
+        path
+        for path in sorted(repo_root.rglob("*.html"))
+        if not EXCLUDED_HTML_PATH_PARTS.intersection(path.parts)
+        and path.name not in SKIP_PAGES
+    ]
+
+
 def check_social_meta(repo_root: Path) -> list[str]:
     """Every indexable page with an og:image must also carry a Twitter Card
     (twitter:card) and og:image:alt, so X/Slack/Discord render rich previews."""
     errors: list[str] = []
-    paths = sorted(repo_root.glob("*.html")) + sorted(
-        (repo_root / "works").glob("*.html")
-    )
-    for path in paths:
+    for path in _indexable_public_html(repo_root):
         html = _read(path)
         robots = _meta_robots(html)
         if robots and robots.startswith("noindex"):
@@ -312,6 +321,56 @@ def check_social_meta(repo_root: Path) -> list[str]:
             if og_title and image_alt and og_title != image_alt:
                 errors.append(
                     f"{rel}: og:image:alt {image_alt!r} != og:title {og_title!r}"
+                )
+    return errors
+
+
+def check_meta_descriptions(repo_root: Path) -> list[str]:
+    """Indexable public pages need a non-empty SERP-sized meta description."""
+    errors: list[str] = []
+    for path in _indexable_public_html(repo_root):
+        html = _read(path)
+        robots = _meta_robots(html)
+        if robots and robots.startswith("noindex"):
+            continue
+        rel = path.relative_to(repo_root).as_posix()
+        description = _meta_description(html)
+        if description is None or not description.strip():
+            errors.append(f"{rel}: missing meta description")
+            continue
+        if len(description) > 160:
+            errors.append(
+                f"{rel}: meta description {len(description)} rendered chars (>160)"
+            )
+    return errors
+
+
+_JSONLD_SCRIPT = re.compile(
+    r'<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
+    re.I | re.S,
+)
+
+
+def check_jsonld_syntax(repo_root: Path) -> list[str]:
+    """Inline JSON-LD blocks on indexable pages must be valid JSON objects."""
+    errors: list[str] = []
+    for path in _indexable_public_html(repo_root):
+        html = _read(path)
+        blocks = _JSONLD_SCRIPT.findall(html)
+        if not blocks:
+            continue
+        rel = path.relative_to(repo_root).as_posix()
+        for index, block in enumerate(blocks, start=1):
+            try:
+                payload = json.loads(block)
+            except json.JSONDecodeError as exc:
+                errors.append(
+                    f"{rel}: JSON-LD block {index} is invalid JSON ({exc.msg})"
+                )
+                continue
+            if not isinstance(payload, (dict, list)):
+                errors.append(
+                    f"{rel}: JSON-LD block {index} must be a JSON object or array"
                 )
     return errors
 
@@ -621,7 +680,9 @@ def collect_seo_errors(repo_root: Path | None = None) -> list[str]:
     errors.extend(check_redirect_stubs(root))
     errors.extend(check_sitemap_policy(root))
     errors.extend(check_social_meta(root))
+    errors.extend(check_meta_descriptions(root))
     errors.extend(check_work_descriptions(root))
+    errors.extend(check_jsonld_syntax(root))
     errors.extend(check_public_html_security(root))
     errors.extend(check_canonical_integrity(root))
     errors.extend(check_head_canonicals(root))

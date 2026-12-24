@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import html
 import json
 from pathlib import Path
 import re
@@ -200,3 +201,13 @@ def test_unbound_project_media_fails_closed(project_sources, field, replacement,
     write_json(root, MEDIA_PATH, media)
     with pytest.raises(ValueError, match=error):
         render_outputs(root)
+
+
+def test_short_project_summary_gets_contextual_meta_description(project_sources):
+    root, _media = project_sources
+    page = render_outputs(root)[root / ROUTE]
+    match = re.search(r'<meta name="description" content="([^"]+)">', page)
+    assert match is not None
+    description = html.unescape(match.group(1))
+    assert 70 <= len(description) <= 160
+    assert "Curated Python software project by docxology" in description

@@ -506,3 +506,42 @@ def test_repository_passes_crawl_hygiene():
     from docxology_tools.seo_invariants import check_crawl_hygiene
 
     assert check_crawl_hygiene(REPO_ROOT) == []
+
+
+def test_meta_description_gate_rejects_missing_and_long_but_ignores_noindex(tmp_path):
+    (tmp_path / "ok.html").write_text(
+        '<head><meta name="description" content="Useful page summary"></head>',
+        encoding="utf-8",
+    )
+    (tmp_path / "missing.html").write_text("<head><title>No summary</title></head>", encoding="utf-8")
+    (tmp_path / "long.html").write_text(
+        '<head><meta name="description" content="' + "x" * 161 + '"></head>',
+        encoding="utf-8",
+    )
+    (tmp_path / "noindex.html").write_text(
+        '<head><meta name="robots" content="noindex, follow">'
+        '<meta name="description" content="' + "x" * 200 + '"></head>',
+        encoding="utf-8",
+    )
+
+    errors = seo_invariants.check_meta_descriptions(tmp_path)
+
+    assert any("missing.html: missing meta description" in error for error in errors)
+    assert any("long.html: meta description 161 rendered chars (>160)" in error for error in errors)
+    assert not any("ok.html" in error or "noindex.html" in error for error in errors)
+
+
+def test_jsonld_syntax_gate_rejects_malformed_blocks_on_indexable_pages(tmp_path):
+    (tmp_path / "good.html").write_text(
+        '<head><script type="application/ld+json">{"@type": "WebPage"}</script></head>',
+        encoding="utf-8",
+    )
+    (tmp_path / "bad.html").write_text(
+        '<head><script type="application/ld+json">{"@type": </script></head>',
+        encoding="utf-8",
+    )
+
+    errors = seo_invariants.check_jsonld_syntax(tmp_path)
+
+    assert len(errors) == 1
+    assert "bad.html: JSON-LD block 1 is invalid JSON" in errors[0]

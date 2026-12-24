@@ -86,6 +86,23 @@ def dataset_count(filename: str, key: str) -> int:
     return value
 
 
+def media_plane_pdf_count(path: Path | None = None) -> int:
+    """Return the number of PDF paths declared by the media-plane source."""
+    source = path or REPO_ROOT / "data" / "media-plane.json"
+    try:
+        payload = json.loads(source.read_text(encoding="utf-8"))
+        paths = payload.get("pdf_paths") if isinstance(payload, dict) else None
+    except (OSError, ValueError) as exc:
+        raise SiteFactsError(f"cannot read {source.name}: {exc}") from exc
+    if not isinstance(paths, list) or any(
+        not isinstance(item, str) or not item.endswith(".pdf") for item in paths
+    ):
+        raise SiteFactsError(
+            "data/media-plane.json requires a pdf_paths list of PDF paths"
+        )
+    return len(paths)
+
+
 def europe_pmc_display(facts: dict, checked: str) -> tuple[int, str, str]:
     """Keep outages explicit and separate from the strict live release check."""
     if europe_pmc.LABEL in facts:
@@ -349,6 +366,11 @@ def render(path: Path) -> str:
         text = re.sub(
             r"latest snapshot records \d+ paper folders, \d+ full-text extractions, \d+ image galleries, and [\d,]+ extracted images",
             f"latest snapshot records {folders} paper folders, {full_text} full-text extractions, {galleries} image galleries, and {images:,} extracted images",
+            text,
+        )
+        text = re.sub(
+            r"current media set is \d+ PDFs",
+            f"current media set is {media_plane_pdf_count()} PDFs",
             text,
         )
     elif path.name == "art.html":

@@ -1093,6 +1093,8 @@ def json_ld(work: dict) -> str:
         "image": _cover_image_meta(work)[0],
     }
     resources = resources_for(work)
+    if related := related_resource_urls(resources):
+        data["relatedLink"] = related
     if initial := initial_publication_date(work, resources):
         data["datePublished"] = initial
     if latest := work.get("latest_update_date"):
@@ -1411,31 +1413,55 @@ def pdf_downloads_html(resources: PaperResources) -> str:
         </section>"""
 
 
+def safe_related_resource_url(item: object) -> str:
+    """Return the HTTPS URL of a curated related-resource record, or "".
+
+    Only absolute HTTPS URLs without embedded credentials may be rendered or
+    emitted as structured data. This one validator is shared by the visible
+    related-resources section and the work-page JSON-LD so both surfaces
+    expose exactly the same reviewed links.
+    """
+    from urllib.parse import urlsplit
+
+    if not isinstance(item, dict):
+        return ""
+    url = str(item.get("url") or "").strip()
+    parsed = urlsplit(url)
+    if (
+        parsed.scheme != "https"
+        or not parsed.hostname
+        or parsed.username
+        or parsed.password
+    ):
+        return ""
+    return url
+
+
+def related_resource_urls(resources: PaperResources) -> list[str]:
+    """Validated public related-resource URLs in source order, deduplicated."""
+    urls: list[str] = []
+    for item in (resources.metadata or {}).get("related_resources", []):
+        url = safe_related_resource_url(item)
+        if url and url not in urls:
+            urls.append(url)
+    return urls
+
+
 def related_resources_html(resources: PaperResources) -> str:
     """Render curated public source links that are not PDF downloads.
 
     Only absolute HTTPS URLs without credentials are exposed. Repository links
     retain their dedicated card and are skipped here to avoid duplication.
     """
-    from urllib.parse import urlsplit
-
     meta = resources.metadata or {}
     rows = []
     seen: set[str] = set()
     for item in meta.get("related_resources", []):
         if not isinstance(item, dict) or item.get("type") == "repository":
             continue
+        url = safe_related_resource_url(item)
         label = str(item.get("label") or item.get("type") or "Related resource").strip()
-        url = str(item.get("url") or "").strip()
-        if not label or url in seen:
-            continue
-        parsed = urlsplit(url)
-        if (
-            parsed.scheme != "https"
-            or not parsed.hostname
-            or parsed.username
-            or parsed.password
-        ):
+        if not label or not url or url in seen:
             continue
         seen.add(url)
         kind = str(item.get("type") or "").replace("_", " ").title()
@@ -1781,6 +1807,10 @@ def render_index(works: list[dict]) -> str:
         ],
         ensure_ascii=False,
     ).replace("<", "\\u003c")
+    index_description = clip_description(
+        f"Browse {len(works)} per-work pages across papers, books, courses, "
+        "presentations, and art — each with DOI, citation tools, and related works."
+    )
     return (
         f"""<!DOCTYPE html>
 <html lang="en">
@@ -1788,7 +1818,7 @@ def render_index(works: list[dict]) -> str:
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Works Index — Daniel Ari Friedman</title>
-    <meta name="description" content="Browse {len(works)} per-work pages — the paper trail of a longitudinal thinking practice: papers, books, courses, and presentations across Active Inference, computational biology, cognitive security, entomology, and art, each with DOI, citation tools, and related works.">
+    <meta name="description" content="{h(index_description)}">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://danielarifriedman.com/works/">
     <link rel="stylesheet" href="../style.css?v=years-20261217">
@@ -1798,7 +1828,7 @@ def render_index(works: list[dict]) -> str:
 {HEAD_EXTRAS}
     <meta property="og:type" content="website">
     <meta property="og:title" content="Works Index — Daniel Ari Friedman">
-    <meta property="og:description" content="Browse {len(works)} per-work pages — the paper trail of a longitudinal thinking practice: papers, books, courses, and presentations across Active Inference, computational biology, cognitive security, entomology, and art, each with DOI, citation tools, and related works.">
+    <meta property="og:description" content="{h(index_description)}">
     <meta property="og:url" content="https://danielarifriedman.com/works/">
     <meta property="og:site_name" content="Daniel Ari Friedman">
     <meta property="og:image" content="https://danielarifriedman.com/og-publications.jpg">
@@ -1807,7 +1837,7 @@ def render_index(works: list[dict]) -> str:
     <meta property="og:image:alt" content="Works Index — Daniel Ari Friedman">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Works Index — Daniel Ari Friedman">
-    <meta name="twitter:description" content="Browse {len(works)} per-work pages — the paper trail of a longitudinal thinking practice: papers, books, courses, and presentations across Active Inference, computational biology, cognitive security, entomology, and art, each with DOI, citation tools, and related works.">
+    <meta name="twitter:description" content="{h(index_description)}">
     <meta name="twitter:image" content="https://danielarifriedman.com/og-publications.jpg">
     <meta name="twitter:image:alt" content="Works Index — Daniel Ari Friedman">
     <script type="application/ld+json">

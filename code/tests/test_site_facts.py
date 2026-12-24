@@ -356,3 +356,39 @@ def test_discovery_uses_public_inventory_once_and_tracks_source_totals(tmp_path,
         inventory["public"] = bad
         with pytest.raises(site_facts.SiteFactsError, match="GitHub repos"):
             sync_site_facts.render(page)
+
+
+def test_llms_media_set_count_follows_media_plane_source(tmp_path, monkeypatch):
+    data = tmp_path / "data"
+    data.mkdir()
+    media = data / "media-plane.json"
+    media.write_text(
+        json.dumps({"pdf_paths": ["papers/a/a.pdf", "papers/b/b.pdf"]}),
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(sync_site_facts, "REPO_ROOT", tmp_path)
+    monkeypatch.setattr(sync_site_facts, "counts", lambda: {
+        "bibliography_works": 1,
+        "paper_folder_docs": 1,
+        "full_text_papers": 1,
+        "extracted_images": 2,
+        "papers_with_images": 1,
+    })
+    monkeypatch.setattr(sync_site_facts, "dataset_count", lambda *args: 1)
+    page = tmp_path / "llms.txt"
+    page.write_text(
+        "latest snapshot records 1 paper folders, 1 full-text extractions, "
+        "1 image galleries, and 2 extracted images. The current media set is 250 PDFs; "
+        "data/pages-artifact-manifest.json records each path.",
+        encoding="utf-8",
+    )
+
+    rendered = sync_site_facts.render(page)
+    assert "current media set is 2 PDFs" in rendered
+    assert "250 PDFs" not in rendered
+    page.write_text(rendered)
+
+    media.write_text(json.dumps({"pdf_paths": ["papers/a/a.pdf"]}), encoding="utf-8")
+    updated = sync_site_facts.render(page)
+    assert "current media set is 1 PDFs" in updated
+    assert "2 PDFs" not in updated

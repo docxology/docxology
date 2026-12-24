@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-24 — SEO, indexability, and structured-data hardening
+
+- Expose curated publication related-resource links (including alphaXiv AI Track discussion pages) in work-page `ScholarlyArticle` JSON-LD (`relatedLink`) using a shared HTTPS-only validator, so visible and machine-readable related links stay identical.
+- Keep `llms.txt` media-plane PDF counts synchronized with `data/media-plane.json`, eliminating stale agent-facing metadata; add contextual SERP descriptions for short software project pages and keep all indexable meta descriptions and resume verification social metadata within the 160-character budget.
+- Extend the SEO invariant gate to require JSON-LD syntax, non-empty SERP-sized meta descriptions across indexable public HTML, and complete WhatsApp/Twitter/Open Graph image-alt coverage across all public page families; document the added checks in the canonical policy.
+
 ## 2026-12-24 — alphaXiv AI Track links for GNN research preprints
 
 - Add alphaXiv AI Track discussion links to the publication metadata and `CITATION.cff` records for all 33 GNN research preprints (32 GNN research and domain preprints plus GNN Life), while keeping each Zenodo DOI and GitHub release as the primary citation and release record.

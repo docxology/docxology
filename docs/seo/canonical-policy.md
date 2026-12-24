@@ -74,6 +74,11 @@ head robots directives fail validation across public HTML families; canonical
 URLs use the apex HTTPS origin without query strings or fragments. Verification
 files and local dependency/build trees retain the normal scan exclusions.
 
+The gate also requires non-empty meta descriptions within the 160-character
+SERP budget on indexable public pages, valid inline JSON-LD objects or arrays,
+and complete Twitter Card/Open Graph image-alt metadata across every indexable
+public page family.
+
 These checks protect the published contract; they do not establish search
 indexing or ranking. [Google's JavaScript SEO guidance](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics)
 describes the separate crawling, rendering, and indexing stages.

@@ -1639,6 +1639,12 @@ def render_verify_html(payload: dict, provenance: dict) -> bytes:
     <meta property="og:image" content="https://danielarifriedman.com/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Resume Verification - Daniel Ari Friedman">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Resume Verification - Daniel Ari Friedman">
+    <meta name="twitter:description" content="Hashes, source manifest, file sizes, and public links for Daniel Ari Friedman's generated structured resume/CV.">
+    <meta name="twitter:image" content="https://danielarifriedman.com/og-image.jpg">
+    <meta name="twitter:image:alt" content="Resume Verification - Daniel Ari Friedman">
 {HEAD_EXTRAS_WITHOUT_NAV}
     <link rel="stylesheet" href="/style.css?v=site-20261103a">
     <style>
