@@ -4,13 +4,13 @@
   "entries": [
     {
       "path": "reports/content-external-links-2026-10-21.json",
-      "sha256": "1105b4670c7010625edbcfe62094ec89f16a2c91e8faaa803c13462253128d7c",
+      "sha256": "e6046c184e1a567d06925e302bad9d62a2336e961d4f9184de1748a4c1e2576e",
       "class": "superseded-report",
       "reason": "Retained literal historical observation; public consumers use a sanitized projection or an exact-commit archive citation.",
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-11-16",
       "projection": "reports/public_projection_content-external-links-2026-10-21.json",
-      "projection_sha256": "7986e400f8f934eec411d03ba429b3d7cb2a8846fbe1270a270db083f163fe89"
+      "projection_sha256": "ea7254cde45f4fb04297cc8629fe5a6b72b6a42d8a8aa6b9e2b7bb10918bd91c"
     },
     {
       "path": "reports/external_links_2026-05-13.json",
@@ -1035,6 +1035,14 @@
       "reason": "Verbatim extraction retains the manuscript's repository reference; the link is not rendered as a public repository route.",
       "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
       "date": "2026-12-14"
+    },
+    {
+      "path": "papers/2026_GNNLife/full_text.md",
+      "sha256": "0bb9b44fb1e49ba166bd8ac202bf0c3d2ccdba7c2edb3dd0c0f672d7ebec9b3e",
+      "class": "archived-document-extraction",
+      "reason": "Verbatim extraction retains the manuscript's line-wrapped repository reference; the link is not rendered as a public repository route.",
+      "reviewed_by": "Docxology Maintainer; candidate subject to Docxology Reviewer gate",
+      "date": "2026-12-24"
     }
   ]
 }
