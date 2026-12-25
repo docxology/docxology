@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-24T21:36:05Z",
+      "generated_at": "2026-12-25T00:58:16Z",
       "path": "data/claims.json",
-      "sha256": "0cb90fd8fec92877998e36738e8023af8be1bb265b3e5b97d8ec44c01500a742",
+      "sha256": "0e77a221f93cfc53f0e5ece9c96e192df94fea497d882f18349537e188e088bf",
       "source_commit": null
     },
     "doi_role_review": {
@@ -57,9 +57,9 @@
       "source_commit": "4b3d3521466cb500fe1d0c221b5355015608e4e0"
     },
     "repository_classification": {
-      "generated_at": "2026-12-23T22:07:45Z",
+      "generated_at": "2026-12-25T00:41:13Z",
       "path": "data/repository-classification.json",
-      "sha256": "c640948e4baaf0a2d5ca2af9eb7a73d767692b3a7c078e5acdb43a76b30012a1",
+      "sha256": "f07c5a2031a78a35b8e491f85e9cb3ba593add9ec5df7b66663e73bc27626ca7",
       "source_commit": null
     },
     "scholar_snapshot": {
@@ -1873,6 +1873,44 @@
         "data/repository-classification.json"
       ],
       "status": "applied"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "ActiveInferenceInstitute/gnn-domain-baseball",
+        "html_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-baseball",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:ActiveInferenceInstitute/gnn-domain-baseball",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
+    },
+    {
+      "candidate": {
+        "acknowledged_reason": "",
+        "archived": false,
+        "catalog_role": "not_curated",
+        "exclusion_reason": "primary_repo_requires_manual_review",
+        "fork": false,
+        "full_name": "docxology/MIRAGE",
+        "html_url": "https://github.com/docxology/MIRAGE",
+        "review_status": "defer"
+      },
+      "category": "repository_classification",
+      "id": "repository:docxology/MIRAGE",
+      "reason": "The repository remains outside the curated catalog pending a human classification decision.",
+      "sources": [
+        "data/repository-classification.json"
+      ],
+      "status": "deferred"
     },
     {
       "candidate": {
@@ -21016,8 +21054,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "eca7ef3635d49fde3124a84778acb8c8593c12ea",
-  "source_tree_sha": "7513c737fb5736f311bd459b6777f52861292fcd",
+  "source_commit": "5fd96c2e2081d1da2e84a0ad400582f34f90f69f",
+  "source_tree_sha": "a8f682aa7e69637f61fc9dbf85a75755822b9092",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
@@ -21040,7 +21078,7 @@
       },
       "repository_classification": {
         "applied": 15,
-        "deferred": 0,
+        "deferred": 2,
         "rejected": 0
       },
       "scholar_metric_change": {
@@ -21054,9 +21092,9 @@
         "rejected": 341
       }
     },
-    "deferred": 0,
-    "items": 830,
+    "deferred": 2,
+    "items": 832,
     "rejected": 341,
-    "review_required": false
+    "review_required": true
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:10:27Z",
+  "generated_at": "2026-12-25T01:17:36Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -200,8 +200,8 @@
       "name": "Source coverage exceptions",
       "outputs": [
         "data/coverage-exceptions.json",
-        "reports/source_coverage_2026-12-24.json",
-        "reports/source_coverage_2026-12-24.md"
+        "reports/source_coverage_2026-12-25.json",
+        "reports/source_coverage_2026-12-25.md"
       ],
       "sources": [
         "data/works.json",
@@ -953,7 +953,7 @@
     {
       "name": "External link report",
       "outputs": [
-        "reports/external_links_2026-12-24.json"
+        "reports/external_links_2026-12-25.json"
       ],
       "sources": [
         "all root-level public HTML plus site-critical Markdown and JSON-LD surfaces"
@@ -1003,11 +1003,11 @@
     {
       "name": "External link triage",
       "outputs": [
-        "reports/external_links_triage_2026-12-24.json",
-        "reports/external_links_triage_2026-12-24.md"
+        "reports/external_links_triage_2026-12-25.json",
+        "reports/external_links_triage_2026-12-25.md"
       ],
       "sources": [
-        "reports/external_links_2026-12-24.json",
+        "reports/external_links_2026-12-25.json",
         "pages/LINKS.md",
         "reports/link_and_identifier_review_*.md (optional same-date review)"
       ],
@@ -1016,7 +1016,7 @@
     {
       "name": "Asset size audit",
       "outputs": [
-        "reports/asset_size_2026-12-24.json"
+        "reports/asset_size_2026-12-25.json"
       ],
       "sources": [
         "root HTML pages",
@@ -1032,7 +1032,7 @@
     {
       "name": "Static accessibility report",
       "outputs": [
-        "reports/accessibility_static_2026-12-24.json"
+        "reports/accessibility_static_2026-12-25.json"
       ],
       "sources": [
         "root HTML pages",

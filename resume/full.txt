@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: full
-Generated: 2026-12-24T21:36:05Z
+Generated: 2026-12-25T00:58:16Z
 
-Current public metrics: 295 curated works; 292 cataloged software repositories (195 owned + 97 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 206 docxology + 101 AII public repositories (296 primary, 11 forks).
+Current public metrics: 295 curated works; 293 cataloged software repositories (195 owned + 98 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 207 docxology + 103 AII public repositories (299 primary, 11 forks).
 
 SUMMARY
 -------
@@ -463,7 +463,7 @@ WORKS AND PUBLICATIONS (295)
 [298] 2026 | Paper | Warehouse fleet coordination: which local signal prevents congestion? | Zenodo | 10.5281/zenodo.25580578
 [299] 2026 | Paper | Participatory budgeting: whose priorities remain uncertain after the vote? | Zenodo | 10.5281/zenodo.25581001
 
-SOFTWARE (292)
+SOFTWARE (293)
 --------------
 docxology/links | Python | https://github.com/docxology/links | Nine-stage Python pipeline that turns a curated URL list into a synthesized political platform — cached collection, LLM extraction, and Markdown/HTML/JSON rendering.
 docxology/crescent_city | Python | https://github.com/docxology/crescent_city | Reproducible scholarly history of Crescent City, California — 46 chapters, 25 generated figures, validated bibliography, and a Pandoc/XeLaTeX PDF build. · Citation DOI · Release v1.0.0 | paper: papers/2026_CrescentCity/ | zenodo: https://doi.org/10.5281/zenodo.20286170
@@ -757,6 +757,7 @@ ActiveInferenceInstitute/gnn-models | Python | https://github.com/ActiveInferenc
 ActiveInferenceInstitute/gnn-orchestrate | Python | https://github.com/ActiveInferenceInstitute/gnn-orchestrate | Run networks of GNN models, local programs, HTTP workers, LLMs, and human reviewers from one Linux coordinator, with the workflow and its evidence retained in SQLite · Release v2026.12.12
 ActiveInferenceInstitute/gnn-router | Python | https://github.com/ActiveInferenceInstitute/gnn-router | Wire separately authored GNN models, services, and human participants through named input and output ports into a validated topology · Release v2026.12.12
 ActiveInferenceInstitute/gnn-viz | Python | https://github.com/ActiveInferenceInstitute/gnn-viz | Render GNN routing topologies, coordinator traces, or disclosed belief trajectories as offline HTML, accessible SVG, and CSV reports · Release v2026.12.12
+ActiveInferenceInstitute/PyDMB | Python | https://github.com/ActiveInferenceInstitute/PyDMB | Python framework for Dynamic Markov Blankets — understanding complex systems through dynamic information boundaries (MIT)
 
 CONFERENCES, POSTERS, SEMINARS, WORKSHOPS
 -----------------------------------------

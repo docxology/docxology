@@ -2,14 +2,14 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `eca7ef3635d49fde3124a84778acb8c8593c12ea`
+Source commit: `5fd96c2e2081d1da2e84a0ad400582f34f90f69f`
 
 ## Disposition summary
 
 | Status | Items |
 |---|---:|
 | Applied | 489 |
-| Deferred | 0 |
+| Deferred | 2 |
 | Rejected | 341 |
 
 | Category | Applied | Deferred | Rejected |
@@ -17,14 +17,14 @@ Source commit: `eca7ef3635d49fde3124a84778acb8c8593c12ea`
 | `ambiguous_doi_change` | 64 | 0 | 0 |
 | `biographical_claim_change` | 10 | 0 | 0 |
 | `public_source_observation` | 5 | 0 | 0 |
-| `repository_classification` | 15 | 0 | 0 |
+| `repository_classification` | 15 | 2 | 0 |
 | `scholar_metric_change` | 1 | 0 | 0 |
 | `zenodo_candidate` | 394 | 0 | 341 |
 
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`cf4918e6db1f81007c08288961628d7636df2469354112b4d3fbff8388ce554e`)
-- `claims_ledger`: `data/claims.json` (`0cb90fd8fec92877998e36738e8023af8be1bb265b3e5b97d8ec44c01500a742`)
+- `claims_ledger`: `data/claims.json` (`0e77a221f93cfc53f0e5ece9c96e192df94fea497d882f18349537e188e088bf`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`d2f00107bf69635c229eb1d9a70589825fd7a15e66829231a51b5a66b099c8c3`)
 - `paired_publications`: `reports/paired_publications_2026-12-23.json` (`13cebb32940aa9b31bb4fbbc1f8d61b421e7039aef0d4dc800cf4194a0877e24`)
@@ -32,13 +32,14 @@ Source commit: `eca7ef3635d49fde3124a84778acb8c8593c12ea`
 - `public_source_inventory`: `reports/public_source_inventory_2026-12-23.json` (`9de44ec85f91e0f169b2b247cea604787c63bdbdde3b071a014d35dfdeea2de8`)
 - `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`e9234877ea2d8fcc7d78b4f2532cef958a55a5870255aaa48fc6c9cb18d8f35e`)
 - `public_source_snapshot`: `reports/public_source_snapshot_2026-12-23.json` (`88ebfda13a39006a95e37196d11e4649485ef67e5b6787d5850b9664ad0eed04`)
-- `repository_classification`: `data/repository-classification.json` (`c640948e4baaf0a2d5ca2af9eb7a73d767692b3a7c078e5acdb43a76b30012a1`)
+- `repository_classification`: `data/repository-classification.json` (`f07c5a2031a78a35b8e491f85e9cb3ba593add9ec5df7b66663e73bc27626ca7`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`df09683dba845b392950e23ca4a8493c908889728fe1e059a943dcf4d7894f93`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`d22da70cbd87ce767df1f8fb0becc09b52bb8c50ef348096632853817ce59ba6`)
 
 ## Deferred review
 
-None.
+- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-baseball**: The repository remains outside the curated catalog pending a human classification decision.
+- **`repository_classification` — repository:docxology/MIRAGE**: The repository remains outside the curated catalog pending a human classification decision.
 
 ## Applied decisions
 

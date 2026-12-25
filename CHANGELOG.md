@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24 — PyDMB catalog promotion and GSC browser handoff
+
+- Promote `ActiveInferenceInstitute/PyDMB` into the curated software catalog (AII contributions 97 → 98; grand total 292 → 293) after explicit principal confirmation.
+- Add a complete browser-agent handoff for the signed-in Search Console follow-up, covering sitemap resubmission, Page-indexing bucket review, URL Inspection/request quota, evidence capture, and the exact observation record to return.
+
 ## 2026-12-24 — Software catalog budget, release refresh, and test portability
 
 - Compact the software catalog's inline/exported `CollectionPage` JSON-LD by clipping per-project descriptions to the 160-character SERP budget and removing redundant collection-level `mainEntityOfPage` fields; `software.html` returns below its 500 KB asset budget (492.7 KB) while all 292 project entities remain present.
