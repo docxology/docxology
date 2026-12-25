@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-25T05:02:15Z",
+      "generated_at": "2026-12-25T05:23:25Z",
       "path": "data/claims.json",
-      "sha256": "c0aa78d702a1b4c49c9f0b51a572e3f2091cfb0ecfde9807ea195f8f596ec755",
+      "sha256": "a6f4de801ec6cfd00f598cf52f372d6d8e37c725579b3d39fc570a7294f4166b",
       "source_commit": null
     },
     "doi_role_review": {
@@ -21342,8 +21342,8 @@
     "pairing_refresh_status": "auto"
   },
   "schema_version": "1.0",
-  "source_commit": "c1491d93632f3ca4a3f7e0945491e1613dcc772a",
-  "source_tree_sha": "eee609de4e437a2dc4c3cd93094342d35d42897a",
+  "source_commit": "4bd851d54f5138b034ebaa0b88c33aa8dd9a6faa",
+  "source_tree_sha": "1774e9ee8b891f4cb2042219b19f2ab211566aaf",
   "source_worktree_clean": true,
   "source_worktree_dirty_paths": [],
   "summary": {
