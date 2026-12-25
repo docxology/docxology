@@ -2,44 +2,55 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `c541b261660f4e51a2b9e01c627c732f3977c6d9`
+Source commit: `342e89cbd90db9bb27735aaaf86e5dc2c3b17204`
 
 ## Disposition summary
 
 | Status | Items |
 |---|---:|
-| Applied | 489 |
-| Deferred | 2 |
+| Applied | 487 |
+| Deferred | 13 |
 | Rejected | 341 |
 
 | Category | Applied | Deferred | Rejected |
 |---|---:|---:|---:|
-| `ambiguous_doi_change` | 64 | 0 | 0 |
+| `ambiguous_doi_change` | 64 | 11 | 0 |
 | `biographical_claim_change` | 10 | 0 | 0 |
-| `public_source_observation` | 5 | 0 | 0 |
-| `repository_classification` | 15 | 2 | 0 |
+| `public_source_observation` | 9 | 0 | 0 |
+| `repository_classification` | 15 | 0 | 0 |
 | `scholar_metric_change` | 1 | 0 | 0 |
-| `zenodo_candidate` | 394 | 0 | 341 |
+| `zenodo_candidate` | 388 | 2 | 341 |
 
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`cf4918e6db1f81007c08288961628d7636df2469354112b4d3fbff8388ce554e`)
-- `claims_ledger`: `data/claims.json` (`0e77a221f93cfc53f0e5ece9c96e192df94fea497d882f18349537e188e088bf`)
+- `claims_ledger`: `data/claims.json` (`c0aa78d702a1b4c49c9f0b51a572e3f2091cfb0ecfde9807ea195f8f596ec755`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`d2f00107bf69635c229eb1d9a70589825fd7a15e66829231a51b5a66b099c8c3`)
-- `paired_publications`: `reports/paired_publications_2026-12-23.json` (`13cebb32940aa9b31bb4fbbc1f8d61b421e7039aef0d4dc800cf4194a0877e24`)
+- `paired_publications`: `reports/paired_publications_2026-12-25.json` (`857b05317717dcdb0aff86243dc8c74eff67f8dc9e6a62a5c35b20185280c2f4`)
 - `previous_public_source_snapshot`: `reports/public_source_snapshot_2026-12-20.json` (`097731b6b48174fa8f73cdfc9be5bd0a2dcdc6527c13a3efa85ffe350f13ad96`)
-- `public_source_inventory`: `reports/public_source_inventory_2026-12-23.json` (`9de44ec85f91e0f169b2b247cea604787c63bdbdde3b071a014d35dfdeea2de8`)
-- `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`e9234877ea2d8fcc7d78b4f2532cef958a55a5870255aaa48fc6c9cb18d8f35e`)
-- `public_source_snapshot`: `reports/public_source_snapshot_2026-12-23.json` (`88ebfda13a39006a95e37196d11e4649485ef67e5b6787d5850b9664ad0eed04`)
-- `repository_classification`: `data/repository-classification.json` (`f07c5a2031a78a35b8e491f85e9cb3ba593add9ec5df7b66663e73bc27626ca7`)
+- `public_source_inventory`: `reports/public_source_inventory_2026-12-25.json` (`0c49fe73dd16f50e955f21fe53f8bd62606368986f3e4aaf4b861468248387ca`)
+- `public_source_observation_decisions`: `data/public-source-observation-decisions.json` (`a699ad0b87fae50a72da834d17ffb46789d261f3970be0aa35198f9802afc9a4`)
+- `public_source_snapshot`: `reports/public_source_snapshot_2026-12-25.json` (`b9bec257d55b6a6dbbe0ac76f095c0961df621c617195f48f388aa1a881fa8d4`)
+- `repository_classification`: `data/repository-classification.json` (`c5a5fa6c728fc51d99fc1c2b6e5a8284dce33d3716bb9133bf099b8b534165a1`)
 - `scholar_snapshot`: `data/scholar-snapshot.json` (`df09683dba845b392950e23ca4a8493c908889728fe1e059a943dcf4d7894f93`)
 - `scholar_verification_receipt`: `data/scholar-verification-receipt.json` (`d22da70cbd87ce767df1f8fb0becc09b52bb8c50ef348096632853817ce59ba6`)
 
 ## Deferred review
 
-- **`repository_classification` — repository:ActiveInferenceInstitute/gnn-domain-baseball**: The repository remains outside the curated catalog pending a human classification decision.
-- **`repository_classification` — repository:docxology/MIRAGE**: The repository remains outside the curated catalog pending a human classification decision.
+- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.0.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
+- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.1.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
+- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.2.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
+- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.5.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
+- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.6.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
+- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.1.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
+- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.2.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
+- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.23196891:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.0.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
+- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069474:https://github.com/docxology/iron_line/releases/tag/v0.2.2**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
+- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24069487:https://github.com/docxology/iron_line/releases/tag/v0.2.2**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
+- **`ambiguous_doi_change` — paired-publication:10.5281/zenodo.24910333:https://github.com/docxology/SEMWEFT/releases/tag/v0.21.0**: The GitHub–Zenodo relation lacks sufficient DOI/release evidence for an automatic curated change.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25615069:https://github.com/docxology/MIRAGE/releases/tag/v1.0.0**: Public release/Zenodo evidence is a candidate only; explicit review is required before changing curated source data.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25615072:https://github.com/docxology/MIRAGE/releases/tag/v1.0.0**: Public release/Zenodo evidence is a candidate only; explicit review is required before changing curated source data.
 
 ## Applied decisions
 
@@ -117,7 +128,11 @@ Source commit: `c541b261660f4e51a2b9e01c627c732f3977c6d9`
 - **`biographical_claim_change` — biographical-claim:nsf-postdoc-affiliation**: A durable review decision matches the exact claim and cited-source evidence.
 - **`biographical_claim_change` — biographical-claim:orcid-canonical-identifier**: A durable review decision matches the exact claim and cited-source evidence.
 - **`biographical_claim_change` — biographical-claim:stanford-phd**: A durable review decision matches the exact claim and cited-source evidence.
+- **`public_source_observation` — public-source-observation:GitHub repo ActiveInferenceInstitute/ActiveBlockference**: A durable review decision matches the exact before/after public-source observation.
 - **`public_source_observation` — public-source-observation:GitHub repo ActiveInferenceInstitute/CEREBRUM**: A durable review decision matches the exact before/after public-source observation.
+- **`public_source_observation` — public-source-observation:GitHub repo ActiveInferenceInstitute/GeneralizedNotationNotation**: A durable review decision matches the exact before/after public-source observation.
+- **`public_source_observation` — public-source-observation:GitHub repo ActiveInferenceInstitute/Journal-Utilities**: A durable review decision matches the exact before/after public-source observation.
+- **`public_source_observation` — public-source-observation:GitHub repo ActiveInferenceInstitute/fep_lean**: A durable review decision matches the exact before/after public-source observation.
 - **`public_source_observation` — public-source-observation:GitHub user ActiveInferenceInstitute**: A durable review decision matches the exact before/after public-source observation.
 - **`public_source_observation` — public-source-observation:GitHub user docxology**: A durable review decision matches the exact before/after public-source observation.
 - **`public_source_observation` — public-source-observation:Zenodo ORCID-linked records**: A durable review decision matches the exact before/after public-source observation.
@@ -160,12 +175,6 @@ Source commit: `c541b261660f4e51a2b9e01c627c732f3977c6d9`
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.19574117:https://github.com/docxology/ento_linguistics/releases/tag/v1.2.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.19574117:https://github.com/docxology/ento_linguistics/releases/tag/v1.3.1**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.19695259:https://github.com/docxology/cognitive_case_diagrams/releases/tag/v2.4.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.0.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.1.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.2.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.5.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.6.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.19699233:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.1.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.20396328:https://github.com/docxology/entofile/releases/tag/v0.4**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.20417016:https://github.com/docxology/template_autoresearch_project/releases/tag/v0.2.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.20417016:https://github.com/docxology/template_autoresearch_project/releases/tag/v0.3.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
@@ -308,9 +317,8 @@ Source commit: `c541b261660f4e51a2b9e01c627c732f3977c6d9`
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.22816187:https://github.com/docxology/daf-jev/releases/tag/v0.6.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.22816187:https://github.com/docxology/daf-jev/releases/tag/v0.7.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.22833487:https://github.com/docxology/violet_line_public/releases/tag/v0.5.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.23196891:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.0.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.23196891:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.6.0**: The software archive is already linked by its DOI from a software row supplementing a bibliography-cited paper; no new bibliography entry is required.
-- **`zenodo_candidate` — paired-publication:10.5281/zenodo.23196891:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.1.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.23196891:https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.2.0**: The software archive is already linked by its DOI from a software row supplementing a bibliography-cited paper; no new bibliography entry is required.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.23306200:https://github.com/docxology/antropy/releases/tag/v0.3.1**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.23321280:https://github.com/docxology/ActiveInferenceSynthetic/releases/tag/synthetic-public-v0.6.1**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.23321280:https://github.com/docxology/ActiveInferenceSynthetic/releases/tag/synthetic-teaching-v0.6.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
@@ -437,6 +445,7 @@ Source commit: `c541b261660f4e51a2b9e01c627c732f3977c6d9`
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.25025725:https://github.com/ActiveInferenceInstitute/active_inference_battleship/releases/tag/v0.5.1**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.25069690:https://github.com/docxology/copper_line/releases/tag/v0.3.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/iron_line/releases/tag/v0.2.1**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
+- **`zenodo_candidate` — paired-publication:10.5281/zenodo.25069692:https://github.com/docxology/iron_line/releases/tag/v0.2.2**: The strong existing-work pairing update was applied with an exact action, apply approval, and current metadata provenance receipt.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.25071354:https://github.com/ActiveInferenceInstitute/active-computeference/releases/tag/manuscript-v1.0.2**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.25071358:https://github.com/ActiveInferenceInstitute/active-computeference/releases/tag/manuscript-v1.0.2**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
 - **`zenodo_candidate` — paired-publication:10.5281/zenodo.25072948:https://github.com/docxology/OPH-FEP-Synergetics/releases/tag/v0.2.0**: A durable pairing decision was found; retain its recorded outcome and do not create a duplicate curated row.
