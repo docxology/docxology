@@ -111,17 +111,15 @@
     }
   ],
   "github_repo": "docxology/iron_line",
-  "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.1",
-  "release_tag": "v0.2.1",
-  "release_name": "Iron Line 0.2.1",
+  "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.2",
+  "release_tag": "v0.2.2",
+  "release_name": "Iron Line 0.2.2",
   "pdf_sha256": "",
   "pairing_confidence": "strong",
   "pairing_evidence": [
-    "github_release_mentions_doi",
-    "zenodo_related_identifier_mentions_release",
-    "github_repo_self_linked"
+    "github_release_mentions_doi"
   ],
-  "checked_at": "2026-12-23T22:43:27Z",
+  "checked_at": "2026-12-25T04:37:07Z",
   "methods": [
     {
       "name": "Deterministic Python evaluator (iron-line CLI) over strict typed",

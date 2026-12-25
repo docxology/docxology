@@ -6,7 +6,21 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:00:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:53:53 +0000</lastBuildDate>
+    <item>
+      <title>REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint</title>
+      <link>https://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html</link>
+      <guid isPermaLink="false">work-Friedman2026REMAPSPLICEReplayIntervention301</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>MIRAGE: Map Inference and Recovery in Aliased Graph Environments</title>
+      <link>https://danielarifriedman.com/works/Friedman2026MIRAGEMapInferenceRecovery300.html</link>
+      <guid isPermaLink="false">work-Friedman2026MIRAGEMapInferenceRecovery300</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
     <item>
       <title>Weather and adaptive observation: where would one more measurement help most?</title>
       <link>https://danielarifriedman.com/works/Friedman2026WeatherAdaptiveObservationWhere291.html</link>
@@ -109,20 +123,6 @@
       <title>Transfer protection and headway regulation in stochastic transit networks</title>
       <link>https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html</link>
       <guid isPermaLink="false">work-Friedman2026GNNDomainTransit277</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
-    </item>
-    <item>
-      <title>The value of demand reports and substitution in inventory control</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNDomainSupplyChains276</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
-    </item>
-    <item>
-      <title>Replication design under cohort overlap and selective disclosure</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNDomainReplicationDesign275.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNDomainReplicationDesign275</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
     </item>

@@ -21,3 +21,6 @@ identifiers:
   - type: url
     value: "https://github.com/docxology/iron_line/releases/tag/v0.2.1"
     description: "GitHub release"
+  - type: url
+    value: "https://github.com/docxology/iron_line/releases/tag/v0.2.2"
+    description: "GitHub release"

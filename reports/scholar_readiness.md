@@ -6,7 +6,7 @@ Per-work source/content/rights reviews are recorded separately from local placem
 Source: [Google Scholar inclusion guidance](https://scholar.google.com/intl/en/scholar/inclusion.html).
 See [the placement policy](../docs/seo/scholar-inclusion.md) and [machine-readable results](../data/scholar-readiness.json).
 
-Audited works: 295. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
+Audited works: 297. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 
 | Local blocker | Works |
 | --- | ---: |
@@ -15,7 +15,7 @@ Audited works: 295. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
 | no_selected_local_pdf | 92 |
-| pdf_directory_differs_from_abstract | 198 |
+| pdf_directory_differs_from_abstract | 200 |
 | pdf_exceeds_byte_limit | 43 |
 
 ## Work-level findings
@@ -319,3 +319,5 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Visual search and scene construction: which glance reveals the structure of a scene?](../works/Friedman2026VisualSearchSceneConstruction297.html) | individual work | — | no_selected_local_pdf |
 | [Warehouse fleet coordination: which local signal prevents congestion?](../works/Friedman2026WarehouseFleetCoordinationWhich298.html) | individual work | — | no_selected_local_pdf |
 | [Participatory budgeting: whose priorities remain uncertain after the vote?](../works/Friedman2026ParticipatoryBudgetingWhosePriorities299.html) | individual work | — | no_selected_local_pdf |
+| [MIRAGE: Map Inference and Recovery in Aliased Graph Environments](../works/Friedman2026MIRAGEMapInferenceRecovery300.html) | individual work | 364996 | pdf_directory_differs_from_abstract |
+| [REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint](../works/Friedman2026REMAPSPLICEReplayIntervention301.html) | individual work | 322187 | pdf_directory_differs_from_abstract |

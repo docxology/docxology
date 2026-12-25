@@ -1,0 +1,75 @@
+{
+  "title": "MIRAGE: Map Inference and Recovery in Aliased Graph Environments",
+  "version": "1.0.0",
+  "doi": "10.5281/zenodo.25615069",
+  "doi_url": "https://doi.org/10.5281/zenodo.25615069",
+  "zenodo_record": "https://zenodo.org/records/25615069",
+  "record_id": "25615070",
+  "publication_date": "2026-12-24",
+  "resource_type": {
+    "title": "Journal article",
+    "type": "publication",
+    "subtype": "article"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "<h2>Overview</h2>\n<p><strong>MIRAGE</strong> studies how the parameterization of a transition model changes what an optimizer learns when different places look alike. Starting from an independent audit of the spherical transition coordinates used by Lázaro-Gredilla et al. (2026), it combines formal optimization geometry, controlled replay and checkpoint interventions, and a pre-specified 65-world campaign spanning symbolic and visual observation tracks.</p>\n<h2>What this release contains</h2>\n<ul>\n<li><strong>MIRAGE.pdf</strong> — the flagship research report (Version 1.0.0, 24 December 2026), with cover, graphical abstract, numbered sections and equations, formal definitions and propositions, and an IEEE-style reference list.</li>\n<li><strong>MIRAGE-1.0.0-source.zip</strong> — complete Python and C++17 source, protocol definitions, tests, manuscript sources, analysis scripts and release metadata.</li>\n<li><strong>docxology_mirage-1.0.0-py3-none-any.whl</strong> — installable software package for the release.</li>\n<li><strong>MIRAGE-1.0.0-evidence-summary.zip</strong> — qualification ledger, independent local readback, continuation checks, effect tables, failure records and masked-outcome summary.</li>\n</ul>\n<h2>Headline findings</h2>\n<p>In the verified local campaign (650 cases, 77,350 slots, 70,200 result groups), the signed-root Adam update outperformed ordinary logits in correct-successor mass by <strong>+47.35 percentage points</strong> on symbolic observations and <strong>+45.93 points</strong> on visual codes, with all 48/48 held-out worlds positive in each track. Post-Adam rescaling of logits hurt on both tracks (<strong>−9.62</strong> and <strong>−7.63 points</strong>; 0/48 positive worlds). The same ranking appears in active-clone recovery, localization and predictive loss. Replay interventions show that copying row movement budgets from another learner loses 14.37 points relative to recomputing budgets on the recipient's own trajectory, and common-checkpoint experiments locate the largest contribution in the probability base.</p>\n<h2>Evidence boundary</h2>\n<p>The 650-case campaign ran locally on Apple Silicon under recorded protocol <code>e94c671ad9d06527c0fb40d75a718c2d987246e458c5582b4f0b52c5e0b9cf5b</code> and the frozen engine <code>c1d8d4b12a435afb3a2400af2b5fd5368dd0524dff2bc1751563f806448782d3</code>. Strict campaign verification, archive qualification and an independent local readback passed. Reverse-match and exponentiated-gradient failure continuations were checked separately after qualification. A preserved 382-case cloud archive remains separate partial evidence; no cloud receipt is claimed, and local and cloud cells are never pooled because signed-root trajectories are sensitive to compiler and arithmetic details. All estimates are conditional on the frozen worlds, seeds and evaluation walks.</p>\n<h2>Code, data and citation</h2>\n<p>Open-source software (MIT) and release artifacts: <a href=\"https://github.com/docxology/MIRAGE\">https://github.com/docxology/MIRAGE</a>. Release: <a href=\"https://github.com/docxology/MIRAGE/releases/tag/v1.0.0\">https://github.com/docxology/MIRAGE/releases/tag/v1.0.0</a>. The report is licensed CC-BY-4.0. Cite this record using its concept DOI; cite the version DOI when referring to the exact files in Version 1.0.0. The methods companion is archived at <a href=\"https://doi.org/10.5281/zenodo.25615072\">https://doi.org/10.5281/zenodo.25615072</a>.</p>",
+  "keywords": [
+    "cognitive maps",
+    "perceptual aliasing",
+    "clone-structured graphs",
+    "spherical optimization",
+    "mirror descent",
+    "replay interventions",
+    "reproducibility"
+  ],
+  "files": [
+    {
+      "name": "MIRAGE-1.0.0-evidence-summary.zip",
+      "size_bytes": 22613011,
+      "checksum": "md5:6d886cb98badf123cd5f4310a13f0cd7",
+      "download_url": "https://zenodo.org/api/records/25615070/files/MIRAGE-1.0.0-evidence-summary.zip/content"
+    },
+    {
+      "name": "docxology_mirage-1.0.0-py3-none-any.whl",
+      "size_bytes": 156714,
+      "checksum": "md5:b91cadd86b024f3863d53f6edaf2d09e",
+      "download_url": "https://zenodo.org/api/records/25615070/files/docxology_mirage-1.0.0-py3-none-any.whl/content"
+    },
+    {
+      "name": "MIRAGE.pdf",
+      "size_bytes": 364996,
+      "checksum": "md5:95631f15edabb86e255c03c3de66b000",
+      "download_url": "https://zenodo.org/api/records/25615070/files/MIRAGE.pdf/content"
+    },
+    {
+      "name": "MIRAGE-1.0.0-source.zip",
+      "size_bytes": 26756712,
+      "checksum": "md5:4b4491dc5f1526383d1deb399ee39000",
+      "download_url": "https://zenodo.org/api/records/25615070/files/MIRAGE-1.0.0-source.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/docxology/MIRAGE"
+    }
+  ],
+  "github_repo": "docxology/MIRAGE",
+  "github_release_url": "https://github.com/docxology/MIRAGE/releases/tag/v1.0.0",
+  "release_tag": "v1.0.0",
+  "release_name": "MIRAGE 1.0.0 — MIRAGE and REMAP and SPLICE",
+  "pdf_sha256": "",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-25T04:37:09Z"
+}

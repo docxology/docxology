@@ -1,9 +1,9 @@
 {
   "schema_version": "PaperEditions.v1",
-  "generated_at": "2026-12-23T22:45:12Z",
-  "total": 294,
+  "generated_at": "2026-12-25T05:19:38Z",
+  "total": 296,
   "counts": {
-    "current": 278,
+    "current": 280,
     "checksum_mismatch": 0,
     "missing_remote": 0,
     "no_source": 16
@@ -3009,7 +3009,7 @@
       "remote_url": "https://zenodo.org/api/records/25069693/files/iron-line-0.2.1.pdf/content",
       "doi": "10.5281/zenodo.25069692",
       "version": "0.2.1",
-      "checked_at": "2026-12-23T22:43:27Z",
+      "checked_at": "2026-12-25T04:37:07Z",
       "error": null
     },
     "2026_IrrigationCommonsWater": {
@@ -3088,6 +3088,19 @@
       "doi": "10.5281/zenodo.25024929",
       "version": "1.0.0",
       "checked_at": "2026-12-23T22:43:27Z",
+      "error": null
+    },
+    "2026_MIRAGE": {
+      "status": "current",
+      "local_pdf": "papers/2026_MIRAGE/MIRAGE.pdf",
+      "sha256": "04382d988660bb8a550f986997ab413b9c461465ff576d2e41ba7d71b1e0501c",
+      "bytes": 364996,
+      "expected_sha256": null,
+      "expected_checksum": "md5:95631f15edabb86e255c03c3de66b000",
+      "remote_url": "https://zenodo.org/api/records/25615070/files/MIRAGE.pdf/content",
+      "doi": "10.5281/zenodo.25615069",
+      "version": "1.0.0",
+      "checked_at": "2026-12-25T04:37:09Z",
       "error": null
     },
     "2026_ManufacturingQualityControl": {
@@ -3348,6 +3361,19 @@
       "doi": "10.5281/zenodo.24352379",
       "version": "0.9.3",
       "checked_at": "2026-12-07T22:00:00Z",
+      "error": null
+    },
+    "2026_REMAPSPLICE": {
+      "status": "current",
+      "local_pdf": "papers/2026_REMAPSPLICE/REMAP-SPLICE.pdf",
+      "sha256": "36db9b43e7326afc53d19744fce8d23cbb0379dd34eb2521486d9233f8fd56bd",
+      "bytes": 322187,
+      "expected_sha256": null,
+      "expected_checksum": "md5:7ceb3b6d9c48e840626f3d218f1602c2",
+      "remote_url": "https://zenodo.org/api/records/25615073/files/REMAP-SPLICE.pdf/content",
+      "doi": "10.5281/zenodo.25615072",
+      "version": "1.0.0",
+      "checked_at": "2026-12-25T04:37:12Z",
       "error": null
     },
     "2026_ReadingDeclaredResource": {

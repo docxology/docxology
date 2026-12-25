@@ -1,0 +1,69 @@
+{
+  "title": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+  "version": "1.0.0",
+  "doi": "10.5281/zenodo.25615072",
+  "doi_url": "https://doi.org/10.5281/zenodo.25615072",
+  "zenodo_record": "https://zenodo.org/records/25615072",
+  "record_id": "25615073",
+  "publication_date": "2026-12-24",
+  "resource_type": {
+    "title": "Journal article",
+    "type": "publication",
+    "subtype": "article"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "<h2>Overview</h2>\n<p><strong>REMAP and SPLICE</strong> is the methods companion to MIRAGE. It specifies how to factor an optimizer step into row-wise movement allocation and within-row probability direction, replay budgets from donor or live trajectories, and branch at a shared checkpoint to exchange state and parameter components in controlled counterfactual experiments.</p>\n<h2>What this release contains</h2>\n<ul>\n<li><strong>REMAP-SPLICE.pdf</strong> — the methods companion (Version 1.0.0, 24 December 2026), with cover, graphical abstract, formal definitions, propositions, equations, worked feasibility analysis, synthesis tables and an IEEE-style reference list.</li>\n<li><strong>MIRAGE-1.0.0-source.zip</strong> — the shared Python and C++17 source, intervention modules, protocol definitions, tests, manuscript sources and analysis scripts.</li>\n<li><strong>MIRAGE-1.0.0-evidence-summary.zip</strong> — the historical and prospective evidence summaries, qualification ledger, independent local readback and continuation checks.</li>\n</ul>\n<h2>What the methods establish</h2>\n<p>REMAP records per-row movement budgets and replays them on a common support. In the preserved five-layout historical study, direct donor replay recovered 75.80% of active clones, whereas recomputing logit budgets along the recipient's own trajectory recovered 90.17% and joint within-symbol reassignment reached 91.02%. The live-tape row reproduces live calculation exactly, validating the tape and deterministic playback machinery, while the 14.37-point gap between donor replay and live calculation is consistent across all 25 paired runs. SPLICE branches checkpoints to isolate common-feasibility movement, direction, probability base, gradient and Adam moment effects; the probability base accounts for the largest order-averaged contribution.</p>\n<h2>Evidence boundary</h2>\n<p>The historical five-layout results are conditional on the archived layouts, seeds and evaluation walks. The prospective 65-world campaign reported in the flagship paper is verified locally with an independent readback; a preserved 382-case cloud archive remains separate partial evidence and no cloud receipt is claimed. Feasibility filters, numerical failures and unavailable exchanges are retained without imputation.</p>\n<h2>Code, data and citation</h2>\n<p>Open-source software (MIT) and release artifacts: <a href=\"https://github.com/docxology/MIRAGE\">https://github.com/docxology/MIRAGE</a>. Release: <a href=\"https://github.com/docxology/MIRAGE/releases/tag/v1.0.0\">https://github.com/docxology/MIRAGE/releases/tag/v1.0.0</a>. This companion is licensed CC-BY-4.0. Cite this record using its concept DOI; cite the version DOI when referring to the exact files in Version 1.0.0. The flagship report is archived at <a href=\"https://doi.org/10.5281/zenodo.25615069\">https://doi.org/10.5281/zenodo.25615069</a>.</p>",
+  "keywords": [
+    "cognitive maps",
+    "perceptual aliasing",
+    "clone-structured graphs",
+    "spherical optimization",
+    "mirror descent",
+    "replay interventions",
+    "reproducibility"
+  ],
+  "files": [
+    {
+      "name": "MIRAGE-1.0.0-source.zip",
+      "size_bytes": 26756712,
+      "checksum": "md5:4b4491dc5f1526383d1deb399ee39000",
+      "download_url": "https://zenodo.org/api/records/25615073/files/MIRAGE-1.0.0-source.zip/content"
+    },
+    {
+      "name": "REMAP-SPLICE.pdf",
+      "size_bytes": 322187,
+      "checksum": "md5:7ceb3b6d9c48e840626f3d218f1602c2",
+      "download_url": "https://zenodo.org/api/records/25615073/files/REMAP-SPLICE.pdf/content"
+    },
+    {
+      "name": "MIRAGE-1.0.0-evidence-summary.zip",
+      "size_bytes": 22613011,
+      "checksum": "md5:6d886cb98badf123cd5f4310a13f0cd7",
+      "download_url": "https://zenodo.org/api/records/25615073/files/MIRAGE-1.0.0-evidence-summary.zip/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/docxology/MIRAGE"
+    }
+  ],
+  "github_repo": "docxology/MIRAGE",
+  "github_release_url": "https://github.com/docxology/MIRAGE/releases/tag/v1.0.0",
+  "release_tag": "v1.0.0",
+  "release_name": "MIRAGE 1.0.0 — MIRAGE and REMAP and SPLICE",
+  "pdf_sha256": "",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_release_mentions_doi",
+    "zenodo_related_identifier_mentions_release",
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-25T04:37:12Z"
+}

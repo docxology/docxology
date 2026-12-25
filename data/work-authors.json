@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T23:04:55Z",
+  "generated_at": "2026-12-25T06:11:16Z",
   "generator": "code/orchestrators/fetch_work_authors.py",
   "policy": {
     "sources": [
@@ -7371,6 +7371,38 @@
       "title": "Participatory budgeting: whose priorities remain uncertain after the vote?",
       "registration_agency": "DataCite",
       "resolved_title": "Participatory budgeting: whose priorities remain uncertain after the vote?",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026MIRAGEMapInferenceRecovery300": {
+      "num": 300,
+      "doi": "10.5281/zenodo.25615069",
+      "title": "MIRAGE: Map Inference and Recovery in Aliased Graph Environments",
+      "registration_agency": "DataCite",
+      "resolved_title": "MIRAGE: Map Inference and Recovery in Aliased Graph Environments",
+      "title_similarity": 1.0,
+      "status": "verified",
+      "authors": [
+        {
+          "family": "Friedman",
+          "given": "Daniel Ari",
+          "orcid": "0000-0001-6232-9096"
+        }
+      ]
+    },
+    "Friedman2026REMAPSPLICEReplayIntervention301": {
+      "num": 301,
+      "doi": "10.5281/zenodo.25615072",
+      "title": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+      "registration_agency": "DataCite",
+      "resolved_title": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
       "title_similarity": 1.0,
       "status": "verified",
       "authors": [
