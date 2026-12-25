@@ -16,7 +16,7 @@
   },
   "extraction": {
     "file": "full_text.md",
-    "sha256": "dd954cbcfb801a483aaeac4514c09ac8fb761aab6769fb3fea0b2f54f0e423b2",
+    "sha256": "b570af61a569ae5571bd06b2fb333c52078846a67553540866b7c4a43acdaa71",
     "source_pdf_sha256": "b9fc0c6a34ba54301e6eb022b62194e01df773aab061bd5c23d34081d27722fa",
     "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF 1.28.2)",
     "method": "Extracted embedded text in page order with page markers. No OCR or figure transcription."

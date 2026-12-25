@@ -19,11 +19,46 @@ from docxology_tools.public_integrity import (  # noqa: E402
     LOCAL_PATH_RE,
     redact_local_paths,
     scan_public_files,
+    scan_published_paper_files,
 )
 
 
 def test_current_public_cv_surfaces_have_no_privacy_violations():
     assert scan_public_files(REPO_ROOT) == []
+
+
+def test_current_published_paper_surfaces_have_no_host_paths():
+    assert scan_published_paper_files(REPO_ROOT) == []
+
+
+def test_published_paper_scan_flags_absolute_host_paths(tmp_path):
+    paper = tmp_path / "papers" / "2026_Demo"
+    paper.mkdir(parents=True)
+    (paper / "full_text.md").write_text(
+        "JULIA=/Volumes/Work/local/julia,\n", encoding="utf-8"
+    )
+    (paper / "metadata.json").write_text(
+        '{"note": "source: /Users/example/private.json"}', encoding="utf-8"
+    )
+    errors = scan_published_paper_files(tmp_path)
+    assert errors == [
+        "papers/2026_Demo/full_text.md: local filesystem path detected",
+        "papers/2026_Demo/metadata.json: local filesystem path detected",
+    ]
+
+
+def test_published_paper_scan_ignores_documentation_examples_and_wrapped_urls(
+    tmp_path,
+):
+    paper = tmp_path / "papers" / "2026_Demo"
+    paper.mkdir(parents=True)
+    (paper / "full_text.md").write_text(
+        "A tree containing creds -> ~/.ssh/id_rsa packed the key.\n"
+        "URL https://sikorskyarchives.com\n"
+        "/home/sikorsky-product-history/sikorsky-s-64/.\n",
+        encoding="utf-8",
+    )
+    assert scan_published_paper_files(tmp_path) == []
 
 
 def test_local_path_detector_catches_user_home_paths():

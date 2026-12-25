@@ -2191,13 +2191,12 @@ source and rendered outputs.
 Reproduction commands are recorded in each RESULTS.md.
 In brief, ex-
 port
-JULIA=/Volumes/GitVault/Local/tools/julia-1.13.4/bin/julia,
-JULIA_DEPOT_PATH=/Volumes/
+JULIA=[local path redacted],
+JULIA_DEPOT_PATH=[local path redacted],
 38
 
 ## Page 40
 
-GitVault/Local/caches/julia-depot,
 and
 PYTHONPATH="$PWD/vendor:$PWD",
 then

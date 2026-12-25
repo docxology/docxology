@@ -99,6 +99,14 @@ jobs:
       - name: Run tests
         run: uv run --extra pdf-extraction python3 -m pytest code/tests -q -m "not browser and not manuscript_render" -n auto --dist loadfile
 
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # actions/setup-node@v7.2.0
+        with:
+          node-version: "22"
+
+      - name: Run Stripe webhook tests
+        run: node --test netlify-stripe-webhook/tests/*.test.js
+
       - name: Lint Python sources (ruff default rules + W605)
         run: uv run --group lint ruff check code
 

@@ -41,6 +41,18 @@ CV_PUBLIC_FILES = (
     "resume/verify.html",
 )
 
+# Absolute host paths in published paper extraction surfaces. Home-relative
+# examples such as ``~/.ssh/id_rsa`` are deliberate documentation, not host
+# paths, so this narrower pattern omits the ``~/`` branch.
+_ABSOLUTE_HOST_PATH_RE = re.compile(
+    r"""(?<![\w/])(?:/+(?:Users|home|Volumes)/|[A-Za-z]:[\\/]+Users[\\/]+)[^\s`"'<>()[\]{}]+"""
+)
+PAPER_PUBLIC_GLOBS = (
+    "papers/*/full_text.md",
+    "papers/*/metadata.json",
+)
+_WRAPPED_URL_TAIL_RE = re.compile(r"https?://\S+$", re.IGNORECASE)
+
 
 def _http_url_end(text: str, start: int, end: int) -> int:
     """Find a surrounding prose delimiter without trimming balanced URL text."""
@@ -104,10 +116,38 @@ def scan_public_files(
     return errors
 
 
+def _is_wrapped_url_continuation(text: str, start: int) -> bool:
+    """True when a path-looking match continues wrapped URL text on the prior line."""
+    line_start = text.rfind("\n", 0, start) + 1
+    if text[line_start:start].strip():
+        return False
+    if line_start == 0:
+        return False
+    previous_line_start = text.rfind("\n", 0, line_start - 1) + 1
+    previous_line = text[previous_line_start:line_start].rstrip("\r")
+    return bool(_WRAPPED_URL_TAIL_RE.search(previous_line))
+
+
+def scan_published_paper_files(repo_root: Path) -> list[str]:
+    """Return absolute host-path violations in published paper surfaces."""
+    errors: list[str] = []
+    for pattern in PAPER_PUBLIC_GLOBS:
+        for path in sorted(repo_root.glob(pattern)):
+            relative = path.relative_to(repo_root).as_posix()
+            text = path.read_text(encoding="utf-8", errors="replace")
+            for match in _ABSOLUTE_HOST_PATH_RE.finditer(text):
+                if _is_wrapped_url_continuation(text, match.start()):
+                    continue
+                errors.append(f"{relative}: local filesystem path detected")
+                break
+    return errors
+
+
 def validate_public_files(
     repo_root: Path, paths: tuple[str, ...] = CV_PUBLIC_FILES
 ) -> None:
     errors = scan_public_files(repo_root, paths)
+    errors.extend(scan_published_paper_files(repo_root))
     if errors:
         raise SystemExit(
             "Public integrity violations:\n"
