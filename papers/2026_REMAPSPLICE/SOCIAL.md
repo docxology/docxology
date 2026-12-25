@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html) | [PDF](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_REMAPSPLICE/REMAP-SPLICE.pdf) | [Code](https://github.com/docxology/MIRAGE) | [DOI](https://doi.org/10.5281/zenodo.25615072) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html) | [PDF](https://danielarifriedman.com/papers/2026_REMAPSPLICE/REMAP-SPLICE.pdf) | [Code](https://github.com/docxology/MIRAGE) | [DOI](https://doi.org/10.5281/zenodo.25615072) |
 
 ## Post
 

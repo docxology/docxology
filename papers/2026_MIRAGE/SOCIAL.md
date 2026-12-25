@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026MIRAGEMapInferenceRecovery300.html) | [PDF](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_MIRAGE/MIRAGE.pdf) | [Code](https://github.com/docxology/MIRAGE) | [DOI](https://doi.org/10.5281/zenodo.25615069) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026MIRAGEMapInferenceRecovery300.html) | [PDF](https://danielarifriedman.com/papers/2026_MIRAGE/MIRAGE.pdf) | [Code](https://github.com/docxology/MIRAGE) | [DOI](https://doi.org/10.5281/zenodo.25615069) |
 
 ## Post
 
