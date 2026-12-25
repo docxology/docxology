@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:36:30Z",
+  "generated_at": "2026-12-25T01:10:27Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -351,7 +351,7 @@
       "outputs": [
         "bounded _site/ deployment projection",
         "data/pages-artifact-manifest.json",
-        "reports/pages_artifact_growth_2026-12-24.json"
+        "reports/pages_artifact_growth_2026-12-25.json"
       ],
       "sources": [
         "data/scholar-pdf-projections.json",
@@ -983,8 +983,8 @@
     {
       "name": "Public-source review record",
       "outputs": [
-        "reports/public_source_review_2026-12-24.json",
-        "reports/public_source_review_2026-12-24.md"
+        "reports/public_source_review_2026-12-25.json",
+        "reports/public_source_review_2026-12-25.md"
       ],
       "sources": [
         "reports/public_source_snapshot_*.json",
