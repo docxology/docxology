@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-25T00:58:15+00:00`
+Generated: `2026-12-25T05:02:14+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -30,18 +30,18 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ## Counts
 
-- Bibliography works: `295`
-- Paper-folder docs: `294`
-- Full-text extractions: `279`
+- Bibliography works: `297`
+- Paper-folder docs: `296`
+- Full-text extractions: `281`
 - Papers with image galleries: `187`
 - Total extracted images: `9315`
-- Bibliography docs links: `295`
+- Bibliography docs links: `297`
 
 ### Types
 
 - Books: `8`
 - Courses: `4`
-- Papers: `268`
+- Papers: `270`
 - Playbooks: `2`
 - Presentations: `8`
 - Reports: `3`
@@ -53,31 +53,31 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - Active Inference: `66`
 - Cognitive Security: `37`
 - Art & Synergetics: `17`
-- Computational: `112`
+- Computational: `114`
 - AII Ecosystem: `7`
 - Presentations & Media: `15`
 - Genetics & Biomedical: `13`
 
 ### Software
 
-- docxology_owned: `195`
-- active_inference_institute: `98`
-- curated_total: `293`
+- docxology_owned: `196`
+- active_inference_institute: `99`
+- curated_total: `295`
 
 ### Generated Exports
 
-- data_works_json: `295`
-- data_software_json: `293`
-- data_publications_ld_main_entity: `295`
-- data_software_ld_main_entity: `293`
+- data_works_json: `297`
+- data_software_json: `295`
+- data_publications_ld_main_entity: `297`
+- data_software_ld_main_entity: `295`
 
 ### GitHub Inventory
 
 - total: `310`
 - docxology: `207`
 - ActiveInferenceInstitute: `103`
-- curated: `293`
-- uncataloged: `17`
+- curated: `295`
+- uncataloged: `15`
 - forks: `11`
 - archived: `9`
 - public: `310`

@@ -35,7 +35,7 @@
 ## Artifacts
 
 - GitHub repository: [docxology/iron_line](https://github.com/docxology/iron_line)
-- GitHub release: [v0.2.1](https://github.com/docxology/iron_line/releases/tag/v0.2.1)
+- GitHub release: [v0.2.2](https://github.com/docxology/iron_line/releases/tag/v0.2.2)
 - DOI: [10.5281/zenodo.25069692](https://doi.org/10.5281/zenodo.25069692)
 - Zenodo record: [https://zenodo.org/records/25069692](https://zenodo.org/records/25069692)
 - PDF: [iron-line-0.2.1.pdf](https://docxology.github.io/media/papers/2026_IronLine/iron-line-0.2.1.pdf)

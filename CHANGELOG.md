@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-25 — Evidence refresh, MIRAGE publications, and catalog additions
+
+- Apply the 2026-12-25 GitHub–Zenodo pairs: add MIRAGE and REMAP and SPLICE paper folders and works (#300–#301), advance The Iron Line to v0.2.2, and refresh the public-source snapshot (21/21 checks), 20-section source inventory, paired publication report, and review record.
+- Promote `docxology/MIRAGE` and `ActiveInferenceInstitute/gnn-domain-baseball` into the curated software catalog (196 owned + 99 AII = 295), adding their project pages and inventory entries.
+- Extract full text for the new paper folders and regenerate all derived site, export, and control artifacts.
+
 ## 2026-12-24 — PyDMB catalog promotion and GSC browser handoff
 
 - Promote `ActiveInferenceInstitute/PyDMB` into the curated software catalog (AII contributions 97 → 98; grand total 292 → 293) after explicit principal confirmation.

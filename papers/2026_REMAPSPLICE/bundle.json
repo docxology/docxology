@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-25T04:50:45Z",
+  "links": {
+    "codebase": "https://github.com/docxology/MIRAGE",
+    "full_text": "https://danielarifriedman.com/papers/2026_REMAPSPLICE/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_REMAPSPLICE",
+    "pdf": "https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_REMAPSPLICE/REMAP-SPLICE.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--mirage.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_REMAPSPLICE/images/cover.webp",
+      "papers/2026_REMAPSPLICE/images/highlight-1.webp",
+      "papers/2026_REMAPSPLICE/images/highlight-2.webp",
+      "papers/2026_REMAPSPLICE/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+      "caption": "Cover page",
+      "path": "papers/2026_REMAPSPLICE/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_REMAPSPLICE/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 10 of REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+        "caption": "Page screenshot · page 10",
+        "path": "papers/2026_REMAPSPLICE/images/highlight-2.webp",
+        "source_page": 10
+      },
+      {
+        "alt": "Page 19 of REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+        "caption": "Page screenshot · page 19",
+        "path": "papers/2026_REMAPSPLICE/images/highlight-3.webp",
+        "source_page": 19
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_REMAPSPLICE/images/cover.webp": "Cover page of REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+      "papers/2026_REMAPSPLICE/images/highlight-1.webp": "Page 2 of REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+      "papers/2026_REMAPSPLICE/images/highlight-2.webp": "Page 10 of REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+      "papers/2026_REMAPSPLICE/images/highlight-3.webp": "Page 19 of REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint"
+    },
+    "hashtags": [
+      "#Computational",
+      "#CognitiveMaps",
+      "#PerceptualAliasing",
+      "#CloneStructuredGraphs"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=REMAP%20and%20SPLICE%3A%20Replay%20and%20Intervention%20at%20a%20Shared%20Checkpoint%0A%0AREMAP%20and%20SPLICE%20is%20the%20methods%20companion%20to%20MIRAGE.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026REMAPSPLICEReplayIntervention301.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FMIRAGE",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026REMAPSPLICEReplayIntervention301.html",
+      "x": "https://twitter.com/intent/tweet?text=REMAP%20and%20SPLICE%3A%20Replay%20and%20Intervention%20at%20a%20Shared%20Checkpoint%0A%0AREMAP%20and%20SPLICE%20is%20the%20methods%20companion%20to%20MIRAGE.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026REMAPSPLICEReplayIntervention301.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FMIRAGE"
+    },
+    "platforms": {
+      "bluesky": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint\n\nREMAP and SPLICE is the methods companion to MIRAGE.\n\nhttps://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html\n\nhttps://github.com/docxology/MIRAGE",
+      "linkedin": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint\n\nREMAP and SPLICE is the methods companion to MIRAGE. It specifies how to factor an optimizer step into row-wise movement allocation and within-row probability direction, replay budgets from donor or live trajectories, and branch at a shared checkpoint to exchange state and parameter components in controlled counterfactual experiments. What this release contains REMAP-SPLICE.pdf — the methods companion (Version 1.0.0, 24 December 2026), with cover, graphical abstract, formal definitions, propositions, equations, worked feasibility analysis, synthesis tables and an IEEE-style reference list. MIRAGE-1.0.0-source.zip — the shared Python and C++17 source, intervention modules, protocol definitions, tests, manuscript sources and analysis scripts.\n\nPaper: https://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html\n\nCode: https://github.com/docxology/MIRAGE\n\n#Computational #CognitiveMaps #PerceptualAliasing #CloneStructuredGraphs",
+      "mastodon": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint\n\nREMAP and SPLICE is the methods companion to MIRAGE.\n\nPaper: https://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html\n\nCode: https://github.com/docxology/MIRAGE\n\n#Computational #CognitiveMaps #PerceptualAliasing #CloneStructuredGraphs",
+      "x": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint\n\nREMAP and SPLICE is the methods companion to MIRAGE.\n\nhttps://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html\n\nhttps://github.com/docxology/MIRAGE"
+    },
+    "post": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint\n\nREMAP and SPLICE is the methods companion to MIRAGE. It specifies how to factor an optimizer step into row-wise movement allocation and within-row probability direction, replay budgets from donor or live trajectories, and branch at a shared checkpoint to exchange state and parameter components in controlled counterfactual experiments. What this release contains REMAP-SPLICE.pdf — the methods companion (Version 1.0.0, 24 December 2026), with cover, graphical abstract, formal definitions, propositions, equations, worked feasibility analysis, synthesis tables and an IEEE-style reference list. MIRAGE-1.0.0-source.zip — the shared Python and C++17 source, intervention modules, protocol definitions, tests, manuscript sources and analysis scripts.\n\nPaper: https://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html\n\nCode: https://github.com/docxology/MIRAGE",
+    "short_post": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint\n\nREMAP and SPLICE is the methods companion to MIRAGE.\n\nhttps://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html\n\nhttps://github.com/docxology/MIRAGE",
+    "summary": "REMAP and SPLICE is the methods companion to MIRAGE. It specifies how to factor an optimizer step into row-wise movement allocation and within-row probability direction, replay budgets from donor or live trajectories, and branch at a shared checkpoint to exchange state and parameter components in controlled counterfactual experiments. What this release contains REMAP-SPLICE.pdf — the methods companion (Version 1.0.0, 24 December 2026), with cover, graphical abstract, formal definitions, propositions, equations, worked feasibility analysis, synthesis tables and an IEEE-style reference list. MIRAGE-1.0.0-source.zip — the shared Python and C++17 source, intervention modules, protocol definitions, tests, manuscript sources and analysis scripts."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "cognitive maps",
+      "perceptual aliasing",
+      "clone-structured graphs",
+      "spherical optimization",
+      "mirror descent",
+      "replay interventions",
+      "reproducibility"
+    ],
+    "methods": [],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026REMAPSPLICEReplayIntervention301",
+    "doi": "10.5281/zenodo.25615072",
+    "doi_url": "https://doi.org/10.5281/zenodo.25615072",
+    "domain_name": "Computational",
+    "num": 301,
+    "title": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

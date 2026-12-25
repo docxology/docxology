@@ -1,0 +1,7 @@
+REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint
+
+REMAP and SPLICE is the methods companion to MIRAGE. It specifies how to factor an optimizer step into row-wise movement allocation and within-row probability direction, replay budgets from donor or live trajectories, and branch at a shared checkpoint to exchange state and parameter components in controlled counterfactual experiments. What this release contains REMAP-SPLICE.pdf — the methods companion (Version 1.0.0, 24 December 2026), with cover, graphical abstract, formal definitions, propositions, equations, worked feasibility analysis, synthesis tables and an IEEE-style reference list. MIRAGE-1.0.0-source.zip — the shared Python and C++17 source, intervention modules, protocol definitions, tests, manuscript sources and analysis scripts.
+
+Paper: https://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html
+
+Code: https://github.com/docxology/MIRAGE

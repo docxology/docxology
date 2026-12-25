@@ -14,7 +14,7 @@ keywords: "Daniel Ari Friedman, active inference, SOFTWARE"
 
 *Active Inference frameworks, cryptographic tools, computational biology, and AI infrastructure*
  
- *195 owned repositories · 98 cataloged Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
+ *196 owned repositories · 99 cataloged Active Inference Institute contributions · [validated current totals](../reports/current_counts.md) · [Full generated repository inventory](../repositories.html)*
  
  *[All links](LINKS.md) · [Full profile](PROFILE.md)*
 
@@ -240,6 +240,7 @@ The [PROJECT BOND compendium](https://github.com/docxology/bond) imports manuscr
 | [bond-tomorrow_never_dies](https://github.com/docxology/bond-tomorrow_never_dies) | CARVER — synthetic opinion-dynamics, radar, navigation-error and integrity-monitoring models. | Python | 1 | 2026-12 |
 | [bond-utilities](https://github.com/docxology/bond-utilities) | Shared deterministic codenames, classical-cipher, scheduling, seeded-randomness and provenance primitives. | Python | 1 | 2026-12 |
 | [bond-you_only_live_twice](https://github.com/docxology/bond-you_only_live_twice) | VOLCANO — orbital geometry, synthetic scene analysis, localization and route-planning demonstrations. | Python | 1 | 2026-12 |
+| [MIRAGE](https://github.com/docxology/MIRAGE) | MIRAGE: Map Inference and Recovery in Aliased Graph Environments — open-source benchmark, formal audit, and publications · [📄](../papers/2026_MIRAGE/) · [GitHub release v1.0.0](https://github.com/docxology/MIRAGE/releases/tag/v1.0.0) · [Citation DOI](https://doi.org/10.5281/zenodo.25615069) · [Methods companion](https://doi.org/10.5281/zenodo.25615072) · [📄](../papers/2026_REMAPSPLICE/) | Python | 0 | 2026-12 |
 
 ---
 
@@ -349,6 +350,7 @@ The [PROJECT BOND compendium](https://github.com/docxology/bond) imports manuscr
 | [gnn-router](https://github.com/ActiveInferenceInstitute/gnn-router) | Wire separately authored GNN models, services, and human participants through named input and output ports into a validated topology · [Release v2026.12.12](https://github.com/ActiveInferenceInstitute/gnn-router/releases/tag/v2026.12.12) | Python | 0 | 2026-12 |
 | [gnn-viz](https://github.com/ActiveInferenceInstitute/gnn-viz) | Render GNN routing topologies, coordinator traces, or disclosed belief trajectories as offline HTML, accessible SVG, and CSV reports · [Release v2026.12.12](https://github.com/ActiveInferenceInstitute/gnn-viz/releases/tag/v2026.12.12) | Python | 0 | 2026-12 |
 | [PyDMB](https://github.com/ActiveInferenceInstitute/PyDMB) | Python framework for Dynamic Markov Blankets — understanding complex systems through dynamic information boundaries (MIT) | Python | 0 | 2026-12 |
+| [gnn-domain-baseball](https://github.com/ActiveInferenceInstitute/gnn-domain-baseball) | Active Inference simulation of a baseball game, with separate beliefs for each player, in Generalized Notation Notation (GNN) and RxInfer.jl. | Python | 0 | 2026-12 |
 
 ---
 
@@ -374,9 +376,9 @@ The [PROJECT BOND compendium](https://github.com/docxology/bond) imports manuscr
 
 | Repository group | Repositories |
 |---|---:|
-| **docxology subtotal** | **195** |
-| AII Contributions (non-fork) | 98 |
-| **Grand Total** | **293** |
+| **docxology subtotal** | **196** |
+| AII Contributions (non-fork) | 99 |
+| **Grand Total** | **295** |
 
 > *For current public repository totals including personal forks and AII account-level repositories, see the [generated full inventory](../repositories.html), [data/github-repositories.json](../data/github-repositories.json), or the [current counts report](../reports/current_counts.md). AII catalog count includes source repositories with docxology contributions; GitHub reports the AII account as an **Organization** (observed 2026-10-06). See [BIBLIOGRAPHY.md](BIBLIOGRAPHY.md) for the full publication catalog and [DISCOVERY.md](DISCOVERY.md) for source-discovery queries.*
 

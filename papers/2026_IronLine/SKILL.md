@@ -45,7 +45,7 @@ Verification points for this work:
 - Canonical DOI: 10.5281/zenodo.25069692
 - PDF SHA-256: Not recorded
 - Pairing confidence: strong
-- Last checked: 2026-12-23T22:43:27Z
+- Last checked: 2026-12-25T04:37:07Z
 
 ## Prerequisites
 

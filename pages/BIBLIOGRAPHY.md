@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 **Publications and Research Outputs in Active Inference, Entomology, Cognitive Security, Bayesian Modeling & Computational Neuroscience**
 
-**295 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
+**297 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-856_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6232--9096-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6232-9096)
@@ -34,9 +34,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 🐜 Entomology · 🧠 Active Inference · 🛡️ Cognitive Security · 🎨 Art & Synergetics · 💻 Computational · 🌍 AII Ecosystem · 🎥 Presentations & Media · 🧬 Genetics & Biomedical · 🔍 Other
 
-**268** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **3** Reports
+**270** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **3** Reports
 
-> **295** works in the table below **·** **294** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
+> **297** works in the table below **·** **296** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
 
 ---
 
@@ -341,6 +341,8 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 297 | 2026 | 💻 | Paper | Visual search and scene construction: which glance reveals the structure of a scene? | *Zenodo* | [10.5281/zenodo.25580572](https://doi.org/10.5281/zenodo.25580572) | [📁](../papers/2026_VisualSearchScene/) | Friedman, Daniel Ari |
 | 298 | 2026 | 💻 | Paper | Warehouse fleet coordination: which local signal prevents congestion? | *Zenodo* | [10.5281/zenodo.25580578](https://doi.org/10.5281/zenodo.25580578) | [📁](../papers/2026_WarehouseFleetCoordination/) | Friedman, Daniel Ari |
 | 299 | 2026 | 💻 | Paper | Participatory budgeting: whose priorities remain uncertain after the vote? | *Zenodo* | [10.5281/zenodo.25581001](https://doi.org/10.5281/zenodo.25581001) | [📁](../papers/2026_ParticipatoryBudgeting/) | Friedman, Daniel Ari |
+| 300 | 2026 | 💻 | Paper | MIRAGE: Map Inference and Recovery in Aliased Graph Environments | *Zenodo* | [10.5281/zenodo.25615069](https://doi.org/10.5281/zenodo.25615069) | [📁](../papers/2026_MIRAGE/) | Friedman, Daniel Ari |
+| 301 | 2026 | 💻 | Paper | REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint | *Zenodo* | [10.5281/zenodo.25615072](https://doi.org/10.5281/zenodo.25615072) | [📁](../papers/2026_REMAPSPLICE/) | Friedman, Daniel Ari |
 ---
 
 ## Domain Index

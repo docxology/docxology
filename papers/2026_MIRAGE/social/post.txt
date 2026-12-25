@@ -1,0 +1,7 @@
+MIRAGE: Map Inference and Recovery in Aliased Graph Environments
+
+MIRAGE studies how the parameterization of a transition model changes what an optimizer learns when different places look alike. Starting from an independent audit of the spherical transition coordinates used by Lázaro-Gredilla et al (2026), it combines formal optimization geometry, controlled replay and checkpoint interventions, and a pre-specified 65-world campaign spanning symbolic and visual observation tracks. What this release contains MIRAGE.pdf — the flagship research report (Version 1.0.0, 24 December 2026), with cover, graphical abstract, numbered sections and equations, formal definitions and propositions, and an IEEE-style reference list. MIRAGE-1.0.0-source.zip — complete Python and C++17 source, protocol definitions, tests, manuscript sources, analysis scripts and release metadata.
+
+Paper: https://danielarifriedman.com/works/Friedman2026MIRAGEMapInferenceRecovery300.html
+
+Code: https://github.com/docxology/MIRAGE

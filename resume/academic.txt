@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: academic
-Generated: 2026-12-25T00:58:16Z
+Generated: 2026-12-25T05:02:16Z
 
-Current public metrics: 295 curated works; 293 cataloged software repositories (195 owned + 98 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 207 docxology + 103 AII public repositories (299 primary, 11 forks).
+Current public metrics: 297 curated works; 295 cataloged software repositories (196 owned + 99 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 207 docxology + 103 AII public repositories (299 primary, 11 forks).
 
 SUMMARY
 -------
@@ -137,7 +137,7 @@ AWARDS AND FELLOWSHIPS
   - Drosophila research, $2,500.
   - Sources: UC Davis Undergraduate Research Center: https://urc.ucdavis.edu/puf
 
-WORKS AND PUBLICATIONS (295)
+WORKS AND PUBLICATIONS (297)
 ----------------------------
 [001] 2026 | Paper | A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication | Zenodo | 10.5281/zenodo.16903351
 [002] 2026 | Series | Active Inference Journal — 500+ videos on Active Inference with transcripts | YouTube | https://video.activeinference.institute/
@@ -434,8 +434,10 @@ WORKS AND PUBLICATIONS (295)
 [297] 2026 | Paper | Visual search and scene construction: which glance reveals the structure of a scene? | Zenodo | 10.5281/zenodo.25580572
 [298] 2026 | Paper | Warehouse fleet coordination: which local signal prevents congestion? | Zenodo | 10.5281/zenodo.25580578
 [299] 2026 | Paper | Participatory budgeting: whose priorities remain uncertain after the vote? | Zenodo | 10.5281/zenodo.25581001
+[300] 2026 | Paper | MIRAGE: Map Inference and Recovery in Aliased Graph Environments | Zenodo | 10.5281/zenodo.25615069
+[301] 2026 | Paper | REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint | Zenodo | 10.5281/zenodo.25615072
 
-SOFTWARE (184)
+SOFTWARE (185)
 --------------
 docxology/crescent_city | Python | https://github.com/docxology/crescent_city | Reproducible scholarly history of Crescent City, California — 46 chapters, 25 generated figures, validated bibliography, and a Pandoc/XeLaTeX PDF build. · Citation DOI · Release v1.0.0 | paper: papers/2026_CrescentCity/ | zenodo: https://doi.org/10.5281/zenodo.20286170
 docxology/prior_cognitive_art | Python | https://github.com/docxology/prior_cognitive_art | Prior Cognitive Art — conceptual working manuscript and deterministic figures on why priors exist, Tinbergen's four questions, and the hyperprior regress. · Citation DOI · Release v0.1.0 | paper: papers/2026_PriorCognitiveArt/ | zenodo: https://doi.org/10.5281/zenodo.21316510
@@ -555,6 +557,7 @@ docxology/docxology-art | JavaScript | https://github.com/docxology/docxology-ar
 docxology/copper_line | Python | https://github.com/docxology/copper_line | Declared resource-use intervals, remaining commitments, and bearer attribution without fairness or permission verdicts · Citation DOI · Release v0.3.0 | paper: papers/2026_ReadingDeclaredResource/ | zenodo: https://doi.org/10.5281/zenodo.25069690
 docxology/iron_line | Python | https://github.com/docxology/iron_line | Scenario-bound comparison of recorded recovery exercises with declared targets, retaining contrary and incomplete records · Citation DOI · Release v0.2.1 | paper: papers/2026_IronLine/ | zenodo: https://doi.org/10.5281/zenodo.25069692
 docxology/violet_line_public | Python | https://github.com/docxology/violet_line_public | Reviewer for dated affected-party consent dossiers, retaining statements, refusals, and withdrawals as evidence · Citation DOI · Manuscript version 0.5.0 · Release v0.5.0 | paper: papers/2026_VioletLine/ | zenodo: https://doi.org/10.5281/zenodo.22833487
+docxology/MIRAGE | Python | https://github.com/docxology/MIRAGE | MIRAGE: Map Inference and Recovery in Aliased Graph Environments — open-source benchmark, formal audit, and publications · GitHub release v1.0.0 · Citation DOI · Methods companion | paper: papers/2026_MIRAGE/ | zenodo: https://doi.org/10.5281/zenodo.25615069
 ActiveInferenceInstitute/ActiveInferenceJournal | HTML | https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal | Content hub for the Active Inference Journal — 500+ video transcripts, stream archives, and multimedia publishing infrastructure for the Institute's primary educational output · Software DOI · Site · Software DOI · GitHub release v2.0.0 | zenodo: https://doi.org/10.5281/zenodo.21074926
 ActiveInferenceInstitute/Generalized_Notation_Notation | Python | https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation | GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Archived software version 2026.12.16 · GitHub release v2026.12.16 · Earlier software version 2026.12.12 · GitHub release v2026.12.12 · Earlier software version 6.0.0 · GitHub release v6.0.0 · Earlier software version 5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive | paper: papers/2026_GeneralizedNotationNotationGNN/ | zenodo: https://doi.org/10.5281/zenodo.7803313
 ActiveInferenceInstitute/gnn-research | Python | https://github.com/ActiveInferenceInstitute/gnn-research | Coordinates twenty paired simulation studies and tests whether an audit can detect when two calculations share an input. · Citation DOI · Preprint version DOI · GitHub release v2026.12.23.1 | paper: papers/2026_GNNResearch/ | zenodo: https://doi.org/10.5281/zenodo.25247793

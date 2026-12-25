@@ -207,7 +207,7 @@ Combined bibliography catalog for visual art, William Blake, and Synergetics.
 
 Research templates, markdown containers, discovery engines, reproducible workflows, and software infrastructure.
 
-- Works: 112
+- Works: 114
 - Selected repositories: 17
 - Collaborator context: Active Inference Institute contributors, Open-source repository contributors
 
@@ -231,11 +231,11 @@ Research templates, markdown containers, discovery engines, reproducible workflo
 
 **Recent bibliography additions**
 
+- 2026 — [REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint](https://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html)
+- 2026 — [MIRAGE: Map Inference and Recovery in Aliased Graph Environments](https://danielarifriedman.com/works/Friedman2026MIRAGEMapInferenceRecovery300.html)
 - 2026 — [Participatory budgeting: whose priorities remain uncertain after the vote?](https://danielarifriedman.com/works/Friedman2026ParticipatoryBudgetingWhosePriorities299.html)
 - 2026 — [Warehouse fleet coordination: which local signal prevents congestion?](https://danielarifriedman.com/works/Friedman2026WarehouseFleetCoordinationWhich298.html)
 - 2026 — [Visual search and scene construction: which glance reveals the structure of a scene?](https://danielarifriedman.com/works/Friedman2026VisualSearchSceneConstruction297.html)
-- 2026 — [Tutoring and curriculum design: should a tutor teach, test or wait?](https://danielarifriedman.com/works/Friedman2026TutoringCurriculumDesignShould296.html)
-- 2026 — [Motor learning and tool use: did the tool change, or did the movement drift?](https://danielarifriedman.com/works/Friedman2026MotorLearningToolUse295.html)
 
 **Selected repositories**
 

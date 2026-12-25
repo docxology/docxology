@@ -4050,3 +4050,27 @@ KW  - Computational
 KW  - Paper
 N1  - Catalog row 299; docs: papers/2026_ParticipatoryBudgeting/
 ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - MIRAGE: Map Inference and Recovery in Aliased Graph Environments
+T2  - Zenodo
+DO  - 10.5281/zenodo.25615069
+UR  - https://doi.org/10.5281/zenodo.25615069
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 300; docs: papers/2026_MIRAGE/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint
+T2  - Zenodo
+DO  - 10.5281/zenodo.25615072
+UR  - https://doi.org/10.5281/zenodo.25615072
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 301; docs: papers/2026_REMAPSPLICE/
+ER  -
