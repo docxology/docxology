@@ -2,7 +2,7 @@
 
 > Review-only evidence. This report does not change curated bibliography data, claims, Scholar metrics, or repository classifications.
 
-Source commit: `e1da4cb244dbcc467da46ee78d9f8f8e5bae3fdd`
+Source commit: `bad0e72627c54b33b120da157c4e050405624235`
 
 ## Disposition summary
 
