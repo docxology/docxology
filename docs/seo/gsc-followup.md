@@ -161,6 +161,8 @@ Meaningful count changes often take **1–4 weeks**.
 Record Search Console observations and requests in
 `reports/gsc_observations_<date>.md`. The [November 19 observation](../../reports/gsc_observations_2026-11-19.md)
 records a completed follow-up. Use the dated records to compare future checks.
+The [2026-12-24 browser-agent handoff](gsc-browser-handoff-2026-12-24.md) is
+the current signed-in follow-up brief.
 
 ---
 
