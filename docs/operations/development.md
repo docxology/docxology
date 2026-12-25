@@ -219,7 +219,7 @@ declared projections, inspect the diff, then validate the generated layer:
 uv run python3 code/orchestrators/regenerate_all.py --validate
 uv run python3 -m pytest code/tests -q -m "not browser and not manuscript_render" -n auto --dist loadfile
 uv run --group lint ruff check code
-node --test netlify-stripe-webhook/tests/
+node --test netlify-stripe-webhook/tests/*.test.js
 ```
 
 The final command exercises the repository's only server-side component, the
