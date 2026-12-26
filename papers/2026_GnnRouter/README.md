@@ -1,0 +1,51 @@
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 💻 Routing evidence between Generalized Notation Notation model instances
+
+**Daniel Ari Friedman** (2026) · *Zenodo*
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25644676-blue)](https://doi.org/10.5281/zenodo.25644676)
+
+---
+
+## Abstract
+
+> A message between two probabilistic models can be a valid numeric array while encoding the wrong order of outcomes. We present a deterministic router for separately authored Generalized Notation Notation models and typed participants. A receiving port declares its semantics, transformations and reduction. On a two-sensor fixture, explicit reordering followed by a 3:1 mixture yields a cold-state probability of 0.75. Interpreting the same aligned values as conditionally independent likelihoods under a uniform prior gives 6/7. If the two readings may share noise, any posterior from 2/3 to 1 is compatible with the same numbers. Negative controls reject an unaligned alphabet, repeated Bayesian evidence and an action assigned to another agent. These examples examine the semantics of message exchange and provide an executable account of each reported result.
+>
+> The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-router (https://github.com/ActiveInferenceInstitute/gnn-router). This is a preprint. The computational checks do not constitute independent peer review.
+
+## Keywords
+
+`Generalized Notation Notation` · `active inference` · `reproducibility` · `message routing` · `opinion pooling` · `evidence combination` · `sensor fusion` · `multi-agent systems`
+
+## Methods
+
+_No paper-specific methods have been summarized yet; see the abstract and the full text._
+
+## Key Findings
+
+_No paper-specific findings have been summarized yet; see the abstract and the full text._
+
+## Artifacts
+
+- GitHub repository: [ActiveInferenceInstitute/gnn-router](https://github.com/ActiveInferenceInstitute/gnn-router)
+- GitHub release: [v2026.12.16](https://github.com/ActiveInferenceInstitute/gnn-router/releases/tag/v2026.12.16)
+- DOI: [10.5281/zenodo.25644676](https://doi.org/10.5281/zenodo.25644676)
+- Zenodo record: [https://zenodo.org/records/25644676](https://zenodo.org/records/25644676)
+- PDF: [gnn-router-paper.pdf](gnn-router-paper.pdf)
+- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/25644676)
+
+## Citation
+
+> Daniel Ari Friedman (2026). *Routing evidence between Generalized Notation Notation model instances*. Zenodo. DOI: 10.5281/zenodo.25644676. URL: https://doi.org/10.5281/zenodo.25644676.
+
+## Related
+
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._

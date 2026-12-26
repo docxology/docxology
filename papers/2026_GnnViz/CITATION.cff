@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "Offline visual inspection of GNN routes, deliveries and belief trajectories"
+version: "2026.12.25"
+date-released: 2026-12-25
+doi: 10.5281/zenodo.25644692
+url: "https://doi.org/10.5281/zenodo.25644692"
+repository-code: "https://github.com/ActiveInferenceInstitute/gnn-viz"
+authors:
+  - family-names: "Friedman"
+    given-names: "Daniel Ari"
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25644692"
+    description: "Canonical citation DOI"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.25644692"
+    description: "Canonical citation DOI resolver"
+  - type: url
+    value: "https://github.com/ActiveInferenceInstitute/gnn-viz/releases/tag/v2026.12.16"
+    description: "GitHub release"

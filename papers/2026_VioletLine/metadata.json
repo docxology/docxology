@@ -3,7 +3,7 @@
   "version": "0.5.0",
   "doi": "10.5281/zenodo.22833487",
   "doi_url": "https://doi.org/10.5281/zenodo.22833487",
-  "zenodo_record": "https://zenodo.org/records/25069476",
+  "zenodo_record": "https://zenodo.org/records/22833487",
   "record_id": "25069476",
   "publication_date": "2026-12-10",
   "resource_type": {
@@ -90,12 +90,12 @@
   "related_resources": [
     {
       "type": "repository",
-      "url": "https://github.com/docxology/violet_line_public"
+      "url": "https://github.com/docxology/violet_line"
     }
   ],
-  "github_repo": "docxology/violet_line_public",
+  "github_repo": "docxology/violet_line",
   "source": "zenodo-only",
-  "checked_at": "2026-12-15T13:39:36Z",
+  "checked_at": "2026-12-26T06:33:26Z",
   "methods": [
     {
       "name": "Dated review of a project dossier",
@@ -130,15 +130,13 @@
   },
   "domain": "Active Inference",
   "type": "Paper",
-  "github_release_url": "https://github.com/docxology/violet_line_public/releases/tag/v0.5.0",
+  "github_release_url": "https://github.com/docxology/violet_line/releases/tag/v0.5.0",
   "release_tag": "v0.5.0",
   "release_name": "Violet Line 0.5.0",
-  "pdf_sha256": "e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
+  "pdf_sha256": "",
   "pairing_confidence": "strong",
   "pairing_evidence": [
-    "github_release_mentions_doi",
-    "zenodo_related_identifier_mentions_release",
-    "github_repo_self_linked"
+    "github_release_mentions_doi"
   ],
   "artifact_doi": "10.5281/zenodo.25069476",
   "artifact_doi_url": "https://doi.org/10.5281/zenodo.25069476",

@@ -4,9 +4,65 @@
     <title>Computational Methods &amp; Open Science — RSS</title>
     <link>https://danielarifriedman.com/domain-computational.html</link>
     <description>Research templates, markdown containers, discovery engines, reproducible workflows, and software infrastructure.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <language>en</language>
     <atom:link href="https://danielarifriedman.com/feeds/domain-computational.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
+    <item>
+      <title>A source-bound reference corpus for Generalized Notation Notation models</title>
+      <link>https://doi.org/10.5281/zenodo.25644651</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25644651</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Durable orchestration of routed Generalized Notation Notation agents</title>
+      <link>https://doi.org/10.5281/zenodo.25644665</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25644665</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge</title>
+      <link>https://doi.org/10.5281/zenodo.25644608</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25644608</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Offline visual inspection of GNN routes, deliveries and belief trajectories</title>
+      <link>https://doi.org/10.5281/zenodo.25644692</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25644692</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Routing evidence between Generalized Notation Notation model instances</title>
+      <link>https://doi.org/10.5281/zenodo.25644676</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25644676</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Testing structural fidelity and information loss in Generalized Notation Notation connectors</title>
+      <link>https://doi.org/10.5281/zenodo.25644621</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25644621</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>Verifying native categorical inference across Generalized Notation Notation model boundaries</title>
+      <link>https://doi.org/10.5281/zenodo.25644635</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25644635</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
+    </item>
+    <item>
+      <title>gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models</title>
+      <link>https://doi.org/10.5281/zenodo.25643073</link>
+      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25643073</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
+    </item>
     <item>
       <title>MIRAGE: Map Inference and Recovery in Aliased Graph Environments</title>
       <link>https://doi.org/10.5281/zenodo.25615069</link>
@@ -159,62 +215,6 @@
       <link>https://doi.org/10.5281/zenodo.25580572</link>
       <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25580572</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Warehouse fleet coordination: which local signal prevents congestion?</title>
-      <link>https://doi.org/10.5281/zenodo.25580578</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25580578</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Weather and adaptive observation: where would one more measurement help most?</title>
-      <link>https://doi.org/10.5281/zenodo.25579884</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25579884</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Inference Cooperative and OpenRouter: Price and Performance Analysis of the Same Open-Weight Models on Green, Enclave, and Marketplace Routes</title>
-      <link>https://doi.org/10.5281/zenodo.25219739</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25219739</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Report — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>FourCast — What a cut can tell us about a live stream</title>
-      <link>https://doi.org/10.5281/zenodo.25259002</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25259002</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo (working paper) — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Lean Scripture: A Five-Layer, Axiom-Audited Lean 4 Formalization of Scriptural and Philosophical-Logical Traditions</title>
-      <link>https://doi.org/10.5281/zenodo.25168404</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25168404</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Active Computeference: Bayesian Generative Models of the Computer Stack</title>
-      <link>https://doi.org/10.5281/zenodo.25071358</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25071358</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo (preprint) — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>Reading Declared Resource Use and Commitments with Copper Line</title>
-      <link>https://doi.org/10.5281/zenodo.25069690</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25069690</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper — Zenodo — Friedman, Daniel Ari</description>
-    </item>
-    <item>
-      <title>The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets</title>
-      <link>https://doi.org/10.5281/zenodo.25069692</link>
-      <guid isPermaLink="true">https://doi.org/10.5281/zenodo.25069692</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper — Zenodo — Friedman, Daniel Ari</description>
     </item>
   </channel>

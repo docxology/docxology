@@ -33,13 +33,13 @@ _Methods and findings are summarized from the full text; each item is backed by 
 
 ## Artifacts
 
-- GitHub repository: [docxology/violet_line_public](https://github.com/docxology/violet_line_public)
-- GitHub release: [v0.5.0](https://github.com/docxology/violet_line_public/releases/tag/v0.5.0)
+- GitHub repository: [docxology/violet_line](https://github.com/docxology/violet_line)
+- GitHub release: [v0.5.0](https://github.com/docxology/violet_line/releases/tag/v0.5.0)
 - DOI: [10.5281/zenodo.22833487](https://doi.org/10.5281/zenodo.22833487)
 - Artifact DOI: [10.5281/zenodo.25069476](https://doi.org/10.5281/zenodo.25069476)
-- Zenodo record: [https://zenodo.org/records/25069476](https://zenodo.org/records/25069476)
+- Zenodo record: [https://zenodo.org/records/22833487](https://zenodo.org/records/22833487)
 - PDF: [violet_line_combined.pdf](https://docxology.github.io/media/papers/2026_VioletLine/violet_line_combined.pdf)
-- PDF SHA-256: e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7
+- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/22833487)
 
 ## Citation
 

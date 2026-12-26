@@ -5,11 +5,11 @@
     {
       "id": "public-source-observation:GitHub repo ActiveInferenceInstitute/ActiveBlockference",
       "label": "GitHub repo ActiveInferenceInstitute/ActiveBlockference",
-      "previous_sha256": "e956dda159df91aa38f6e67c1cfcc020ffa39be459a78c26d9758cc9a43d9efe",
-      "current_sha256": "555963aa965421a4a73d75cfa2a8369ba87e5633ebd09fcb31e3b417d1886b9a",
+      "previous_sha256": "555963aa965421a4a73d75cfa2a8369ba87e5633ebd09fcb31e3b417d1886b9a",
+      "current_sha256": "d1fb4e3dfe8fae74f86fb4e65fdad2bf3cad0a009b4db84b2f4d67839f9f9fd6",
       "decision": "acknowledged",
       "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
-      "decided_at": "2026-12-25T05:15:00+00:00",
+      "decided_at": "2026-12-26T05:00:00+00:00",
       "rationale": "Fresh primary API facts differ only in repository activity timestamps or star telemetry. Public identity, repository URL and language remain unchanged; no curated claim change is required.",
       "curated_targets": [
         "reports/public_source_drift_review_2026-11-17.md",
@@ -19,12 +19,12 @@
     {
       "id": "public-source-observation:GitHub repo ActiveInferenceInstitute/ActiveInferAnts",
       "label": "GitHub repo ActiveInferenceInstitute/ActiveInferAnts",
-      "previous_sha256": "8714954f55b466a8c81221d8cb51b7d6ce8d86ae6a179edb8f44393a454a2689",
-      "current_sha256": "6f0827778e64c8bbae8a320a24a84ab98870715fce364b37c7a30941434f2fb5",
+      "previous_sha256": "6f0827778e64c8bbae8a320a24a84ab98870715fce364b37c7a30941434f2fb5",
+      "current_sha256": "3346cd274d8e032e476041f345a658c1866e18c58cafec8d93cdda248cfeac33",
       "decision": "acknowledged",
-      "decided_by": "Docxology Maintainer, owner-authorized public-source review",
-      "decided_at": "2026-11-17T00:39:18.811693+00:00",
-      "rationale": "Fresh primary API facts differ only in repository/account activity timestamps or star telemetry. Public identity, account type where present, repository URL and language remain unchanged. This acknowledgement establishes no new publication, software edition or biographical claim.",
+      "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
+      "decided_at": "2026-12-26T05:00:00+00:00",
+      "rationale": "Fresh primary API facts differ only in repository activity timestamps or star telemetry. Public identity, repository URL and language remain unchanged; no curated claim change is required.",
       "curated_targets": [
         "reports/public_source_drift_review_2026-11-17.md",
         "data/github-repositories.json"
@@ -33,12 +33,12 @@
     {
       "id": "public-source-observation:GitHub repo ActiveInferenceInstitute/ActiveInferenceJournal",
       "label": "GitHub repo ActiveInferenceInstitute/ActiveInferenceJournal",
-      "previous_sha256": "88f2efb04fe917cf7e66e01ea62006b4630441a0a3886869b787570284e3e760",
-      "current_sha256": "6a6a661f2fe2d6cf4ee66816f840c3b58725e1b426d24ec390d6e42e80cfa1da",
+      "previous_sha256": "6a6a661f2fe2d6cf4ee66816f840c3b58725e1b426d24ec390d6e42e80cfa1da",
+      "current_sha256": "98f1c7ef38f9d83fb7a1046724bf228e0cc2bc8744a688eaa39dbb8376760a5b",
       "decision": "acknowledged",
-      "decided_by": "Codex public-source curation (owner-authorized)",
-      "decided_at": "2026-12-15T22:26:25.353707+00:00",
-      "rationale": "The public journal repository gained one star. The HTML language and repository identity agree with the inventory. A star count measures activity at the observation date.",
+      "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
+      "decided_at": "2026-12-26T05:00:00+00:00",
+      "rationale": "Fresh primary API facts differ only in repository activity timestamps or star telemetry. Public identity, repository URL and language remain unchanged; no curated claim change is required.",
       "curated_targets": [
         "data/github-repositories.json",
         "pages/SOFTWARE.md"
@@ -47,11 +47,11 @@
     {
       "id": "public-source-observation:GitHub repo ActiveInferenceInstitute/CEREBRUM",
       "label": "GitHub repo ActiveInferenceInstitute/CEREBRUM",
-      "previous_sha256": "4126e4d27ac3e70eb9fcacb9d96f9fe728b02051656df99c3c4d183b5e593315",
-      "current_sha256": "2b7f18e1a9d44a9a98f951088a6babeaa3b33b292a93c63dce5137124637c3e9",
+      "previous_sha256": "2b7f18e1a9d44a9a98f951088a6babeaa3b33b292a93c63dce5137124637c3e9",
+      "current_sha256": "38d85cbd53043fc4b3dc962d05dfcd884013957f494ef94ee01c3cdcbd7cd1a8",
       "decision": "acknowledged",
       "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
-      "decided_at": "2026-12-25T05:15:00+00:00",
+      "decided_at": "2026-12-26T05:00:00+00:00",
       "rationale": "Fresh primary API facts differ only in repository activity timestamps or star telemetry. Public identity, repository URL and language remain unchanged; no curated claim change is required.",
       "curated_targets": [
         "data/github-repositories.json",
@@ -62,11 +62,11 @@
     {
       "id": "public-source-observation:GitHub repo ActiveInferenceInstitute/Journal-Utilities",
       "label": "GitHub repo ActiveInferenceInstitute/Journal-Utilities",
-      "previous_sha256": "afa76ecd66cd49e31edcff948e64b42508ee0b280b217c739ddb2c33fe73636b",
-      "current_sha256": "93669f92046d8d4cdd56425c28d674f73980b0124456001ae6d40a0a3b1c6178",
+      "previous_sha256": "93669f92046d8d4cdd56425c28d674f73980b0124456001ae6d40a0a3b1c6178",
+      "current_sha256": "34bc64dbaa407dfad43b9b7ebd27b3fdc79bb722e0154b0640f1610ae4d54d45",
       "decision": "acknowledged",
       "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
-      "decided_at": "2026-12-25T05:15:00+00:00",
+      "decided_at": "2026-12-26T05:00:00+00:00",
       "rationale": "Fresh primary API facts differ only in repository activity timestamps or star telemetry. Public identity, repository URL and language remain unchanged; no curated claim change is required.",
       "curated_targets": [
         "reports/public_source_drift_review_2026-11-17.md",
@@ -112,12 +112,12 @@
     {
       "id": "public-source-observation:GitHub repo ActiveInferenceInstitute/cognitive",
       "label": "GitHub repo ActiveInferenceInstitute/cognitive",
-      "previous_sha256": "b70c9e959951339496cb61b6f25f30af0c8e2de745e1d0401f38c2ea45affbf2",
-      "current_sha256": "6c0378bb8ec15df751bb54f4f5935a425515f4a4ce8d12486a7c85b0d0ca1968",
+      "previous_sha256": "6c0378bb8ec15df751bb54f4f5935a425515f4a4ce8d12486a7c85b0d0ca1968",
+      "current_sha256": "c8c378241c84411e48a3feb23cc81cee41effa4e73d146df8b5f601044ae0621",
       "decision": "acknowledged",
-      "decided_by": "Docxology Maintainer, owner-authorized public-source review",
-      "decided_at": "2026-11-17T00:39:18.811709+00:00",
-      "rationale": "Fresh primary API facts differ only in repository/account activity timestamps or star telemetry. Public identity, account type where present, repository URL and language remain unchanged. This acknowledgement establishes no new publication, software edition or biographical claim.",
+      "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
+      "decided_at": "2026-12-26T05:00:00+00:00",
+      "rationale": "Fresh primary API facts differ only in repository activity timestamps or star telemetry. Public identity, repository URL and language remain unchanged; no curated claim change is required.",
       "curated_targets": [
         "reports/public_source_drift_review_2026-11-17.md",
         "data/github-repositories.json"
@@ -126,11 +126,11 @@
     {
       "id": "public-source-observation:GitHub repo ActiveInferenceInstitute/fep_lean",
       "label": "GitHub repo ActiveInferenceInstitute/fep_lean",
-      "previous_sha256": "0c6d4e6b012970a069a53ebe7c69fece62ffbc7eabaae229be256c1928c03f3e",
-      "current_sha256": "ae1178280803888d264f6172e66a40c7689f64e7fa2494fc6e47dbf44fd99160",
+      "previous_sha256": "ae1178280803888d264f6172e66a40c7689f64e7fa2494fc6e47dbf44fd99160",
+      "current_sha256": "97ec7bcc96c27740d765edc59252d51b0f9a37892e023faf07006ad4a726ac58",
       "decision": "acknowledged",
       "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
-      "decided_at": "2026-12-25T05:15:00+00:00",
+      "decided_at": "2026-12-26T05:00:00+00:00",
       "rationale": "Fresh primary API facts differ only in repository activity timestamps or star telemetry. Public identity, repository URL and language remain unchanged; no curated claim change is required.",
       "curated_targets": [
         "reports/public_source_drift_review_2026-11-17.md",
@@ -140,12 +140,12 @@
     {
       "id": "public-source-observation:GitHub user docxology",
       "label": "GitHub user docxology",
-      "previous_sha256": "5caa2675d7cb33c96df69339b667e42cc126c0854df61103e02a50bc18402c2c",
-      "current_sha256": "dd14cc1a35740c5212c052fbf95e4bedbf7b741fb3e2589f246c9957804b7907",
+      "previous_sha256": "dd14cc1a35740c5212c052fbf95e4bedbf7b741fb3e2589f246c9957804b7907",
+      "current_sha256": "2108896d05dbc9c445ce3f732912826ae869f5f79afc333c270658adc6093018",
       "decision": "acknowledged",
       "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
-      "decided_at": "2026-12-25T05:15:00+00:00",
-      "rationale": "The public repository count rose from 206 to 207 with the new reviewed MIRAGE repository added to the curated catalog. Public account identity is unchanged and the claim text is refreshed to 207.",
+      "decided_at": "2026-12-26T05:00:00+00:00",
+      "rationale": "The public repository count rose from 207 to 212 with the reviewed gnn wave publication repository and newly public docxology repositories. Public account identity and user type are unchanged; the claim text is refreshed to 212.",
       "curated_targets": [
         "data/github-repositories.json",
         "data/repository-exclusions.json",
@@ -172,12 +172,12 @@
     {
       "id": "public-source-observation:GitHub user ActiveInferenceInstitute",
       "label": "GitHub user ActiveInferenceInstitute",
-      "previous_sha256": "7dc0723bf9821f975c85bf0dbbd8bd998868d79d6f97327a1f6b246148f61d2a",
-      "current_sha256": "c0c75b3ed3e5fae8e952b61fcdabc3688cd6548472d04f20bfdb32fe3be5569f",
+      "previous_sha256": "c0c75b3ed3e5fae8e952b61fcdabc3688cd6548472d04f20bfdb32fe3be5569f",
+      "current_sha256": "c4890bc970f2bacdde332c7ac605ca28bf25c5323225b639a15dd3bda6c03b04",
       "decision": "acknowledged",
       "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
-      "decided_at": "2026-12-25T05:15:00+00:00",
-      "rationale": "The public repository count rose from 101 to 103 with PyDMB and gnn-domain-baseball added to the curated software catalog. Public account identity and organization type are unchanged; the claim text is refreshed to 103.",
+      "decided_at": "2026-12-26T05:00:00+00:00",
+      "rationale": "The public repository count rose from 103 to 104 with the reviewed gnn-a16z-2027 repository added to the bibliography and curated software catalog. Public account identity and organization type are unchanged; the claim text is refreshed to 104.",
       "curated_targets": [
         "data/github-repositories.json",
         "pages/SOFTWARE.md",
@@ -188,12 +188,12 @@
     {
       "id": "public-source-observation:Zenodo ORCID-linked records",
       "label": "Zenodo ORCID-linked records",
-      "previous_sha256": "2ee331b077da08fb8d5751d5dfaa5434bb5bdcd5ff8730dc16787bdfce371907",
-      "current_sha256": "ecad3d1a70d02e1b3356b66a06994e38f913546d13d36b8176440fcaa227522c",
+      "previous_sha256": "ecad3d1a70d02e1b3356b66a06994e38f913546d13d36b8176440fcaa227522c",
+      "current_sha256": "452c09a75ee0d537522c8433dfa0c43890b8f3c008a79b52b7b80b385b54ffc8",
       "decision": "acknowledged",
       "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
-      "decided_at": "2026-12-25T05:15:00+00:00",
-      "rationale": "The Zenodo ORCID-linked search total rose to 272 and its first record reflects the new fep_formal release. New and updated GNN/MIRAGE records are tracked in the bibliography or software catalog; this acknowledgement establishes no biographical claim.",
+      "decided_at": "2026-12-26T05:00:00+00:00",
+      "rationale": "The Zenodo ORCID-linked search total rose to 280 and its first record is the new gnn-a16z-2027 release (version DOI 10.5281/zenodo.25646329). All eight works from the 2026-12-25 GNN wave are represented in the bibliography or software catalog; this acknowledgement establishes no biographical claim.",
       "curated_targets": [
         "pages/BIBLIOGRAPHY.md",
         "pages/SOFTWARE.md",
@@ -204,12 +204,12 @@
     {
       "id": "public-source-observation:Zenodo exact-name creator records",
       "label": "Zenodo exact-name creator records",
-      "previous_sha256": "717b314c059956081ca183b4b0a6523120e2fe8d863b7e52c3a24f7b9b20b35b",
-      "current_sha256": "62e3c634416226b05a8e59ec80ca946ef6c5525609475da7a66d8337083c3d22",
+      "previous_sha256": "62e3c634416226b05a8e59ec80ca946ef6c5525609475da7a66d8337083c3d22",
+      "current_sha256": "29e420f252035def419789fc9567bb00e5eb516d738f0322fc89110079b711a7",
       "decision": "acknowledged",
       "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
-      "decided_at": "2026-12-25T05:15:00+00:00",
-      "rationale": "The exact-name creator search total rose to 182 and its first record is the new fep_formal release. New publications are represented by reviewed intake or paired-publication records; search totals do not count distinct works.",
+      "decided_at": "2026-12-26T05:00:00+00:00",
+      "rationale": "The exact-name creator search total rose to 190 and its first record is the new gnn-a16z-2027 release. All eight works from the 2026-12-25 GNN wave are represented by reviewed intake or paired-publication records; search totals do not count distinct works.",
       "curated_targets": [
         "pages/BIBLIOGRAPHY.md",
         "pages/SOFTWARE.md",

@@ -1,0 +1,7 @@
+Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge
+
+A generative model in Active Inference is usually given as a handful of probability tensors. This paper presents such a model as a model of a formal theory, in the sense of categorical logic. The approach follows Pugh, Grundy, Cirstea and Harris, who present a neural network architecture as a coherent category whose set-valued models are the networks of that architecture. Here the same method is applied to discrete generative models written in Generalized Notation Notation (GNN).
+
+Paper: https://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-categorical

@@ -6,4 +6,4 @@ Implication: Removing party B’s statement leaves a gap in the declared roster 
 
 Paper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html
 
-Code: https://github.com/docxology/violet_line_public
+Code: https://github.com/docxology/violet_line

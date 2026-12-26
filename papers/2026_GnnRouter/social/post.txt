@@ -1,0 +1,7 @@
+Routing evidence between Generalized Notation Notation model instances
+
+A message between two probabilistic models can be a valid numeric array while encoding the wrong order of outcomes. We present a deterministic router for separately authored Generalized Notation Notation models and typed participants. A receiving port declares its semantics, transformations and reduction. On a two-sensor fixture, explicit reordering followed by a 3:1 mixture yields a cold-state probability of 0.75.
+
+Paper: https://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-router

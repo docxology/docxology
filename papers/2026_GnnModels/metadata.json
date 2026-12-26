@@ -1,0 +1,62 @@
+{
+  "title": "A source-bound reference corpus for Generalized Notation Notation models",
+  "version": "2026.12.25",
+  "doi": "10.5281/zenodo.25644651",
+  "doi_url": "https://doi.org/10.5281/zenodo.25644651",
+  "zenodo_record": "https://zenodo.org/records/25644651",
+  "record_id": "25644652",
+  "publication_date": "2026-12-25",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "<p>Can a downstream tool select a model by name and independently check what its results mean? A filename alone cannot distinguish a changed example from a changed reader, or a numerical reference from a structural example. We present a small reference corpus for Generalized Notation Notation (GNN) that binds unchanged source bytes, a machine-readable model record, and an explicit expectation to a versioned identifier. At one pinned source revision, we selected 3 of 40 candidate files. Two cases exercise exact single-observation inference and one tests preservation of a factorized representation. All 3 prespecified negative controls returned explicit refusals. The released artifacts permit an offline check and a separate reproduction from the public reader. The evidence qualifies these cases for interoperability studies and identifies the model classes that still lack reference experiments.</p><p>In a separate controlled model we varied the prior and derived the probability at which two actions exchange the order of their final posteriors. The crossing occurs at 1/15 for all three second readings. Before that reading, neutral preferences at the reference prior favor action one. We derive the smallest common preference change that can remove this advantage. The minimum logit range is about 0.115901. At the crossing prior, every common preference preserves equality.</p><p>We also compare two ways to encounter the same action. At a prior of 1/17, observing a state-dependent choice reverses the ordering obtained by setting each action externally. The example gives exact probabilities and retains support for both choices in each state.</p><p>The software, the evidence files and the sources of this paper are in the repository <a href=\"https://github.com/ActiveInferenceInstitute/gnn-models\">ActiveInferenceInstitute/gnn-models</a>. This is a preprint. The computational checks do not constitute independent peer review.</p>",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "reference models",
+    "Bayesian inference",
+    "expected free energy",
+    "causal inference",
+    "test cases"
+  ],
+  "files": [
+    {
+      "name": "gnn-models-paper.pdf",
+      "size_bytes": 2075507,
+      "checksum": "md5:7055ff5d802384de8b6e078fbabba1b5",
+      "download_url": "https://zenodo.org/api/records/25644652/files/gnn-models-paper.pdf/content"
+    },
+    {
+      "name": "gnn-models-paper.html",
+      "size_bytes": 149494,
+      "checksum": "md5:68d86b13aa90e7dd084778d131211007",
+      "download_url": "https://zenodo.org/api/records/25644652/files/gnn-models-paper.html/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-models"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-models",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-models/releases/tag/v2026.12.16",
+  "release_tag": "v2026.12.16",
+  "release_name": "gnn-models v2026.12.16",
+  "pdf_sha256": "",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-26T04:19:41Z"
+}

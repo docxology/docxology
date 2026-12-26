@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models"
+version: "5.0.0"
+date-released: 2026-12-25
+doi: 10.5281/zenodo.25643073
+url: "https://doi.org/10.5281/zenodo.25643073"
+repository-code: "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027"
+authors:
+  - family-names: "Friedman"
+    given-names: "Daniel Ari"
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25643073"
+    description: "Canonical citation DOI"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.25643073"
+    description: "Canonical citation DOI resolver"
+  - type: url
+    value: "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027/releases/tag/v3.2.0"
+    description: "GitHub release"
+  - type: url
+    value: "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027/releases/tag/v4.0.0"
+    description: "GitHub release"
+  - type: url
+    value: "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027/releases/tag/v5.0.0"
+    description: "GitHub release"

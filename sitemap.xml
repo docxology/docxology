@@ -35,7 +35,7 @@
   <url><loc>https://danielarifriedman.com/search.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/catalog.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/exports.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://danielarifriedman.com/updates.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://danielarifriedman.com/updates.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://danielarifriedman.com/discovery.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/questions.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://danielarifriedman.com/blake-pathway.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -101,6 +101,7 @@
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gen25.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--generalized_notation_notation.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--geo_infer.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-a16z-2027.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-benchmarks.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-categorical.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/activeinferenceinstitute--gnn-connector.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
@@ -350,7 +351,7 @@
   <url><loc>https://danielarifriedman.com/software/docxology--timeline_generator.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--transformer.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--ultralink-docx.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
-  <url><loc>https://danielarifriedman.com/software/docxology--violet_line_public.html</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/software/docxology--violet_line.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--white_line.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--wislim-audit.html</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/software/docxology--witness_register.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.45</priority></url>
@@ -541,6 +542,7 @@
   <url><loc>https://danielarifriedman.com/works/Friedman2026DomainLanguageSpecifyingControlled182.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026DoorsPerceptionAreThreshold007.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026DuckRabbitTypedMultimodalIllusion197.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026DynamicAttentionalAgentsFocused111.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026ENTOENcryptedTypedOmnitrack167.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026EditorialQualityAtScale122.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
@@ -572,6 +574,8 @@
   <url><loc>https://danielarifriedman.com/works/Friedman2026GNNLifeGeneralizedNotation278.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026GNNResearch266.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026GeneralizedNotationNotationGNN168.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026GoldenCompassLunarFlux004.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026GoldenLineTowardWhat204.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026GreenLineCapacityUnder220.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
@@ -598,6 +602,7 @@
   <url><loc>https://danielarifriedman.com/works/Friedman2026OPHFEPSynergeticsExecutable238.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026ObserversWhoReadTheir230.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026OpenSourceMaintenanceNetworks289.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026PROJECTBONDSpecialAgent208.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026ParticipatoryBudgetingWhosePriorities299.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
@@ -624,12 +629,14 @@
   <url><loc>https://danielarifriedman.com/works/Friedman2026ReproducibleMultiPhaseLiterature261.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026SelfImprovementAgentHarness127.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026ShapeBetweenFullPage184.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026SilverLineMemorySuccession223.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026SkillarumConditionallyReproducibleWebsite216.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026SortitionUpstreamNTQR180.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026StepByStepActiveInference243.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026SynthOBSFractiSynthGoldenRatio198.html</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
@@ -640,10 +647,12 @@
   <url><loc>https://danielarifriedman.com/works/Friedman2026TemplateMadlibDeterministicToken172.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026TemplatePitchDeckReproducible186.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026TemplateTextbook154.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026ThanksNothingGratitudeModel229.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026TriplicateDataDrivenLarge153.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026TutoringCurriculumDesignShould296.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
+  <url><loc>https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html</loc><lastmod>2026-12-26</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026VisualSearchSceneConstruction297.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>
   <url><loc>https://danielarifriedman.com/works/Friedman2026WarehouseFleetCoordinationWhich298.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.45</priority></url>

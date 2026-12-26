@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-26 — GNN 2026.12.25 publication wave
+
+- Add eight new publications from the 2026-12-25 GNN wave: gnn-a16z-2027 (#302) plus companion papers for gnn-categorical (#303), gnn-connector (#304), gnn-execute (#305), gnn-models (#306), gnn-orchestrate (#307), gnn-router (#308), and gnn-viz (#309).
+- Promote ActiveInferenceInstitute/gnn-a16z-2027 into the curated software catalog (AII 100 / total 296), link the seven GNN companion works from their existing software rows, and refresh the 2026-12-26 public-source snapshot, inventory, pairing report, and forward publication metadata.
+
 ## [Unreleased]
 
 

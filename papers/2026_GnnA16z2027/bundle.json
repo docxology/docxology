@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-26T06:16:32Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
+    "full_text": "https://danielarifriedman.com/papers/2026_GnnA16z2027/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnA16z2027",
+    "pdf": "https://danielarifriedman.com/papers/2026_GnnA16z2027/gnn-a16z-2027-v5.0.0.pdf",
+    "pdf_source": "local",
+    "software_page": "software/activeinferenceinstitute--gnn-a16z-2027.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GnnA16z2027/images/cover.webp",
+      "papers/2026_GnnA16z2027/images/highlight-1.webp",
+      "papers/2026_GnnA16z2027/images/highlight-2.webp",
+      "papers/2026_GnnA16z2027/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+      "caption": "Cover page",
+      "path": "papers/2026_GnnA16z2027/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_GnnA16z2027/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 191 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+        "caption": "Page screenshot · page 191",
+        "path": "papers/2026_GnnA16z2027/images/highlight-2.webp",
+        "source_page": 191
+      },
+      {
+        "alt": "Page 381 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+        "caption": "Page screenshot · page 381",
+        "path": "papers/2026_GnnA16z2027/images/highlight-3.webp",
+        "source_page": 381
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GnnA16z2027/images/cover.webp": "Cover page of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+      "papers/2026_GnnA16z2027/images/highlight-1.webp": "Page 2 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+      "papers/2026_GnnA16z2027/images/highlight-2.webp": "Page 191 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+      "papers/2026_GnnA16z2027/images/highlight-3.webp": "Page 381 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models"
+    },
+    "hashtags": [
+      "#Computational",
+      "#GeneralizedNotationNotation",
+      "#GNN",
+      "#ActiveInference"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=gnn-a16z-2027%3A%20Forty-Six%20Big%20Ideas%202027%20as%20Standalone%20and%20Interoperable%20Generalized%20Notation%20Notation%20Models%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GnnA16z2027Forty302.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-a16z-2027",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GnnA16z2027Forty302.html",
+      "x": "https://twitter.com/intent/tweet?text=gnn-a16z-2027%3A%20Forty-Six%20Big%20Ideas%202027%20as%20Standalone%20and%20Interoperable%20Generalized%20Notation%20Notation%20Models%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GnnA16z2027Forty302.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-a16z-2027"
+    },
+    "platforms": {
+      "bluesky": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\nhttps://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
+      "linkedin": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\ngnn-a16z-2027 (version 5.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 5.0.0 adds a schema-required structured scholarship block to every section—source grounding, modeling choices, parameter rationale, empirical anchors, rival explanations, policy reading, and revision conditions—sharpens situation-specific observation confusions, action-conditioned mechanisms, preferences, priors, and habits, and regenerates all evidence, analyses, figures, graphical abstracts, catalog cards, and manuscript outputs. What is included.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-a16z-2027\n\n#Computational #GeneralizedNotationNotation #GNN #ActiveInference",
+      "mastodon": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\nhttps://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-a16z-2027\n\n#Computational #GeneralizedNotationNotation #GNN #ActiveInference",
+      "x": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\nhttps://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-a16z-2027"
+    },
+    "post": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\ngnn-a16z-2027 (version 5.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 5.0.0 adds a schema-required structured scholarship block to every section—source grounding, modeling choices, parameter rationale, empirical anchors, rival explanations, policy reading, and revision conditions—sharpens situation-specific observation confusions, action-conditioned mechanisms, preferences, priors, and habits, and regenerates all evidence, analyses, figures, graphical abstracts, catalog cards, and manuscript outputs. What is included.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
+    "short_post": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\nhttps://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
+    "summary": "gnn-a16z-2027 (version 5.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 5.0.0 adds a schema-required structured scholarship block to every section—source grounding, modeling choices, parameter rationale, empirical anchors, rival explanations, policy reading, and revision conditions—sharpens situation-specific observation confusions, action-conditioned mechanisms, preferences, priors, and habits, and regenerates all evidence, analyses, figures, graphical abstracts, catalog cards, and manuscript outputs. What is included."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "Generalized Notation Notation",
+      "GNN",
+      "Active Inference",
+      "POMDP",
+      "a16z Big Ideas 2027",
+      "reproducible research",
+      "model cards",
+      "interoperability",
+      "formal methods",
+      "worked examples"
+    ],
+    "methods": [],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026GnnA16z2027Forty302",
+    "doi": "10.5281/zenodo.25643073",
+    "doi_url": "https://doi.org/10.5281/zenodo.25643073",
+    "domain_name": "Computational",
+    "num": 302,
+    "title": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}
