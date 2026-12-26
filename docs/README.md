@@ -25,6 +25,7 @@ generated-layer rebuild ordering, canonical/reports). This README is the human m
 | Area | Document | What it's for |
 |------|----------|---------------|
 | **Architecture** | [`AGENTS.md`](AGENTS.md) | Repo structure: bibliography vs paper folders, generated discovery-layer rebuild ordering, volatile-count policy |
+| **Development** | [`api/README.md`](api/README.md) · [`api/index.md`](api/index.md) | Generation/verification API reference and module entry-point index |
 | **Development** | [`operations/development.md`](operations/development.md) | Source authority, thin command/shared-module boundaries, configuration ownership, and local/hosted/live evidence |
 | **Operations** | [`operations/agent-interface.md`](operations/agent-interface.md) | Offline versioned JSON inspection of checkout prerequisites and authoritative generation commands |
 | **Operations** | [`operations/regeneration.md`](operations/regeneration.md) | Declared local writers/checks, ordered passes, source fingerprints, interruption behavior, and release boundaries |

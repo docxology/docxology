@@ -3513,8 +3513,8 @@ Citations resolve against references.bib: a single source [Smith, 2020], multipl
 10. Media and data
 Embedded raster image (any PNG/JPG works the same way as a figure):
 Audio and video embed in HTML targets (PDF shows the caption + link). Syntax:
-![Caption for an audio clip.](../assets/media/clip.mp3)
-![Caption for a video.](../assets/media/demo.mp4){width=70%}
+Caption for an audio clip. (placeholder path: `../assets/media/clip.mp3`)
+Caption for a video. (placeholder path: `../assets/media/demo.mp4`, width=70%)
 A downloadable data file lives at assets/data/sample_dataset.csv; its contents as a table:
 
 ![page90_img1.png](images/page90_img1.png)

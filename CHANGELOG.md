@@ -7,6 +7,15 @@
 
 ## [Unreleased]
 
+### Added
+
+- `docs/api/README.md` and `docs/api/index.md` documenting the generation, verification, shared-module and test entry points, linked from `docs/README.md`.
+- `docs/releases/README.md` version-scheme note explaining the shared `YYYY.MM.DD.N` edition version and the historical `0.5.6` compliance snapshot.
+
+### Fixed
+
+- Aligned `CITATION.cff` license with the repository `LICENSE` (`CC-BY-NC-4.0`); added `license`/`license-files` and `[project.urls]` to `pyproject.toml`.
+
 
 ## [2026.12.09.6] - 2026-12-26
 

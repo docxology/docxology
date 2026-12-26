@@ -393,6 +393,14 @@ def strip_fenced_code_blocks(text: str) -> str:
     return re.sub(r"(?ms)^(```|~~~)[^\n]*\n.*?^\1[ \t]*$", "", text)
 
 
+# Extracted full_text.md math notation can look like ``[x](...)`` (for example
+# intervals ``[0, 1](...)`` or matrix terms ``K[T](j | i)``). Only path-like
+# targets are considered local links in those extracted texts; whitespace,
+# Unicode math symbols and bracket-heavy prose targets are mathematical prose,
+# not file paths.
+_PATH_LIKE_LOCAL_TARGET = re.compile(r"^(?=.*[./])[A-Za-z0-9._~/@+=&,;!$%#?()-]+$")
+
+
 def iter_local_links(
     text: str, *, generated_images: frozenset[str] = frozenset()
 ) -> list[str]:
@@ -499,8 +507,10 @@ def validate_local_links() -> None:
     for path in files:
         if not is_validation_source_path(path.relative_to(REPO_ROOT)):
             continue
-        # Extracted texts can contain TeX or references to files in the original source.
-        if path.name == "full_text.md" or _is_bound_historical_extraction(path):
+        # Historical extractions are bound snapshots; current paper full_text.md
+        # files are checked for local links, with explicit code placeholders
+        # ({...}, <...>, ${...}) ignored below.
+        if _is_bound_historical_extraction(path):
             continue
         text = path.read_text(encoding="utf-8", errors="ignore")
         for raw in iter_local_links(
@@ -516,7 +526,12 @@ def validate_local_links() -> None:
                 ("#", "http://", "https://", "mailto:", "tel:", "javascript:", "data:")
             ):
                 continue
-            if "${" in link or "{" in link:
+            if "${" in link or "{" in link or ("<" in link and ">" in link):
+                continue
+            if (
+                path.name == "full_text.md"
+                and not _PATH_LIKE_LOCAL_TARGET.fullmatch(link)
+            ):
                 continue
             link = urllib.parse.unquote(link.split("#", 1)[0].split("?", 1)[0])
             if not link:
