@@ -1,5 +1,11 @@
 # Changelog
 
+
+## [0.5.6] - 2026-12-26
+
+### Changed
+
+- Align repository version metadata and docxology public-repository standard compliance surfaces.
 ## 2026-12-25 — Evidence refresh, MIRAGE publications, and catalog additions
 
 - Apply the 2026-12-25 GitHub–Zenodo pairs: add MIRAGE and REMAP and SPLICE paper folders and works (#300–#301), advance The Iron Line to v0.2.2, and refresh the public-source snapshot (21/21 checks), 20-section source inventory, paired publication report, and review record.

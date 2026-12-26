@@ -101,3 +101,8 @@ The [Synergetics collection](synergetics.html) traces Buckminster Fuller’s geo
 | **About and contact** | [Full biography](pages/PROFILE.md) · [Collaborators](pages/COLLABORATORS.md) · [Contact and links](pages/LINKS.md) |
 | **Research profiles** | [ORCID](https://orcid.org/0000-0001-6232-9096) · [Google Scholar](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en) · [Wikidata](https://www.wikidata.org/wiki/Q138781444) |
 | **Maintaining this repository** | [Agent start guide](AGENT_START.md) · [Project skill](SKILL.md) · [Documentation index](docs/README.md) · [Development and setup](docs/operations/development.md) · [Generated outputs](GENERATED.md) · [Changelog](CHANGELOG.md) |
+
+## Repository standard
+
+- License: see [LICENSE](LICENSE).
+- Tests: run the repository test suite (`python -m pytest -q`).
