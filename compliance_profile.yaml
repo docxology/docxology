@@ -33,7 +33,7 @@ recommended_files:
   - codemeta.json
   - compliance_profile.yaml
   - run.sh
-  - docs/releases/v0.1.0.md
+  - docs/releases/v2026.12.09.6.md
 
 tests:
   minimum_test_files: 1

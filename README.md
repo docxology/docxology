@@ -105,4 +105,4 @@ The [Synergetics collection](synergetics.html) traces Buckminster Fuller’s geo
 ## Repository standard
 
 - License: see [LICENSE](LICENSE).
-- Tests: run the repository test suite (`python -m pytest -q`).
+- Tests: see [docs/verification.md](docs/verification.md).
