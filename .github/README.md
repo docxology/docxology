@@ -103,3 +103,8 @@ The [Synergetics collection](https://danielarifriedman.com/synergetics.html) tra
 | **About and contact** | [Full biography](https://github.com/docxology/docxology/blob/main/pages/PROFILE.md) · [Collaborators](https://github.com/docxology/docxology/blob/main/pages/COLLABORATORS.md) · [Contact and links](https://github.com/docxology/docxology/blob/main/pages/LINKS.md) |
 | **Research profiles** | [ORCID](https://orcid.org/0000-0001-6232-9096) · [Google Scholar](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en) · [Wikidata](https://www.wikidata.org/wiki/Q138781444) |
 | **Maintaining this repository** | [Agent start guide](https://github.com/docxology/docxology/blob/main/AGENT_START.md) · [Project skill](https://github.com/docxology/docxology/blob/main/SKILL.md) · [Documentation index](https://github.com/docxology/docxology/blob/main/docs/README.md) · [Development and setup](https://github.com/docxology/docxology/blob/main/docs/operations/development.md) · [Generated outputs](https://github.com/docxology/docxology/blob/main/GENERATED.md) · [Changelog](https://github.com/docxology/docxology/blob/main/CHANGELOG.md) |
+
+## Repository standard
+
+- License: see [LICENSE](https://danielarifriedman.com/LICENSE).
+- Tests: see [docs/verification.md](https://github.com/docxology/docxology/blob/main/docs/verification.md).
