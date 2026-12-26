@@ -21977,12 +21977,12 @@
       }
     },
     "Friedman2026DurableOrchestrationRoutedGeneralized307": {
-      "generated_at": "2026-12-26T06:16:32Z",
+      "generated_at": "2026-12-26T21:04:46Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/gnn-orchestrate",
         "full_text": "https://danielarifriedman.com/papers/2026_GnnOrchestrate/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnOrchestrate",
-        "pdf": "https://danielarifriedman.com/papers/2026_GnnOrchestrate/gnn-orchestrate-paper.pdf",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnOrchestrate/gnn-orchestrate-paper-2026.12.26.pdf",
         "pdf_source": "local",
         "software_page": "software/activeinferenceinstitute--gnn-orchestrate.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html"
@@ -25666,12 +25666,12 @@
       }
     },
     "Friedman2026GenerativeModelsAsModels303": {
-      "generated_at": "2026-12-26T06:16:32Z",
+      "generated_at": "2026-12-26T21:04:46Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/gnn-categorical",
         "full_text": "https://danielarifriedman.com/papers/2026_GnnCategorical/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnCategorical",
-        "pdf": "https://danielarifriedman.com/papers/2026_GnnCategorical/gnn-categorical-paper.pdf",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnCategorical/gnn-categorical-paper-2026.12.26.pdf",
         "pdf_source": "local",
         "software_page": "software/activeinferenceinstitute--gnn-categorical.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html"
@@ -25780,12 +25780,12 @@
       }
     },
     "Friedman2026GnnA16z2027Forty302": {
-      "generated_at": "2026-12-26T06:16:32Z",
+      "generated_at": "2026-12-26T21:04:46Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
         "full_text": "https://danielarifriedman.com/papers/2026_GnnA16z2027/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnA16z2027",
-        "pdf": "https://danielarifriedman.com/papers/2026_GnnA16z2027/gnn-a16z-2027-v5.0.0.pdf",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnA16z2027/gnn-a16z-2027-v6.0.0.pdf",
         "pdf_source": "local",
         "software_page": "software/activeinferenceinstitute--gnn-a16z-2027.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html"
@@ -25810,16 +25810,16 @@
             "source_page": 2
           },
           {
-            "alt": "Page 191 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
-            "caption": "Page screenshot · page 191",
+            "alt": "Page 199 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+            "caption": "Page screenshot · page 199",
             "path": "papers/2026_GnnA16z2027/images/highlight-2.webp",
-            "source_page": 191
+            "source_page": 199
           },
           {
-            "alt": "Page 381 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
-            "caption": "Page screenshot · page 381",
+            "alt": "Page 398 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+            "caption": "Page screenshot · page 398",
             "path": "papers/2026_GnnA16z2027/images/highlight-3.webp",
-            "source_page": 381
+            "source_page": 398
           }
         ]
       },
@@ -25828,8 +25828,8 @@
         "alt_text": {
           "papers/2026_GnnA16z2027/images/cover.webp": "Cover page of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
           "papers/2026_GnnA16z2027/images/highlight-1.webp": "Page 2 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
-          "papers/2026_GnnA16z2027/images/highlight-2.webp": "Page 191 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
-          "papers/2026_GnnA16z2027/images/highlight-3.webp": "Page 381 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models"
+          "papers/2026_GnnA16z2027/images/highlight-2.webp": "Page 199 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+          "papers/2026_GnnA16z2027/images/highlight-3.webp": "Page 398 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models"
         },
         "hashtags": [
           "#Computational",
@@ -25845,13 +25845,13 @@
         },
         "platforms": {
           "bluesky": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\nhttps://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
-          "linkedin": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\ngnn-a16z-2027 (version 5.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 5.0.0 adds a schema-required structured scholarship block to every section—source grounding, modeling choices, parameter rationale, empirical anchors, rival explanations, policy reading, and revision conditions—sharpens situation-specific observation confusions, action-conditioned mechanisms, preferences, priors, and habits, and regenerates all evidence, analyses, figures, graphical abstracts, catalog cards, and manuscript outputs. What is included.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-a16z-2027\n\n#Computational #GeneralizedNotationNotation #GNN #ActiveInference",
+          "linkedin": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\ngnn-a16z-2027 (version 6.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 6.0.0 converts every model from the earlier shared 3×3×3 template into a custom factored categorical POMDP with exactly two named state factors (2–4 levels each), two to four named observation modalities (2–4 levels each), two to four actions, factorized likelihood/transition/preference/prior blocks, and 4–8 bespoke custom_elements per situation; the section schema is version 2.0 (model_class: factored_categorical_pomdp) and every GNN file uses GNNSection=ActInfFactored.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-a16z-2027\n\n#Computational #GeneralizedNotationNotation #GNN #ActiveInference",
           "mastodon": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\nhttps://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-a16z-2027\n\n#Computational #GeneralizedNotationNotation #GNN #ActiveInference",
           "x": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\nhttps://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-a16z-2027"
         },
-        "post": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\ngnn-a16z-2027 (version 5.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 5.0.0 adds a schema-required structured scholarship block to every section—source grounding, modeling choices, parameter rationale, empirical anchors, rival explanations, policy reading, and revision conditions—sharpens situation-specific observation confusions, action-conditioned mechanisms, preferences, priors, and habits, and regenerates all evidence, analyses, figures, graphical abstracts, catalog cards, and manuscript outputs. What is included.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
+        "post": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\ngnn-a16z-2027 (version 6.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 6.0.0 converts every model from the earlier shared 3×3×3 template into a custom factored categorical POMDP with exactly two named state factors (2–4 levels each), two to four named observation modalities (2–4 levels each), two to four actions, factorized likelihood/transition/preference/prior blocks, and 4–8 bespoke custom_elements per situation; the section schema is version 2.0 (model_class: factored_categorical_pomdp) and every GNN file uses GNNSection=ActInfFactored.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
         "short_post": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\nhttps://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
-        "summary": "gnn-a16z-2027 (version 5.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 5.0.0 adds a schema-required structured scholarship block to every section—source grounding, modeling choices, parameter rationale, empirical anchors, rival explanations, policy reading, and revision conditions—sharpens situation-specific observation confusions, action-conditioned mechanisms, preferences, priors, and habits, and regenerates all evidence, analyses, figures, graphical abstracts, catalog cards, and manuscript outputs. What is included."
+        "summary": "gnn-a16z-2027 (version 6.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 6.0.0 converts every model from the earlier shared 3×3×3 template into a custom factored categorical POMDP with exactly two named state factors (2–4 levels each), two to four named observation modalities (2–4 levels each), two to four actions, factorized likelihood/transition/preference/prior blocks, and 4–8 bespoke custom_elements per situation; the section schema is version 2.0 (model_class: factored_categorical_pomdp) and every GNN file uses GNNSection=ActInfFactored."
       },
       "structured": {
         "domain_name": "Computational",
@@ -28995,12 +28995,12 @@
       }
     },
     "Friedman2026OfflineVisualInspectionGNN309": {
-      "generated_at": "2026-12-26T06:16:32Z",
+      "generated_at": "2026-12-26T21:04:46Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/gnn-viz",
         "full_text": "https://danielarifriedman.com/papers/2026_GnnViz/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnViz",
-        "pdf": "https://danielarifriedman.com/papers/2026_GnnViz/gnn-viz-paper.pdf",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnViz/gnn-viz-paper-2026.12.26.pdf",
         "pdf_source": "local",
         "software_page": "software/activeinferenceinstitute--gnn-viz.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html"
@@ -32134,12 +32134,12 @@
       }
     },
     "Friedman2026RoutingEvidenceBetweenGeneralized308": {
-      "generated_at": "2026-12-26T06:16:32Z",
+      "generated_at": "2026-12-26T21:04:46Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/gnn-router",
         "full_text": "https://danielarifriedman.com/papers/2026_GnnRouter/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnRouter",
-        "pdf": "https://danielarifriedman.com/papers/2026_GnnRouter/gnn-router-paper.pdf",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnRouter/gnn-router-paper-2026.12.26.pdf",
         "pdf_source": "local",
         "software_page": "software/activeinferenceinstitute--gnn-router.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html"
@@ -32973,12 +32973,12 @@
       }
     },
     "Friedman2026SourceBoundReferenceCorpus306": {
-      "generated_at": "2026-12-26T06:16:32Z",
+      "generated_at": "2026-12-26T21:04:46Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/gnn-models",
         "full_text": "https://danielarifriedman.com/papers/2026_GnnModels/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnModels",
-        "pdf": "https://danielarifriedman.com/papers/2026_GnnModels/gnn-models-paper.pdf",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnModels/gnn-models-paper-2026.12.26.pdf",
         "pdf_source": "local",
         "software_page": "software/activeinferenceinstitute--gnn-models.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html"
@@ -34264,12 +34264,12 @@
       }
     },
     "Friedman2026TestingStructuralFidelityInformation304": {
-      "generated_at": "2026-12-26T06:16:32Z",
+      "generated_at": "2026-12-26T21:04:46Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/gnn-connector",
         "full_text": "https://danielarifriedman.com/papers/2026_GnnConnector/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnConnector",
-        "pdf": "https://danielarifriedman.com/papers/2026_GnnConnector/gnn-connector-paper.pdf",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnConnector/gnn-connector-paper-2026.12.26.pdf",
         "pdf_source": "local",
         "software_page": "software/activeinferenceinstitute--gnn-connector.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html"
@@ -34489,12 +34489,12 @@
       }
     },
     "Friedman2026TowardsLean4Formalization113": {
-      "generated_at": "2026-12-17T19:07:16Z",
+      "generated_at": "2026-12-26T21:04:46Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/fep_formal",
         "full_text": "https://danielarifriedman.com/papers/2026_FEPLean/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_FEPLean",
-        "pdf": "https://docxology.github.io/media/papers/2026_FEPLean/FEP_Formal-2.1.0.pdf",
+        "pdf": "https://danielarifriedman.com/papers/2026_FEPLean/FEP_Formal-2.2.0.pdf",
         "pdf_source": "local",
         "software_page": "software/activeinferenceinstitute--fep_formal.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html"
@@ -34514,28 +34514,28 @@
         },
         "highlights": [
           {
-            "alt": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 32",
-            "caption": "Highlight figure · page 32",
+            "alt": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 1",
+            "caption": "Highlight figure · page 1",
             "path": "papers/2026_FEPLean/images/highlight-1.webp",
-            "source_page": 32
+            "source_page": 1
           },
           {
-            "alt": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 37",
-            "caption": "Highlight figure · page 37",
+            "alt": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 2",
+            "caption": "Highlight figure · page 2",
             "path": "papers/2026_FEPLean/images/highlight-2.webp",
-            "source_page": 37
+            "source_page": 2
           },
           {
-            "alt": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 47",
-            "caption": "Highlight figure · page 47",
+            "alt": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 3",
+            "caption": "Highlight figure · page 3",
             "path": "papers/2026_FEPLean/images/highlight-3.webp",
-            "source_page": 47
+            "source_page": 3
           },
           {
-            "alt": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 48",
-            "caption": "Highlight figure · page 48",
+            "alt": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 4",
+            "caption": "Highlight figure · page 4",
             "path": "papers/2026_FEPLean/images/highlight-4.webp",
-            "source_page": 48
+            "source_page": 4
           }
         ]
       },
@@ -34543,10 +34543,10 @@
       "social": {
         "alt_text": {
           "papers/2026_FEPLean/images/cover.webp": "Cover page of Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
-          "papers/2026_FEPLean/images/highlight-1.webp": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 32",
-          "papers/2026_FEPLean/images/highlight-2.webp": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 37",
-          "papers/2026_FEPLean/images/highlight-3.webp": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 47",
-          "papers/2026_FEPLean/images/highlight-4.webp": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 48"
+          "papers/2026_FEPLean/images/highlight-1.webp": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 1",
+          "papers/2026_FEPLean/images/highlight-2.webp": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 2",
+          "papers/2026_FEPLean/images/highlight-3.webp": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 3",
+          "papers/2026_FEPLean/images/highlight-4.webp": "Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 4"
         },
         "hashtags": [
           "#ActiveInference",
@@ -34554,7 +34554,7 @@
           "#BayesianMechanics",
           "#InformationGeometry"
         ],
-        "implications": "Implication: The manuscript reports 149 of 168 rows as directly formalized at deliberately narrowed scopes, independently of compilation maturity.",
+        "implications": "Implication: The pinned Lean 4.37.1/Mathlib v4.37.1 workspace reports a native compilation rate of 168/168.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=Towards%20Lean%204%20Formalization%20of%20the%20Free%20Energy%20Principle%3A%20AI-Driven%20Theorem%20Sketching%20and%20Verification%20for%20Active%20Inference%20and%20Bayesian%20Mechanics%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TowardsLean4Formalization113.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Ffep_formal",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TowardsLean4Formalization113.html",
@@ -34562,19 +34562,21 @@
         },
         "platforms": {
           "bluesky": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics\n\nhttps://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html\n\nhttps://github.com/ActiveInferenceInstitute/fep_formal",
-          "linkedin": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics\n\nThe selected FEP_Formal 2.1.0 manuscript describes 168 stable Lean topics across five areas, using Lean 4.35.0 and Mathlib 4.35.0. It reports a semantic audit with 149 directly formalized rows at narrowed scopes and separates compilation maturity from scientific adequacy. Native receipt-backed compilation and optional Hermes/OpenGauss execution remain different evidence contracts. The manuscript does not prove the empirical FEP, generic Markov blankets or equivalence of its motivating formalisms; this catalog refresh does not rerun Lean, numerical examples or provider workflows.\n\nImplication: The manuscript reports 149 of 168 rows as directly formalized at deliberately narrowed scopes, independently of compilation maturity.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html\n\nCode: https://github.com/ActiveInferenceInstitute/fep_formal\n\n#ActiveInference #FreeEnergyPrinciple #BayesianMechanics #InformationGeometry",
-          "mastodon": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics\n\nThe selected FEP_Formal 2.1.0 manuscript describes 168 stable Lean topics across five areas, using Lean 4.35.0 and Mathlib 4.35.0.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html\n\nCode: https://github.com/ActiveInferenceInstitute/fep_formal",
+          "linkedin": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics\n\nThe selected FEP_Formal 2.2.0 manuscript, qualified against Generalized Notation Notation 6.0.0, describes 168 stable Lean topics across five areas using Lean 4.37.1 and Mathlib v4.37.1. Its semantic review classifies 149 topics as directly formalized at their stated scopes, and it reports a native compilation rate of 168/168 from a validated receipt. The coverage graph records 150 relations with Lean witnesses (32 derivations or identifications and 118 pairings). The edition adds finite report and decision results in Lean, including fixed-report-marginal contamination and asymmetric mismatch costs.\n\nImplication: The pinned Lean 4.37.1/Mathlib v4.37.1 workspace reports a native compilation rate of 168/168.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html\n\nCode: https://github.com/ActiveInferenceInstitute/fep_formal\n\n#ActiveInference #FreeEnergyPrinciple #BayesianMechanics #InformationGeometry",
+          "mastodon": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics\n\nThe selected FEP_Formal 2.2.0 manuscript, qualified against Generalized Notation Notation 6.0.0, describes 168 stable Lean topics across five areas using Lean 4.37.1 and Mathlib v4.37.1.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html\n\nCode: https://github.com/ActiveInferenceInstitute/fep_formal",
           "x": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics\n\nhttps://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html"
         },
-        "post": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics\n\nThe selected FEP_Formal 2.1.0 manuscript describes 168 stable Lean topics across five areas, using Lean 4.35.0 and Mathlib 4.35.0. It reports a semantic audit with 149 directly formalized rows at narrowed scopes and separates compilation maturity from scientific adequacy. Native receipt-backed compilation and optional Hermes/OpenGauss execution remain different evidence contracts. The manuscript does not prove the empirical FEP, generic Markov blankets or equivalence of its motivating formalisms; this catalog refresh does not rerun Lean, numerical examples or provider workflows.\n\nImplication: The manuscript reports 149 of 168 rows as directly formalized at deliberately narrowed scopes, independently of compilation maturity.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html\n\nCode: https://github.com/ActiveInferenceInstitute/fep_formal",
+        "post": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics\n\nThe selected FEP_Formal 2.2.0 manuscript, qualified against Generalized Notation Notation 6.0.0, describes 168 stable Lean topics across five areas using Lean 4.37.1 and Mathlib v4.37.1. Its semantic review classifies 149 topics as directly formalized at their stated scopes, and it reports a native compilation rate of 168/168 from a validated receipt. The coverage graph records 150 relations with Lean witnesses (32 derivations or identifications and 118 pairings). The edition adds finite report and decision results in Lean, including fixed-report-marginal contamination and asymmetric mismatch costs.\n\nImplication: The pinned Lean 4.37.1/Mathlib v4.37.1 workspace reports a native compilation rate of 168/168.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html\n\nCode: https://github.com/ActiveInferenceInstitute/fep_formal",
         "short_post": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics\n\nhttps://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html\n\nhttps://github.com/ActiveInferenceInstitute/fep_formal",
-        "summary": "The selected FEP_Formal 2.1.0 manuscript describes 168 stable Lean topics across five areas, using Lean 4.35.0 and Mathlib 4.35.0. It reports a semantic audit with 149 directly formalized rows at narrowed scopes and separates compilation maturity from scientific adequacy. Native receipt-backed compilation and optional Hermes/OpenGauss execution remain different evidence contracts. The manuscript does not prove the empirical FEP, generic Markov blankets or equivalence of its motivating formalisms; this catalog refresh does not rerun Lean, numerical examples or provider workflows."
+        "summary": "The selected FEP_Formal 2.2.0 manuscript, qualified against Generalized Notation Notation 6.0.0, describes 168 stable Lean topics across five areas using Lean 4.37.1 and Mathlib v4.37.1. Its semantic review classifies 149 topics as directly formalized at their stated scopes, and it reports a native compilation rate of 168/168 from a validated receipt. The coverage graph records 150 relations with Lean witnesses (32 derivations or identifications and 118 pairings). The edition adds finite report and decision results in Lean, including fixed-report-marginal contamination and asymmetric mismatch costs."
       },
       "structured": {
         "domain_name": "Active Inference",
         "findings": [
-          "The manuscript reports 149 of 168 rows as directly formalized at deliberately narrowed scopes, independently of compilation maturity.",
-          "The manuscript expressly declines empirical FEP, generic-blanket and broad-equivalence conclusions."
+          "The pinned Lean 4.37.1/Mathlib v4.37.1 workspace reports a native compilation rate of 168/168.",
+          "The semantic review classifies 149 of 168 topics as directly formalized at their stated scopes.",
+          "The coverage graph records 150 relations with Lean witnesses, including 32 derivations or identifications and 118 pairings.",
+          "The finite report supplement proves both identities and the bounds in Lean, allowing zero entries in the report kernel."
         ],
         "keywords": [
           "free energy principle",
@@ -34595,7 +34597,8 @@
         ],
         "methods": [
           "Typed catalog with explicit assumptions and semantic dispositions — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",
-          "Separate native and optional provider evidence contracts — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method."
+          "Separated optional provider workflows — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",
+          "Coverage graph and native-receipt compilation evidence — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method."
         ],
         "related_software": [
           "ActiveInferenceInstitute/fep_lean"
@@ -34850,12 +34853,12 @@
       }
     },
     "Friedman2026VerifyingNativeCategoricalInference305": {
-      "generated_at": "2026-12-26T06:16:32Z",
+      "generated_at": "2026-12-26T21:04:46Z",
       "links": {
         "codebase": "https://github.com/ActiveInferenceInstitute/gnn-execute",
         "full_text": "https://danielarifriedman.com/papers/2026_GnnExecute/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnExecute",
-        "pdf": "https://danielarifriedman.com/papers/2026_GnnExecute/gnn-execute-paper.pdf",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnExecute/gnn-execute-paper-2026.12.26.pdf",
         "pdf_source": "local",
         "software_page": "software/activeinferenceinstitute--gnn-execute.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html"
@@ -35785,6 +35788,6 @@
     }
   },
   "count": 305,
-  "generated_at": "2026-12-26T06:16:32Z",
+  "generated_at": "2026-12-26T21:04:46Z",
   "schema_version": "SocialBundles.v1"
 }

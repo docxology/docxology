@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T06:16:32Z",
+  "generated_at": "2026-12-26T21:04:46Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/gnn-categorical",
     "full_text": "https://danielarifriedman.com/papers/2026_GnnCategorical/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnCategorical",
-    "pdf": "https://danielarifriedman.com/papers/2026_GnnCategorical/gnn-categorical-paper.pdf",
+    "pdf": "https://danielarifriedman.com/papers/2026_GnnCategorical/gnn-categorical-paper-2026.12.26.pdf",
     "pdf_source": "local",
     "software_page": "software/activeinferenceinstitute--gnn-categorical.html",
     "work_page": "https://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html"

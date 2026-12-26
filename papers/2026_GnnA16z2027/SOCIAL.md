@@ -4,14 +4,14 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html) | [PDF](https://danielarifriedman.com/papers/2026_GnnA16z2027/gnn-a16z-2027-v5.0.0.pdf) | [Code](https://github.com/ActiveInferenceInstitute/gnn-a16z-2027) | [DOI](https://doi.org/10.5281/zenodo.25643073) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html) | [PDF](https://danielarifriedman.com/papers/2026_GnnA16z2027/gnn-a16z-2027-v6.0.0.pdf) | [Code](https://github.com/ActiveInferenceInstitute/gnn-a16z-2027) | [DOI](https://doi.org/10.5281/zenodo.25643073) |
 
 ## Post
 
 ```text
 gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models
 
-gnn-a16z-2027 (version 5.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 5.0.0 adds a schema-required structured scholarship block to every section—source grounding, modeling choices, parameter rationale, empirical anchors, rival explanations, policy reading, and revision conditions—sharpens situation-specific observation confusions, action-conditioned mechanisms, preferences, priors, and habits, and regenerates all evidence, analyses, figures, graphical abstracts, catalog cards, and manuscript outputs. What is included.
+gnn-a16z-2027 (version 6.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 6.0.0 converts every model from the earlier shared 3×3×3 template into a custom factored categorical POMDP with exactly two named state factors (2–4 levels each), two to four named observation modalities (2–4 levels each), two to four actions, factorized likelihood/transition/preference/prior blocks, and 4–8 bespoke custom_elements per situation; the section schema is version 2.0 (model_class: factored_categorical_pomdp) and every GNN file uses GNNSection=ActInfFactored.
 
 Paper: https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html
 
@@ -42,12 +42,12 @@ https://github.com/ActiveInferenceInstitute/gnn-a16z-2027
 #Computational #GeneralizedNotationNotation #GNN #ActiveInference
 ~~~
 
-### LinkedIn · 1191 characters
+### LinkedIn · 1213 characters
 
 ~~~text
 gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models
 
-gnn-a16z-2027 (version 5.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 5.0.0 adds a schema-required structured scholarship block to every section—source grounding, modeling choices, parameter rationale, empirical anchors, rival explanations, policy reading, and revision conditions—sharpens situation-specific observation confusions, action-conditioned mechanisms, preferences, priors, and habits, and regenerates all evidence, analyses, figures, graphical abstracts, catalog cards, and manuscript outputs. What is included.
+gnn-a16z-2027 (version 6.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 6.0.0 converts every model from the earlier shared 3×3×3 template into a custom factored categorical POMDP with exactly two named state factors (2–4 levels each), two to four named observation modalities (2–4 levels each), two to four actions, factorized likelihood/transition/preference/prior blocks, and 4–8 bespoke custom_elements per situation; the section schema is version 2.0 (model_class: factored_categorical_pomdp) and every GNN file uses GNNSection=ActInfFactored.
 
 Paper: https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html
 
@@ -74,15 +74,15 @@ https://github.com/ActiveInferenceInstitute/gnn-a16z-2027
 
 - `papers/2026_GnnA16z2027/images/cover.webp` — Cover page of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models
 - `papers/2026_GnnA16z2027/images/highlight-1.webp` — Page 2 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models
-- `papers/2026_GnnA16z2027/images/highlight-2.webp` — Page 191 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models
-- `papers/2026_GnnA16z2027/images/highlight-3.webp` — Page 381 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models
+- `papers/2026_GnnA16z2027/images/highlight-2.webp` — Page 199 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models
+- `papers/2026_GnnA16z2027/images/highlight-3.webp` — Page 398 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_GnnA16z2027/images/cover.webp) — cover.webp
 - [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_GnnA16z2027/images/highlight-1.webp) — highlight-1.webp
-- [Page screenshot · page 191](https://github.com/docxology/docxology/blob/main/papers/2026_GnnA16z2027/images/highlight-2.webp) — highlight-2.webp
-- [Page screenshot · page 381](https://github.com/docxology/docxology/blob/main/papers/2026_GnnA16z2027/images/highlight-3.webp) — highlight-3.webp
+- [Page screenshot · page 199](https://github.com/docxology/docxology/blob/main/papers/2026_GnnA16z2027/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 398](https://github.com/docxology/docxology/blob/main/papers/2026_GnnA16z2027/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 

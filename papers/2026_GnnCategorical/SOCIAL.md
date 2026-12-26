@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html) | [PDF](https://danielarifriedman.com/papers/2026_GnnCategorical/gnn-categorical-paper.pdf) | [Code](https://github.com/ActiveInferenceInstitute/gnn-categorical) | [DOI](https://doi.org/10.5281/zenodo.25644608) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html) | [PDF](https://danielarifriedman.com/papers/2026_GnnCategorical/gnn-categorical-paper-2026.12.26.pdf) | [Code](https://github.com/ActiveInferenceInstitute/gnn-categorical) | [DOI](https://doi.org/10.5281/zenodo.25644608) |
 
 ## Post
 

@@ -1,32 +1,32 @@
 {
   "schema_version": "1.0",
   "source_pdf": {
-    "record_id": "23607007",
+    "record_id": "25614386",
     "concept_doi": "10.5281/zenodo.19699233",
-    "artifact_doi": "10.5281/zenodo.23607007",
-    "version": "2.1.0",
-    "url": "https://zenodo.org/api/records/23607007/files/FEP_Formal-2.1.0.pdf/content",
-    "name": "FEP_Formal-2.1.0.pdf",
-    "bytes": 7885960,
-    "sha256": "ba7594ee91f1bc9adf3830ae32e915da9f956436965758381615129d90378953",
-    "md5": "023f083f8f09ff7bef8b49ab5a41198c",
-    "pages": 390,
+    "artifact_doi": "10.5281/zenodo.25614386",
+    "version": "2.2.0",
+    "url": "https://zenodo.org/api/records/25614386/files/FEP_Formal-2.2.0.pdf/content",
+    "name": "FEP_Formal-2.2.0.pdf",
+    "bytes": 9458266,
+    "sha256": "64dbad3f3cc9ac4712eb9daac8617f4194d853816e2e5bf2e9fdb54bf4589118",
+    "md5": "7d217637c5d51f8cd7b8e52d190853ac",
+    "pages": 412,
     "storage": "existing local primary"
   },
   "extraction": {
     "file": "full_text.md",
-    "sha256": "53be44c14999d5dffc5fa4e146c07b08b291612a4f492776eef0e5bdd1d0afe8",
-    "source_pdf_sha256": "ba7594ee91f1bc9adf3830ae32e915da9f956436965758381615129d90378953",
-    "tool": "PyMuPDF 1.28.2",
-    "method": "All 390 pages extracted in document order with page markers. No OCR or new image extraction."
+    "sha256": "9a18d3c12f16cc8e555ed9c5197a202bb28def428c19f4292a93695aafd1c609",
+    "source_pdf_sha256": "64dbad3f3cc9ac4712eb9daac8617f4194d853816e2e5bf2e9fdb54bf4589118",
+    "tool": "PyMuPDF 1.28.2 via code/orchestrators/extract_paper_texts.py",
+    "method": "All 412 pages extracted in document order with page markers; 37 embedded images extracted."
   },
   "registry_observation": {
-    "record_id": "23607007",
-    "doi": "10.5281/zenodo.23607007",
+    "record_id": "25614386",
+    "doi": "10.5281/zenodo.25614386",
     "conceptdoi": "10.5281/zenodo.19699233",
     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
-    "publication_date": "2026-10-24",
-    "version": "2.1.0",
+    "publication_date": "2026-12-01",
+    "version": "2.2.0",
     "creators": [
       {
         "name": "Friedman, Daniel Ari",
@@ -37,8 +37,8 @@
     "license": {
       "id": "cc-by-4.0"
     },
-    "record_json_sha256": "4364d21cf1461abb4351281d607a5ba20b1aee930242752a6ca70450ee654cab",
-    "record_json_serialization": "UTF-8 canonical JSON, sort_keys=True, separators comma/colon, ensure_ascii=False; exact record from the frozen paginated primary acquisition."
+    "record_json_sha256": "f0a4b8822a919466870c7bbc39139dfd70871c7a73b715cef91406462bdf8345",
+    "record_json_serialization": "UTF-8 canonical JSON, sort_keys=True, separators comma/colon, ensure_ascii=False; exact record fetched from the Zenodo API on 2026-12-26."
   },
   "document_observation": {
     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
@@ -47,7 +47,7 @@
     ],
     "affiliation": "Active Inference Institute",
     "orcid": "0000-0001-6232-9096",
-    "cover_text_sha256": "8e31e5b1623800238d742b0f9fa380186cd848d0ba5cf4e78d9f30925b25483b",
+    "cover_text_sha256": "54b6fa65d8df8a5420f73cd4f3b8d78bfb29664166b3bf8eb51fe4296eef7a27",
     "review_scope": "Root and curator source-text title/byline review; no full-document visual or scientific approval."
   },
   "historical_sources": [
@@ -118,14 +118,29 @@
         }
       ],
       "image_scope": "Preserved images remain associated with this historical extraction; no images were extracted from the newly selected PDF."
+    },
+    {
+      "file": "full_text_before_2026-12-26.md",
+      "sha256": "53be44c14999d5dffc5fa4e146c07b08b291612a4f492776eef0e5bdd1d0afe8",
+      "edition": "Retained extraction before 2026-12-26; version 2.1.0",
+      "binding_basis": "Original extraction header, prior metadata binding, and measured retained local bytes.",
+      "source_pdf": "FEP_Formal-2.1.0.pdf",
+      "source_pdf_sha256": "ba7594ee91f1bc9adf3830ae32e915da9f956436965758381615129d90378953",
+      "source_pdf_bytes": 7885960
     }
   ],
   "retained_local_pdfs": [
     {
+      "file": "FEP_Formal-2.2.0.pdf",
+      "bytes": 9458266,
+      "sha256": "64dbad3f3cc9ac4712eb9daac8617f4194d853816e2e5bf2e9fdb54bf4589118",
+      "relationship": "matches selected PDF bytes"
+    },
+    {
       "file": "FEP_Formal-2.1.0.pdf",
       "bytes": 7885960,
       "sha256": "ba7594ee91f1bc9adf3830ae32e915da9f956436965758381615129d90378953",
-      "relationship": "matches selected PDF bytes"
+      "relationship": "retained previous selected edition; version 2.1.0"
     },
     {
       "file": "fep-lean-manuscript-1.1.0.pdf",
@@ -384,9 +399,9 @@
   "release_reference_review": {
     "retained_reference_before_refresh": {
       "github_repo": "ActiveInferenceInstitute/fep_formal",
-      "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.1.0",
-      "release_tag": "v2.1.0",
-      "release_name": "FEP_Formal 2.1.0: bounded compositions and numerical evidence"
+      "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.2.0",
+      "release_tag": "v2.2.0",
+      "release_name": "FEP_Formal 2.2.0: Factorized GNN denotation and GNN 6.0.0 source qualification"
     },
     "selected_reference_scope": "Existing GitHub release fields are retained source references; generic repository/title or concept-DOI links do not establish the selected PDF edition.",
     "frozen_pair_observation_sha256": "249b32b85678b497868e35d1f65c90cc80b7dc102e6648f8700f885fa3b94f00",
@@ -399,8 +414,8 @@
     "scope": "The selected registry record declares this license; no additional third-party rights or scientific approval are inferred."
   },
   "source_acquisition_receipt_sha256": null,
-  "reviewed_at": "2026-11-06T19:09:15Z",
-  "reviewed_by": "Codex AI-assisted public-source curator",
+  "reviewed_at": "2026-12-26T19:44:44Z",
+  "reviewed_by": "OMP AI-assisted public-source curator",
   "review_scope": "Acquired byte integrity, all-page extraction, title/byline and source-quotation review only; no new scientific, computational, mathematical or named human approval.",
   "privacy_scan": {
     "contains_local_paths": false,

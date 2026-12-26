@@ -1,11 +1,11 @@
 {
   "title": "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge",
-  "version": "2026.12.25",
+  "version": "2026.12.26",
   "doi": "10.5281/zenodo.25644608",
   "doi_url": "https://doi.org/10.5281/zenodo.25644608",
-  "zenodo_record": "https://zenodo.org/records/25644608",
-  "record_id": "25644609",
-  "publication_date": "2026-12-25",
+  "zenodo_record": "https://zenodo.org/records/25662293",
+  "record_id": "25662293",
+  "publication_date": "2026-12-26",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -18,7 +18,7 @@
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "<p>A generative model in Active Inference is usually given as a handful of probability tensors. This paper presents such a model as a model of a formal theory, in the sense of categorical logic. The approach follows Pugh, Grundy, Cirstea and Harris, who present a neural network architecture as a coherent category whose set-valued models are the networks of that architecture. Here the same method is applied to discrete generative models written in Generalized Notation Notation (GNN).</p><p>Three theories are built for each model shape over a chosen arithmetic. The architecture theory has every assignment of tensor entries as a model. The stochastic theory adds coherent sequents saying that each probability tensor is non-negative with unit columns. The fixed theory identifies each entry with its authored value. The connection graph of a GNN file is a functorial schema, and prediction is the reduct of a model along an interpretation of theories.</p><p>The constructions are implemented as finite presentations in a tested Python package, and each claim carries one of five statuses: cited, instance-checked, checked in the Lean library of this repository, checked in Lean upstream, or analogy. Applied to 15 GNN models, the stochastic theory separates exact from approximate normalization and one axis order from another. Under exact binary floating point 6 of the 15 authored models satisfy it, and under exact rational reading of the authored decimals 10 do. A numerical pipeline that renormalizes on load cannot make these distinctions. A Lean library proves the satisfaction lemma, the hard-coding proposition and its corollaries for many-sorted coherent theories, and proves that the models of the stochastic theory over the rationals are the payloads meeting the stochasticity conditions of FEP_Formal's conformance predicate. A crosswalk of 74 entries ties the package to the Lean declarations of FEP_Formal, and records the 4 constructions that have no Lean counterpart yet.</p><p>The software, the evidence files and the sources of this paper are in the repository <a href=\"https://github.com/ActiveInferenceInstitute/gnn-categorical\">ActiveInferenceInstitute/gnn-categorical</a>. This is a preprint. The computational checks do not constitute independent peer review.</p>",
+  "description": "<p>A generative model in Active Inference is usually given as a handful of probability tensors. This paper presents such a model as a model of a formal theory, in the sense of categorical logic. The approach follows Pugh, Grundy, Cirstea and Harris, who present a neural network architecture as a coherent category whose set-valued models are the networks of that architecture. Here the same method is applied to discrete generative models written in Generalized Notation Notation (GNN).</p><p>Three theories are built for each model shape over a chosen arithmetic. The architecture theory has every assignment of tensor entries as a model. The stochastic theory adds coherent sequents saying that each probability tensor is non-negative with unit columns. The fixed theory identifies each entry with its authored value. The connection graph of a GNN file is a functorial schema, and prediction is the reduct of a model along an interpretation of theories.</p><p>The constructions are implemented as finite presentations in a tested Python package, and each claim carries one of six statuses: cited, instance-checked, checked in the Lean library of this repository, checked in Lean upstream, a proposition proved by hand in the manuscript, or analogy. Applied to 15 GNN models, the stochastic theory separates exact from approximate normalization and one axis order from another. Under exact binary floating point 7 of the 15 authored models satisfy it, and under exact rational reading of the authored decimals 11 do. A numerical pipeline that renormalizes on load cannot make these distinctions. A Lean library proves the satisfaction lemma, the hard-coding proposition and its corollaries for many-sorted coherent theories, and proves that the models of the stochastic theory over the rationals are the payloads meeting the stochasticity conditions of FEP_Formal's conformance predicate. A crosswalk of 74 entries ties the package to the Lean declarations of FEP_Formal, and records the 4 constructions that have no Lean counterpart yet.</p><p>The software, the evidence files and the sources of this paper are in the repository <a href=\"https://github.com/ActiveInferenceInstitute/gnn-categorical\">ActiveInferenceInstitute/gnn-categorical</a>. This is a preprint. The computational checks do not constitute independent peer review.</p><p>This edition corresponds to repository commit <a href=\"https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/09e171a06b5f736f39e7c405c0d132071a7b9a71\">09e171a06b5f736f39e7c405c0d132071a7b9a71</a>.</p>",
   "keywords": [
     "Generalized Notation Notation",
     "active inference",
@@ -32,9 +32,9 @@
   "files": [
     {
       "name": "gnn-categorical-paper.pdf",
-      "size_bytes": 1540266,
-      "checksum": "md5:f3399b87bde22c74a90eb5fc62f223b5",
-      "download_url": "https://zenodo.org/api/records/25644609/files/gnn-categorical-paper.pdf/content"
+      "size_bytes": 1540466,
+      "checksum": "md5:e70c7c343009e42d1c7d3a0ae3fcc232",
+      "download_url": "https://zenodo.org/api/records/25662293/files/gnn-categorical-paper.pdf/content"
     }
   ],
   "related_resources": [
@@ -47,10 +47,11 @@
   "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
   "release_tag": "v2026.12.16",
   "release_name": "gnn-categorical v2026.12.16",
-  "pdf_sha256": "",
+  "pdf_sha256": "74788b7cb80489e54a466e180db74e2354722b3c7bb320bb440fbab3d7bd8fab",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-12-26T04:19:30Z"
+  "checked_at": "2026-12-26T19:43:10Z",
+  "primary_pdf": "gnn-categorical-paper-2026.12.26.pdf"
 }

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T06:16:32Z",
+  "generated_at": "2026-12-26T21:04:46Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/gnn-orchestrate",
     "full_text": "https://danielarifriedman.com/papers/2026_GnnOrchestrate/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnOrchestrate",
-    "pdf": "https://danielarifriedman.com/papers/2026_GnnOrchestrate/gnn-orchestrate-paper.pdf",
+    "pdf": "https://danielarifriedman.com/papers/2026_GnnOrchestrate/gnn-orchestrate-paper-2026.12.26.pdf",
     "pdf_source": "local",
     "software_page": "software/activeinferenceinstitute--gnn-orchestrate.html",
     "work_page": "https://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html"

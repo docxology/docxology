@@ -1,6 +1,6 @@
 # Full Text: Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge
 
-> Extracted from `gnn-categorical-paper.pdf`
+> Extracted from `gnn-categorical-paper-2026.12.26.pdf`
 
 > 16 figures extracted to `images/`
 
@@ -15,7 +15,7 @@ Daniel Ari Friedman
 Active Inference Institute
 daniel@activeinference.institute
 ORCID: 0000-0001-6232-9096
-DOI: 10.5281/zenodo.25644609
+DOI: 10.5281/zenodo.25662293
 
 ![page1_img1.png](images/page1_img1.png)
 
@@ -202,16 +202,19 @@ that each probability tensor is non-negative with unit columns. The fixed theory
 with its authored value. The connection graph of a GNN file is a functorial schema, and prediction is
 the reduct of a model along an interpretation of theories.
 The constructions are implemented as finite presentations in a tested Python package, and each claim
-carries one of five statuses: cited, instance-checked, checked in the Lean library of this repository,
-checked in Lean upstream, or analogy. Applied to 15 GNN models, the stochastic theory separates
-exact from approximate normalization and one axis order from another. Under exact binary floating
-point 7 of the 15 authored models satisfy it, and under exact rational reading of the authored decimals
-11 do. A numerical pipeline that renormalizes on load cannot make these distinctions. A Lean library
-proves the satisfaction lemma, the hard-coding proposition and its corollaries for many-sorted coherent
-theories, and proves that the models of the stochastic theory over the rationals are the payloads meeting
-the stochasticity conditions of FEP_Formal’s conformance predicate. A crosswalk of 74 entries ties the
-package to the Lean declarations of FEP_Formal [Friedman, 2026b], and records the 4 constructions
-that have no Lean counterpart yet.
+carries one of six statuses: cited, instance-checked, checked in the Lean library of this repository,
+checked in Lean upstream, a proposition proved by hand in the manuscript, or analogy. Applied
+to 15 GNN models, the stochastic theory separates exact from approximate normalization and one
+axis order from another.
+Under exact binary floating point 7 of the 15 authored models satisfy
+it, and under exact rational reading of the authored decimals 11 do.
+A numerical pipeline that
+renormalizes on load cannot make these distinctions. A Lean library proves the satisfaction lemma,
+the hard-coding proposition and its corollaries for many-sorted coherent theories, and proves that
+the models of the stochastic theory over the rationals are the payloads meeting the stochasticity
+conditions of FEP_Formal’s conformance predicate. A crosswalk of 74 entries ties the package to the
+Lean declarations of FEP_Formal [Friedman, 2026b], and records the 4 constructions that have no
+Lean counterpart yet.
 5
 Introduction
 A discrete generative model for Active Inference is specified by a likelihood 𝐴, a transition tensor 𝐵,
@@ -233,11 +236,11 @@ This paper carries that program from neural networks to generative models. The q
 theory a GNN file is a model of. The answer has three layers, each a coherent theory extending the last,
 and one design decision that the neural network case does not need. Networks are deterministic, so
 their theories say nothing about probability. A generative model’s tensors are probability kernels, and
-the statement that a column sums to one must be written in the logic. Section 7 writes it as a coherent
 7
 
 ## Page 9
 
+the statement that a column sums to one must be written in the logic. Section 7 writes it as a coherent
 sequent over the hard-coded arithmetic. This has a consequence that can be measured: whether an
 authored model satisfies the sequent depends on the arithmetic, and Section 8 reports where exact
 binary floating point, a tolerance, and exact rationals disagree on real GNN files.
@@ -248,7 +251,7 @@ notation of GNN documents into that structure. Section 10 gives a declaration-le
 those Lean objects and the constructions here, and states which side supplies which evidence.
 5.1
 Contributions and their status
-Every claim in this paper has one of five statuses.
+Every claim in this paper has one of six statuses.
 • Cited. A theorem of a cited source, used as stated there.
 • Instance-checked. A statement verified here by exhaustive enumeration or exact computation
 on specific finite cases. An instance check is evidence about those cases. It is not a proof of the
@@ -258,6 +261,8 @@ placeholder and no added axiom, in the scope stated beside it. Where the scope i
 the statement in the text, the text says so.
 • Lean-checked upstream. A declaration in FEP_Formal at the pinned revision. This project reads
 the Lean sources and does not rebuild them.
+• Proposition. A statement proved by hand in the manuscript, with its proof in the text; instance
+checks are kept distinct.
 • Analogy. A structural correspondence that is argued and not formalized.
 With that vocabulary, the contributions are these.
 1. A finite presentation of the hard-coding construction, with a proof that its set-valued models
@@ -282,13 +287,13 @@ back as GNN files, and regenerates every number in this paper from a ledger (Sec
 architecture (Proposition 5) and a notation for declaring them in a GNN file (Section 9.5).
 6. A Lean library of 9239 lines that proves the lemma, the proposition and the corollaries above
 for many-sorted coherent theories and proves that the models of the stochastic theory over the
-rationals are the payloads meeting the stochasticity fields of FEP_Formal’s conformance predicate
-(Section 11), and a crosswalk to FEP_Formal that is verified against the Lean sources at the pinned
-revision.
 8
 
 ## Page 10
 
+rationals are the payloads meeting the stochasticity fields of FEP_Formal’s conformance predicate
+(Section 11), and a crosswalk to FEP_Formal that is verified against the Lean sources at the pinned
+revision.
 The package constructs presentations and their set-valued models. For a schema whose category is
 finite it also builds two parts of the syntactic category of the schema theory: the term category, and
 the objects given by equations in contexts of several variables with the morphisms that terms define,
@@ -328,12 +333,12 @@ tactic category Syn(𝕋), and models correspond to coherent functors:
 (2)
 This is the classical theorem of Makkai and Reyes in the form used by Pugh and colleagues [Makkai
 and Reyes, 1977, Pugh et al., 2026, Theorem 2.30]. Its status here is cited. The software works on the left
-side of (2) with 𝒞the category of sets, where a model is a concrete table of values and validity (1) can
-be decided by enumerating the context. Replacing finite disjunction with disjunction of size less than
 9
 
 ## Page 11
 
+side of (2) with 𝒞the category of sets, where a model is a concrete table of values and validity (1) can
+be decided by enumerating the context. Replacing finite disjunction with disjunction of size less than
 a regular cardinal 𝜅gives 𝜅-coherent logic, and allowing all set-indexed disjunctions gives geometric
 logic [Mac Lane and Moerdijk, 1994].
 Definition 3 (Interpretation and reduct). A translation 𝜄from a signature Σ to a theory 𝕋sends each
@@ -796,9 +801,9 @@ the theories. None is typed into the text.
 8.1
 Models and their schemas
 The repository carries 15 discrete models copied unchanged from the GNN example collection at the
-pinned revision 5f1c4bff16f1. Table 2 lists them with the size of their connection schemas. Every
-schema theory falls in the fragment with sorts and unary operations only, as Theorem 1 predicts. Figure
-5 draws one schema in full and Figure 6 shows six more.
+recorded source snapshot 574a43ed2567. Table 2 lists them with the size of their connection schemas.
+Every schema theory falls in the fragment with sorts and unary operations only, as Theorem 1 predicts.
+Figure 5 draws one schema in full and Figure 6 shows six more.
 Table 2: GNN models and their connection schemas. Directed connections become arrows and undi-
 rected connections become spans. Entries is the number of tensor entries, the dimension of the archi-
 tecture.
@@ -3133,7 +3138,7 @@ analysis, findings, ledger, build,
 attestation
 the results ledger, combined findings, the manuscript variables and local
 qualification attestation
-The test suite has 1641 tests and uses no mocks: every test computes on real structures and on the
+The test suite has 1655 tests and uses no mocks: every test computes on real structures and on the
 repository’s GNN files. It includes property-based tests of the satisfaction condition for interpretations
 and of the hard-coding, pushout and coequalizer statements on random small signatures.
 Every number in this manuscript is a variable resolved from the ledger at build time. A scan gate fails

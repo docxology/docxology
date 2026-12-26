@@ -13,6 +13,8 @@
 > A converter can preserve a model's graph while discarding how the source displayed it. We test how a connector for Generalized Notation Notation (GNN) lets a reader distinguish these outcomes. Two native documents enter a canonical intermediate representation, are exported, and are read again. A GraphML fixture retained its declared structural projection with 0 recorded loss items. A Graphviz DOT fixture retained its projection while the first import recorded discarded layout and style attributes. A third case exposed the same model to a resource-constrained export. The exporter refused the request before producing an artifact. Stage-by-stage reports separate information lost when a source first enters the model from differences introduced by later transformations. The claims apply to the named fixtures, projections, and resource policy.
 >
 > The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-connector (https://github.com/ActiveInferenceInstitute/gnn-connector). This is a preprint. The computational checks do not constitute independent peer review.
+>
+> This edition corresponds to repository commit adca54b5c63b0f080e06bbe4bdc2132f3999f22e (https://github.com/ActiveInferenceInstitute/gnn-connector/tree/adca54b5c63b0f080e06bbe4bdc2132f3999f22e).
 
 ## Keywords
 
@@ -31,9 +33,10 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - GitHub repository: [ActiveInferenceInstitute/gnn-connector](https://github.com/ActiveInferenceInstitute/gnn-connector)
 - GitHub release: [v2026.12.16](https://github.com/ActiveInferenceInstitute/gnn-connector/releases/tag/v2026.12.16)
 - DOI: [10.5281/zenodo.25644621](https://doi.org/10.5281/zenodo.25644621)
-- Zenodo record: [https://zenodo.org/records/25644621](https://zenodo.org/records/25644621)
-- PDF: [gnn-connector-paper.pdf](gnn-connector-paper.pdf)
-- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/25644621)
+- Zenodo record: [https://zenodo.org/records/25662377](https://zenodo.org/records/25662377)
+- PDF: [gnn-connector-paper-2026.12.26.pdf](gnn-connector-paper-2026.12.26.pdf)
+- PDF: [gnn-connector-paper.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_GnnConnector/gnn-connector-paper.pdf)
+- PDF SHA-256: a5cc3a0b028a37df8525c7eb85bebb60b3e8eb0373fd7afccaeab5386fd7dcaa
 
 ## Citation
 

@@ -13,6 +13,8 @@
 > A single categorical observation is enough to test whether an execution adapter preserves a model's likelihood orientation and prior. We describe a Linux runner that accepts a Generalized Notation Notation model record, checks its link to the source and dispatches the admitted numeric problem to a native inference library. An independent rational calculation supplies the expected posterior. The experiments use a noisy two-state model and a fully observable four-state model drawn from a versioned catalog. A rectangular, asymmetric model tests orientation and handling of a nonuniform prior. Both native engines matched all three reference posteriors within the declared absolute tolerance of 1e-8. The two-factor model was refused at admission. Each receipt ties the operation, inputs, worker implementation and reported environment to an inspectable numerical result. A second experiment fixes two readings and varies the intervening action. The resulting probabilities of state zero are 11/39 and 11/144. Both engines recover both histories. These experiments test filtering with a supplied action. They leave policy selection and large-model performance open.
 >
 > The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-execute (https://github.com/ActiveInferenceInstitute/gnn-execute). This is a preprint. The computational checks do not constitute independent peer review.
+>
+> This edition corresponds to repository commit 77af7242c83e5a8c20fb8b6c1c14c0379799f416 (https://github.com/ActiveInferenceInstitute/gnn-execute/tree/77af7242c83e5a8c20fb8b6c1c14c0379799f416).
 
 ## Keywords
 
@@ -31,9 +33,10 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - GitHub repository: [ActiveInferenceInstitute/gnn-execute](https://github.com/ActiveInferenceInstitute/gnn-execute)
 - GitHub release: [v2026.12.16](https://github.com/ActiveInferenceInstitute/gnn-execute/releases/tag/v2026.12.16)
 - DOI: [10.5281/zenodo.25644635](https://doi.org/10.5281/zenodo.25644635)
-- Zenodo record: [https://zenodo.org/records/25644635](https://zenodo.org/records/25644635)
-- PDF: [gnn-execute-paper.pdf](gnn-execute-paper.pdf)
-- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/25644635)
+- Zenodo record: [https://zenodo.org/records/25662378](https://zenodo.org/records/25662378)
+- PDF: [gnn-execute-paper-2026.12.26.pdf](gnn-execute-paper-2026.12.26.pdf)
+- PDF: [gnn-execute-paper.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_GnnExecute/gnn-execute-paper.pdf)
+- PDF SHA-256: eee25b40d495b86e10d1535c4ee7fd8cebd4f57fd73100a9c048158d4b34102f
 
 ## Citation
 

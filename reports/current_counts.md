@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-26T06:39:41+00:00`
+Generated: `2026-12-26T20:04:17+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -34,7 +34,7 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - Paper-folder docs: `304`
 - Full-text extractions: `289`
 - Papers with image galleries: `194`
-- Total extracted images: `9372`
+- Total extracted images: `9406`
 - Bibliography docs links: `305`
 
 ### Types
@@ -73,20 +73,20 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### GitHub Inventory
 
-- total: `316`
-- docxology: `212`
+- total: `318`
+- docxology: `214`
 - ActiveInferenceInstitute: `104`
 - curated: `296`
-- uncataloged: `20`
-- forks: `14`
+- uncataloged: `22`
+- forks: `16`
 - archived: `9`
-- public: `316`
+- public: `318`
 - private: `0`
-- recently_updated: `316`
+- recently_updated: `318`
 - primary_total: `302`
 - primary_docxology: `200`
 - primary_ActiveInferenceInstitute: `102`
-- fork_docxology: `12`
+- fork_docxology: `14`
 - fork_ActiveInferenceInstitute: `2`
 
 ### Public Source Snapshot
@@ -102,15 +102,15 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 
 ### Paired Publications
 
-- github_releases: `618`
+- github_releases: `620`
 - zenodo_records: `285`
-- pairs: `759`
-- strong_pairs: `145`
+- pairs: `762`
+- strong_pairs: `146`
 - software_cataloged: `3`
-- already_reviewed: `637`
-- needs_review: `112`
+- already_reviewed: `722`
+- needs_review: `29`
 - create_new: `0`
-- update_existing: `7`
+- update_existing: `8`
 
 ### Paired Publication Decisions
 

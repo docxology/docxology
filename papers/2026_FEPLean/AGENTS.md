@@ -16,8 +16,8 @@
 - Updates related_papers links when new connections are identified
 
 ### 🔬 RESEARCHER
-- Extracts methods: Typed catalog with explicit assumptions and semantic dispositions, Separate native and optional provider evidence contracts
-- Identifies findings: The manuscript reports 149 of 168 rows as directly formalized at deliberately narrowed scopes, independently of compilation maturity., The manuscript expressly declines empirical FEP, generic-blanket and broad-equivalence conclusions.
+- Extracts methods: Typed catalog with explicit assumptions and semantic dispositions, Separated optional provider workflows, Coverage graph and native-receipt compilation evidence
+- Identifies findings: The pinned Lean 4.37.1/Mathlib v4.37.1 workspace reports a native compilation rate of 168/168., The semantic review classifies 149 of 168 topics as directly formalized at their stated scopes., The coverage graph records 150 relations with Lean witnesses, including 32 derivations or identifications and 118 pairings.
 - Maps contributions to Active Inference literature
 
 ### 🎓 EDUCATOR

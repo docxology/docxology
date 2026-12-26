@@ -1218,6 +1218,26 @@
       "note": "Current public inventory identifies this repository as a fork created 2026-12-26. Apply the existing fork policy to the exact GitHub identity; this records policy application, not an individual principal review or a deletion decision.",
       "github_id": 1512016188,
       "github_node_id": "R_kgDOWh-JPA"
+    },
+    {
+      "full_name": "docxology/Foundation",
+      "reason": "fork_not_curated",
+      "reviewed_by": "standing_policy",
+      "reviewed_at": "2026-12-26",
+      "policy_source": "principal decision 2026-08-26 (TODO.md DOC-005): public forks stay fork_not_curated",
+      "note": "Current public inventory identifies this repository as a fork created 2026-12-26. Apply the existing fork policy to the exact GitHub identity; this records policy application, not an individual principal review or a deletion decision.",
+      "github_id": 1512937037,
+      "github_node_id": "R_kgDOWi2WTQ"
+    },
+    {
+      "full_name": "docxology/platonic-manifolds",
+      "reason": "fork_not_curated",
+      "reviewed_by": "standing_policy",
+      "reviewed_at": "2026-12-26",
+      "policy_source": "principal decision 2026-08-26 (TODO.md DOC-005): public forks stay fork_not_curated",
+      "note": "Current public inventory identifies this repository as a fork created 2026-12-26. Apply the existing fork policy to the exact GitHub identity; this records policy application, not an individual principal review or a deletion decision.",
+      "github_id": 1512937038,
+      "github_node_id": "R_kgDOWi2WTg"
     }
   ]
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-26 — GNN 2026.12.26 editions, gnn-a16z-2027 v6.0.0, and FEP_Formal 2.2.0
+
+- Advance gnn-a16z-2027 (#302) to v6.0.0 and the seven GNN companion papers (gnn-categorical, gnn-connector, gnn-execute, gnn-models, gnn-orchestrate, gnn-router, gnn-viz; #303–#309) to their 2026.12.26 Zenodo editions, preserving prior local PDFs and extractions.
+- Advance the FEP_Formal paper (#113) to its 2.2.0 edition, update the fep_formal software catalog row to release v2.3.0 and software artifact 25665152, and refresh its source evidence and curated summary from the selected edition.
+- Refresh the public GitHub repository inventory and Zenodo uncataloged check; the two new docxology forks are classified under the standing policy.
+
 ## 2026-12-26 — GNN 2026.12.25 publication wave
 
 - Add eight new publications from the 2026-12-25 GNN wave: gnn-a16z-2027 (#302) plus companion papers for gnn-categorical (#303), gnn-connector (#304), gnn-execute (#305), gnn-models (#306), gnn-orchestrate (#307), gnn-router (#308), and gnn-viz (#309).

@@ -1,6 +1,6 @@
 # Full Text: A source-bound reference corpus for Generalized Notation Notation models
 
-> Extracted from `gnn-models-paper.pdf`
+> Extracted from `gnn-models-paper-2026.12.26.pdf`
 
 > 6 figures extracted to `images/`
 
@@ -13,7 +13,7 @@ Generalized Notation Notation models
 Daniel Ari Friedman
 Active Inference Institute
 ORCID: 0000-0001-6232-9096
-DOI: 10.5281/zenodo.25644652
+DOI: 10.5281/zenodo.25662379
 
 ![page1_img1.png](images/page1_img1.png)
 
@@ -91,13 +91,13 @@ A sharp threshold for a shared change in preferences . . . . . . . . . . . . . .
 8
 7.5
 When an observed action is evidence about the earlier state . . . . . . . . . . . . . . . . . . . . . . .
-9
+8
 8
 Reproduced observation updates and preserved factor structure
 9
 8.1
 Where the two actions exchange order . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-10
+9
 8.2
 Equal crossing, different sensitivity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 10
@@ -106,7 +106,7 @@ How far the preferences can move before the decision changes . . . . . . . . . .
 10
 8.4
 A change of sign from action selection alone . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-11
+10
 8.5
 Which prior mixtures reverse the ordering?
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -115,7 +115,7 @@ Which prior mixtures reverse the ordering?
 What the corpus detects and where its coverage ends
 11
 10 Conclusion
-12
+11
 11 Availability
 12
 11.1 Authorship and AI assistance . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -279,10 +279,6 @@ eq. 7. When 𝑇> 0 the least logit range that can produce a tie is therefore
 The tie is attained. Starting from a strict ranking, a strict reversal requires a larger range. At the identical forecasts
 of this meter the two actions have equal ambiguity as well. Thus all shared logits give a tie and eq. 8 is undefined.
 Allowing each action its own preference law removes the cancellation and changes the problem.
-8
-
-## Page 10
-
 7.5
 When an observed action is evidence about the earlier state
 With the action set externally, the first reading fixes the initial posterior 𝑥. Now suppose an observer records a
@@ -290,6 +286,10 @@ choice made with known probabilities 𝑒𝑖= 𝑃(𝑎∣𝑆0 = 𝑖, 𝑜0 =
 distinction between conditioning on an action and setting it by intervention [Pearl, 1995]. Assume that given the
 state and action the transition and sensor laws are unchanged. Write 𝑚𝑎= 𝑥𝑒0 + (1 −𝑥)𝑒1. When 𝑚𝑎> 0, the
 selected action changes the earlier posterior by
+8
+
+## Page 10
+
 𝑥𝑎= 𝑥𝑒0
 𝑚𝑎
 ,
@@ -344,13 +344,6 @@ alteration exposed the independent check against the source digest retained in t
 The controlled fixture sits outside the archived corpus census. Both actions give first posterior (2/3, 1/3) after
 reading zero. After reading two, action zero gives (11/39, 28/39) and action one gives (11/144, 133/144). The
 different results provide a check on action selection and transition axes.
-9
-
-## Page 11
-
-Figure 5: Posterior mass by state after one observation. The four bars for the fully observable case show that
-only state index 2 retains mass. The two bars for the noisy case preserve uncertainty about the unobserved state.
-Printed fractions are the exact values used by the verification program.
 8.1
 Where the two actions exchange order
 For the original prior 𝑝= 1/4, action one yields the greater probability of state one at each possible second reading.
@@ -372,6 +365,13 @@ Difference
 28/39
 133/144
 385/1872
+9
+
+## Page 11
+
+Figure 5: Posterior mass by state after one observation. The four bars for the fully observable case show that
+only state index 2 retains mass. The two bars for the noisy case preserve uncertainty about the unobserved state.
+Printed fractions are the exact values used by the verification program.
 Each row conditions on the same pair of readings under both actions. The readings themselves can have different
 probabilities under the two actions. The comparison alone supplies no preference or optimal policy.
 8.2
@@ -386,12 +386,6 @@ At prior 1/4, reading zero has mass 9/40 and leaves posterior probability 2/3 on
 nats to six decimal places. The predicted probabilities of state zero are 11/15 and 11/30. With neutral preferences
 eq. 4 gives 0.910489 and 0.884991 nats. Minimizing the prospective cost selects action one before any second reading
 arrives.
-10
-
-![page11_img1.png](images/page11_img1.png)
-
-## Page 12
-
 At prediction the generalized objective is 2.450277 nats. Substituting a uniform future state law in eq. 5 gives
 0.990775 and 0.904850 nats. This changes both future contributions while preserving the first observation and the
 policy weights.
@@ -404,6 +398,12 @@ A change of sign from action selection alone
 Let the probabilities of choosing action zero in states zero and one be 3/4 and 1/4. At the reference prior 1/4, the
 first reading gives 𝑥= 2/3. Observing action zero increases this to 6/7 by eq. 9. After reading two, the probability
 of state zero is 29/71 for the selected action and 11/39 for the externally set action.
+10
+
+![page11_img1.png](images/page11_img1.png)
+
+## Page 12
+
 At prior 1/17 the ordering itself changes. The externally set gap in predicted state zero probabilities is −3/110.
 The selected posteriors are 9/17 and 1/9, so eq. 10 gives 31/1530 > 0. Each action has positive probability in
 each state. Thus the reversal does not require missing support. It follows from comparing different state mixtures.
@@ -440,10 +440,6 @@ controlled extension covers a single independently authored model and two action
 Upstream changes
 can add examples or fix model semantics, making both the selection denominator and reference values revision
 dependent. Stable identifiers and per-artifact digests allow later studies to describe precisely which inputs changed.
-11
-
-## Page 13
-
 A downstream engine can use these artifacts to test its numerical behavior and retain its own runtime and tolerance
 alongside the catalog reference.
 The detailed receipt, census, original files, generated figure and reproduction entry point accompany this paper.
@@ -459,6 +455,10 @@ The least shared preference range that removes the advantage of action one is ab
 probabilities used here, observed and imposed actions give opposite orders exactly between 1/19 and 1/15. The
 corpus is small by design. Continuous, multiagent and hierarchical models need expectations of their own, derived
 independently of any engine, before they can join it.
+11
+
+## Page 13
+
 11
 Availability
 The catalog, the receipts, the study program and the proofs are in the public repository. Version 2026.12.16 is

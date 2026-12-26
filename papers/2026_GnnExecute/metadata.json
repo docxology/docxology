@@ -1,11 +1,11 @@
 {
   "title": "Verifying native categorical inference across Generalized Notation Notation model boundaries",
-  "version": "2026.12.25",
+  "version": "2026.12.26",
   "doi": "10.5281/zenodo.25644635",
   "doi_url": "https://doi.org/10.5281/zenodo.25644635",
-  "zenodo_record": "https://zenodo.org/records/25644635",
-  "record_id": "25644636",
-  "publication_date": "2026-12-25",
+  "zenodo_record": "https://zenodo.org/records/25662378",
+  "record_id": "25662378",
+  "publication_date": "2026-12-26",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -18,7 +18,7 @@
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "<p>A single categorical observation is enough to test whether an execution adapter preserves a model's likelihood orientation and prior. We describe a Linux runner that accepts a Generalized Notation Notation model record, checks its link to the source and dispatches the admitted numeric problem to a native inference library. An independent rational calculation supplies the expected posterior. The experiments use a noisy two-state model and a fully observable four-state model drawn from a versioned catalog. A rectangular, asymmetric model tests orientation and handling of a nonuniform prior. Both native engines matched all three reference posteriors within the declared absolute tolerance of 1e-8. The two-factor model was refused at admission. Each receipt ties the operation, inputs, worker implementation and reported environment to an inspectable numerical result. A second experiment fixes two readings and varies the intervening action. The resulting probabilities of state zero are 11/39 and 11/144. Both engines recover both histories. These experiments test filtering with a supplied action. They leave policy selection and large-model performance open.</p><p>The software, the evidence files and the sources of this paper are in the repository <a href=\"https://github.com/ActiveInferenceInstitute/gnn-execute\">ActiveInferenceInstitute/gnn-execute</a>. This is a preprint. The computational checks do not constitute independent peer review.</p>",
+  "description": "<p>A single categorical observation is enough to test whether an execution adapter preserves a model's likelihood orientation and prior. We describe a Linux runner that accepts a Generalized Notation Notation model record, checks its link to the source and dispatches the admitted numeric problem to a native inference library. An independent rational calculation supplies the expected posterior. The experiments use a noisy two-state model and a fully observable four-state model drawn from a versioned catalog. A rectangular, asymmetric model tests orientation and handling of a nonuniform prior. Both native engines matched all three reference posteriors within the declared absolute tolerance of 1e-8. The two-factor model was refused at admission. Each receipt ties the operation, inputs, worker implementation and reported environment to an inspectable numerical result. A second experiment fixes two readings and varies the intervening action. The resulting probabilities of state zero are 11/39 and 11/144. Both engines recover both histories. These experiments test filtering with a supplied action. They leave policy selection and large-model performance open.</p><p>The software, the evidence files and the sources of this paper are in the repository <a href=\"https://github.com/ActiveInferenceInstitute/gnn-execute\">ActiveInferenceInstitute/gnn-execute</a>. This is a preprint. The computational checks do not constitute independent peer review.</p><p>This edition corresponds to repository commit <a href=\"https://github.com/ActiveInferenceInstitute/gnn-execute/tree/77af7242c83e5a8c20fb8b6c1c14c0379799f416\">77af7242c83e5a8c20fb8b6c1c14c0379799f416</a>.</p>",
   "keywords": [
     "Generalized Notation Notation",
     "active inference",
@@ -32,15 +32,15 @@
   "files": [
     {
       "name": "gnn-execute-paper.pdf",
-      "size_bytes": 913740,
-      "checksum": "md5:000ffd5353ff0f83d1698226310eece9",
-      "download_url": "https://zenodo.org/api/records/25644636/files/gnn-execute-paper.pdf/content"
+      "size_bytes": 914975,
+      "checksum": "md5:5861ea00fbebe0ff914149bdc801429d",
+      "download_url": "https://zenodo.org/api/records/25662378/files/gnn-execute-paper.pdf/content"
     },
     {
       "name": "gnn-execute-paper.html",
-      "size_bytes": 133403,
-      "checksum": "md5:8818d89ca71cd8ff3bc956dc1e2ab643",
-      "download_url": "https://zenodo.org/api/records/25644636/files/gnn-execute-paper.html/content"
+      "size_bytes": 134090,
+      "checksum": "md5:b17a59830e51e4bb2e2941b26a9673fb",
+      "download_url": "https://zenodo.org/api/records/25662378/files/gnn-execute-paper.html/content"
     }
   ],
   "related_resources": [
@@ -53,10 +53,11 @@
   "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-execute/releases/tag/v2026.12.16",
   "release_tag": "v2026.12.16",
   "release_name": "gnn-execute v2026.12.16",
-  "pdf_sha256": "",
+  "pdf_sha256": "eee25b40d495b86e10d1535c4ee7fd8cebd4f57fd73100a9c048158d4b34102f",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-12-26T04:19:36Z"
+  "checked_at": "2026-12-26T19:43:10Z",
+  "primary_pdf": "gnn-execute-paper-2026.12.26.pdf"
 }

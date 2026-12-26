@@ -27,3 +27,6 @@ identifiers:
   - type: url
     value: "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027/releases/tag/v5.0.0"
     description: "GitHub release"
+  - type: url
+    value: "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027/releases/tag/v6.0.0"
+    description: "GitHub release"

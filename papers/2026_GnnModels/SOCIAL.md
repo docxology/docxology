@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html) | [PDF](https://danielarifriedman.com/papers/2026_GnnModels/gnn-models-paper.pdf) | [Code](https://github.com/ActiveInferenceInstitute/gnn-models) | [DOI](https://doi.org/10.5281/zenodo.25644651) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html) | [PDF](https://danielarifriedman.com/papers/2026_GnnModels/gnn-models-paper-2026.12.26.pdf) | [Code](https://github.com/ActiveInferenceInstitute/gnn-models) | [DOI](https://doi.org/10.5281/zenodo.25644651) |
 
 ## Post
 

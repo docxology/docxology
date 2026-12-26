@@ -1,6 +1,6 @@
 # Full Text: Durable orchestration of routed Generalized Notation Notation agents
 
-> Extracted from `gnn-orchestrate-paper.pdf`
+> Extracted from `gnn-orchestrate-paper-2026.12.26.pdf`
 
 > 6 figures extracted to `images/`
 
@@ -13,7 +13,7 @@ Notation Notation agents
 Daniel Ari Friedman
 Active Inference Institute
 ORCID: 0000-0001-6232-9096
-DOI: 10.5281/zenodo.25644666
+DOI: 10.5281/zenodo.25662397
 
 ![page1_img1.png](images/page1_img1.png)
 
@@ -86,17 +86,17 @@ Qualification on model pairs, evidence mixtures and review tasks
 7
 9
 Indexed frontier selection and sampling evidence
-8
+7
 9.1
 Independent outputs from one participant can rejoin without duplicating evidence
 . . . .
-9
+8
 10 Recovery, observability and limits of the evidence
 9
 10.1 Why the feedback step adds no evidence . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 9
 11 Conclusion
-10
+9
 12 Availability
 10
 12.1 Authorship and AI assistance . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -150,12 +150,12 @@ waits for all paths reaching its tick, including paths of different lengths. Fee
 delay and a finite bound. Sorting participants and emission IDs gives stable batches across competing
 workers. The coordinator delegates all integration and conversion rules to the router through its JSON
 process interface.
+SQLite in write-ahead logging mode permits concurrent readers and serializes commits [SQLite Project,
+2026]. A run revision increases whenever an event or a processed stage is written. The coordinator
 6
 
 ## Page 8
 
-SQLite in write-ahead logging mode permits concurrent readers and serializes commits [SQLite Project,
-2026]. A run revision increases whenever an event or a processed stage is written. The coordinator
 reads the revision, selects indexed inputs and releases its transaction before the router subprocess starts.
 It commits the proposed deliveries and calls only if the revision still agrees. A competing resume can
 produce the same proposal. The first writer wins, and the second rereads the run. A cancellation changes
@@ -196,15 +196,15 @@ completed with four calls, four deliveries and one provider request. Replaying t
 required no live provider. The test also exercised cancellation and expiration. These results establish
 protocol interoperability and durable review behavior. They do not estimate language-model quality or
 the performance of human reviewers.
-7
-
-## Page 9
-
 9
 Indexed frontier selection and sampling evidence
 We populated SQLite with one source stream and one target, marked all but the final tick as processed,
 and compared two ways to select the last pending input. The first implementation reads and decodes
 every historical emission and scans processed ticks. The indexed implementation reads the target’s last
+7
+
+## Page 9
+
 stage and searches the emission index on run, source and logical tick. The comparison alternates method
 order and includes a warm-up. Each timing point is the median of fifteen wall-clock measurements. Both
 methods selected exactly one identical emission at each size.
@@ -223,12 +223,6 @@ The measured workload has one active input after a completed prefix. It isolates
 subprocess startup, participant execution, model size and network latency. The result supports replacing
 whole-history decoding in that access pattern. It does not measure throughput for dense fan-in, multiple
 hosts or long-running external services.
-8
-
-![page9_img1.png](images/page9_img1.png)
-
-## Page 10
-
 9.1
 Independent outputs from one participant can rejoin without duplicating evi-
 dence
@@ -238,6 +232,12 @@ each output attributed to its corresponding reading. The installed router accept
 mixture, (0.3, 0.7), and retained both distinct evidence identifiers. The complementary control preserved
 shared ancestry when two paths copied one original reading and rejected their combination. Both checks
 run in the coordinator test suite.
+8
+
+![page9_img1.png](images/page9_img1.png)
+
+## Page 10
+
 10
 Recovery, observability and limits of the evidence
 A frozen SQL fixture captured a waiting run from the baseline commit e2b3e77. The upgraded coor-
@@ -275,10 +275,6 @@ fresh independent evidence relative to the same uniform prior would give odds of
 A change in tick is insuﬀicient to establish independence. Delays break scheduling cycles. Preserving
 evidence ancestry addresses repeated observations. Neither mechanism establishes the statistical inde-
 pendence of distinct physical signals.
-9
-
-## Page 11
-
 11
 Conclusion
 The coordinator keeps together three things that a bare message lacks: the logical time at which evidence
@@ -289,6 +285,10 @@ an upgrade from an older database each left one consistent record. An indexed lo
 of decoding the whole history in the measured access pattern. The guarantee stops at the local record.
 External services must honor idempotency keys, and the statistical independence of two signals remains
 a judgment of the modeler.
+9
+
+## Page 11
+
 12
 Availability
 The coordinator, the beacon models, the receipts and the measurement scripts are in the public repository.

@@ -1,8 +1,8 @@
 Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics
 
-The selected FEP_Formal 2.1.0 manuscript describes 168 stable Lean topics across five areas, using Lean 4.35.0 and Mathlib 4.35.0. It reports a semantic audit with 149 directly formalized rows at narrowed scopes and separates compilation maturity from scientific adequacy. Native receipt-backed compilation and optional Hermes/OpenGauss execution remain different evidence contracts. The manuscript does not prove the empirical FEP, generic Markov blankets or equivalence of its motivating formalisms; this catalog refresh does not rerun Lean, numerical examples or provider workflows.
+The selected FEP_Formal 2.2.0 manuscript, qualified against Generalized Notation Notation 6.0.0, describes 168 stable Lean topics across five areas using Lean 4.37.1 and Mathlib v4.37.1. Its semantic review classifies 149 topics as directly formalized at their stated scopes, and it reports a native compilation rate of 168/168 from a validated receipt. The coverage graph records 150 relations with Lean witnesses (32 derivations or identifications and 118 pairings). The edition adds finite report and decision results in Lean, including fixed-report-marginal contamination and asymmetric mismatch costs.
 
-Implication: The manuscript reports 149 of 168 rows as directly formalized at deliberately narrowed scopes, independently of compilation maturity.
+Implication: The pinned Lean 4.37.1/Mathlib v4.37.1 workspace reports a native compilation rate of 168/168.
 
 Paper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html
 
