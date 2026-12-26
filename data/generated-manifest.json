@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:38:10Z",
+  "generated_at": "2026-12-26T07:39:48Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -1016,7 +1016,7 @@
     {
       "name": "Asset size audit",
       "outputs": [
-        "reports/asset_size_2026-12-25.json"
+        "reports/asset_size_2026-12-26.json"
       ],
       "sources": [
         "root HTML pages",
