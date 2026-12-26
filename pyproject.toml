@@ -3,6 +3,8 @@ name = "docxology"
 version = "2026.12.09.6"
 description = "Public research, software, citation, evidence, and resume export index for Daniel Ari Friedman."
 requires-python = ">=3.15"
+license = "CC-BY-NC-4.0"
+license-files = ["LICENSE"]
 dependencies = [
     "pillow>=13.0.0",
     # Kept in the base environment for resume-PDF verification and the
@@ -15,6 +17,12 @@ dependencies = [
     "pyyaml>=6.0.2",
     "reportlab==4.5.1",
 ]
+
+[project.urls]
+Homepage = "https://danielarifriedman.com/"
+Repository = "https://github.com/docxology/docxology"
+Issues = "https://github.com/docxology/docxology/issues"
+Documentation = "https://github.com/docxology/docxology/tree/main/docs"
 
 [project.optional-dependencies]
 pdf-extraction = [
