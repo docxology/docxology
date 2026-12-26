@@ -5,6 +5,7 @@
 - Advance gnn-a16z-2027 (#302) to v6.0.0 and the seven GNN companion papers (gnn-categorical, gnn-connector, gnn-execute, gnn-models, gnn-orchestrate, gnn-router, gnn-viz; #303–#309) to their 2026.12.26 Zenodo editions, preserving prior local PDFs and extractions.
 - Advance the FEP_Formal paper (#113) to its 2.2.0 edition, update the fep_formal software catalog row to release v2.3.0 and software artifact 25665152, and refresh its source evidence and curated summary from the selected edition.
 - Refresh the public GitHub repository inventory and Zenodo uncataloged check; the two new docxology forks are classified under the standing policy.
+- Update software release links for iron_line (v0.2.2), SEMWEFT (v0.21.0 documentation revision), and GEO_INFER (v0.5.1).
 
 ## 2026-12-26 — GNN 2026.12.25 publication wave
 

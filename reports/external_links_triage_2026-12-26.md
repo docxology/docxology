@@ -3,12 +3,12 @@
 Scoped network-link triage for public-facing repository hubs.
 
 - Source report: `reports/external_links_2026-12-26.json`
-- Checked URLs: 1529
-- OK: 987
-- Warnings: 542
-- Same record, work or query: 17
+- Checked URLs: 1532
+- OK: 876
+- Warnings: 656
+- Same record, work or query: 23
 - Related context only: 4
-- Without a checked alternative: 521
+- Without a checked alternative: 629
 
 External alternatives require a successful GET in this scan. The site-hosted PhilPeople snapshot is checked against its reviewed content hash. The original warnings remain visible. See the [access directory](../discovery.html#access-alternatives) for limits and full texts.
 
@@ -16,25 +16,22 @@ External alternatives require a successful GET in this scan. The site-hosted Phi
 
 | Category | Count | Meaning |
 | --- | ---: | --- |
-| `bot-protected-or-rate-limited` | 397 | Likely blocks automated checks; verify manually before replacing. |
-| `ok` | 987 | Returned a 2xx/3xx response. |
-| `review` | 119 | Unexpected status requiring manual review. |
-| `timeout` | 9 | Timed out under the bounded checker timeout. |
+| `bot-protected-or-rate-limited` | 396 | Likely blocks automated checks; verify manually before replacing. |
+| `ok` | 876 | Returned a 2xx/3xx response. |
+| `timeout` | 3 | Timed out under the bounded checker timeout. |
 | `upstream-transient` | 6 | Server-side outage or temporary upstream failure. |
-| `verified-via-doi-registry` | 11 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
+| `verified-via-doi-registry` | 251 | DOI landing page returned 403/429, but the doi.org handle registry confirms the DOI is registered; the page itself is unverified. |
 
 ## bot-protected-or-rate-limited
 
 | Status | URL | Alternative | Sources |
 | ---: | --- | --- | --- |
-| 429 | <https://api.crossref.org/works/10.1098/rspb.2016.0841> | Review required | discovery.html, pages/LINKS.md |
-| 429 | <https://api.crossref.org/works/10.1111/mec.13964> | Review required | discovery.html, pages/LINKS.md |
-| 429 | <https://api.crossref.org/works/10.1126/science.aag1520> | Review required | discovery.html, pages/LINKS.md |
-| 429 | <https://api.crossref.org/works/10.1126/science.abg0904> | Review required | discovery.html, pages/LINKS.md |
-| 429 | <https://api.crossref.org/works/10.7551/mitpress/12441.001.0001> | Review required | discovery.html, pages/LINKS.md |
 | 202 | <https://dblp.org/pid/346/2173.html> | Review required | discovery.html, pages/DISCOVERY.md, pages/LINKS.md |
 | 403 | <https://europepmc.org/search?query=AUTH:%22Daniel%20Ari%20Friedman%22> | [Live exact author results (JSON)](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22Daniel%20Ari%20Friedman%22&format=json&pageSize=10) (record) · [Source notes](../discovery.html#access-a9979980a080) | discovery.html, pages/DISCOVERY.md, pages/LINKS.md |
+| 429 | <https://github.com/docxology/bond-quantum_of_solace> | Review required | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/bond-quantum_of_solace#software> | Review required | software.html |
 | 429 | <https://github.com/docxology/bond-skyfall> | Review required | pages/SOFTWARE.md, repositories.html, software.html |
+| 429 | <https://github.com/docxology/bond-skyfall#software> | Review required | software.html |
 | 429 | <https://github.com/docxology/bond-spectre> | Review required | pages/SOFTWARE.md, repositories.html, software.html |
 | 429 | <https://github.com/docxology/bond-spectre#software> | Review required | software.html |
 | 429 | <https://github.com/docxology/bond-the_living_daylights> | Review required | pages/SOFTWARE.md, repositories.html, software.html |
@@ -210,6 +207,7 @@ External alternatives require a successful GET in this scan. The site-hosted Phi
 | 429 | <https://github.com/docxology/iron_line> | Review required | pages/SOFTWARE.md, repositories.html, software.html |
 | 429 | <https://github.com/docxology/iron_line#software> | Review required | software.html |
 | 429 | <https://github.com/docxology/iron_line/releases/tag/v0.2.1> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://github.com/docxology/iron_line/releases/tag/v0.2.2> | Review required | pages/SOFTWARE.md, software.html |
 | 429 | <https://github.com/docxology/itrace> | Review required | pages/SOFTWARE.md, repositories.html, software.html |
 | 429 | <https://github.com/docxology/itrace#software> | Review required | software.html |
 | 429 | <https://github.com/docxology/itrace/releases/tag/v0.5.0> | Review required | pages/SOFTWARE.md, software.html |
@@ -422,132 +420,8 @@ External alternatives require a successful GET in this scan. The site-hosted Phi
 | 403 | <https://troncale.sched.com/> | [Archived Sched print program](https://web.archive.org/web/20251007094325/https://troncale.sched.com/print) (record) · [Source notes](../discovery.html#access-604130e65f17) | discovery.html, domain-presentations-media.html, pages/LINKS.md |
 | 999 | <https://www.linkedin.com/in/danielarifriedman> | [Public LinkedIn post](https://www.linkedin.com/posts/danielarifriedman_before-pragmatism-had-a-name-blakes-america-activity-7435455783934357504-tP9F) (context) · [Source notes](../discovery.html#access-67b57012ebf6) | discovery.html, pages/LINKS.md |
 | 403 | <https://www.researchgate.net/profile/Daniel-Friedman-2> | [Archived profile](https://web.archive.org/web/20260918021442/https://www.researchgate.net/profile/Daniel-Friedman-2) (record) · [Source notes](../discovery.html#access-025655bebb6d) | discovery.html, index.html, pages/BIBLIOGRAPHY.md |
-| 403 | <https://www.science.org/doi/10.1126/science.abg0904> | Review required | discovery.html, pages/BIBLIOGRAPHY.md, pages/LINKS.md |
+| 403 | <https://www.science.org/doi/10.1126/science.abg0904> | [Crossref (JSON)](https://api.crossref.org/works/10.1126/science.abg0904) (record) · [Source notes](../discovery.html#access-594edfa994f7) | discovery.html, pages/BIBLIOGRAPHY.md, pages/LINKS.md |
 | 202 | <https://www.semanticscholar.org/search?q=%22Daniel%20Ari%20Friedman%22&sort=relevance> | [Author candidates (JSON)](https://api.semanticscholar.org/graph/v1/author/search?query=Daniel%20Ari%20Friedman&limit=10&fields=name,externalIds,url) (context) · [Source notes](../discovery.html#access-d384f215c221) | discovery.html, pages/DISCOVERY.md, pages/LINKS.md |
-
-## review
-
-| Status | URL | Alternative | Sources |
-| ---: | --- | --- | --- |
-| 302 | <https://doi.org/10.5281/zenodo.10038231> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.10400744> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.13999298> | Review required | domain-presentations-media.html, media.html, pages/BIBLIOGRAPHY.md |
-| 302 | <https://doi.org/10.5281/zenodo.14108992> | Review required | domain-aii-ecosystem.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
-| 302 | <https://doi.org/10.5281/zenodo.14737059> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.15061666> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.15231156> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.15389682> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.16740438> | Review required | domain-art-synergetics.html, pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.16887799> | Review required | domain-art-synergetics.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
-| 302 | <https://doi.org/10.5281/zenodo.17228945> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.17243488> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.17982447> | Review required | domain-aii-ecosystem.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
-| 302 | <https://doi.org/10.5281/zenodo.18807970> | Review required | blake-pathway.html, domain-art-synergetics.html, pages/BIBLIOGRAPHY.md |
-| 302 | <https://doi.org/10.5281/zenodo.19335195> | Review required | blake-pathway.html, domain-art-synergetics.html, pages/BIBLIOGRAPHY.md |
-| 302 | <https://doi.org/10.5281/zenodo.19461933> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.19574117> | Review required | computational-entomology.html, domain-entomology.html, pages/BIBLIOGRAPHY.md |
-| 302 | <https://doi.org/10.5281/zenodo.19695259> | Review required | cognitive-security.html, neurosymbolic-ai.html, pages/BIBLIOGRAPHY.md |
-| 302 | <https://doi.org/10.5281/zenodo.20286171> | Review required | updates.html |
-| 302 | <https://doi.org/10.5281/zenodo.20417016> | Review required | neurosymbolic-ai.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
-| 302 | <https://doi.org/10.5281/zenodo.20417021> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.20417104> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.20417136> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.20418904> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.20419007> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.20450970> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.20533125> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.20533669> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.20533675> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.20693216> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.20705351> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.20732274> | Review required | neurosymbolic-ai.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
-| 302 | <https://doi.org/10.5281/zenodo.20789899> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.20804585> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.20834846> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.21083779> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 200 | <https://doi.org/10.5281/zenodo.21086548> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.21227869> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.21298883> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.21330636> | Review required | domain-cognitive-security.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
-| 302 | <https://doi.org/10.5281/zenodo.21418687> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.21419693> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.21513254> | Review required | domain-computational.html, pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.21513412> | Review required | domain-computational.html, pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.21754239> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.21754241> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.22663907> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.22754351> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.22833489> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.22833491> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.23066904> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.23196891> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.23287623> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.23402516> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.23670187> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.24034464> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.24062584> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.24297223> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
-| 302 | <https://doi.org/10.5281/zenodo.24352379> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
-| 302 | <https://doi.org/10.5281/zenodo.24352380> | Review required | README.md |
-| 302 | <https://doi.org/10.5281/zenodo.24522521> | Review required | domain-active-inference.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
-| 302 | <https://doi.org/10.5281/zenodo.24522522> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.24636830> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.24638641> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.24690125> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
-| 302 | <https://doi.org/10.5281/zenodo.24690127> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.24987645> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.24987669> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.24991940> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.25024885> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.25069690> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.25071358> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.25216383> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.25247819> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.25247850> | Review required | domain-active-inference.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
-| 302 | <https://doi.org/10.5281/zenodo.25247895> | Review required | domain-active-inference.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
-| 302 | <https://doi.org/10.5281/zenodo.25303666> | Review required | pages/SOFTWARE.md, software.html, updates.html |
-| 302 | <https://doi.org/10.5281/zenodo.25579885> | Review required | pages/SOFTWARE.md, software.html |
-| 200 | <https://doi.org/10.5281/zenodo.25579917> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.25579918> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.25579982> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.25580010> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.25580016> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.25580545> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.25580563> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.25580572> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.25580578> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.25581001> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.25581338> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.25581505> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.25581516> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.25581605> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.25581855> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.25644635> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
-| 302 | <https://doi.org/10.5281/zenodo.25644692> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
-| 302 | <https://doi.org/10.5281/zenodo.3986084> | Review required | cognitive-security.html, domain-cognitive-security.html, pages/BIBLIOGRAPHY.md |
-| 301 | <https://doi.org/10.5281/zenodo.4062540> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.4170025> | Review required | cognitive-security.html, pages/BIBLIOGRAPHY.md, publications.html |
-| 301 | <https://doi.org/10.5281/zenodo.4579413> | Review required | cognitive-security.html, domain-presentations-media.html, pages/BIBLIOGRAPHY.md |
-| 301 | <https://doi.org/10.5281/zenodo.4624298> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 301 | <https://doi.org/10.5281/zenodo.6320574> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.7093836> | Review required | domain-cognitive-security.html, pages/BIBLIOGRAPHY.md, pages/PROFILE.md |
-| 302 | <https://doi.org/10.5281/zenodo.7299755> | Review required | pages/SOFTWARE.md, software.html |
-| 301 | <https://doi.org/10.5281/zenodo.7377255> | Review required | domain-art-synergetics.html, pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.7394901> | Review required | index.html, media.html |
-| 302 | <https://doi.org/10.5281/zenodo.7400525> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.7400708> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.7400785> | Review required | active-inference.html, domain-active-inference.html, pages/BIBLIOGRAPHY.md |
-| 302 | <https://doi.org/10.5281/zenodo.7443847> | Review required | domain-aii-ecosystem.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
-| 302 | <https://doi.org/10.5281/zenodo.7449027> | Review required | pages/SOFTWARE.md, software.html |
-| 302 | <https://doi.org/10.5281/zenodo.7449367> | Review required | domain-active-inference.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
-| 301 | <https://doi.org/10.5281/zenodo.7514367> | Review required | blake-pathway.html, domain-art-synergetics.html, pages/BIBLIOGRAPHY.md |
-| 301 | <https://doi.org/10.5281/zenodo.7626768> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.7752714> | Review required | pages/SOFTWARE.md, software.html |
-| 301 | <https://doi.org/10.5281/zenodo.8025956> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.8118155> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.8228934> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
-| 302 | <https://doi.org/10.5281/zenodo.8266280> | Review required | domain-aii-ecosystem.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
-| 302 | <https://doi.org/10.5281/zenodo.8377987> | Review required | domain-presentations-media.html, pages/BIBLIOGRAPHY.md, publications.html |
 
 ## timeout
 
@@ -556,12 +430,6 @@ External alternatives require a successful GET in this scan. The site-hosted Phi
 | 0 | <https://api.dblp.org/v1/pid/346/2173.xml> | Review required | discovery.html, pages/DISCOVERY.md, pages/LINKS.md |
 | 0 | <https://www.christies.com/en/lot/lot-6337619> | [Archived lot](https://web.archive.org/web/20261023173148/https://www.christies.com/en/lot/lot-6337619) (record) · [Source notes](../discovery.html#access-01a543da0e07) | art.html, discovery.html, media.html |
 | 0 | <https://www.christies.com/en/stories/a-to-z-nft-collecting-guide-b9f875b864c7488eb094595ced7d60cd> | [Archived guide](https://web.archive.org/web/20251013022111/https://www.christies.com/en/stories/a-to-z-nft-collecting-guide-b9f875b864c7488eb094595ced7d60cd) (record) · [Source notes](../discovery.html#access-b2bc8452c0a6) | discovery.html, pages/EVIDENCE.md, pages/LINKS.md |
-| 0 | <https://zenodo.org/records/19335196> | Review required | blake-pathway.html |
-| 0 | <https://zenodo.org/records/20144984> | Review required | blake-pathway.html |
-| 0 | <https://zenodo.org/records/23921364> | Review required | blake-pathway.html, pages/SOFTWARE.md, software.html |
-| 0 | <https://zenodo.org/records/24147945> | Review required | pages/SOFTWARE.md, software.html |
-| 0 | <https://zenodo.org/records/24636912> | Review required | pages/SOFTWARE.md, software.html |
-| 0 | <https://zenodo.org/records/24637099> | Review required | pages/SOFTWARE.md, software.html |
 
 ## upstream-transient
 
@@ -581,11 +449,251 @@ External alternatives require a successful GET in this scan. The site-hosted Phi
 | 403 | <https://doi.org/10.1002/asi.24900> | [Crossref (JSON)](https://api.crossref.org/works/10.1002/asi.24900) (record) · [Source notes](../discovery.html#access-ac3aafd8ca6f) | cognitive-security.html, discovery.html, domain-cognitive-security.html |
 | 403 | <https://doi.org/10.1002/ece3.70063> | [Crossref (JSON)](https://api.crossref.org/works/10.1002/ece3.70063) (record) · [Source notes](../discovery.html#access-100e2bcdc419) | discovery.html, domain-entomology.html, pages/BIBLIOGRAPHY.md |
 | 403 | <https://doi.org/10.1093/molbev/msu292> | [Crossref (JSON)](https://api.crossref.org/works/10.1093/molbev/msu292) (record) · [Source notes](../discovery.html#access-9fac117e84c1) | discovery.html, domain-biomedicine.html, pages/BIBLIOGRAPHY.md |
-| 403 | <https://doi.org/10.1098/rspb.2016.0841> | Review required | discovery.html, insect-cognition.html, pages/BIBLIOGRAPHY.md |
-| 403 | <https://doi.org/10.1111/mec.13964> | Review required | discovery.html, pages/BIBLIOGRAPHY.md, pages/LINKS.md |
-| 403 | <https://doi.org/10.1126/science.aag1520> | Review required | discovery.html, domain-aii-ecosystem.html, pages/BIBLIOGRAPHY.md |
-| 403 | <https://doi.org/10.1126/science.abg0904> | Review required | discovery.html, pages/BIBLIOGRAPHY.md, pages/LINKS.md |
+| 403 | <https://doi.org/10.1098/rspb.2016.0841> | [Crossref (JSON)](https://api.crossref.org/works/10.1098/rspb.2016.0841) (record) · [Source notes](../discovery.html#access-38e0014a001a) | discovery.html, insect-cognition.html, pages/BIBLIOGRAPHY.md |
+| 403 | <https://doi.org/10.1111/mec.13964> | [Crossref (JSON)](https://api.crossref.org/works/10.1111/mec.13964) (record) · [Source notes](../discovery.html#access-f5c442b1b116) | discovery.html, pages/BIBLIOGRAPHY.md, pages/LINKS.md |
+| 403 | <https://doi.org/10.1126/science.aag1520> | [Crossref (JSON)](https://api.crossref.org/works/10.1126/science.aag1520) (record) · [Source notes](../discovery.html#access-44ecaccb02d0) | discovery.html, domain-aii-ecosystem.html, pages/BIBLIOGRAPHY.md |
+| 403 | <https://doi.org/10.1126/science.abg0904> | [Crossref (JSON)](https://api.crossref.org/works/10.1126/science.abg0904) (record) · [Source notes](../discovery.html#access-a93cb35f6310) | discovery.html, pages/BIBLIOGRAPHY.md, pages/LINKS.md |
 | 403 | <https://doi.org/10.1146/annurev-neuro-070815-013927> | [Crossref (JSON)](https://api.crossref.org/works/10.1146/annurev-neuro-070815-013927) (record) · [Source notes](../discovery.html#access-5d1c7870816d) | discovery.html, domain-entomology.html, pages/BIBLIOGRAPHY.md |
 | 403 | <https://doi.org/10.3109/09553002.2016.1144941> | [Crossref (JSON)](https://api.crossref.org/works/10.3109/09553002.2016.1144941) (record) · [Source notes](../discovery.html#access-9769cae5911c) | discovery.html, domain-biomedicine.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.20419007> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20450880> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20450970> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.20453879> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20469500> | Review required | discovery.html, updates.html |
+| 429 | <https://doi.org/10.5281/zenodo.20482025> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20482026> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.20498699> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20533125> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20533669> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20533675> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20584820> | Review required | pages/DISCOVERY.md, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.20614908> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20693216> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20705350> | Review required | computational-entomology.html, neurosymbolic-ai.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.20705351> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.20732274> | Review required | neurosymbolic-ai.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.20747834> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20749817> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.20786638> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20789899> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20804585> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.20834846> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20931955> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20931964> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.20976824> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21047573> | Review required | blake-pathway.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.21074926> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21083779> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21086292> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21086548> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21137276> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21176000> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21227869> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21281509> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21298883> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21298885> | Review required | domain-entomology.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.21298888> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21298890> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21298892> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21298894> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21316510> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21330636> | Review required | domain-cognitive-security.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.21388456> | Review required | blake-pathway.html, domain-art-synergetics.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.21418687> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21418782> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21419693> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21513254> | Review required | domain-computational.html, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21513316> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21513385> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21513392> | Review required | domain-cognitive-security.html, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21513412> | Review required | domain-computational.html, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21695160> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21750800> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
+| 429 | <https://doi.org/10.5281/zenodo.21754235> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21754237> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21754239> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21754241> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21754243> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21754244> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21754245> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.21763244> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21815704> | Review required | domain-cognitive-security.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.21843592> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21864003> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21865643> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.21983948> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.22134545> | Review required | domain-cognitive-security.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
+| 429 | <https://doi.org/10.5281/zenodo.22134547> | Review required | domain-cognitive-security.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
 | 429 | <https://doi.org/10.5281/zenodo.22243472> | Review required | domain-cognitive-security.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
-| 403 | <https://doi.org/10.7551/mitpress/12441.001.0001> | Review required | README.md, discovery.html, index.html |
+| 429 | <https://doi.org/10.5281/zenodo.22409418> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.22663906> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.22663907> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.22664675> | Review required | domain-biomedicine.html, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.22712650> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.22754351> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.22816187> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.22833485> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.22833486> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.22833487> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.22833489> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.22833491> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.22833507> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.23066903> | Review required | domain-aii-ecosystem.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
+| 429 | <https://doi.org/10.5281/zenodo.23066904> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.23196891> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.23270982> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.23287623> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.23306200> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.23321280> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.23372602> | Review required | domain-cognitive-security.html, pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.23380253> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.23397452> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.23402516> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.23404028> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.23484107> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.23670187> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.23676081> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.23900582> | Review required | blake-pathway.html, domain-entomology.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.23900616> | Review required | README.md, blake-pathway.html, domain-art-synergetics.html |
+| 429 | <https://doi.org/10.5281/zenodo.23922457> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.23986504> | Review required | domain-presentations-media.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
+| 429 | <https://doi.org/10.5281/zenodo.23987622> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.23987670> | Review required | README.md, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24034464> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24061758> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24062584> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24069255> | Review required | cognitive-security.html, domain-cognitive-security.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.24069414> | Review required | domain-cognitive-security.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24069423> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.24069433> | Review required | cognitive-security.html, neurosymbolic-ai.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.24069438> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.24069450> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.24069456> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.24069474> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.24069487> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.24297223> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
+| 429 | <https://doi.org/10.5281/zenodo.24297224> | Review required | README.md |
+| 429 | <https://doi.org/10.5281/zenodo.24352379> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24352380> | Review required | README.md |
+| 429 | <https://doi.org/10.5281/zenodo.24508082> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.24522521> | Review required | domain-active-inference.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24522522> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24629216> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24636411> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24636830> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24636888> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24636911> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24637098> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24637122> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24638641> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24639642> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24664984> | Review required | domain-active-inference.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24664985> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24665675> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24688362> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.24690125> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24690126> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24690127> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.24690128> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24796566> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24796567> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24803914> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24803915> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24837981> | Review required | domain-active-inference.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24837982> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24837995> | Review required | domain-active-inference.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24837996> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24878254> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24878255> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24908939> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24910333> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.24910334> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24948910> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24955337> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24987624> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24987645> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24987655> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24987669> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24987671> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.24987713> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25069476> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25072948> | Review required | domain-active-inference.html, domain-art-synergetics.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.25091625> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25130682> | Review required | domain-entomology.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.25168404> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.25168405> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25216383> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.25219739> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.25247793> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.25580572> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.25580573> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25580694> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25580919> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25581001> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.25581002> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25581070> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25581147> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25581338> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25581505> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25581516> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25581604> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25581605> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25581625> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25581784> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25581855> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.25615069> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.25615072> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.25643073> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.25644608> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.25644621> | Review required | pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.25644635> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.25644651> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.25644665> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.25644676> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.25644692> | Review required | domain-computational.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.3986084> | Review required | cognitive-security.html, domain-cognitive-security.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.4021162> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.4062540> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.4170025> | Review required | cognitive-security.html, pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.4383229> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.4579413> | Review required | cognitive-security.html, domain-presentations-media.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.4624298> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.5034808> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.5565577> | Review required | cognitive-security.html, domain-cognitive-security.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.5573946> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.5750934> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.5797040> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.6320574> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.6904426> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.7093836> | Review required | domain-cognitive-security.html, pages/BIBLIOGRAPHY.md, pages/PROFILE.md |
+| 429 | <https://doi.org/10.5281/zenodo.7259006> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.7299755> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.7377255> | Review required | domain-art-synergetics.html, pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.7394900> | Review required | domain-biomedicine.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
+| 429 | <https://doi.org/10.5281/zenodo.7394901> | Review required | index.html, media.html |
+| 429 | <https://doi.org/10.5281/zenodo.7400525> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.7400708> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.7400785> | Review required | active-inference.html, domain-active-inference.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.7401874> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.7443847> | Review required | domain-aii-ecosystem.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
+| 429 | <https://doi.org/10.5281/zenodo.7449027> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.7449367> | Review required | domain-active-inference.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
+| 429 | <https://doi.org/10.5281/zenodo.7484994> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.7514367> | Review required | blake-pathway.html, domain-art-synergetics.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.7626768> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.7752714> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.7803313> | Review required | domain-active-inference.html, pages/BIBLIOGRAPHY.md, pages/SOFTWARE.md |
+| 429 | <https://doi.org/10.5281/zenodo.7803327> | Review required | active-inference.html, domain-active-inference.html, pages/BIBLIOGRAPHY.md |
+| 429 | <https://doi.org/10.5281/zenodo.7838652> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.7855581> | Review required | domain-presentations-media.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
+| 429 | <https://doi.org/10.5281/zenodo.7855582> | Review required | media.html |
+| 429 | <https://doi.org/10.5281/zenodo.7972289> | Review required | pages/SOFTWARE.md, software.html |
+| 429 | <https://doi.org/10.5281/zenodo.8025956> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.8118155> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.8164666> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.8228934> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.8266280> | Review required | domain-aii-ecosystem.html, pages/BIBLIOGRAPHY.md, pages/DOMAINS.md |
+| 429 | <https://doi.org/10.5281/zenodo.8377987> | Review required | domain-presentations-media.html, pages/BIBLIOGRAPHY.md, publications.html |
+| 429 | <https://doi.org/10.5281/zenodo.8377988> | Review required | media.html |
+| 429 | <https://doi.org/10.5281/zenodo.8415312> | Review required | pages/BIBLIOGRAPHY.md, publications.html |
+| 403 | <https://doi.org/10.7551/mitpress/12441.001.0001> | [Crossref (JSON)](https://api.crossref.org/works/10.7551/mitpress/12441.001.0001) (record) · [Source notes](../discovery.html#access-1c049a6ee4bc) | README.md, discovery.html, index.html |

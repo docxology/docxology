@@ -24,7 +24,7 @@ Source commit: `2eaba537727c3ae1f0c289f16b16f8c50dc65a13`
 ## Evidence inputs
 
 - `biographical_claim_decisions`: `data/biographical-claim-decisions.json` (`cf4918e6db1f81007c08288961628d7636df2469354112b4d3fbff8388ce554e`)
-- `claims_ledger`: `data/claims.json` (`633dc8b79cf74e6b50a3252d5108af349fa38966cad0a04cea6c6558279cdcfe`)
+- `claims_ledger`: `data/claims.json` (`e2dcdaf9030d7bab772105ef6a6dba5325b83cf9d22b306fc7e929fcbd3e9461`)
 - `doi_role_review`: `reports/doi_role_reconciliation_2026-08-25.json` (`8813014df946b8fd6b1777de95d16e57300fba56b32f3da59819bf8c5d8a01a6`)
 - `paired_publication_decisions`: `data/paired-publication-decisions.json` (`d2f00107bf69635c229eb1d9a70589825fd7a15e66829231a51b5a66b099c8c3`)
 - `paired_publications`: `reports/paired_publications_2026-12-26.json` (`80394892640f4460a758a3e8409d07cfb5afbd0eb51d936faf792cd74ca11dd6`)

@@ -9,9 +9,9 @@
       "source_commit": null
     },
     "claims_ledger": {
-      "generated_at": "2026-12-26T20:04:20Z",
+      "generated_at": "2026-12-26T22:29:34Z",
       "path": "data/claims.json",
-      "sha256": "633dc8b79cf74e6b50a3252d5108af349fa38966cad0a04cea6c6558279cdcfe",
+      "sha256": "e2dcdaf9030d7bab772105ef6a6dba5325b83cf9d22b306fc7e929fcbd3e9461",
       "source_commit": null
     },
     "doi_role_review": {
@@ -22069,8 +22069,37 @@
   "schema_version": "1.0",
   "source_commit": "2eaba537727c3ae1f0c289f16b16f8c50dc65a13",
   "source_tree_sha": "15b5ef2f40d8d0c5436b535a6da7d437ffdcb343",
-  "source_worktree_clean": true,
-  "source_worktree_dirty_paths": [],
+  "source_worktree_clean": false,
+  "source_worktree_dirty_paths": [
+    "CHANGELOG.md",
+    "data/claims.json",
+    "data/organizations.json",
+    "data/people.json",
+    "data/resume.json",
+    "data/software-ld.json",
+    "data/software.json",
+    "data/work-covers-manifest.json",
+    "domain-computational.html",
+    "pages/SOFTWARE.md",
+    "resume/academic.txt",
+    "resume/full.txt",
+    "resume/resume.html",
+    "resume/resume.pdf",
+    "resume/software-consulting.txt",
+    "resume/teaching-service.txt",
+    "resume/verify.html",
+    "search-index-bootstrap.json",
+    "search-index-content-video.json",
+    "search-index-content-work.json",
+    "search-index-core.json",
+    "search-index.json",
+    "sitemap.xml",
+    "software.html",
+    "software/activeinferenceinstitute--geo_infer.html",
+    "software/docxology--iron_line.html",
+    "software/docxology--semweft.html",
+    "updates.html"
+  ],
   "summary": {
     "applied": 496,
     "categories": {
