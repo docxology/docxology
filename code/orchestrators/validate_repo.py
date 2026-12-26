@@ -398,7 +398,7 @@ def strip_fenced_code_blocks(text: str) -> str:
 # targets are considered local links in those extracted texts; whitespace,
 # Unicode math symbols and bracket-heavy prose targets are mathematical prose,
 # not file paths.
-_PATH_LIKE_LOCAL_TARGET = re.compile(r"^[A-Za-z0-9._~/@+=&,;!$%#?()-]+$")
+_PATH_LIKE_LOCAL_TARGET = re.compile(r"^(?=.*[./])[A-Za-z0-9._~/@+=&,;!$%#?()-]+$")
 
 
 def iter_local_links(
