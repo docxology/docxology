@@ -1,0 +1,62 @@
+{
+  "title": "Offline visual inspection of GNN routes, deliveries and belief trajectories",
+  "version": "2026.12.25",
+  "doi": "10.5281/zenodo.25644692",
+  "doi_url": "https://doi.org/10.5281/zenodo.25644692",
+  "zenodo_record": "https://zenodo.org/records/25644692",
+  "record_id": "25644693",
+  "publication_date": "2026-12-25",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "<p>A declared message route identifies a possible relationship. A recorded delivery describes a particular event. We implement offline views that link routes, recorded deliveries and explicitly disclosed belief samples to corresponding tables. In a two-model beacon experiment the coordinator records four deliveries over three ticks, three completed calls and thirteen journal events. In a separate run, a verified export from two selected ports retains ringing-state probabilities of 0.8, 8/9 and 8/9 and the two categorical observations used by the selected publishers. Separate panels retain the identity and state coordinates of each source. Two native PyMDP controlled-filter receipts report final probabilities of approximately 0.718 and 0.924 for the second state after different actions under the same observation sequence. Exact input and output digests make it possible to reproduce the reports and check the plotted values.</p><p>An analytic extension compares two observation channels with identical delivery rates. Losing one quarter of the readings independently reverses the preferred control under uniform report preferences. Erasing the same fraction only from one identifiable reading preserves its information. We then bound all rules that decide whether to erase a reading using just its value and independent randomness. For this model, the first possible tie occurs at approximately 9.03 percent loss. At 25 percent loss the surviving information ranges from 0.143020 to 0.213621 nats.</p><p>The software, the evidence files and the sources of this paper are in the repository <a href=\"https://github.com/ActiveInferenceInstitute/gnn-viz\">ActiveInferenceInstitute/gnn-viz</a>. This is a preprint. The computational checks do not constitute independent peer review.</p>",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "visualization",
+    "provenance",
+    "mutual information",
+    "missing data",
+    "expected free energy"
+  ],
+  "files": [
+    {
+      "name": "gnn-viz-paper.pdf",
+      "size_bytes": 2561726,
+      "checksum": "md5:7f711317a8b7879ef168c505d2da44e5",
+      "download_url": "https://zenodo.org/api/records/25644693/files/gnn-viz-paper.pdf/content"
+    },
+    {
+      "name": "gnn-viz-paper.html",
+      "size_bytes": 128364,
+      "checksum": "md5:fbc692ff449d9e97c8661e54435945e8",
+      "download_url": "https://zenodo.org/api/records/25644693/files/gnn-viz-paper.html/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-viz"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-viz",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-viz/releases/tag/v2026.12.16",
+  "release_tag": "v2026.12.16",
+  "release_name": "gnn-viz v2026.12.16",
+  "pdf_sha256": "",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-26T04:19:52Z"
+}

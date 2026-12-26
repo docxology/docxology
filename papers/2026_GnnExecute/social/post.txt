@@ -1,0 +1,7 @@
+Verifying native categorical inference across Generalized Notation Notation model boundaries
+
+A single categorical observation is enough to test whether an execution adapter preserves a model's likelihood orientation and prior. We describe a Linux runner that accepts a Generalized Notation Notation model record, checks its link to the source and dispatches the admitted numeric problem to a native inference library. An independent rational calculation supplies the expected posterior. The experiments use a noisy two-state model and a fully observable four-state model drawn from a versioned catalog.
+
+Paper: https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-execute

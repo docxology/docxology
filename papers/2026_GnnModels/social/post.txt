@@ -1,0 +1,7 @@
+A source-bound reference corpus for Generalized Notation Notation models
+
+Can a downstream tool select a model by name and independently check what its results mean? A filename alone cannot distinguish a changed example from a changed reader, or a numerical reference from a structural example. We present a small reference corpus for Generalized Notation Notation (GNN) that binds unchanged source bytes, a machine-readable model record, and an explicit expectation to a versioned identifier. At one pinned source revision, we selected 3 of 40 candidate files.
+
+Paper: https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-models

@@ -1,0 +1,62 @@
+{
+  "title": "Routing evidence between Generalized Notation Notation model instances",
+  "version": "2026.12.25",
+  "doi": "10.5281/zenodo.25644676",
+  "doi_url": "https://doi.org/10.5281/zenodo.25644676",
+  "zenodo_record": "https://zenodo.org/records/25644676",
+  "record_id": "25644677",
+  "publication_date": "2026-12-25",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "<p>A message between two probabilistic models can be a valid numeric array while encoding the wrong order of outcomes. We present a deterministic router for separately authored Generalized Notation Notation models and typed participants. A receiving port declares its semantics, transformations and reduction. On a two-sensor fixture, explicit reordering followed by a 3:1 mixture yields a cold-state probability of 0.75. Interpreting the same aligned values as conditionally independent likelihoods under a uniform prior gives 6/7. If the two readings may share noise, any posterior from 2/3 to 1 is compatible with the same numbers. Negative controls reject an unaligned alphabet, repeated Bayesian evidence and an action assigned to another agent. These examples examine the semantics of message exchange and provide an executable account of each reported result.</p><p>The software, the evidence files and the sources of this paper are in the repository <a href=\"https://github.com/ActiveInferenceInstitute/gnn-router\">ActiveInferenceInstitute/gnn-router</a>. This is a preprint. The computational checks do not constitute independent peer review.</p>",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "message routing",
+    "opinion pooling",
+    "evidence combination",
+    "sensor fusion",
+    "multi-agent systems"
+  ],
+  "files": [
+    {
+      "name": "gnn-router-paper.html",
+      "size_bytes": 102994,
+      "checksum": "md5:3cd165e81e9645533e10d9f08ab3b2e0",
+      "download_url": "https://zenodo.org/api/records/25644677/files/gnn-router-paper.html/content"
+    },
+    {
+      "name": "gnn-router-paper.pdf",
+      "size_bytes": 1254167,
+      "checksum": "md5:5a7fbe2ea0d28d439c20477e29d99d0c",
+      "download_url": "https://zenodo.org/api/records/25644677/files/gnn-router-paper.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-router"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-router",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-router/releases/tag/v2026.12.16",
+  "release_tag": "v2026.12.16",
+  "release_name": "gnn-router v2026.12.16",
+  "pdf_sha256": "",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-26T04:19:47Z"
+}

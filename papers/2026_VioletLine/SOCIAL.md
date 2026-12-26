@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html) | [PDF](https://docxology.github.io/media/papers/2026_VioletLine/violet_line_combined.pdf) | [Code](https://github.com/docxology/violet_line_public) | [DOI](https://doi.org/10.5281/zenodo.22833487) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html) | [PDF](https://docxology.github.io/media/papers/2026_VioletLine/violet_line_combined.pdf) | [Code](https://github.com/docxology/violet_line) | [DOI](https://doi.org/10.5281/zenodo.22833487) |
 
 ## Post
 
@@ -17,7 +17,7 @@ Implication: Removing party B’s statement leaves a gap in the declared roster 
 
 Paper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html
 
-Code: https://github.com/docxology/violet_line_public
+Code: https://github.com/docxology/violet_line
 ```
 
 ## Platform drafts
@@ -32,7 +32,7 @@ Violet Line checks whether a dated project dossier documents its declared affect
 https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html
 ~~~
 
-### Mastodon · 471 characters
+### Mastodon · 464 characters
 
 ~~~text
 Violet Line: Reviewing Records of Affected-Party Consent
@@ -41,12 +41,12 @@ Violet Line checks whether a dated project dossier documents its declared affect
 
 Paper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html
 
-Code: https://github.com/docxology/violet_line_public
+Code: https://github.com/docxology/violet_line
 
 #ActiveInference #Consent #AffectedParties #ResearchEthics
 ~~~
 
-### LinkedIn · 794 characters
+### LinkedIn · 787 characters
 
 ~~~text
 Violet Line: Reviewing Records of Affected-Party Consent
@@ -57,19 +57,19 @@ Implication: Removing party B’s statement leaves a gap in the declared roster 
 
 Paper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html
 
-Code: https://github.com/docxology/violet_line_public
+Code: https://github.com/docxology/violet_line
 
 #ActiveInference #Consent #AffectedParties #ResearchEthics
 ~~~
 
-### X · 246 characters
+### X · 239 characters
 
 ~~~text
 Violet Line: Reviewing Records of Affected-Party Consent
 
 https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html
 
-https://github.com/docxology/violet_line_public
+https://github.com/docxology/violet_line
 
 #ActiveInference #Consent #AffectedParties #ResearchEthics
 ~~~

@@ -39,7 +39,7 @@ Verification points for this work:
 - Canonical DOI: 10.5281/zenodo.25615072
 - PDF SHA-256: Not recorded
 - Pairing confidence: strong
-- Last checked: 2026-12-25T04:37:12Z
+- Last checked: 2026-12-26T06:33:26Z
 
 ## Prerequisites
 

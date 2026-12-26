@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (296)
+## Papers (304)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -311,6 +311,14 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 294 | [2026_ParticipatoryBudgeting](2026_ParticipatoryBudgeting/) | ✅ | 2026 | ParticipatoryBudgeting |
 | 295 | [2026_MIRAGE](2026_MIRAGE/) | ✅ | 2026 | MIRAGE |
 | 296 | [2026_REMAPSPLICE](2026_REMAPSPLICE/) | ✅ | 2026 | REMAPSPLICE |
+| 297 | [2026_GnnA16z2027](2026_GnnA16z2027/) | ✅ | 2026 | GnnA16z2027 |
+| 298 | [2026_GnnCategorical](2026_GnnCategorical/) | ✅ | 2026 | GnnCategorical |
+| 299 | [2026_GnnConnector](2026_GnnConnector/) | ✅ | 2026 | GnnConnector |
+| 300 | [2026_GnnExecute](2026_GnnExecute/) | ✅ | 2026 | GnnExecute |
+| 301 | [2026_GnnModels](2026_GnnModels/) | ✅ | 2026 | GnnModels |
+| 302 | [2026_GnnOrchestrate](2026_GnnOrchestrate/) | ✅ | 2026 | GnnOrchestrate |
+| 303 | [2026_GnnRouter](2026_GnnRouter/) | ✅ | 2026 | GnnRouter |
+| 304 | [2026_GnnViz](2026_GnnViz/) | ✅ | 2026 | GnnViz |
 
 ## Scripts
 

@@ -21976,6 +21976,120 @@
         "year": 2026
       }
     },
+    "Friedman2026DurableOrchestrationRoutedGeneralized307": {
+      "generated_at": "2026-12-26T06:16:32Z",
+      "links": {
+        "codebase": "https://github.com/ActiveInferenceInstitute/gnn-orchestrate",
+        "full_text": "https://danielarifriedman.com/papers/2026_GnnOrchestrate/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnOrchestrate",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnOrchestrate/gnn-orchestrate-paper.pdf",
+        "pdf_source": "local",
+        "software_page": "software/activeinferenceinstitute--gnn-orchestrate.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_GnnOrchestrate/images/cover.webp",
+          "papers/2026_GnnOrchestrate/images/highlight-1.webp",
+          "papers/2026_GnnOrchestrate/images/highlight-2.webp",
+          "papers/2026_GnnOrchestrate/images/highlight-3.webp",
+          "papers/2026_GnnOrchestrate/images/highlight-4.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of Durable orchestration of routed Generalized Notation Notation agents",
+          "caption": "Cover page",
+          "path": "papers/2026_GnnOrchestrate/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Figure from Durable orchestration of routed Generalized Notation Notation agents, page 1",
+            "caption": "Highlight figure · page 1",
+            "path": "papers/2026_GnnOrchestrate/images/highlight-1.webp",
+            "source_page": 1
+          },
+          {
+            "alt": "Figure from Durable orchestration of routed Generalized Notation Notation agents, page 2",
+            "caption": "Highlight figure · page 2",
+            "path": "papers/2026_GnnOrchestrate/images/highlight-2.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Figure from Durable orchestration of routed Generalized Notation Notation agents, page 3",
+            "caption": "Highlight figure · page 3",
+            "path": "papers/2026_GnnOrchestrate/images/highlight-3.webp",
+            "source_page": 3
+          },
+          {
+            "alt": "Figure from Durable orchestration of routed Generalized Notation Notation agents, page 4",
+            "caption": "Highlight figure · page 4",
+            "path": "papers/2026_GnnOrchestrate/images/highlight-4.webp",
+            "source_page": 4
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_GnnOrchestrate/images/cover.webp": "Cover page of Durable orchestration of routed Generalized Notation Notation agents",
+          "papers/2026_GnnOrchestrate/images/highlight-1.webp": "Figure from Durable orchestration of routed Generalized Notation Notation agents, page 1",
+          "papers/2026_GnnOrchestrate/images/highlight-2.webp": "Figure from Durable orchestration of routed Generalized Notation Notation agents, page 2",
+          "papers/2026_GnnOrchestrate/images/highlight-3.webp": "Figure from Durable orchestration of routed Generalized Notation Notation agents, page 3",
+          "papers/2026_GnnOrchestrate/images/highlight-4.webp": "Figure from Durable orchestration of routed Generalized Notation Notation agents, page 4"
+        },
+        "hashtags": [
+          "#Computational",
+          "#GeneralizedNotationNotation",
+          "#ActiveInference",
+          "#Reproducibility"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=Durable%20orchestration%20of%20routed%20Generalized%20Notation%20Notation%20agents%0A%0AA%20message%20between%20independently%20specified%20models%20can%20arrive%20several%20computational%20steps%20after%20its%20evidence%20was%20produced.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DurableOrchestrationRoutedGeneralized307.html",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DurableOrchestrationRoutedGeneralized307.html",
+          "x": "https://twitter.com/intent/tweet?text=Durable%20orchestration%20of%20routed%20Generalized%20Notation%20Notation%20agents%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026DurableOrchestrationRoutedGeneralized307.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-orchestrate"
+        },
+        "platforms": {
+          "bluesky": "Durable orchestration of routed Generalized Notation Notation agents\n\nA message between independently specified models can arrive several computational steps after its evidence was produced.\n\nhttps://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html",
+          "linkedin": "Durable orchestration of routed Generalized Notation Notation agents\n\nA message between independently specified models can arrive several computational steps after its evidence was produced. An operator may also need to interrupt a run for review or recover from an ambiguous external request. We describe a single-host coordinator that composes participant calls over an explicit logical clock, records their inputs and evidence, and checks the result after restart. The tested system routed four deliveries between separately authored finite-discrete Generalized Notation Notation (GNN) models.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-orchestrate\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+          "mastodon": "Durable orchestration of routed Generalized Notation Notation agents\n\nA message between independently specified models can arrive several computational steps after its evidence was produced. An operator may also need to interrupt a run for review or recover from an ambiguous external request.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-orchestrate",
+          "x": "Durable orchestration of routed Generalized Notation Notation agents\n\nhttps://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-orchestrate"
+        },
+        "post": "Durable orchestration of routed Generalized Notation Notation agents\n\nA message between independently specified models can arrive several computational steps after its evidence was produced. An operator may also need to interrupt a run for review or recover from an ambiguous external request. We describe a single-host coordinator that composes participant calls over an explicit logical clock, records their inputs and evidence, and checks the result after restart. The tested system routed four deliveries between separately authored finite-discrete Generalized Notation Notation (GNN) models.\n\nPaper: https://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-orchestrate",
+        "short_post": "Durable orchestration of routed Generalized Notation Notation agents\n\nA message between independently specified models can arrive several computational steps after its evidence was produced.\n\nhttps://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html",
+        "summary": "A message between independently specified models can arrive several computational steps after its evidence was produced. An operator may also need to interrupt a run for review or recover from an ambiguous external request. We describe a single-host coordinator that composes participant calls over an explicit logical clock, records their inputs and evidence, and checks the result after restart. The tested system routed four deliveries between separately authored finite-discrete Generalized Notation Notation (GNN) models."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [],
+        "keywords": [
+          "Generalized Notation Notation",
+          "active inference",
+          "reproducibility",
+          "workflow orchestration",
+          "logical time",
+          "provenance",
+          "multi-agent systems",
+          "SQLite"
+        ],
+        "methods": [],
+        "related_software": [],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026DurableOrchestrationRoutedGeneralized307",
+        "doi": "10.5281/zenodo.25644665",
+        "doi_url": "https://doi.org/10.5281/zenodo.25644665",
+        "domain_name": "Computational",
+        "num": 307,
+        "title": "Durable orchestration of routed Generalized Notation Notation agents",
+        "type": "Paper",
+        "venue": "Zenodo",
+        "year": 2026
+      }
+    },
     "Friedman2026DynamicAttentionalAgentsFocused111": {
       "generated_at": "2026-12-17T19:07:16Z",
       "links": {
@@ -25551,6 +25665,228 @@
         "year": 2026
       }
     },
+    "Friedman2026GenerativeModelsAsModels303": {
+      "generated_at": "2026-12-26T06:16:32Z",
+      "links": {
+        "codebase": "https://github.com/ActiveInferenceInstitute/gnn-categorical",
+        "full_text": "https://danielarifriedman.com/papers/2026_GnnCategorical/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnCategorical",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnCategorical/gnn-categorical-paper.pdf",
+        "pdf_source": "local",
+        "software_page": "software/activeinferenceinstitute--gnn-categorical.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_GnnCategorical/images/cover.webp",
+          "papers/2026_GnnCategorical/images/highlight-1.webp",
+          "papers/2026_GnnCategorical/images/highlight-2.webp",
+          "papers/2026_GnnCategorical/images/highlight-3.webp",
+          "papers/2026_GnnCategorical/images/highlight-4.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge",
+          "caption": "Cover page",
+          "path": "papers/2026_GnnCategorical/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Figure from Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge, page 1",
+            "caption": "Highlight figure · page 1",
+            "path": "papers/2026_GnnCategorical/images/highlight-1.webp",
+            "source_page": 1
+          },
+          {
+            "alt": "Figure from Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge, page 2",
+            "caption": "Highlight figure · page 2",
+            "path": "papers/2026_GnnCategorical/images/highlight-2.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Figure from Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge, page 3",
+            "caption": "Highlight figure · page 3",
+            "path": "papers/2026_GnnCategorical/images/highlight-3.webp",
+            "source_page": 3
+          },
+          {
+            "alt": "Figure from Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge, page 4",
+            "caption": "Highlight figure · page 4",
+            "path": "papers/2026_GnnCategorical/images/highlight-4.webp",
+            "source_page": 4
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_GnnCategorical/images/cover.webp": "Cover page of Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge",
+          "papers/2026_GnnCategorical/images/highlight-1.webp": "Figure from Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge, page 1",
+          "papers/2026_GnnCategorical/images/highlight-2.webp": "Figure from Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge, page 2",
+          "papers/2026_GnnCategorical/images/highlight-3.webp": "Figure from Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge, page 3",
+          "papers/2026_GnnCategorical/images/highlight-4.webp": "Figure from Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge, page 4"
+        },
+        "hashtags": [
+          "#Computational",
+          "#GeneralizedNotationNotation",
+          "#ActiveInference",
+          "#Reproducibility"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=Generative%20Models%20as%20Models%20of%20Coherent%20Theories%3A%20Generalized%20Notation%20Notation%2C%20functorial%20schemas%2C%20and%20the%20FEP_Formal%20bridge%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GenerativeModelsAsModels303.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-categorical",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GenerativeModelsAsModels303.html",
+          "x": "https://twitter.com/intent/tweet?text=Generative%20Models%20as%20Models%20of%20Coherent%20Theories%3A%20Generalized%20Notation%20Notation%2C%20functorial%20schemas%2C%20and%20the%20FEP_Formal%20bridge%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GenerativeModelsAsModels303.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-categorical"
+        },
+        "platforms": {
+          "bluesky": "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge\n\nhttps://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-categorical",
+          "linkedin": "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge\n\nA generative model in Active Inference is usually given as a handful of probability tensors. This paper presents such a model as a model of a formal theory, in the sense of categorical logic. The approach follows Pugh, Grundy, Cirstea and Harris, who present a neural network architecture as a coherent category whose set-valued models are the networks of that architecture. Here the same method is applied to discrete generative models written in Generalized Notation Notation (GNN).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-categorical\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+          "mastodon": "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge\n\nA generative model in Active Inference is usually given as a handful of probability tensors. This paper presents such a model as a model of a formal theory, in the sense of categorical logic.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-categorical",
+          "x": "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge\n\nhttps://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-categorical"
+        },
+        "post": "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge\n\nA generative model in Active Inference is usually given as a handful of probability tensors. This paper presents such a model as a model of a formal theory, in the sense of categorical logic. The approach follows Pugh, Grundy, Cirstea and Harris, who present a neural network architecture as a coherent category whose set-valued models are the networks of that architecture. Here the same method is applied to discrete generative models written in Generalized Notation Notation (GNN).\n\nPaper: https://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-categorical",
+        "short_post": "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge\n\nhttps://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-categorical",
+        "summary": "A generative model in Active Inference is usually given as a handful of probability tensors. This paper presents such a model as a model of a formal theory, in the sense of categorical logic. The approach follows Pugh, Grundy, Cirstea and Harris, who present a neural network architecture as a coherent category whose set-valued models are the networks of that architecture. Here the same method is applied to discrete generative models written in Generalized Notation Notation (GNN)."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [],
+        "keywords": [
+          "Generalized Notation Notation",
+          "active inference",
+          "reproducibility",
+          "categorical logic",
+          "coherent logic",
+          "functorial data migration",
+          "Markov categories",
+          "Lean 4"
+        ],
+        "methods": [],
+        "related_software": [],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026GenerativeModelsAsModels303",
+        "doi": "10.5281/zenodo.25644608",
+        "doi_url": "https://doi.org/10.5281/zenodo.25644608",
+        "domain_name": "Computational",
+        "num": 303,
+        "title": "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge",
+        "type": "Paper",
+        "venue": "Zenodo",
+        "year": 2026
+      }
+    },
+    "Friedman2026GnnA16z2027Forty302": {
+      "generated_at": "2026-12-26T06:16:32Z",
+      "links": {
+        "codebase": "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
+        "full_text": "https://danielarifriedman.com/papers/2026_GnnA16z2027/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnA16z2027",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnA16z2027/gnn-a16z-2027-v5.0.0.pdf",
+        "pdf_source": "local",
+        "software_page": "software/activeinferenceinstitute--gnn-a16z-2027.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_GnnA16z2027/images/cover.webp",
+          "papers/2026_GnnA16z2027/images/highlight-1.webp",
+          "papers/2026_GnnA16z2027/images/highlight-2.webp",
+          "papers/2026_GnnA16z2027/images/highlight-3.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+          "caption": "Cover page",
+          "path": "papers/2026_GnnA16z2027/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Page 2 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+            "caption": "Page screenshot · page 2",
+            "path": "papers/2026_GnnA16z2027/images/highlight-1.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Page 191 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+            "caption": "Page screenshot · page 191",
+            "path": "papers/2026_GnnA16z2027/images/highlight-2.webp",
+            "source_page": 191
+          },
+          {
+            "alt": "Page 381 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+            "caption": "Page screenshot · page 381",
+            "path": "papers/2026_GnnA16z2027/images/highlight-3.webp",
+            "source_page": 381
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_GnnA16z2027/images/cover.webp": "Cover page of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+          "papers/2026_GnnA16z2027/images/highlight-1.webp": "Page 2 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+          "papers/2026_GnnA16z2027/images/highlight-2.webp": "Page 191 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+          "papers/2026_GnnA16z2027/images/highlight-3.webp": "Page 381 of gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models"
+        },
+        "hashtags": [
+          "#Computational",
+          "#GeneralizedNotationNotation",
+          "#GNN",
+          "#ActiveInference"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=gnn-a16z-2027%3A%20Forty-Six%20Big%20Ideas%202027%20as%20Standalone%20and%20Interoperable%20Generalized%20Notation%20Notation%20Models%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GnnA16z2027Forty302.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-a16z-2027",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GnnA16z2027Forty302.html",
+          "x": "https://twitter.com/intent/tweet?text=gnn-a16z-2027%3A%20Forty-Six%20Big%20Ideas%202027%20as%20Standalone%20and%20Interoperable%20Generalized%20Notation%20Notation%20Models%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GnnA16z2027Forty302.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-a16z-2027"
+        },
+        "platforms": {
+          "bluesky": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\nhttps://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
+          "linkedin": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\ngnn-a16z-2027 (version 5.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 5.0.0 adds a schema-required structured scholarship block to every section—source grounding, modeling choices, parameter rationale, empirical anchors, rival explanations, policy reading, and revision conditions—sharpens situation-specific observation confusions, action-conditioned mechanisms, preferences, priors, and habits, and regenerates all evidence, analyses, figures, graphical abstracts, catalog cards, and manuscript outputs. What is included.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-a16z-2027\n\n#Computational #GeneralizedNotationNotation #GNN #ActiveInference",
+          "mastodon": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\nhttps://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-a16z-2027\n\n#Computational #GeneralizedNotationNotation #GNN #ActiveInference",
+          "x": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\nhttps://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-a16z-2027"
+        },
+        "post": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\ngnn-a16z-2027 (version 5.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 5.0.0 adds a schema-required structured scholarship block to every section—source grounding, modeling choices, parameter rationale, empirical anchors, rival explanations, policy reading, and revision conditions—sharpens situation-specific observation confusions, action-conditioned mechanisms, preferences, priors, and habits, and regenerates all evidence, analyses, figures, graphical abstracts, catalog cards, and manuscript outputs. What is included.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
+        "short_post": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models\n\nhttps://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-a16z-2027",
+        "summary": "gnn-a16z-2027 (version 5.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 5.0.0 adds a schema-required structured scholarship block to every section—source grounding, modeling choices, parameter rationale, empirical anchors, rival explanations, policy reading, and revision conditions—sharpens situation-specific observation confusions, action-conditioned mechanisms, preferences, priors, and habits, and regenerates all evidence, analyses, figures, graphical abstracts, catalog cards, and manuscript outputs. What is included."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [],
+        "keywords": [
+          "Generalized Notation Notation",
+          "GNN",
+          "Active Inference",
+          "POMDP",
+          "a16z Big Ideas 2027",
+          "reproducible research",
+          "model cards",
+          "interoperability",
+          "formal methods",
+          "worked examples"
+        ],
+        "methods": [],
+        "related_software": [],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026GnnA16z2027Forty302",
+        "doi": "10.5281/zenodo.25643073",
+        "doi_url": "https://doi.org/10.5281/zenodo.25643073",
+        "domain_name": "Computational",
+        "num": 302,
+        "title": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+        "type": "Paper",
+        "venue": "Zenodo",
+        "year": 2026
+      }
+    },
     "Friedman2026GoldenCompassLunarFlux004": {
       "generated_at": "2026-12-17T19:07:16Z",
       "links": {
@@ -28658,6 +28994,120 @@
         "year": 2026
       }
     },
+    "Friedman2026OfflineVisualInspectionGNN309": {
+      "generated_at": "2026-12-26T06:16:32Z",
+      "links": {
+        "codebase": "https://github.com/ActiveInferenceInstitute/gnn-viz",
+        "full_text": "https://danielarifriedman.com/papers/2026_GnnViz/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnViz",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnViz/gnn-viz-paper.pdf",
+        "pdf_source": "local",
+        "software_page": "software/activeinferenceinstitute--gnn-viz.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_GnnViz/images/cover.webp",
+          "papers/2026_GnnViz/images/highlight-1.webp",
+          "papers/2026_GnnViz/images/highlight-2.webp",
+          "papers/2026_GnnViz/images/highlight-3.webp",
+          "papers/2026_GnnViz/images/highlight-4.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of Offline visual inspection of GNN routes, deliveries and belief trajectories",
+          "caption": "Cover page",
+          "path": "papers/2026_GnnViz/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Figure from Offline visual inspection of GNN routes, deliveries and belief trajectories, page 1",
+            "caption": "Highlight figure · page 1",
+            "path": "papers/2026_GnnViz/images/highlight-1.webp",
+            "source_page": 1
+          },
+          {
+            "alt": "Figure from Offline visual inspection of GNN routes, deliveries and belief trajectories, page 2",
+            "caption": "Highlight figure · page 2",
+            "path": "papers/2026_GnnViz/images/highlight-2.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Figure from Offline visual inspection of GNN routes, deliveries and belief trajectories, page 3",
+            "caption": "Highlight figure · page 3",
+            "path": "papers/2026_GnnViz/images/highlight-3.webp",
+            "source_page": 3
+          },
+          {
+            "alt": "Figure from Offline visual inspection of GNN routes, deliveries and belief trajectories, page 4",
+            "caption": "Highlight figure · page 4",
+            "path": "papers/2026_GnnViz/images/highlight-4.webp",
+            "source_page": 4
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_GnnViz/images/cover.webp": "Cover page of Offline visual inspection of GNN routes, deliveries and belief trajectories",
+          "papers/2026_GnnViz/images/highlight-1.webp": "Figure from Offline visual inspection of GNN routes, deliveries and belief trajectories, page 1",
+          "papers/2026_GnnViz/images/highlight-2.webp": "Figure from Offline visual inspection of GNN routes, deliveries and belief trajectories, page 2",
+          "papers/2026_GnnViz/images/highlight-3.webp": "Figure from Offline visual inspection of GNN routes, deliveries and belief trajectories, page 3",
+          "papers/2026_GnnViz/images/highlight-4.webp": "Figure from Offline visual inspection of GNN routes, deliveries and belief trajectories, page 4"
+        },
+        "hashtags": [
+          "#Computational",
+          "#GeneralizedNotationNotation",
+          "#ActiveInference",
+          "#Reproducibility"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=Offline%20visual%20inspection%20of%20GNN%20routes%2C%20deliveries%20and%20belief%20trajectories%0A%0AA%20declared%20message%20route%20identifies%20a%20possible%20relationship.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026OfflineVisualInspectionGNN309.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-viz",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026OfflineVisualInspectionGNN309.html",
+          "x": "https://twitter.com/intent/tweet?text=Offline%20visual%20inspection%20of%20GNN%20routes%2C%20deliveries%20and%20belief%20trajectories%0A%0AA%20declared%20message%20route%20identifies%20a%20possible%20relationship.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026OfflineVisualInspectionGNN309.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-viz"
+        },
+        "platforms": {
+          "bluesky": "Offline visual inspection of GNN routes, deliveries and belief trajectories\n\nA declared message route identifies a possible relationship.\n\nhttps://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-viz",
+          "linkedin": "Offline visual inspection of GNN routes, deliveries and belief trajectories\n\nA declared message route identifies a possible relationship. A recorded delivery describes a particular event. We implement offline views that link routes, recorded deliveries and explicitly disclosed belief samples to corresponding tables. In a two-model beacon experiment the coordinator records four deliveries over three ticks, three completed calls and thirteen journal events.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-viz\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+          "mastodon": "Offline visual inspection of GNN routes, deliveries and belief trajectories\n\nA declared message route identifies a possible relationship. A recorded delivery describes a particular event.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-viz\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+          "x": "Offline visual inspection of GNN routes, deliveries and belief trajectories\n\nA declared message route identifies a possible relationship.\n\nhttps://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-viz"
+        },
+        "post": "Offline visual inspection of GNN routes, deliveries and belief trajectories\n\nA declared message route identifies a possible relationship. A recorded delivery describes a particular event. We implement offline views that link routes, recorded deliveries and explicitly disclosed belief samples to corresponding tables. In a two-model beacon experiment the coordinator records four deliveries over three ticks, three completed calls and thirteen journal events.\n\nPaper: https://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-viz",
+        "short_post": "Offline visual inspection of GNN routes, deliveries and belief trajectories\n\nA declared message route identifies a possible relationship.\n\nhttps://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-viz",
+        "summary": "A declared message route identifies a possible relationship. A recorded delivery describes a particular event. We implement offline views that link routes, recorded deliveries and explicitly disclosed belief samples to corresponding tables. In a two-model beacon experiment the coordinator records four deliveries over three ticks, three completed calls and thirteen journal events."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [],
+        "keywords": [
+          "Generalized Notation Notation",
+          "active inference",
+          "reproducibility",
+          "visualization",
+          "provenance",
+          "mutual information",
+          "missing data",
+          "expected free energy"
+        ],
+        "methods": [],
+        "related_software": [],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026OfflineVisualInspectionGNN309",
+        "doi": "10.5281/zenodo.25644692",
+        "doi_url": "https://doi.org/10.5281/zenodo.25644692",
+        "domain_name": "Computational",
+        "num": 309,
+        "title": "Offline visual inspection of GNN routes, deliveries and belief trajectories",
+        "type": "Paper",
+        "venue": "Zenodo",
+        "year": 2026
+      }
+    },
     "Friedman2026OpenSourceMaintenanceNetworks289": {
       "generated_at": "2026-12-23T22:58:26Z",
       "links": {
@@ -31683,6 +32133,120 @@
         "year": 2026
       }
     },
+    "Friedman2026RoutingEvidenceBetweenGeneralized308": {
+      "generated_at": "2026-12-26T06:16:32Z",
+      "links": {
+        "codebase": "https://github.com/ActiveInferenceInstitute/gnn-router",
+        "full_text": "https://danielarifriedman.com/papers/2026_GnnRouter/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnRouter",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnRouter/gnn-router-paper.pdf",
+        "pdf_source": "local",
+        "software_page": "software/activeinferenceinstitute--gnn-router.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_GnnRouter/images/cover.webp",
+          "papers/2026_GnnRouter/images/highlight-1.webp",
+          "papers/2026_GnnRouter/images/highlight-2.webp",
+          "papers/2026_GnnRouter/images/highlight-3.webp",
+          "papers/2026_GnnRouter/images/highlight-4.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of Routing evidence between Generalized Notation Notation model instances",
+          "caption": "Cover page",
+          "path": "papers/2026_GnnRouter/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Figure from Routing evidence between Generalized Notation Notation model instances, page 1",
+            "caption": "Highlight figure · page 1",
+            "path": "papers/2026_GnnRouter/images/highlight-1.webp",
+            "source_page": 1
+          },
+          {
+            "alt": "Figure from Routing evidence between Generalized Notation Notation model instances, page 2",
+            "caption": "Highlight figure · page 2",
+            "path": "papers/2026_GnnRouter/images/highlight-2.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Figure from Routing evidence between Generalized Notation Notation model instances, page 3",
+            "caption": "Highlight figure · page 3",
+            "path": "papers/2026_GnnRouter/images/highlight-3.webp",
+            "source_page": 3
+          },
+          {
+            "alt": "Figure from Routing evidence between Generalized Notation Notation model instances, page 4",
+            "caption": "Highlight figure · page 4",
+            "path": "papers/2026_GnnRouter/images/highlight-4.webp",
+            "source_page": 4
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_GnnRouter/images/cover.webp": "Cover page of Routing evidence between Generalized Notation Notation model instances",
+          "papers/2026_GnnRouter/images/highlight-1.webp": "Figure from Routing evidence between Generalized Notation Notation model instances, page 1",
+          "papers/2026_GnnRouter/images/highlight-2.webp": "Figure from Routing evidence between Generalized Notation Notation model instances, page 2",
+          "papers/2026_GnnRouter/images/highlight-3.webp": "Figure from Routing evidence between Generalized Notation Notation model instances, page 3",
+          "papers/2026_GnnRouter/images/highlight-4.webp": "Figure from Routing evidence between Generalized Notation Notation model instances, page 4"
+        },
+        "hashtags": [
+          "#Computational",
+          "#GeneralizedNotationNotation",
+          "#ActiveInference",
+          "#Reproducibility"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=Routing%20evidence%20between%20Generalized%20Notation%20Notation%20model%20instances%0A%0AA%20message%20between%20two%20probabilistic%20models%20can%20be%20a%20valid%20numeric%20array%20while%20encoding%20the%20wrong%20order%20of%20outcomes.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RoutingEvidenceBetweenGeneralized308.html",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RoutingEvidenceBetweenGeneralized308.html",
+          "x": "https://twitter.com/intent/tweet?text=Routing%20evidence%20between%20Generalized%20Notation%20Notation%20model%20instances%0A%0AA%20message%20between%20two%20probabilistic%20models%20can%20be%20a%20valid%20numeric%20array%20while%20encoding%20the%20wrong%20order%20of%20outcomes.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026RoutingEvidenceBetweenGeneralized308.html"
+        },
+        "platforms": {
+          "bluesky": "Routing evidence between Generalized Notation Notation model instances\n\nA message between two probabilistic models can be a valid numeric array while encoding the wrong order of outcomes.\n\nhttps://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html",
+          "linkedin": "Routing evidence between Generalized Notation Notation model instances\n\nA message between two probabilistic models can be a valid numeric array while encoding the wrong order of outcomes. We present a deterministic router for separately authored Generalized Notation Notation models and typed participants. A receiving port declares its semantics, transformations and reduction. On a two-sensor fixture, explicit reordering followed by a 3:1 mixture yields a cold-state probability of 0.75.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-router\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+          "mastodon": "Routing evidence between Generalized Notation Notation model instances\n\nA message between two probabilistic models can be a valid numeric array while encoding the wrong order of outcomes. We present a deterministic router for separately authored Generalized Notation Notation models and typed participants.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-router",
+          "x": "Routing evidence between Generalized Notation Notation model instances\n\nA message between two probabilistic models can be a valid numeric array while encoding the wrong order of outcomes.\n\nhttps://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html"
+        },
+        "post": "Routing evidence between Generalized Notation Notation model instances\n\nA message between two probabilistic models can be a valid numeric array while encoding the wrong order of outcomes. We present a deterministic router for separately authored Generalized Notation Notation models and typed participants. A receiving port declares its semantics, transformations and reduction. On a two-sensor fixture, explicit reordering followed by a 3:1 mixture yields a cold-state probability of 0.75.\n\nPaper: https://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-router",
+        "short_post": "Routing evidence between Generalized Notation Notation model instances\n\nA message between two probabilistic models can be a valid numeric array while encoding the wrong order of outcomes.\n\nhttps://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html",
+        "summary": "A message between two probabilistic models can be a valid numeric array while encoding the wrong order of outcomes. We present a deterministic router for separately authored Generalized Notation Notation models and typed participants. A receiving port declares its semantics, transformations and reduction. On a two-sensor fixture, explicit reordering followed by a 3:1 mixture yields a cold-state probability of 0.75."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [],
+        "keywords": [
+          "Generalized Notation Notation",
+          "active inference",
+          "reproducibility",
+          "message routing",
+          "opinion pooling",
+          "evidence combination",
+          "sensor fusion",
+          "multi-agent systems"
+        ],
+        "methods": [],
+        "related_software": [],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026RoutingEvidenceBetweenGeneralized308",
+        "doi": "10.5281/zenodo.25644676",
+        "doi_url": "https://doi.org/10.5281/zenodo.25644676",
+        "domain_name": "Computational",
+        "num": 308,
+        "title": "Routing evidence between Generalized Notation Notation model instances",
+        "type": "Paper",
+        "venue": "Zenodo",
+        "year": 2026
+      }
+    },
     "Friedman2026SEMWEFTSemanticEmbeddingMaps251": {
       "generated_at": "2026-12-17T19:07:16Z",
       "links": {
@@ -32403,6 +32967,120 @@
         "domain_name": "Computational",
         "num": 180,
         "title": "Sortition Upstream of NTQR: How Panel Formation and Size Shape Ground-Truth-Free Evaluation",
+        "type": "Paper",
+        "venue": "Zenodo",
+        "year": 2026
+      }
+    },
+    "Friedman2026SourceBoundReferenceCorpus306": {
+      "generated_at": "2026-12-26T06:16:32Z",
+      "links": {
+        "codebase": "https://github.com/ActiveInferenceInstitute/gnn-models",
+        "full_text": "https://danielarifriedman.com/papers/2026_GnnModels/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnModels",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnModels/gnn-models-paper.pdf",
+        "pdf_source": "local",
+        "software_page": "software/activeinferenceinstitute--gnn-models.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_GnnModels/images/cover.webp",
+          "papers/2026_GnnModels/images/highlight-1.webp",
+          "papers/2026_GnnModels/images/highlight-2.webp",
+          "papers/2026_GnnModels/images/highlight-3.webp",
+          "papers/2026_GnnModels/images/highlight-4.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of A source-bound reference corpus for Generalized Notation Notation models",
+          "caption": "Cover page",
+          "path": "papers/2026_GnnModels/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 1",
+            "caption": "Highlight figure · page 1",
+            "path": "papers/2026_GnnModels/images/highlight-1.webp",
+            "source_page": 1
+          },
+          {
+            "alt": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 2",
+            "caption": "Highlight figure · page 2",
+            "path": "papers/2026_GnnModels/images/highlight-2.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 3",
+            "caption": "Highlight figure · page 3",
+            "path": "papers/2026_GnnModels/images/highlight-3.webp",
+            "source_page": 3
+          },
+          {
+            "alt": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 4",
+            "caption": "Highlight figure · page 4",
+            "path": "papers/2026_GnnModels/images/highlight-4.webp",
+            "source_page": 4
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_GnnModels/images/cover.webp": "Cover page of A source-bound reference corpus for Generalized Notation Notation models",
+          "papers/2026_GnnModels/images/highlight-1.webp": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 1",
+          "papers/2026_GnnModels/images/highlight-2.webp": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 2",
+          "papers/2026_GnnModels/images/highlight-3.webp": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 3",
+          "papers/2026_GnnModels/images/highlight-4.webp": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 4"
+        },
+        "hashtags": [
+          "#Computational",
+          "#GeneralizedNotationNotation",
+          "#ActiveInference",
+          "#Reproducibility"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=A%20source-bound%20reference%20corpus%20for%20Generalized%20Notation%20Notation%20models%0A%0ACan%20a%20downstream%20tool%20select%20a%20model%20by%20name%20and%20independently%20check%20what%20its%20results%20mean%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SourceBoundReferenceCorpus306.html",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SourceBoundReferenceCorpus306.html",
+          "x": "https://twitter.com/intent/tweet?text=A%20source-bound%20reference%20corpus%20for%20Generalized%20Notation%20Notation%20models%0A%0ACan%20a%20downstream%20tool%20select%20a%20model%20by%20name%20and%20independently%20check%20what%20its%20results%20mean%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SourceBoundReferenceCorpus306.html"
+        },
+        "platforms": {
+          "bluesky": "A source-bound reference corpus for Generalized Notation Notation models\n\nCan a downstream tool select a model by name and independently check what its results mean?\n\nhttps://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html",
+          "linkedin": "A source-bound reference corpus for Generalized Notation Notation models\n\nCan a downstream tool select a model by name and independently check what its results mean? A filename alone cannot distinguish a changed example from a changed reader, or a numerical reference from a structural example. We present a small reference corpus for Generalized Notation Notation (GNN) that binds unchanged source bytes, a machine-readable model record, and an explicit expectation to a versioned identifier. At one pinned source revision, we selected 3 of 40 candidate files.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-models\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+          "mastodon": "A source-bound reference corpus for Generalized Notation Notation models\n\nCan a downstream tool select a model by name and independently check what its results mean? A filename alone cannot distinguish a changed example from a changed reader, or a numerical reference from a structural example.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-models",
+          "x": "A source-bound reference corpus for Generalized Notation Notation models\n\nCan a downstream tool select a model by name and independently check what its results mean?\n\nhttps://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html"
+        },
+        "post": "A source-bound reference corpus for Generalized Notation Notation models\n\nCan a downstream tool select a model by name and independently check what its results mean? A filename alone cannot distinguish a changed example from a changed reader, or a numerical reference from a structural example. We present a small reference corpus for Generalized Notation Notation (GNN) that binds unchanged source bytes, a machine-readable model record, and an explicit expectation to a versioned identifier. At one pinned source revision, we selected 3 of 40 candidate files.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-models",
+        "short_post": "A source-bound reference corpus for Generalized Notation Notation models\n\nCan a downstream tool select a model by name and independently check what its results mean?\n\nhttps://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html",
+        "summary": "Can a downstream tool select a model by name and independently check what its results mean? A filename alone cannot distinguish a changed example from a changed reader, or a numerical reference from a structural example. We present a small reference corpus for Generalized Notation Notation (GNN) that binds unchanged source bytes, a machine-readable model record, and an explicit expectation to a versioned identifier. At one pinned source revision, we selected 3 of 40 candidate files."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [],
+        "keywords": [
+          "Generalized Notation Notation",
+          "active inference",
+          "reproducibility",
+          "reference models",
+          "Bayesian inference",
+          "expected free energy",
+          "causal inference",
+          "test cases"
+        ],
+        "methods": [],
+        "related_software": [],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026SourceBoundReferenceCorpus306",
+        "doi": "10.5281/zenodo.25644651",
+        "doi_url": "https://doi.org/10.5281/zenodo.25644651",
+        "domain_name": "Computational",
+        "num": 306,
+        "title": "A source-bound reference corpus for Generalized Notation Notation models",
         "type": "Paper",
         "venue": "Zenodo",
         "year": 2026
@@ -33585,6 +34263,120 @@
         "year": 2026
       }
     },
+    "Friedman2026TestingStructuralFidelityInformation304": {
+      "generated_at": "2026-12-26T06:16:32Z",
+      "links": {
+        "codebase": "https://github.com/ActiveInferenceInstitute/gnn-connector",
+        "full_text": "https://danielarifriedman.com/papers/2026_GnnConnector/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnConnector",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnConnector/gnn-connector-paper.pdf",
+        "pdf_source": "local",
+        "software_page": "software/activeinferenceinstitute--gnn-connector.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_GnnConnector/images/cover.webp",
+          "papers/2026_GnnConnector/images/highlight-1.webp",
+          "papers/2026_GnnConnector/images/highlight-2.webp",
+          "papers/2026_GnnConnector/images/highlight-3.webp",
+          "papers/2026_GnnConnector/images/highlight-4.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of Testing structural fidelity and information loss in Generalized Notation Notation connectors",
+          "caption": "Cover page",
+          "path": "papers/2026_GnnConnector/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Figure from Testing structural fidelity and information loss in Generalized Notation Notation connectors, page 1",
+            "caption": "Highlight figure · page 1",
+            "path": "papers/2026_GnnConnector/images/highlight-1.webp",
+            "source_page": 1
+          },
+          {
+            "alt": "Figure from Testing structural fidelity and information loss in Generalized Notation Notation connectors, page 2",
+            "caption": "Highlight figure · page 2",
+            "path": "papers/2026_GnnConnector/images/highlight-2.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Figure from Testing structural fidelity and information loss in Generalized Notation Notation connectors, page 3",
+            "caption": "Highlight figure · page 3",
+            "path": "papers/2026_GnnConnector/images/highlight-3.webp",
+            "source_page": 3
+          },
+          {
+            "alt": "Figure from Testing structural fidelity and information loss in Generalized Notation Notation connectors, page 4",
+            "caption": "Highlight figure · page 4",
+            "path": "papers/2026_GnnConnector/images/highlight-4.webp",
+            "source_page": 4
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_GnnConnector/images/cover.webp": "Cover page of Testing structural fidelity and information loss in Generalized Notation Notation connectors",
+          "papers/2026_GnnConnector/images/highlight-1.webp": "Figure from Testing structural fidelity and information loss in Generalized Notation Notation connectors, page 1",
+          "papers/2026_GnnConnector/images/highlight-2.webp": "Figure from Testing structural fidelity and information loss in Generalized Notation Notation connectors, page 2",
+          "papers/2026_GnnConnector/images/highlight-3.webp": "Figure from Testing structural fidelity and information loss in Generalized Notation Notation connectors, page 3",
+          "papers/2026_GnnConnector/images/highlight-4.webp": "Figure from Testing structural fidelity and information loss in Generalized Notation Notation connectors, page 4"
+        },
+        "hashtags": [
+          "#Computational",
+          "#GeneralizedNotationNotation",
+          "#ActiveInference",
+          "#Reproducibility"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=Testing%20structural%20fidelity%20and%20information%20loss%20in%20Generalized%20Notation%20Notation%20connectors%0A%0AA%20converter%20can%20preserve%20a%20model%27s%20graph%20while%20discarding%20how%20the%20source%20displayed%20it.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TestingStructuralFidelityInformation304.html",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TestingStructuralFidelityInformation304.html",
+          "x": "https://twitter.com/intent/tweet?text=Testing%20structural%20fidelity%20and%20information%20loss%20in%20Generalized%20Notation%20Notation%20connectors%0A%0AA%20converter%20can%20preserve%20a%20model%27s%20graph%20while%20discarding%20how%20the%20source%20displayed%20it.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026TestingStructuralFidelityInformation304.html"
+        },
+        "platforms": {
+          "bluesky": "Testing structural fidelity and information loss in Generalized Notation Notation connectors\n\nA converter can preserve a model's graph while discarding how the source displayed it.\n\nhttps://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html",
+          "linkedin": "Testing structural fidelity and information loss in Generalized Notation Notation connectors\n\nA converter can preserve a model's graph while discarding how the source displayed it. We test how a connector for Generalized Notation Notation (GNN) lets a reader distinguish these outcomes. Two native documents enter a canonical intermediate representation, are exported, and are read again. A GraphML fixture retained its declared structural projection with 0 recorded loss items.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-connector\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+          "mastodon": "Testing structural fidelity and information loss in Generalized Notation Notation connectors\n\nA converter can preserve a model's graph while discarding how the source displayed it. We test how a connector for Generalized Notation Notation (GNN) lets a reader distinguish these outcomes.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-connector",
+          "x": "Testing structural fidelity and information loss in Generalized Notation Notation connectors\n\nA converter can preserve a model's graph while discarding how the source displayed it.\n\nhttps://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html"
+        },
+        "post": "Testing structural fidelity and information loss in Generalized Notation Notation connectors\n\nA converter can preserve a model's graph while discarding how the source displayed it. We test how a connector for Generalized Notation Notation (GNN) lets a reader distinguish these outcomes. Two native documents enter a canonical intermediate representation, are exported, and are read again. A GraphML fixture retained its declared structural projection with 0 recorded loss items.\n\nPaper: https://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-connector",
+        "short_post": "Testing structural fidelity and information loss in Generalized Notation Notation connectors\n\nA converter can preserve a model's graph while discarding how the source displayed it.\n\nhttps://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html",
+        "summary": "A converter can preserve a model's graph while discarding how the source displayed it. We test how a connector for Generalized Notation Notation (GNN) lets a reader distinguish these outcomes. Two native documents enter a canonical intermediate representation, are exported, and are read again. A GraphML fixture retained its declared structural projection with 0 recorded loss items."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [],
+        "keywords": [
+          "Generalized Notation Notation",
+          "active inference",
+          "reproducibility",
+          "model interchange",
+          "bidirectional transformations",
+          "information loss",
+          "GraphML",
+          "Graphviz DOT"
+        ],
+        "methods": [],
+        "related_software": [],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026TestingStructuralFidelityInformation304",
+        "doi": "10.5281/zenodo.25644621",
+        "doi_url": "https://doi.org/10.5281/zenodo.25644621",
+        "domain_name": "Computational",
+        "num": 304,
+        "title": "Testing structural fidelity and information loss in Generalized Notation Notation connectors",
+        "type": "Paper",
+        "venue": "Zenodo",
+        "year": 2026
+      }
+    },
     "Friedman2026ThanksNothingGratitudeModel229": {
       "generated_at": "2026-12-17T19:07:16Z",
       "links": {
@@ -34057,15 +34849,129 @@
         "year": 2026
       }
     },
-    "Friedman2026VioletLineConsentLedger222": {
-      "generated_at": "2026-12-17T19:07:16Z",
+    "Friedman2026VerifyingNativeCategoricalInference305": {
+      "generated_at": "2026-12-26T06:16:32Z",
       "links": {
-        "codebase": "https://github.com/docxology/violet_line_public",
+        "codebase": "https://github.com/ActiveInferenceInstitute/gnn-execute",
+        "full_text": "https://danielarifriedman.com/papers/2026_GnnExecute/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnExecute",
+        "pdf": "https://danielarifriedman.com/papers/2026_GnnExecute/gnn-execute-paper.pdf",
+        "pdf_source": "local",
+        "software_page": "software/activeinferenceinstitute--gnn-execute.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_GnnExecute/images/cover.webp",
+          "papers/2026_GnnExecute/images/highlight-1.webp",
+          "papers/2026_GnnExecute/images/highlight-2.webp",
+          "papers/2026_GnnExecute/images/highlight-3.webp",
+          "papers/2026_GnnExecute/images/highlight-4.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of Verifying native categorical inference across Generalized Notation Notation model boundaries",
+          "caption": "Cover page",
+          "path": "papers/2026_GnnExecute/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Figure from Verifying native categorical inference across Generalized Notation Notation model boundaries, page 1",
+            "caption": "Highlight figure · page 1",
+            "path": "papers/2026_GnnExecute/images/highlight-1.webp",
+            "source_page": 1
+          },
+          {
+            "alt": "Figure from Verifying native categorical inference across Generalized Notation Notation model boundaries, page 2",
+            "caption": "Highlight figure · page 2",
+            "path": "papers/2026_GnnExecute/images/highlight-2.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Figure from Verifying native categorical inference across Generalized Notation Notation model boundaries, page 3",
+            "caption": "Highlight figure · page 3",
+            "path": "papers/2026_GnnExecute/images/highlight-3.webp",
+            "source_page": 3
+          },
+          {
+            "alt": "Figure from Verifying native categorical inference across Generalized Notation Notation model boundaries, page 4",
+            "caption": "Highlight figure · page 4",
+            "path": "papers/2026_GnnExecute/images/highlight-4.webp",
+            "source_page": 4
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_GnnExecute/images/cover.webp": "Cover page of Verifying native categorical inference across Generalized Notation Notation model boundaries",
+          "papers/2026_GnnExecute/images/highlight-1.webp": "Figure from Verifying native categorical inference across Generalized Notation Notation model boundaries, page 1",
+          "papers/2026_GnnExecute/images/highlight-2.webp": "Figure from Verifying native categorical inference across Generalized Notation Notation model boundaries, page 2",
+          "papers/2026_GnnExecute/images/highlight-3.webp": "Figure from Verifying native categorical inference across Generalized Notation Notation model boundaries, page 3",
+          "papers/2026_GnnExecute/images/highlight-4.webp": "Figure from Verifying native categorical inference across Generalized Notation Notation model boundaries, page 4"
+        },
+        "hashtags": [
+          "#Computational",
+          "#GeneralizedNotationNotation",
+          "#ActiveInference",
+          "#Reproducibility"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=Verifying%20native%20categorical%20inference%20across%20Generalized%20Notation%20Notation%20model%20boundaries%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VerifyingNativeCategoricalInference305.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-execute",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VerifyingNativeCategoricalInference305.html",
+          "x": "https://twitter.com/intent/tweet?text=Verifying%20native%20categorical%20inference%20across%20Generalized%20Notation%20Notation%20model%20boundaries%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VerifyingNativeCategoricalInference305.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2Fgnn-execute"
+        },
+        "platforms": {
+          "bluesky": "Verifying native categorical inference across Generalized Notation Notation model boundaries\n\nhttps://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-execute",
+          "linkedin": "Verifying native categorical inference across Generalized Notation Notation model boundaries\n\nA single categorical observation is enough to test whether an execution adapter preserves a model's likelihood orientation and prior. We describe a Linux runner that accepts a Generalized Notation Notation model record, checks its link to the source and dispatches the admitted numeric problem to a native inference library. An independent rational calculation supplies the expected posterior. The experiments use a noisy two-state model and a fully observable four-state model drawn from a versioned catalog.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-execute\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+          "mastodon": "Verifying native categorical inference across Generalized Notation Notation model boundaries\n\nA single categorical observation is enough to test whether an execution adapter preserves a model's likelihood orientation and prior.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-execute\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+          "x": "Verifying native categorical inference across Generalized Notation Notation model boundaries\n\nhttps://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-execute"
+        },
+        "post": "Verifying native categorical inference across Generalized Notation Notation model boundaries\n\nA single categorical observation is enough to test whether an execution adapter preserves a model's likelihood orientation and prior. We describe a Linux runner that accepts a Generalized Notation Notation model record, checks its link to the source and dispatches the admitted numeric problem to a native inference library. An independent rational calculation supplies the expected posterior. The experiments use a noisy two-state model and a fully observable four-state model drawn from a versioned catalog.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-execute",
+        "short_post": "Verifying native categorical inference across Generalized Notation Notation model boundaries\n\nhttps://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html\n\nhttps://github.com/ActiveInferenceInstitute/gnn-execute",
+        "summary": "A single categorical observation is enough to test whether an execution adapter preserves a model's likelihood orientation and prior. We describe a Linux runner that accepts a Generalized Notation Notation model record, checks its link to the source and dispatches the admitted numeric problem to a native inference library. An independent rational calculation supplies the expected posterior. The experiments use a noisy two-state model and a fully observable four-state model drawn from a versioned catalog."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [],
+        "keywords": [
+          "Generalized Notation Notation",
+          "active inference",
+          "reproducibility",
+          "Bayesian inference",
+          "categorical inference",
+          "software testing",
+          "PyMDP",
+          "RxInfer"
+        ],
+        "methods": [],
+        "related_software": [],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026VerifyingNativeCategoricalInference305",
+        "doi": "10.5281/zenodo.25644635",
+        "doi_url": "https://doi.org/10.5281/zenodo.25644635",
+        "domain_name": "Computational",
+        "num": 305,
+        "title": "Verifying native categorical inference across Generalized Notation Notation model boundaries",
+        "type": "Paper",
+        "venue": "Zenodo",
+        "year": 2026
+      }
+    },
+    "Friedman2026VioletLineConsentLedger222": {
+      "generated_at": "2026-12-26T05:43:12Z",
+      "links": {
+        "codebase": "https://github.com/docxology/violet_line",
         "full_text": "https://danielarifriedman.com/papers/2026_VioletLine/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_VioletLine",
         "pdf": "https://docxology.github.io/media/papers/2026_VioletLine/violet_line_combined.pdf",
         "pdf_source": "local",
-        "software_page": "software/docxology--violet_line_public.html",
+        "software_page": "software/docxology--violet_line.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html"
       },
       "media": {
@@ -34127,15 +35033,15 @@
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=Violet%20Line%3A%20Reviewing%20Records%20of%20Affected-Party%20Consent%0A%0AViolet%20Line%20checks%20whether%20a%20dated%20project%20dossier%20documents%20its%20declared%20affected%20parties%2C%20their%20recorded%20statements%2C%20and%20the%20uses%20under%20review.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VioletLineConsentLedger222.html",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VioletLineConsentLedger222.html",
-          "x": "https://twitter.com/intent/tweet?text=Violet%20Line%3A%20Reviewing%20Records%20of%20Affected-Party%20Consent%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VioletLineConsentLedger222.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fviolet_line_public%0A%0A%23ActiveInference%20%23Consent%20%23AffectedParties%20%23ResearchEthics"
+          "x": "https://twitter.com/intent/tweet?text=Violet%20Line%3A%20Reviewing%20Records%20of%20Affected-Party%20Consent%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026VioletLineConsentLedger222.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fviolet_line%0A%0A%23ActiveInference%20%23Consent%20%23AffectedParties%20%23ResearchEthics"
         },
         "platforms": {
           "bluesky": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review.\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html",
-          "linkedin": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage.\n\nImplication: Removing party B’s statement leaves a gap in the declared roster and changes the worked example to UNACCOUNTED.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line_public\n\n#ActiveInference #Consent #AffectedParties #ResearchEthics",
-          "mastodon": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line_public\n\n#ActiveInference #Consent #AffectedParties #ResearchEthics",
-          "x": "Violet Line: Reviewing Records of Affected-Party Consent\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nhttps://github.com/docxology/violet_line_public\n\n#ActiveInference #Consent #AffectedParties #ResearchEthics"
+          "linkedin": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage.\n\nImplication: Removing party B’s statement leaves a gap in the declared roster and changes the worked example to UNACCOUNTED.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line\n\n#ActiveInference #Consent #AffectedParties #ResearchEthics",
+          "mastodon": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line\n\n#ActiveInference #Consent #AffectedParties #ResearchEthics",
+          "x": "Violet Line: Reviewing Records of Affected-Party Consent\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nhttps://github.com/docxology/violet_line\n\n#ActiveInference #Consent #AffectedParties #ResearchEthics"
         },
-        "post": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage.\n\nImplication: Removing party B’s statement leaves a gap in the declared roster and changes the worked example to UNACCOUNTED.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line_public",
+        "post": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage.\n\nImplication: Removing party B’s statement leaves a gap in the declared roster and changes the worked example to UNACCOUNTED.\n\nPaper: https://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html\n\nCode: https://github.com/docxology/violet_line",
         "short_post": "Violet Line: Reviewing Records of Affected-Party Consent\n\nViolet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review.\n\nhttps://danielarifriedman.com/works/Friedman2026VioletLineConsentLedger222.html",
         "summary": "Violet Line checks whether a dated project dossier documents its declared affected parties, their recorded statements, and the uses under review. A reviewer submits a bounded JSON project file and a review day. The software applies a versioned rule registry and emits a native assessment and optional transport envelope. Its ACCOUNTED, UNACCOUNTED, and OUT_OF_SCOPE outcomes describe documentation coverage."
       },
@@ -34878,7 +35784,7 @@
       }
     }
   },
-  "count": 297,
-  "generated_at": "2026-12-25T05:25:05Z",
+  "count": 305,
+  "generated_at": "2026-12-26T06:16:32Z",
   "schema_version": "SocialBundles.v1"
 }

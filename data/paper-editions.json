@@ -1,9 +1,9 @@
 {
   "schema_version": "PaperEditions.v1",
-  "generated_at": "2026-12-25T05:19:38Z",
-  "total": 296,
+  "generated_at": "2026-12-26T06:46:01Z",
+  "total": 304,
   "counts": {
-    "current": 280,
+    "current": 288,
     "checksum_mismatch": 0,
     "missing_remote": 0,
     "no_source": 16
@@ -2895,6 +2895,110 @@
       "checked_at": "2026-12-23T22:43:49Z",
       "error": null
     },
+    "2026_GnnA16z2027": {
+      "status": "current",
+      "local_pdf": "papers/2026_GnnA16z2027/gnn-a16z-2027-v5.0.0.pdf",
+      "sha256": "8c53c32006083873e7a985af3aa1fa8b0a88430a412cff920ee36f4f76ce9e7a",
+      "bytes": 6229153,
+      "expected_sha256": null,
+      "expected_checksum": "md5:a65a42fc7fb349aba08db641d893cf0e",
+      "remote_url": "https://zenodo.org/api/records/25646329/files/gnn-a16z-2027-v5.0.0.pdf/content",
+      "doi": "10.5281/zenodo.25643073",
+      "version": "5.0.0",
+      "checked_at": "2026-12-26T06:33:26Z",
+      "error": null
+    },
+    "2026_GnnCategorical": {
+      "status": "current",
+      "local_pdf": "papers/2026_GnnCategorical/gnn-categorical-paper.pdf",
+      "sha256": "2e0ede1d4ade4c973e564c76a314eac7dd51bb54495ad72a5fe7dea842129790",
+      "bytes": 1540266,
+      "expected_sha256": null,
+      "expected_checksum": "md5:f3399b87bde22c74a90eb5fc62f223b5",
+      "remote_url": "https://zenodo.org/api/records/25644609/files/gnn-categorical-paper.pdf/content",
+      "doi": "10.5281/zenodo.25644608",
+      "version": "2026.12.25",
+      "checked_at": "2026-12-26T04:19:30Z",
+      "error": null
+    },
+    "2026_GnnConnector": {
+      "status": "current",
+      "local_pdf": "papers/2026_GnnConnector/gnn-connector-paper.pdf",
+      "sha256": "960c77c9c87553657314cc1380832bbf429d41e8c9aa8b8fd2c847fd609a23f0",
+      "bytes": 1157763,
+      "expected_sha256": null,
+      "expected_checksum": "md5:a1c533edee916b5abf0d729a2932f7fd",
+      "remote_url": "https://zenodo.org/api/records/25644622/files/gnn-connector-paper.pdf/content",
+      "doi": "10.5281/zenodo.25644621",
+      "version": "2026.12.25",
+      "checked_at": "2026-12-26T04:19:33Z",
+      "error": null
+    },
+    "2026_GnnExecute": {
+      "status": "current",
+      "local_pdf": "papers/2026_GnnExecute/gnn-execute-paper.pdf",
+      "sha256": "064271002863feaf80745a9a6c8c006e28ddad7066ee164548306d45d8ec9c1f",
+      "bytes": 913740,
+      "expected_sha256": null,
+      "expected_checksum": "md5:000ffd5353ff0f83d1698226310eece9",
+      "remote_url": "https://zenodo.org/api/records/25644636/files/gnn-execute-paper.pdf/content",
+      "doi": "10.5281/zenodo.25644635",
+      "version": "2026.12.25",
+      "checked_at": "2026-12-26T04:19:36Z",
+      "error": null
+    },
+    "2026_GnnModels": {
+      "status": "current",
+      "local_pdf": "papers/2026_GnnModels/gnn-models-paper.pdf",
+      "sha256": "d7072e3f344a0e1139260498af994331843ba34d76db908ecf96026148c73b86",
+      "bytes": 2075507,
+      "expected_sha256": null,
+      "expected_checksum": "md5:7055ff5d802384de8b6e078fbabba1b5",
+      "remote_url": "https://zenodo.org/api/records/25644652/files/gnn-models-paper.pdf/content",
+      "doi": "10.5281/zenodo.25644651",
+      "version": "2026.12.25",
+      "checked_at": "2026-12-26T04:19:41Z",
+      "error": null
+    },
+    "2026_GnnOrchestrate": {
+      "status": "current",
+      "local_pdf": "papers/2026_GnnOrchestrate/gnn-orchestrate-paper.pdf",
+      "sha256": "aecf58aaf20be0a8ea376441d7183aab59fa13f006b23b3016560d1cbbb6b391",
+      "bytes": 854776,
+      "expected_sha256": null,
+      "expected_checksum": "md5:7e8ab9ee3c2296eddf06a0113ac9e8ee",
+      "remote_url": "https://zenodo.org/api/records/25644666/files/gnn-orchestrate-paper.pdf/content",
+      "doi": "10.5281/zenodo.25644665",
+      "version": "2026.12.25",
+      "checked_at": "2026-12-26T04:19:43Z",
+      "error": null
+    },
+    "2026_GnnRouter": {
+      "status": "current",
+      "local_pdf": "papers/2026_GnnRouter/gnn-router-paper.pdf",
+      "sha256": "694ec560df29b39f66ddd847a75b509a52d4220895a1de784b88bc03d0e4b2ce",
+      "bytes": 1254167,
+      "expected_sha256": null,
+      "expected_checksum": "md5:5a7fbe2ea0d28d439c20477e29d99d0c",
+      "remote_url": "https://zenodo.org/api/records/25644677/files/gnn-router-paper.pdf/content",
+      "doi": "10.5281/zenodo.25644676",
+      "version": "2026.12.25",
+      "checked_at": "2026-12-26T04:19:47Z",
+      "error": null
+    },
+    "2026_GnnViz": {
+      "status": "current",
+      "local_pdf": "papers/2026_GnnViz/gnn-viz-paper.pdf",
+      "sha256": "e6980990aae6fe66fa3c56f4dfe359ab45f29652ab1d87859b9d5e2c2e57cacb",
+      "bytes": 2561726,
+      "expected_sha256": null,
+      "expected_checksum": "md5:7f711317a8b7879ef168c505d2da44e5",
+      "remote_url": "https://zenodo.org/api/records/25644693/files/gnn-viz-paper.pdf/content",
+      "doi": "10.5281/zenodo.25644692",
+      "version": "2026.12.25",
+      "checked_at": "2026-12-26T04:19:52Z",
+      "error": null
+    },
     "2026_GoldenLine": {
       "status": "current",
       "local_pdf": "papers/2026_GoldenLine/golden_line_combined.pdf",
@@ -3009,7 +3113,7 @@
       "remote_url": "https://zenodo.org/api/records/25069693/files/iron-line-0.2.1.pdf/content",
       "doi": "10.5281/zenodo.25069692",
       "version": "0.2.1",
-      "checked_at": "2026-12-25T04:37:07Z",
+      "checked_at": "2026-12-26T06:33:26Z",
       "error": null
     },
     "2026_IrrigationCommonsWater": {
@@ -3100,7 +3204,7 @@
       "remote_url": "https://zenodo.org/api/records/25615070/files/MIRAGE.pdf/content",
       "doi": "10.5281/zenodo.25615069",
       "version": "1.0.0",
-      "checked_at": "2026-12-25T04:37:09Z",
+      "checked_at": "2026-12-26T06:33:26Z",
       "error": null
     },
     "2026_ManufacturingQualityControl": {
@@ -3373,7 +3477,7 @@
       "remote_url": "https://zenodo.org/api/records/25615073/files/REMAP-SPLICE.pdf/content",
       "doi": "10.5281/zenodo.25615072",
       "version": "1.0.0",
-      "checked_at": "2026-12-25T04:37:12Z",
+      "checked_at": "2026-12-26T06:33:26Z",
       "error": null
     },
     "2026_ReadingDeclaredResource": {
@@ -3771,12 +3875,12 @@
       "local_pdf": "papers/2026_VioletLine/violet_line_combined.pdf",
       "sha256": "e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
       "bytes": 405688,
-      "expected_sha256": "e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
-      "expected_checksum": "sha256:e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7",
+      "expected_sha256": null,
+      "expected_checksum": "md5:e2419b7bad78c66f74219c210a8739f1",
       "remote_url": "https://zenodo.org/api/records/25069476/files/violet_line_combined.pdf/content",
       "doi": "10.5281/zenodo.22833487",
       "version": "0.5.0",
-      "checked_at": "2026-12-15T13:39:36Z",
+      "checked_at": "2026-12-26T06:33:26Z",
       "error": null
     },
     "2026_VisualSearchScene": {

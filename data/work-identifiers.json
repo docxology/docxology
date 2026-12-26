@@ -1209,6 +1209,38 @@
     "301": {
       "citation_key": "Friedman2026REMAPSPLICEReplayIntervention301",
       "status": "active"
+    },
+    "302": {
+      "citation_key": "Friedman2026GnnA16z2027Forty302",
+      "status": "active"
+    },
+    "303": {
+      "citation_key": "Friedman2026GenerativeModelsAsModels303",
+      "status": "active"
+    },
+    "304": {
+      "citation_key": "Friedman2026TestingStructuralFidelityInformation304",
+      "status": "active"
+    },
+    "305": {
+      "citation_key": "Friedman2026VerifyingNativeCategoricalInference305",
+      "status": "active"
+    },
+    "306": {
+      "citation_key": "Friedman2026SourceBoundReferenceCorpus306",
+      "status": "active"
+    },
+    "307": {
+      "citation_key": "Friedman2026DurableOrchestrationRoutedGeneralized307",
+      "status": "active"
+    },
+    "308": {
+      "citation_key": "Friedman2026RoutingEvidenceBetweenGeneralized308",
+      "status": "active"
+    },
+    "309": {
+      "citation_key": "Friedman2026OfflineVisualInspectionGNN309",
+      "status": "active"
     }
   }
 }

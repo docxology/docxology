@@ -14,9 +14,9 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: full
-Generated: 2026-12-25T05:23:25Z
+Generated: 2026-12-26T06:39:42Z
 
-Current public metrics: 297 curated works; 295 cataloged software repositories (196 owned + 99 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 207 docxology + 103 AII public repositories (299 primary, 11 forks).
+Current public metrics: 305 curated works; 296 cataloged software repositories (196 owned + 100 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 212 docxology + 104 AII public repositories (302 primary, 14 forks).
 
 SUMMARY
 -------
@@ -165,7 +165,7 @@ AWARDS AND FELLOWSHIPS
   - Drosophila research, $2,500.
   - Sources: UC Davis Undergraduate Research Center: https://urc.ucdavis.edu/puf
 
-WORKS AND PUBLICATIONS (297)
+WORKS AND PUBLICATIONS (305)
 ----------------------------
 [001] 2026 | Paper | A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication | Zenodo | 10.5281/zenodo.16903351
 [002] 2026 | Series | Active Inference Journal — 500+ videos on Active Inference with transcripts | YouTube | https://video.activeinference.institute/
@@ -464,8 +464,16 @@ WORKS AND PUBLICATIONS (297)
 [299] 2026 | Paper | Participatory budgeting: whose priorities remain uncertain after the vote? | Zenodo | 10.5281/zenodo.25581001
 [300] 2026 | Paper | MIRAGE: Map Inference and Recovery in Aliased Graph Environments | Zenodo | 10.5281/zenodo.25615069
 [301] 2026 | Paper | REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint | Zenodo | 10.5281/zenodo.25615072
+[302] 2026 | Paper | gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models | Zenodo | 10.5281/zenodo.25643073
+[303] 2026 | Paper | Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge | Zenodo | 10.5281/zenodo.25644608
+[304] 2026 | Paper | Testing structural fidelity and information loss in Generalized Notation Notation connectors | Zenodo | 10.5281/zenodo.25644621
+[305] 2026 | Paper | Verifying native categorical inference across Generalized Notation Notation model boundaries | Zenodo | 10.5281/zenodo.25644635
+[306] 2026 | Paper | A source-bound reference corpus for Generalized Notation Notation models | Zenodo | 10.5281/zenodo.25644651
+[307] 2026 | Paper | Durable orchestration of routed Generalized Notation Notation agents | Zenodo | 10.5281/zenodo.25644665
+[308] 2026 | Paper | Routing evidence between Generalized Notation Notation model instances | Zenodo | 10.5281/zenodo.25644676
+[309] 2026 | Paper | Offline visual inspection of GNN routes, deliveries and belief trajectories | Zenodo | 10.5281/zenodo.25644692
 
-SOFTWARE (295)
+SOFTWARE (296)
 --------------
 docxology/links | Python | https://github.com/docxology/links | Nine-stage Python pipeline that turns a curated URL list into a synthesized political platform — cached collection, LLM extraction, and Markdown/HTML/JSON rendering.
 docxology/crescent_city | Python | https://github.com/docxology/crescent_city | Reproducible scholarly history of Crescent City, California — 46 chapters, 25 generated figures, validated bibliography, and a Pandoc/XeLaTeX PDF build. · Citation DOI · Release v1.0.0 | paper: papers/2026_CrescentCity/ | zenodo: https://doi.org/10.5281/zenodo.20286170
@@ -628,7 +636,7 @@ docxology/agentic-energy-ledger | Python | https://github.com/docxology/agentic-
 docxology/docxology-art | JavaScript | https://github.com/docxology/docxology-art | Local-first public archive of 943 pen-and-ink artworks with metadata, high-resolution renditions, and on-device embedding analysis · Citation DOI · Version DOI · Site | paper: papers/2026_LocalFirstVisual/ | zenodo: https://doi.org/10.5281/zenodo.25024929
 docxology/copper_line | Python | https://github.com/docxology/copper_line | Declared resource-use intervals, remaining commitments, and bearer attribution without fairness or permission verdicts · Citation DOI · Release v0.3.0 | paper: papers/2026_ReadingDeclaredResource/ | zenodo: https://doi.org/10.5281/zenodo.25069690
 docxology/iron_line | Python | https://github.com/docxology/iron_line | Scenario-bound comparison of recorded recovery exercises with declared targets, retaining contrary and incomplete records · Citation DOI · Release v0.2.1 | paper: papers/2026_IronLine/ | zenodo: https://doi.org/10.5281/zenodo.25069692
-docxology/violet_line_public | Python | https://github.com/docxology/violet_line_public | Reviewer for dated affected-party consent dossiers, retaining statements, refusals, and withdrawals as evidence · Citation DOI · Manuscript version 0.5.0 · Release v0.5.0 | paper: papers/2026_VioletLine/ | zenodo: https://doi.org/10.5281/zenodo.22833487
+docxology/violet_line | Python | https://github.com/docxology/violet_line | Reviewer for dated affected-party consent dossiers, retaining statements, refusals, and withdrawals as evidence · Citation DOI · Manuscript version 0.5.0 · Release v0.5.0 | paper: papers/2026_VioletLine/ | zenodo: https://doi.org/10.5281/zenodo.22833487
 docxology/bond-a_view_to_a_kill | Python | https://github.com/docxology/bond-a_view_to_a_kill | ZORIN — film-inspired supply-network, water-ingress and racing-market models with a shared mission adapter.
 docxology/bond-api | Python | https://github.com/docxology/bond-api | Shared mission protocol, immutable data objects, deterministic JSON codecs, provider discovery and registries.
 docxology/bond-casino_royale_1967 | Python | https://github.com/docxology/bond-casino_royale_1967 | FIVE 00s — coordination, identity ambiguity, card-game and escalation models inspired by Casino Royale (1967).
@@ -753,14 +761,15 @@ ActiveInferenceInstitute/aii-evidence | Python | https://github.com/ActiveInfere
 ActiveInferenceInstitute/aii-publish | Python | https://github.com/ActiveInferenceInstitute/aii-publish | Number and cross-reference mathematical statements in Pandoc manuscripts, with linked HTML (MathML), XeLaTeX PDF, and Pandoc JSON editions
 ActiveInferenceInstitute/aii-software | Python | https://github.com/ActiveInferenceInstitute/aii-software | Offline dependency inventories and reviewable patch proposals across scientific repositories
 ActiveInferenceInstitute/aii-visualize | Python | https://github.com/ActiveInferenceInstitute/aii-visualize | Reproducible scientific figures with accessible tables and source checks — editable SVG, keyboard-accessible HTML table, and a verifiable record of the inputs
-ActiveInferenceInstitute/gnn-categorical | Python | https://github.com/ActiveInferenceInstitute/gnn-categorical | Coherent theories of generative models in Generalized Notation Notation (GNN) · Citation record · Archived software version 2026.12.16 · GitHub release v2026.12.16 · Earlier release v2026.12.12 | zenodo: https://zenodo.org/records/25308159
-ActiveInferenceInstitute/gnn-connector | Python | https://github.com/ActiveInferenceInstitute/gnn-connector | Translate GNN models to and from external formats with explicit fidelity, provenance, and loss reports · Release v2026.12.12
-ActiveInferenceInstitute/gnn-execute | Python | https://github.com/ActiveInferenceInstitute/gnn-execute | Run categorical observation updates or controlled filters on source-bound GNN models with native PyMDP or RxInfer, checked against a finite Bayes calculation · Release v2026.12.12
-ActiveInferenceInstitute/gnn-models | Python | https://github.com/ActiveInferenceInstitute/gnn-models | Select a GNN model by stable ID, export its Markdown or public core model record, and check a stated scientific expectation · Release v2026.12.12
-ActiveInferenceInstitute/gnn-orchestrate | Python | https://github.com/ActiveInferenceInstitute/gnn-orchestrate | Run networks of GNN models, local programs, HTTP workers, LLMs, and human reviewers from one Linux coordinator, with the workflow and its evidence retained in SQLite · Release v2026.12.12
-ActiveInferenceInstitute/gnn-router | Python | https://github.com/ActiveInferenceInstitute/gnn-router | Wire separately authored GNN models, services, and human participants through named input and output ports into a validated topology · Release v2026.12.12
-ActiveInferenceInstitute/gnn-viz | Python | https://github.com/ActiveInferenceInstitute/gnn-viz | Render GNN routing topologies, coordinator traces, or disclosed belief trajectories as offline HTML, accessible SVG, and CSV reports · Release v2026.12.12
+ActiveInferenceInstitute/gnn-categorical | Python | https://github.com/ActiveInferenceInstitute/gnn-categorical | Coherent theories of generative models in Generalized Notation Notation (GNN) · Citation record · Archived software version 2026.12.16 · GitHub release v2026.12.16 · Earlier release v2026.12.12 · Zenodo | paper: papers/2026_GnnCategorical/ | zenodo: https://zenodo.org/records/25308159
+ActiveInferenceInstitute/gnn-connector | Python | https://github.com/ActiveInferenceInstitute/gnn-connector | Translate GNN models to and from external formats with explicit fidelity, provenance, and loss reports · Release v2026.12.12 · Zenodo | paper: papers/2026_GnnConnector/ | zenodo: https://doi.org/10.5281/zenodo.25644621
+ActiveInferenceInstitute/gnn-execute | Python | https://github.com/ActiveInferenceInstitute/gnn-execute | Run categorical observation updates or controlled filters on source-bound GNN models with native PyMDP or RxInfer, checked against a finite Bayes calculation · Release v2026.12.12 · Zenodo | paper: papers/2026_GnnExecute/ | zenodo: https://doi.org/10.5281/zenodo.25644635
+ActiveInferenceInstitute/gnn-models | Python | https://github.com/ActiveInferenceInstitute/gnn-models | Select a GNN model by stable ID, export its Markdown or public core model record, and check a stated scientific expectation · Release v2026.12.12 · Zenodo | paper: papers/2026_GnnModels/ | zenodo: https://doi.org/10.5281/zenodo.25644651
+ActiveInferenceInstitute/gnn-orchestrate | Python | https://github.com/ActiveInferenceInstitute/gnn-orchestrate | Run networks of GNN models, local programs, HTTP workers, LLMs, and human reviewers from one Linux coordinator, with the workflow and its evidence retained in SQLite · Release v2026.12.12 · Zenodo | paper: papers/2026_GnnOrchestrate/ | zenodo: https://doi.org/10.5281/zenodo.25644665
+ActiveInferenceInstitute/gnn-router | Python | https://github.com/ActiveInferenceInstitute/gnn-router | Wire separately authored GNN models, services, and human participants through named input and output ports into a validated topology · Release v2026.12.12 · Zenodo | paper: papers/2026_GnnRouter/ | zenodo: https://doi.org/10.5281/zenodo.25644676
+ActiveInferenceInstitute/gnn-viz | Python | https://github.com/ActiveInferenceInstitute/gnn-viz | Render GNN routing topologies, coordinator traces, or disclosed belief trajectories as offline HTML, accessible SVG, and CSV reports · Release v2026.12.12 · Zenodo | paper: papers/2026_GnnViz/ | zenodo: https://doi.org/10.5281/zenodo.25644692
 ActiveInferenceInstitute/PyDMB | Python | https://github.com/ActiveInferenceInstitute/PyDMB | Python framework for Dynamic Markov Blankets — understanding complex systems through dynamic information boundaries (MIT)
+ActiveInferenceInstitute/gnn-a16z-2027 | Python | https://github.com/ActiveInferenceInstitute/gnn-a16z-2027 | Forty-six Big Ideas 2027 as standalone and interoperable Generalized Notation Notation models, with model cards, worked examples, analyses, and an IMRAD paper · Citation DOI · GitHub release v5.0.0 | paper: papers/2026_GnnA16z2027/ | zenodo: https://doi.org/10.5281/zenodo.25643073
 ActiveInferenceInstitute/gnn-domain-baseball | Python | https://github.com/ActiveInferenceInstitute/gnn-domain-baseball | Active Inference simulation of a baseball game, with separate beliefs for each player, in Generalized Notation Notation (GNN) and RxInfer.jl.
 
 CONFERENCES, POSTERS, SEMINARS, WORKSHOPS

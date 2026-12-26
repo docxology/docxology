@@ -4074,3 +4074,99 @@ KW  - Computational
 KW  - Paper
 N1  - Catalog row 301; docs: papers/2026_REMAPSPLICE/
 ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models
+T2  - Zenodo
+DO  - 10.5281/zenodo.25643073
+UR  - https://doi.org/10.5281/zenodo.25643073
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 302; docs: papers/2026_GnnA16z2027/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge
+T2  - Zenodo
+DO  - 10.5281/zenodo.25644608
+UR  - https://doi.org/10.5281/zenodo.25644608
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 303; docs: papers/2026_GnnCategorical/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Testing structural fidelity and information loss in Generalized Notation Notation connectors
+T2  - Zenodo
+DO  - 10.5281/zenodo.25644621
+UR  - https://doi.org/10.5281/zenodo.25644621
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 304; docs: papers/2026_GnnConnector/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Verifying native categorical inference across Generalized Notation Notation model boundaries
+T2  - Zenodo
+DO  - 10.5281/zenodo.25644635
+UR  - https://doi.org/10.5281/zenodo.25644635
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 305; docs: papers/2026_GnnExecute/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - A source-bound reference corpus for Generalized Notation Notation models
+T2  - Zenodo
+DO  - 10.5281/zenodo.25644651
+UR  - https://doi.org/10.5281/zenodo.25644651
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 306; docs: papers/2026_GnnModels/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Durable orchestration of routed Generalized Notation Notation agents
+T2  - Zenodo
+DO  - 10.5281/zenodo.25644665
+UR  - https://doi.org/10.5281/zenodo.25644665
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 307; docs: papers/2026_GnnOrchestrate/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Routing evidence between Generalized Notation Notation model instances
+T2  - Zenodo
+DO  - 10.5281/zenodo.25644676
+UR  - https://doi.org/10.5281/zenodo.25644676
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 308; docs: papers/2026_GnnRouter/
+ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - Offline visual inspection of GNN routes, deliveries and belief trajectories
+T2  - Zenodo
+DO  - 10.5281/zenodo.25644692
+UR  - https://doi.org/10.5281/zenodo.25644692
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 309; docs: papers/2026_GnnViz/
+ER  -

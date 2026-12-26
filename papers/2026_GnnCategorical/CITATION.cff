@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge"
+version: "2026.12.25"
+date-released: 2026-12-25
+doi: 10.5281/zenodo.25644608
+url: "https://doi.org/10.5281/zenodo.25644608"
+repository-code: "https://github.com/ActiveInferenceInstitute/gnn-categorical"
+authors:
+  - family-names: "Friedman"
+    given-names: "Daniel Ari"
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25644608"
+    description: "Canonical citation DOI"
+  - type: url
+    value: "https://doi.org/10.5281/zenodo.25644608"
+    description: "Canonical citation DOI resolver"
+  - type: url
+    value: "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16"
+    description: "GitHub release"

@@ -119,7 +119,7 @@
   "pairing_evidence": [
     "github_release_mentions_doi"
   ],
-  "checked_at": "2026-12-25T04:37:07Z",
+  "checked_at": "2026-12-26T06:33:26Z",
   "methods": [
     {
       "name": "Deterministic Python evaluator (iron-line CLI) over strict typed",

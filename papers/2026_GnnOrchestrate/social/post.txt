@@ -1,0 +1,7 @@
+Durable orchestration of routed Generalized Notation Notation agents
+
+A message between independently specified models can arrive several computational steps after its evidence was produced. An operator may also need to interrupt a run for review or recover from an ambiguous external request. We describe a single-host coordinator that composes participant calls over an explicit logical clock, records their inputs and evidence, and checks the result after restart. The tested system routed four deliveries between separately authored finite-discrete Generalized Notation Notation (GNN) models.
+
+Paper: https://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-orchestrate

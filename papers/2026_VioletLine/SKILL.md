@@ -43,16 +43,16 @@ See [BIBLIOGRAPHY.md](../../pages/BIBLIOGRAPHY.md) for related publications.
 Verification points for this work:
 
 - Canonical DOI: 10.5281/zenodo.22833487
-- PDF SHA-256: e0f38467dfbbb0e95f3cef2e5c3069a0d860186c03dd09b260bcef264c4912e7
+- PDF SHA-256: Not recorded
 - Pairing confidence: strong
-- Last checked: 2026-12-15T13:39:36Z
+- Last checked: 2026-12-26T06:33:26Z
 - Artifact DOI: 10.5281/zenodo.25069476
 
 ## Prerequisites
 
 - Familiarity with consent, affected parties, research ethics
 - Background in Active Inference fundamentals
-- Access to source repository: docxology/violet_line_public
+- Access to source repository: docxology/violet_line
 
 ## Instructions
 

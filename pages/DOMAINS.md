@@ -207,7 +207,7 @@ Combined bibliography catalog for visual art, William Blake, and Synergetics.
 
 Research templates, markdown containers, discovery engines, reproducible workflows, and software infrastructure.
 
-- Works: 114
+- Works: 122
 - Selected repositories: 17
 - Collaborator context: Active Inference Institute contributors, Open-source repository contributors
 
@@ -231,11 +231,11 @@ Research templates, markdown containers, discovery engines, reproducible workflo
 
 **Recent bibliography additions**
 
-- 2026 — [REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint](https://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html)
-- 2026 — [MIRAGE: Map Inference and Recovery in Aliased Graph Environments](https://danielarifriedman.com/works/Friedman2026MIRAGEMapInferenceRecovery300.html)
-- 2026 — [Participatory budgeting: whose priorities remain uncertain after the vote?](https://danielarifriedman.com/works/Friedman2026ParticipatoryBudgetingWhosePriorities299.html)
-- 2026 — [Warehouse fleet coordination: which local signal prevents congestion?](https://danielarifriedman.com/works/Friedman2026WarehouseFleetCoordinationWhich298.html)
-- 2026 — [Visual search and scene construction: which glance reveals the structure of a scene?](https://danielarifriedman.com/works/Friedman2026VisualSearchSceneConstruction297.html)
+- 2026 — [Offline visual inspection of GNN routes, deliveries and belief trajectories](https://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html)
+- 2026 — [Routing evidence between Generalized Notation Notation model instances](https://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html)
+- 2026 — [Durable orchestration of routed Generalized Notation Notation agents](https://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html)
+- 2026 — [A source-bound reference corpus for Generalized Notation Notation models](https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html)
+- 2026 — [Verifying native categorical inference across Generalized Notation Notation model boundaries](https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html)
 
 **Selected repositories**
 

@@ -6,7 +6,7 @@ Per-work source/content/rights reviews are recorded separately from local placem
 Source: [Google Scholar inclusion guidance](https://scholar.google.com/intl/en/scholar/inclusion.html).
 See [the placement policy](../docs/seo/scholar-inclusion.md) and [machine-readable results](../data/scholar-readiness.json).
 
-Audited works: 297. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
+Audited works: 305. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 
 | Local blocker | Works |
 | --- | ---: |
@@ -15,8 +15,8 @@ Audited works: 297. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
 | no_selected_local_pdf | 92 |
-| pdf_directory_differs_from_abstract | 200 |
-| pdf_exceeds_byte_limit | 43 |
+| pdf_directory_differs_from_abstract | 208 |
+| pdf_exceeds_byte_limit | 44 |
 
 ## Work-level findings
 
@@ -321,3 +321,11 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Participatory budgeting: whose priorities remain uncertain after the vote?](../works/Friedman2026ParticipatoryBudgetingWhosePriorities299.html) | individual work | — | no_selected_local_pdf |
 | [MIRAGE: Map Inference and Recovery in Aliased Graph Environments](../works/Friedman2026MIRAGEMapInferenceRecovery300.html) | individual work | 364996 | pdf_directory_differs_from_abstract |
 | [REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint](../works/Friedman2026REMAPSPLICEReplayIntervention301.html) | individual work | 322187 | pdf_directory_differs_from_abstract |
+| [gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models](../works/Friedman2026GnnA16z2027Forty302.html) | individual work | 6229153 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
+| [Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge](../works/Friedman2026GenerativeModelsAsModels303.html) | individual work | 1540266 | pdf_directory_differs_from_abstract |
+| [Testing structural fidelity and information loss in Generalized Notation Notation connectors](../works/Friedman2026TestingStructuralFidelityInformation304.html) | individual work | 1157763 | pdf_directory_differs_from_abstract |
+| [Verifying native categorical inference across Generalized Notation Notation model boundaries](../works/Friedman2026VerifyingNativeCategoricalInference305.html) | individual work | 913740 | pdf_directory_differs_from_abstract |
+| [A source-bound reference corpus for Generalized Notation Notation models](../works/Friedman2026SourceBoundReferenceCorpus306.html) | individual work | 2075507 | pdf_directory_differs_from_abstract |
+| [Durable orchestration of routed Generalized Notation Notation agents](../works/Friedman2026DurableOrchestrationRoutedGeneralized307.html) | individual work | 854776 | pdf_directory_differs_from_abstract |
+| [Routing evidence between Generalized Notation Notation model instances](../works/Friedman2026RoutingEvidenceBetweenGeneralized308.html) | individual work | 1254167 | pdf_directory_differs_from_abstract |
+| [Offline visual inspection of GNN routes, deliveries and belief trajectories](../works/Friedman2026OfflineVisualInspectionGNN309.html) | individual work | 2561726 | pdf_directory_differs_from_abstract |

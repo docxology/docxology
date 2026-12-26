@@ -1,0 +1,62 @@
+{
+  "title": "Durable orchestration of routed Generalized Notation Notation agents",
+  "version": "2026.12.25",
+  "doi": "10.5281/zenodo.25644665",
+  "doi_url": "https://doi.org/10.5281/zenodo.25644665",
+  "zenodo_record": "https://zenodo.org/records/25644665",
+  "record_id": "25644666",
+  "publication_date": "2026-12-25",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "<p>A message between independently specified models can arrive several computational steps after its evidence was produced. An operator may also need to interrupt a run for review or recover from an ambiguous external request. We describe a single-host coordinator that composes participant calls over an explicit logical clock, records their inputs and evidence, and checks the result after restart. The tested system routed four deliveries between separately authored finite-discrete Generalized Notation Notation (GNN) models. The inferred probability of a ringing beacon progressed from 0.8 to 8/9 and remained 8/9 on the feedback step. In a second experiment, a model, a loopback language-model protocol fixture, a scripted reviewer and an authenticated worker completed four calls with a single provider request. At 8,192 retained emissions, an indexed lookup selected the same pending input in a median 0.128 ms, compared with 45.223 ms for a full-ledger read. These measurements characterize typed routing, local recovery and one database access pattern. They provide reproducible boundaries for extending model families, participant adapters and deployment settings.</p><p>The software, the evidence files and the sources of this paper are in the repository <a href=\"https://github.com/ActiveInferenceInstitute/gnn-orchestrate\">ActiveInferenceInstitute/gnn-orchestrate</a>. This is a preprint. The computational checks do not constitute independent peer review.</p>",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "workflow orchestration",
+    "logical time",
+    "provenance",
+    "multi-agent systems",
+    "SQLite"
+  ],
+  "files": [
+    {
+      "name": "gnn-orchestrate-paper.html",
+      "size_bytes": 130363,
+      "checksum": "md5:6c01568bfea0886297e2d2d7f9377d20",
+      "download_url": "https://zenodo.org/api/records/25644666/files/gnn-orchestrate-paper.html/content"
+    },
+    {
+      "name": "gnn-orchestrate-paper.pdf",
+      "size_bytes": 854776,
+      "checksum": "md5:7e8ab9ee3c2296eddf06a0113ac9e8ee",
+      "download_url": "https://zenodo.org/api/records/25644666/files/gnn-orchestrate-paper.pdf/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-orchestrate"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-orchestrate",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-orchestrate/releases/tag/v2026.12.16",
+  "release_tag": "v2026.12.16",
+  "release_name": "gnn-orchestrate v2026.12.16",
+  "pdf_sha256": "",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-26T04:19:43Z"
+}

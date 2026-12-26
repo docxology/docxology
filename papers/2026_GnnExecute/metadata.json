@@ -1,0 +1,62 @@
+{
+  "title": "Verifying native categorical inference across Generalized Notation Notation model boundaries",
+  "version": "2026.12.25",
+  "doi": "10.5281/zenodo.25644635",
+  "doi_url": "https://doi.org/10.5281/zenodo.25644635",
+  "zenodo_record": "https://zenodo.org/records/25644635",
+  "record_id": "25644636",
+  "publication_date": "2026-12-25",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "description": "<p>A single categorical observation is enough to test whether an execution adapter preserves a model's likelihood orientation and prior. We describe a Linux runner that accepts a Generalized Notation Notation model record, checks its link to the source and dispatches the admitted numeric problem to a native inference library. An independent rational calculation supplies the expected posterior. The experiments use a noisy two-state model and a fully observable four-state model drawn from a versioned catalog. A rectangular, asymmetric model tests orientation and handling of a nonuniform prior. Both native engines matched all three reference posteriors within the declared absolute tolerance of 1e-8. The two-factor model was refused at admission. Each receipt ties the operation, inputs, worker implementation and reported environment to an inspectable numerical result. A second experiment fixes two readings and varies the intervening action. The resulting probabilities of state zero are 11/39 and 11/144. Both engines recover both histories. These experiments test filtering with a supplied action. They leave policy selection and large-model performance open.</p><p>The software, the evidence files and the sources of this paper are in the repository <a href=\"https://github.com/ActiveInferenceInstitute/gnn-execute\">ActiveInferenceInstitute/gnn-execute</a>. This is a preprint. The computational checks do not constitute independent peer review.</p>",
+  "keywords": [
+    "Generalized Notation Notation",
+    "active inference",
+    "reproducibility",
+    "Bayesian inference",
+    "categorical inference",
+    "software testing",
+    "PyMDP",
+    "RxInfer"
+  ],
+  "files": [
+    {
+      "name": "gnn-execute-paper.pdf",
+      "size_bytes": 913740,
+      "checksum": "md5:000ffd5353ff0f83d1698226310eece9",
+      "download_url": "https://zenodo.org/api/records/25644636/files/gnn-execute-paper.pdf/content"
+    },
+    {
+      "name": "gnn-execute-paper.html",
+      "size_bytes": 133403,
+      "checksum": "md5:8818d89ca71cd8ff3bc956dc1e2ab643",
+      "download_url": "https://zenodo.org/api/records/25644636/files/gnn-execute-paper.html/content"
+    }
+  ],
+  "related_resources": [
+    {
+      "type": "repository",
+      "url": "https://github.com/ActiveInferenceInstitute/gnn-execute"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/gnn-execute",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-execute/releases/tag/v2026.12.16",
+  "release_tag": "v2026.12.16",
+  "release_name": "gnn-execute v2026.12.16",
+  "pdf_sha256": "",
+  "pairing_confidence": "strong",
+  "pairing_evidence": [
+    "github_repo_self_linked"
+  ],
+  "checked_at": "2026-12-26T04:19:36Z"
+}

@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-26T06:16:32Z",
+  "links": {
+    "codebase": "https://github.com/ActiveInferenceInstitute/gnn-models",
+    "full_text": "https://danielarifriedman.com/papers/2026_GnnModels/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnModels",
+    "pdf": "https://danielarifriedman.com/papers/2026_GnnModels/gnn-models-paper.pdf",
+    "pdf_source": "local",
+    "software_page": "software/activeinferenceinstitute--gnn-models.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_GnnModels/images/cover.webp",
+      "papers/2026_GnnModels/images/highlight-1.webp",
+      "papers/2026_GnnModels/images/highlight-2.webp",
+      "papers/2026_GnnModels/images/highlight-3.webp",
+      "papers/2026_GnnModels/images/highlight-4.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of A source-bound reference corpus for Generalized Notation Notation models",
+      "caption": "Cover page",
+      "path": "papers/2026_GnnModels/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 1",
+        "caption": "Highlight figure · page 1",
+        "path": "papers/2026_GnnModels/images/highlight-1.webp",
+        "source_page": 1
+      },
+      {
+        "alt": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 2",
+        "caption": "Highlight figure · page 2",
+        "path": "papers/2026_GnnModels/images/highlight-2.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 3",
+        "caption": "Highlight figure · page 3",
+        "path": "papers/2026_GnnModels/images/highlight-3.webp",
+        "source_page": 3
+      },
+      {
+        "alt": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 4",
+        "caption": "Highlight figure · page 4",
+        "path": "papers/2026_GnnModels/images/highlight-4.webp",
+        "source_page": 4
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_GnnModels/images/cover.webp": "Cover page of A source-bound reference corpus for Generalized Notation Notation models",
+      "papers/2026_GnnModels/images/highlight-1.webp": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 1",
+      "papers/2026_GnnModels/images/highlight-2.webp": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 2",
+      "papers/2026_GnnModels/images/highlight-3.webp": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 3",
+      "papers/2026_GnnModels/images/highlight-4.webp": "Figure from A source-bound reference corpus for Generalized Notation Notation models, page 4"
+    },
+    "hashtags": [
+      "#Computational",
+      "#GeneralizedNotationNotation",
+      "#ActiveInference",
+      "#Reproducibility"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=A%20source-bound%20reference%20corpus%20for%20Generalized%20Notation%20Notation%20models%0A%0ACan%20a%20downstream%20tool%20select%20a%20model%20by%20name%20and%20independently%20check%20what%20its%20results%20mean%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SourceBoundReferenceCorpus306.html",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SourceBoundReferenceCorpus306.html",
+      "x": "https://twitter.com/intent/tweet?text=A%20source-bound%20reference%20corpus%20for%20Generalized%20Notation%20Notation%20models%0A%0ACan%20a%20downstream%20tool%20select%20a%20model%20by%20name%20and%20independently%20check%20what%20its%20results%20mean%3F%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026SourceBoundReferenceCorpus306.html"
+    },
+    "platforms": {
+      "bluesky": "A source-bound reference corpus for Generalized Notation Notation models\n\nCan a downstream tool select a model by name and independently check what its results mean?\n\nhttps://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html",
+      "linkedin": "A source-bound reference corpus for Generalized Notation Notation models\n\nCan a downstream tool select a model by name and independently check what its results mean? A filename alone cannot distinguish a changed example from a changed reader, or a numerical reference from a structural example. We present a small reference corpus for Generalized Notation Notation (GNN) that binds unchanged source bytes, a machine-readable model record, and an explicit expectation to a versioned identifier. At one pinned source revision, we selected 3 of 40 candidate files.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-models\n\n#Computational #GeneralizedNotationNotation #ActiveInference #Reproducibility",
+      "mastodon": "A source-bound reference corpus for Generalized Notation Notation models\n\nCan a downstream tool select a model by name and independently check what its results mean? A filename alone cannot distinguish a changed example from a changed reader, or a numerical reference from a structural example.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-models",
+      "x": "A source-bound reference corpus for Generalized Notation Notation models\n\nCan a downstream tool select a model by name and independently check what its results mean?\n\nhttps://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html"
+    },
+    "post": "A source-bound reference corpus for Generalized Notation Notation models\n\nCan a downstream tool select a model by name and independently check what its results mean? A filename alone cannot distinguish a changed example from a changed reader, or a numerical reference from a structural example. We present a small reference corpus for Generalized Notation Notation (GNN) that binds unchanged source bytes, a machine-readable model record, and an explicit expectation to a versioned identifier. At one pinned source revision, we selected 3 of 40 candidate files.\n\nPaper: https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html\n\nCode: https://github.com/ActiveInferenceInstitute/gnn-models",
+    "short_post": "A source-bound reference corpus for Generalized Notation Notation models\n\nCan a downstream tool select a model by name and independently check what its results mean?\n\nhttps://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html",
+    "summary": "Can a downstream tool select a model by name and independently check what its results mean? A filename alone cannot distinguish a changed example from a changed reader, or a numerical reference from a structural example. We present a small reference corpus for Generalized Notation Notation (GNN) that binds unchanged source bytes, a machine-readable model record, and an explicit expectation to a versioned identifier. At one pinned source revision, we selected 3 of 40 candidate files."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "Generalized Notation Notation",
+      "active inference",
+      "reproducibility",
+      "reference models",
+      "Bayesian inference",
+      "expected free energy",
+      "causal inference",
+      "test cases"
+    ],
+    "methods": [],
+    "related_software": [],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Friedman, Daniel Ari"
+    ],
+    "citation_key": "Friedman2026SourceBoundReferenceCorpus306",
+    "doi": "10.5281/zenodo.25644651",
+    "doi_url": "https://doi.org/10.5281/zenodo.25644651",
+    "domain_name": "Computational",
+    "num": 306,
+    "title": "A source-bound reference corpus for Generalized Notation Notation models",
+    "type": "Paper",
+    "venue": "Zenodo",
+    "year": 2026
+  }
+}

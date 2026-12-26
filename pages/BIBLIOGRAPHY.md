@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 **Publications and Research Outputs in Active Inference, Entomology, Cognitive Security, Bayesian Modeling & Computational Neuroscience**
 
-**297 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
+**305 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-856_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6232--9096-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6232-9096)
@@ -34,9 +34,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 🐜 Entomology · 🧠 Active Inference · 🛡️ Cognitive Security · 🎨 Art & Synergetics · 💻 Computational · 🌍 AII Ecosystem · 🎥 Presentations & Media · 🧬 Genetics & Biomedical · 🔍 Other
 
-**270** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **3** Reports
+**278** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **3** Reports
 
-> **297** works in the table below **·** **296** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
+> **305** works in the table below **·** **304** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
 
 ---
 
@@ -343,6 +343,14 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 299 | 2026 | 💻 | Paper | Participatory budgeting: whose priorities remain uncertain after the vote? | *Zenodo* | [10.5281/zenodo.25581001](https://doi.org/10.5281/zenodo.25581001) | [📁](../papers/2026_ParticipatoryBudgeting/) | Friedman, Daniel Ari |
 | 300 | 2026 | 💻 | Paper | MIRAGE: Map Inference and Recovery in Aliased Graph Environments | *Zenodo* | [10.5281/zenodo.25615069](https://doi.org/10.5281/zenodo.25615069) | [📁](../papers/2026_MIRAGE/) | Friedman, Daniel Ari |
 | 301 | 2026 | 💻 | Paper | REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint | *Zenodo* | [10.5281/zenodo.25615072](https://doi.org/10.5281/zenodo.25615072) | [📁](../papers/2026_REMAPSPLICE/) | Friedman, Daniel Ari |
+| 302 | 2026 | 💻 | Paper | gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models | *Zenodo* | [10.5281/zenodo.25643073](https://doi.org/10.5281/zenodo.25643073) | [📁](../papers/2026_GnnA16z2027/) | Friedman, Daniel Ari |
+| 303 | 2026 | 💻 | Paper | Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge | *Zenodo* | [10.5281/zenodo.25644608](https://doi.org/10.5281/zenodo.25644608) | [📁](../papers/2026_GnnCategorical/) | Friedman, Daniel Ari |
+| 304 | 2026 | 💻 | Paper | Testing structural fidelity and information loss in Generalized Notation Notation connectors | *Zenodo* | [10.5281/zenodo.25644621](https://doi.org/10.5281/zenodo.25644621) | [📁](../papers/2026_GnnConnector/) | Friedman, Daniel Ari |
+| 305 | 2026 | 💻 | Paper | Verifying native categorical inference across Generalized Notation Notation model boundaries | *Zenodo* | [10.5281/zenodo.25644635](https://doi.org/10.5281/zenodo.25644635) | [📁](../papers/2026_GnnExecute/) | Friedman, Daniel Ari |
+| 306 | 2026 | 💻 | Paper | A source-bound reference corpus for Generalized Notation Notation models | *Zenodo* | [10.5281/zenodo.25644651](https://doi.org/10.5281/zenodo.25644651) | [📁](../papers/2026_GnnModels/) | Friedman, Daniel Ari |
+| 307 | 2026 | 💻 | Paper | Durable orchestration of routed Generalized Notation Notation agents | *Zenodo* | [10.5281/zenodo.25644665](https://doi.org/10.5281/zenodo.25644665) | [📁](../papers/2026_GnnOrchestrate/) | Friedman, Daniel Ari |
+| 308 | 2026 | 💻 | Paper | Routing evidence between Generalized Notation Notation model instances | *Zenodo* | [10.5281/zenodo.25644676](https://doi.org/10.5281/zenodo.25644676) | [📁](../papers/2026_GnnRouter/) | Friedman, Daniel Ari |
+| 309 | 2026 | 💻 | Paper | Offline visual inspection of GNN routes, deliveries and belief trajectories | *Zenodo* | [10.5281/zenodo.25644692](https://doi.org/10.5281/zenodo.25644692) | [📁](../papers/2026_GnnViz/) | Friedman, Daniel Ari |
 ---
 
 ## Domain Index

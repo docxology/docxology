@@ -6,7 +6,63 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:53:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:01:48 +0000</lastBuildDate>
+    <item>
+      <title>Verifying native categorical inference across Generalized Notation Notation model boundaries</title>
+      <link>https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html</link>
+      <guid isPermaLink="false">work-Friedman2026VerifyingNativeCategoricalInference305</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Testing structural fidelity and information loss in Generalized Notation Notation connectors</title>
+      <link>https://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html</link>
+      <guid isPermaLink="false">work-Friedman2026TestingStructuralFidelityInformation304</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>A source-bound reference corpus for Generalized Notation Notation models</title>
+      <link>https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html</link>
+      <guid isPermaLink="false">work-Friedman2026SourceBoundReferenceCorpus306</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Routing evidence between Generalized Notation Notation model instances</title>
+      <link>https://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html</link>
+      <guid isPermaLink="false">work-Friedman2026RoutingEvidenceBetweenGeneralized308</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Offline visual inspection of GNN routes, deliveries and belief trajectories</title>
+      <link>https://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html</link>
+      <guid isPermaLink="false">work-Friedman2026OfflineVisualInspectionGNN309</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models</title>
+      <link>https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html</link>
+      <guid isPermaLink="false">work-Friedman2026GnnA16z2027Forty302</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge</title>
+      <link>https://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html</link>
+      <guid isPermaLink="false">work-Friedman2026GenerativeModelsAsModels303</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Durable orchestration of routed Generalized Notation Notation agents</title>
+      <link>https://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html</link>
+      <guid isPermaLink="false">work-Friedman2026DurableOrchestrationRoutedGeneralized307</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Paper · Zenodo · Computational · 2026</description>
+    </item>
     <item>
       <title>REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint</title>
       <link>https://danielarifriedman.com/works/Friedman2026REMAPSPLICEReplayIntervention301.html</link>
@@ -99,32 +155,11 @@
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>Hearable State-Space Music Inference in RxInfer.jl: exact GNN state-space inference, formal guarantees, exact three-seed statistics, and proof-bound MIDI clocks in a continuation program</title>
-      <link>https://danielarifriedman.com/works/Friedman2026HearableStateSpaceMusic279.html</link>
-      <guid isPermaLink="false">work-Friedman2026HearableStateSpaceMusic279</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
       <title>Grounded language and conversational repair: when is a question better than a guess?</title>
       <link>https://danielarifriedman.com/works/Friedman2026GroundedLanguageConversationalRepair288.html</link>
       <guid isPermaLink="false">work-Friedman2026GroundedLanguageConversationalRepair288</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>GNN Life: Generalized Notation Notation Models for Healthcare Records and Phenotypes (Release 2026.12.17.post29)</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNLifeGeneralizedNotation278.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNLifeGeneralizedNotation278</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Transfer protection and headway regulation in stochastic transit networks</title>
-      <link>https://danielarifriedman.com/works/Friedman2026GNNDomainTransit277.html</link>
-      <guid isPermaLink="false">work-Friedman2026GNNDomainTransit277</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo (preprint) · Active Inference · 2026</description>
     </item>
     <item>
       <title>Fisheries and changing ecosystems: when should a manager buy a better survey?</title>
@@ -134,44 +169,9 @@
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>Distributed consensus under delay: what can a local observer know about agreement?</title>
-      <link>https://danielarifriedman.com/works/Friedman2026DistributedConsensusUnderDelay283.html</link>
-      <guid isPermaLink="false">work-Friedman2026DistributedConsensusUnderDelay283</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Cumulative culture and technology: which social learning rules preserve an invention?</title>
-      <link>https://danielarifriedman.com/works/Friedman2026CumulativeCultureTechnologyWhich284.html</link>
-      <guid isPermaLink="false">work-Friedman2026CumulativeCultureTechnologyWhich284</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Community energy and flexible demand: when do cooperating buildings create a new peak?</title>
-      <link>https://danielarifriedman.com/works/Friedman2026CommunityEnergyFlexibleDemand280.html</link>
-      <guid isPermaLink="false">work-Friedman2026CommunityEnergyFlexibleDemand280</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
       <title>Collaborative maps and spatial memory: which part of a map needs another observation?</title>
       <link>https://danielarifriedman.com/works/Friedman2026CollaborativeMapsSpatialMemory293.html</link>
       <guid isPermaLink="false">work-Friedman2026CollaborativeMapsSpatialMemory293</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>The city as coupled infrastructure: when should the bus fleet and the grid plan together?</title>
-      <link>https://danielarifriedman.com/works/Friedman2026CityAsCoupledInfrastructure282.html</link>
-      <guid isPermaLink="false">work-Friedman2026CityAsCoupledInfrastructure282</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
-      <title>Auctions and preference discovery: how many bundle valuations must a market ask for?</title>
-      <link>https://danielarifriedman.com/works/Friedman2026AuctionsPreferenceDiscoveryHow281.html</link>
-      <guid isPermaLink="false">work-Friedman2026AuctionsPreferenceDiscoveryHow281</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>

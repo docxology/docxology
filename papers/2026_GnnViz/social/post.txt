@@ -1,0 +1,7 @@
+Offline visual inspection of GNN routes, deliveries and belief trajectories
+
+A declared message route identifies a possible relationship. A recorded delivery describes a particular event. We implement offline views that link routes, recorded deliveries and explicitly disclosed belief samples to corresponding tables. In a two-model beacon experiment the coordinator records four deliveries over three ticks, three completed calls and thirteen journal events.
+
+Paper: https://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-viz

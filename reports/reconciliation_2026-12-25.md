@@ -8,12 +8,12 @@ This report compares curated local counts against public authority/source indexe
 
 | Comparison | Local | Public | Relationship | Interpretation |
 | --- | ---: | ---: | --- | --- |
-| Curated bibliography vs ORCID work groups | 297 | 20 | not expected to match | The local bibliography intentionally includes presentations, courses, books, software-linked works, and local documentation. ORCID groups external works by identifier/version. |
-| Curated bibliography vs PubMed exact author records | 297 | 8 | subset | PubMed only covers biomedical/indexed literature and is a strict subset of the curated bibliography. |
-| Curated bibliography vs Crossref ORCID DOI records | 297 | 15 | subset | Crossref captures DOI records attached to the ORCID; Zenodo, books, courses, and non-DOI works may be absent or represented elsewhere. |
-| Curated bibliography vs Zenodo ORCID-linked records | 297 | 272 | overlapping sets | Zenodo includes versioned records and software archives; the local bibliography normalizes selected works into one curated table. |
+| Curated bibliography vs ORCID work groups | 305 | 20 | not expected to match | The local bibliography intentionally includes presentations, courses, books, software-linked works, and local documentation. ORCID groups external works by identifier/version. |
+| Curated bibliography vs PubMed exact author records | 305 | 8 | subset | PubMed only covers biomedical/indexed literature and is a strict subset of the curated bibliography. |
+| Curated bibliography vs Crossref ORCID DOI records | 305 | 15 | subset | Crossref captures DOI records attached to the ORCID; Zenodo, books, courses, and non-DOI works may be absent or represented elsewhere. |
+| Curated bibliography vs Zenodo ORCID-linked records | 305 | 272 | overlapping sets | Zenodo includes versioned records and software archives; the local bibliography normalizes selected works into one curated table. |
 | Cataloged docxology software vs GitHub public repository count | 196 | 207 | curated subset | SOFTWARE.md intentionally catalogs selected owned repositories; GitHub counts all public repositories including forks and uncataloged experiments. |
-| Cataloged AII contributions vs AII GitHub public repository count | 99 | 103 | curated subset | SOFTWARE.md lists AII repositories with docxology contributions, not every public AII repository. |
+| Cataloged AII contributions vs AII GitHub public repository count | 100 | 103 | curated subset | SOFTWARE.md lists AII repositories with docxology contributions, not every public AII repository. |
 
 ## Maintenance Use
 

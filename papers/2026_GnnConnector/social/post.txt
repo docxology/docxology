@@ -1,0 +1,7 @@
+Testing structural fidelity and information loss in Generalized Notation Notation connectors
+
+A converter can preserve a model's graph while discarding how the source displayed it. We test how a connector for Generalized Notation Notation (GNN) lets a reader distinguish these outcomes. Two native documents enter a canonical intermediate representation, are exported, and are read again. A GraphML fixture retained its declared structural projection with 0 recorded loss items.
+
+Paper: https://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html
+
+Code: https://github.com/ActiveInferenceInstitute/gnn-connector

@@ -1,0 +1,55 @@
+<!-- docxology:generated-document README.md; ownership=explicit-manifest -->
+
+# 💻 Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge
+
+**Daniel Ari Friedman** (2026) · *Zenodo*
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25644608-blue)](https://doi.org/10.5281/zenodo.25644608)
+
+---
+
+## Abstract
+
+> A generative model in Active Inference is usually given as a handful of probability tensors. This paper presents such a model as a model of a formal theory, in the sense of categorical logic. The approach follows Pugh, Grundy, Cirstea and Harris, who present a neural network architecture as a coherent category whose set-valued models are the networks of that architecture. Here the same method is applied to discrete generative models written in Generalized Notation Notation (GNN).
+>
+> Three theories are built for each model shape over a chosen arithmetic. The architecture theory has every assignment of tensor entries as a model. The stochastic theory adds coherent sequents saying that each probability tensor is non-negative with unit columns. The fixed theory identifies each entry with its authored value. The connection graph of a GNN file is a functorial schema, and prediction is the reduct of a model along an interpretation of theories.
+>
+> The constructions are implemented as finite presentations in a tested Python package, and each claim carries one of five statuses: cited, instance-checked, checked in the Lean library of this repository, checked in Lean upstream, or analogy. Applied to 15 GNN models, the stochastic theory separates exact from approximate normalization and one axis order from another. Under exact binary floating point 6 of the 15 authored models satisfy it, and under exact rational reading of the authored decimals 10 do. A numerical pipeline that renormalizes on load cannot make these distinctions. A Lean library proves the satisfaction lemma, the hard-coding proposition and its corollaries for many-sorted coherent theories, and proves that the models of the stochastic theory over the rationals are the payloads meeting the stochasticity conditions of FEP_Formal's conformance predicate. A crosswalk of 74 entries ties the package to the Lean declarations of FEP_Formal, and records the 4 constructions that have no Lean counterpart yet.
+>
+> The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-categorical (https://github.com/ActiveInferenceInstitute/gnn-categorical). This is a preprint. The computational checks do not constitute independent peer review.
+
+## Keywords
+
+`Generalized Notation Notation` · `active inference` · `reproducibility` · `categorical logic` · `coherent logic` · `functorial data migration` · `Markov categories` · `Lean 4`
+
+## Methods
+
+_No paper-specific methods have been summarized yet; see the abstract and the full text._
+
+## Key Findings
+
+_No paper-specific findings have been summarized yet; see the abstract and the full text._
+
+## Artifacts
+
+- GitHub repository: [ActiveInferenceInstitute/gnn-categorical](https://github.com/ActiveInferenceInstitute/gnn-categorical)
+- GitHub release: [v2026.12.16](https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16)
+- DOI: [10.5281/zenodo.25644608](https://doi.org/10.5281/zenodo.25644608)
+- Zenodo record: [https://zenodo.org/records/25644608](https://zenodo.org/records/25644608)
+- PDF: [gnn-categorical-paper.pdf](gnn-categorical-paper.pdf)
+- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/25644608)
+
+## Citation
+
+> Daniel Ari Friedman (2026). *Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge*. Zenodo. DOI: 10.5281/zenodo.25644608. URL: https://doi.org/10.5281/zenodo.25644608.
+
+## Related
+
+- [Full Bibliography](../../pages/BIBLIOGRAPHY.md)
+- [All Papers](../README.md)
+- [Generated repository counts](../../reports/current_counts.md)
+- [Machine-readable counts](../../data/current-counts.json)
+- [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
+- [Folder rules](../AGENTS.md)
+
+_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
