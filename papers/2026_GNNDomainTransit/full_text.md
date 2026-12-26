@@ -313,7 +313,7 @@ message count as a promise of boarding. The next departure forecast averages the
 its arrival-jitter law. The true future arrival remains unavailable to the policy.
 For each candidate hold ℎabove timetable hold ℎ0, let 𝐺ℎbe the number of additional transfers brought forward, 𝑇
 the prospective successor time, and 𝐶ℎthe load already able to leave at ℎ0. The implemented forecast evaluateŝ
-Δ(ℎ) = 𝔼[𝐺ℎ](𝔼[𝑇] −ℎ) −𝔼[𝐶ℎ](ℎ−ℎ0).
+Δ(ℎ) = 𝔼[𝐺ℎ] (𝔼[𝑇] −ℎ) −𝔼[𝐶ℎ](ℎ−ℎ0).
 (1)
 Incumbents include any modeled transfers ready for the timetable departure as well as boarded and waiting riders
 with seats. The candidate retains its timetable hold if the report is missing, stale, inconsistent with the public

@@ -1678,7 +1678,7 @@ re-importing `FreeEnergy`'s namespace.
 The strict-positivity claim `I(q) > 0 iff q is not mean-field` is the
 `Iq > 0 ↔¬ IsMeanField q` companion that requires Mathlib's
 KL-non-negativity (see `IsNonNegMultiInformation` in
-[`FreeEnergy.lean`](FreeEnergy.lean)) and is exposed by the
+`FreeEnergy.lean`) and is exposed by the
 `MathlibProofs` extension.
 Stock-Lean, zero-`sorry`. -/
 theorem totalCorrelation_def_unfold {K Pol}
@@ -1707,9 +1707,9 @@ F[q_𝜆] = log Z_E(𝜆) - log Z(𝜆),
 where `log Z_E(𝜆)` is the entangled-prior log-partition and
 `log Z(𝜆)` is the entangled-posterior log-partition.
 See
-[`manuscript/04_entanglement_decomposition.md`](../../manuscript/04_entanglement_decomposition.md)
-([Theorem 5.5](../../manuscript/refs/labels.yaml#thm_4_2)) and the proof appendix
-[`manuscript/S01_proof_of_decomposition_theorem.md`](../../manuscript/S01_proof_of_decomposition_theorem.md).
+`manuscript/04_entanglement_decomposition.md`
+(Theorem 5.5) and the proof appendix
+`manuscript/S01_proof_of_decomposition_theorem.md`.
 The boundary fragment exposes the identity as a *witness-consuming*
 statement: the caller (the separate additive `MathlibProofs` layer or the
 numerical Python layer) supplies the algebraic equality
@@ -2182,7 +2182,7 @@ witnesses that genuinely compute the boundary primitives, *then* the
 extracted identity types-check.
 The mathematical content lives in
 the manuscript appendix S01 + the Python numerical companion in
-[`src/lean/geometry.py`](../../src/lean/geometry.py) (which verifies
+`src/lean/geometry.py` (which verifies
 the identity on randomly sampled joints + reference mean-fields). -/
 theorem dualFlat_pythagorean_witness {K Pol}
 {q q0_star : JointDist K Pol} {mhat : MFDist K Pol}
@@ -2559,7 +2559,7 @@ universally over `𝜆` — is supplied as a structural hypothesis
 (`BoundedQuadraticTax`); the boundary fragment re-publishes it as an
 existence claim.
 The Python numerical companion in
-[`src/lean/heterogeneous.py`](../../src/lean/heterogeneous.py)
+`src/lean/heterogeneous.py`
 verifies the bound on concrete parameter sweeps; the separate
 MathlibProofs layer will discharge it from Taylor expansion of the
 coupling-prior log-partition. -/
@@ -6621,9 +6621,9 @@ F[q_𝜆] = log Z_E(𝜆) - log Z(𝜆),
 where `log Z_E(𝜆)` is the entangled-prior log-partition and
 `log Z(𝜆)` is the entangled-posterior log-partition.
 See
-[`manuscript/04_entanglement_decomposition.md`](../../manuscript/04_entanglement_decomposition.md)
-([Theorem 5.5](../../manuscript/refs/labels.yaml#thm_4_2)) and the proof appendix
-[`manuscript/S01_proof_of_decomposition_theorem.md`](../../manuscript/S01_proof_of_decomposition_theorem.md).
+`manuscript/04_entanglement_decomposition.md`
+(Theorem 5.5) and the proof appendix
+`manuscript/S01_proof_of_decomposition_theorem.md`.
 The boundary fragment exposes the identity as a *witness-consuming*
 statement: the caller (the separate additive `MathlibProofs` layer or the
 numerical Python layer) supplies the algebraic equality
@@ -6676,7 +6676,7 @@ re-importing `FreeEnergy`'s namespace.
 The strict-positivity claim `I(q) > 0 iff q is not mean-field` is the
 `Iq > 0 ↔¬ IsMeanField q` companion that requires Mathlib's
 KL-non-negativity (see `IsNonNegMultiInformation` in
-[`FreeEnergy.lean`](FreeEnergy.lean)) and is exposed by the
+`FreeEnergy.lean`) and is exposed by the
 `MathlibProofs` extension.
 Stock-Lean, zero-`sorry`. -/
 theorem totalCorrelation_def_unfold {K Pol}
@@ -6777,7 +6777,7 @@ witnesses that genuinely compute the boundary primitives, *then* the
 extracted identity types-check.
 The mathematical content lives in
 the manuscript appendix S01 + the Python numerical companion in
-[`src/lean/geometry.py`](../../src/lean/geometry.py) (which verifies
+`src/lean/geometry.py` (which verifies
 the identity on randomly sampled joints + reference mean-fields). -/
 theorem dualFlat_pythagorean_witness {K Pol}
 {q q0_star : JointDist K Pol} {mhat : MFDist K Pol}
@@ -6924,7 +6924,7 @@ universally over `𝜆` — is supplied as a structural hypothesis
 (`BoundedQuadraticTax`); the boundary fragment re-publishes it as an
 existence claim.
 The Python numerical companion in
-[`src/lean/heterogeneous.py`](../../src/lean/heterogeneous.py)
+`src/lean/heterogeneous.py`
 verifies the bound on concrete parameter sweeps; the separate
 MathlibProofs layer will discharge it from Taylor expansion of the
 coupling-prior log-partition. -/

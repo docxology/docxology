@@ -7434,7 +7434,7 @@ out-edges retains its mass (it is a sink). Iteration converges to the pooling di
 y). From it we derive the per-sink dirty fraction 𝑑𝑖 = dirty𝑖/in_amount𝑖, the integration score 1 − ̄𝑑 (how diluted the placed value
 has become), and the Shannon entropy of the dirty distribution across sinks (how dispersed it is) [ Shannon, 1948b].
 Composite layering score. Three normalised components — cycles, layering-chain depth, and funnel imbalance — are blended
-0.4 ⋅ 𝐶cyc + 0.3 ⋅ 𝐶depth + 0.3 ⋅ 𝐶funnel into a single score in [0, 1](analyze_laundering). The weights are declared as LAYERING_WEIG
+0.4 ⋅ 𝐶cyc + 0.3 ⋅ 𝐶depth + 0.3 ⋅ 𝐶funnel into a single score in [0, 1] (`analyze_laundering`). The weights are declared as LAYERING_WEIG
 HTS in source and injected here; they are heuristic, and Section 7 says so.
 19.4.2 2.2 V essel forensics
 For a declared VesselProfile of the Wavekrest-class mothership we compute, from first principles:

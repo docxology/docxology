@@ -259,7 +259,7 @@ DISCRIMINATING TEST
 Hold contacts fixed as a
 control. Score predictions
 on a separate sequence.
-qt(s) ∝A(ot ∣s)[Bqt −1](s),
+qt(s) ∝A(ot ∣s)[Bqt −1] (s),
 precision ≠state belief
 CONDITION Specify observation and contact laws. Score a separate held-out sequence.
 EVIDENCE
