@@ -14,9 +14,11 @@
 >
 > Three theories are built for each model shape over a chosen arithmetic. The architecture theory has every assignment of tensor entries as a model. The stochastic theory adds coherent sequents saying that each probability tensor is non-negative with unit columns. The fixed theory identifies each entry with its authored value. The connection graph of a GNN file is a functorial schema, and prediction is the reduct of a model along an interpretation of theories.
 >
-> The constructions are implemented as finite presentations in a tested Python package, and each claim carries one of five statuses: cited, instance-checked, checked in the Lean library of this repository, checked in Lean upstream, or analogy. Applied to 15 GNN models, the stochastic theory separates exact from approximate normalization and one axis order from another. Under exact binary floating point 6 of the 15 authored models satisfy it, and under exact rational reading of the authored decimals 10 do. A numerical pipeline that renormalizes on load cannot make these distinctions. A Lean library proves the satisfaction lemma, the hard-coding proposition and its corollaries for many-sorted coherent theories, and proves that the models of the stochastic theory over the rationals are the payloads meeting the stochasticity conditions of FEP_Formal's conformance predicate. A crosswalk of 74 entries ties the package to the Lean declarations of FEP_Formal, and records the 4 constructions that have no Lean counterpart yet.
+> The constructions are implemented as finite presentations in a tested Python package, and each claim carries one of six statuses: cited, instance-checked, checked in the Lean library of this repository, checked in Lean upstream, a proposition proved by hand in the manuscript, or analogy. Applied to 15 GNN models, the stochastic theory separates exact from approximate normalization and one axis order from another. Under exact binary floating point 7 of the 15 authored models satisfy it, and under exact rational reading of the authored decimals 11 do. A numerical pipeline that renormalizes on load cannot make these distinctions. A Lean library proves the satisfaction lemma, the hard-coding proposition and its corollaries for many-sorted coherent theories, and proves that the models of the stochastic theory over the rationals are the payloads meeting the stochasticity conditions of FEP_Formal's conformance predicate. A crosswalk of 74 entries ties the package to the Lean declarations of FEP_Formal, and records the 4 constructions that have no Lean counterpart yet.
 >
 > The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-categorical (https://github.com/ActiveInferenceInstitute/gnn-categorical). This is a preprint. The computational checks do not constitute independent peer review.
+>
+> This edition corresponds to repository commit 09e171a06b5f736f39e7c405c0d132071a7b9a71 (https://github.com/ActiveInferenceInstitute/gnn-categorical/tree/09e171a06b5f736f39e7c405c0d132071a7b9a71).
 
 ## Keywords
 
@@ -35,9 +37,10 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - GitHub repository: [ActiveInferenceInstitute/gnn-categorical](https://github.com/ActiveInferenceInstitute/gnn-categorical)
 - GitHub release: [v2026.12.16](https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16)
 - DOI: [10.5281/zenodo.25644608](https://doi.org/10.5281/zenodo.25644608)
-- Zenodo record: [https://zenodo.org/records/25644608](https://zenodo.org/records/25644608)
-- PDF: [gnn-categorical-paper.pdf](gnn-categorical-paper.pdf)
-- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/25644608)
+- Zenodo record: [https://zenodo.org/records/25662293](https://zenodo.org/records/25662293)
+- PDF: [gnn-categorical-paper-2026.12.26.pdf](gnn-categorical-paper-2026.12.26.pdf)
+- PDF: [gnn-categorical-paper.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_GnnCategorical/gnn-categorical-paper.pdf)
+- PDF SHA-256: 74788b7cb80489e54a466e180db74e2354722b3c7bb320bb440fbab3d7bd8fab
 
 ## Citation
 

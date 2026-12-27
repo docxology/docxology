@@ -1,6 +1,6 @@
 # Full Text: Verifying native categorical inference across Generalized Notation Notation model boundaries
 
-> Extracted from `gnn-execute-paper.pdf`
+> Extracted from `gnn-execute-paper-2026.12.26.pdf`
 
 > 6 figures extracted to `images/`
 
@@ -14,7 +14,7 @@ boundaries
 Daniel Ari Friedman
 Active Inference Institute
 ORCID: 0000-0001-6232-9096
-DOI: 10.5281/zenodo.25644636
+DOI: 10.5281/zenodo.25662378
 
 ![page1_img1.png](images/page1_img1.png)
 
@@ -149,12 +149,12 @@ For a hidden state 𝑠, an observed outcome 𝑜, initial prior 𝐷𝑠and mat
 ∑𝑗𝐴𝑜,𝑗𝐷𝑗
 .
 (1)
+To evaluate eq. 1, the implementation converts each admitted binary float’s shortest decimal representation to a
+rational number before multiplication and summation. Division uses rational arithmetic and converts the final
 6
 
 ## Page 8
 
-To evaluate eq. 1, the implementation converts each admitted binary float’s shortest decimal representation to a
-rational number before multiplication and summation. Division uses rational arithmetic and converts the final
 result to binary64 for comparison. This calculation gives the rational reference for those interpreted decimal values.
 Values that were already rounded by the upstream JSON-to-float conversion inherit that rounding. Refusal checks
 cover out-of-range indices, zero predictive mass, nonfinite probabilities, dimension mismatches and probability axes
@@ -213,13 +213,13 @@ Rectangular likelihood
 (2/3, 1/3)
 1.11e-16
 1.11e-16
+For the noisy binary readout, PyMDP returned (0.8, 0.20000000000000004) and RxInfer returned (0.8, 0.2). For
+the perfectly observed outcome, PyMDP assigned the identified state probability 0.9999999999999993. RxInfer
+assigned it 0.999999999988 and assigned each of the other states approximately 4 × 10−12. The table reports the
 7
 
 ## Page 9
 
-For the noisy binary readout, PyMDP returned (0.8, 0.20000000000000004) and RxInfer returned (0.8, 0.2). For
-the perfectly observed outcome, PyMDP assigned the identified state probability 0.9999999999999993. RxInfer
-assigned it 0.999999999988 and assigned each of the other states approximately 4 × 10−12. The table reports the
 largest absolute component difference from the rational reference. The figure uses the original probability scale, on
 which these numerical differences are too small to resolve visually.
 Figure 5: Initial posterior probabilities for every state in the two catalog measurements. Marker shape identifies
@@ -247,15 +247,15 @@ extraction requires comparing the declared parameters and dependencies with the 
 specified analytical expectations and the asymmetric probe provide an independent check on a portion of that risk.
 Confidence for additional graph structures requires independently derived expectations and cases where an axis
 swap would change the answer.
+The refusal on the multi-factor record matters scientifically. Collapsing multiple latent factors into a flat vector
+changes the mathematical model unless the joint distribution and all dependencies are derived explicitly. A factor-
+ized adapter would need an explicit factor-to-modality map, a declared reference for the joint or marginal posterior
 8
 
 ![page9_img1.png](images/page9_img1.png)
 
 ## Page 10
 
-The refusal on the multi-factor record matters scientifically. Collapsing multiple latent factors into a flat vector
-changes the mathematical model unless the joint distribution and all dependencies are derived explicitly. A factor-
-ized adapter would need an explicit factor-to-modality map, a declared reference for the joint or marginal posterior
 and separate agreement measurements. The controlled experiment exercises one explicitly indexed transition and
 two readings. Its receipt identifies both filtered posteriors and the action between them. Multi-step outcomes,
 smoothing, and policy selection require their own experiments.
@@ -279,6 +279,12 @@ The repository’s native runtime guide describes Linux provisioning. Install th
 gnn-models catalog. Pass the data directory containing the unchanged catalog, source models and extracted records
 to the replication script. Each invocation runs two supported cases, verifies their receipts offline and requires an
 explicit refusal for the two-factor case.
+Run these commands from the checkout root with gnn-execute importable by the chosen interpreter:
+set
+PYTHONPATH=src in a clean checkout (the block exports the absolute $PWD/src), or run the script with the Python
+from a uv tool install environment. The script launches sys.executable -m gnn_execute for each case, so
+the child uses the same interpreter.
+export PYTHONPATH="$PWD/src"
 data=../gnn-models/src/gnn_models/data
 python examples/qualify.py "$data" --backend pymdp \
 --runtime /path/to/pymdp/python --out results
@@ -295,12 +301,12 @@ For the Julia measurement of the same probe, use --backend rxinfer, supply the J
 separate receipt path. The scientific Python and Julia installations may live outside the host environment. The
 Julia manifest records all resolved package versions. The Python receipt identifies the Python, PyMDP and JAX
 versions observed by the worker. The test suite includes an asymmetric native probe enabled by environment
+variables and a fast host-only suite. Changing the scientific packages, source bytes or extraction version produces
+a distinct qualification experiment.
 9
 
 ## Page 11
 
-variables and a fast host-only suite. Changing the scientific packages, source bytes or extraction version produces
-a distinct qualification experiment.
 The controlled study uses the checked source and record in the examples directory. To reproduce either backend,
 use the controlled observation command from the project guide and select action zero or action one. The evidence
 directory documents the four native receipts and the wheel hashes needed to verify the archived initial-observation

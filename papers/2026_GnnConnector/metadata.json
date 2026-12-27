@@ -1,11 +1,11 @@
 {
   "title": "Testing structural fidelity and information loss in Generalized Notation Notation connectors",
-  "version": "2026.12.25",
+  "version": "2026.12.26",
   "doi": "10.5281/zenodo.25644621",
   "doi_url": "https://doi.org/10.5281/zenodo.25644621",
-  "zenodo_record": "https://zenodo.org/records/25644621",
-  "record_id": "25644622",
-  "publication_date": "2026-12-25",
+  "zenodo_record": "https://zenodo.org/records/25662377",
+  "record_id": "25662377",
+  "publication_date": "2026-12-26",
   "resource_type": {
     "title": "Preprint",
     "type": "publication",
@@ -18,7 +18,7 @@
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "<p>A converter can preserve a model's graph while discarding how the source displayed it. We test how a connector for Generalized Notation Notation (GNN) lets a reader distinguish these outcomes. Two native documents enter a canonical intermediate representation, are exported, and are read again. A GraphML fixture retained its declared structural projection with 0 recorded loss items. A Graphviz DOT fixture retained its projection while the first import recorded discarded layout and style attributes. A third case exposed the same model to a resource-constrained export. The exporter refused the request before producing an artifact. Stage-by-stage reports separate information lost when a source first enters the model from differences introduced by later transformations. The claims apply to the named fixtures, projections, and resource policy.</p><p>The software, the evidence files and the sources of this paper are in the repository <a href=\"https://github.com/ActiveInferenceInstitute/gnn-connector\">ActiveInferenceInstitute/gnn-connector</a>. This is a preprint. The computational checks do not constitute independent peer review.</p>",
+  "description": "<p>A converter can preserve a model's graph while discarding how the source displayed it. We test how a connector for Generalized Notation Notation (GNN) lets a reader distinguish these outcomes. Two native documents enter a canonical intermediate representation, are exported, and are read again. A GraphML fixture retained its declared structural projection with 0 recorded loss items. A Graphviz DOT fixture retained its projection while the first import recorded discarded layout and style attributes. A third case exposed the same model to a resource-constrained export. The exporter refused the request before producing an artifact. Stage-by-stage reports separate information lost when a source first enters the model from differences introduced by later transformations. The claims apply to the named fixtures, projections, and resource policy.</p><p>The software, the evidence files and the sources of this paper are in the repository <a href=\"https://github.com/ActiveInferenceInstitute/gnn-connector\">ActiveInferenceInstitute/gnn-connector</a>. This is a preprint. The computational checks do not constitute independent peer review.</p><p>This edition corresponds to repository commit <a href=\"https://github.com/ActiveInferenceInstitute/gnn-connector/tree/adca54b5c63b0f080e06bbe4bdc2132f3999f22e\">adca54b5c63b0f080e06bbe4bdc2132f3999f22e</a>.</p>",
   "keywords": [
     "Generalized Notation Notation",
     "active inference",
@@ -32,15 +32,15 @@
   "files": [
     {
       "name": "gnn-connector-paper.pdf",
-      "size_bytes": 1157763,
-      "checksum": "md5:a1c533edee916b5abf0d729a2932f7fd",
-      "download_url": "https://zenodo.org/api/records/25644622/files/gnn-connector-paper.pdf/content"
+      "size_bytes": 1157422,
+      "checksum": "md5:1710c68baa06f530bfbc84c2d87109fe",
+      "download_url": "https://zenodo.org/api/records/25662377/files/gnn-connector-paper.pdf/content"
     },
     {
       "name": "gnn-connector-paper.html",
       "size_bytes": 201969,
-      "checksum": "md5:f897d64937dd89da09da62b226b1326b",
-      "download_url": "https://zenodo.org/api/records/25644622/files/gnn-connector-paper.html/content"
+      "checksum": "md5:bd007e709483064e150f4849b2d372ad",
+      "download_url": "https://zenodo.org/api/records/25662377/files/gnn-connector-paper.html/content"
     }
   ],
   "related_resources": [
@@ -53,10 +53,11 @@
   "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-connector/releases/tag/v2026.12.16",
   "release_tag": "v2026.12.16",
   "release_name": "gnn-connector v2026.12.16",
-  "pdf_sha256": "",
+  "pdf_sha256": "a5cc3a0b028a37df8525c7eb85bebb60b3e8eb0373fd7afccaeab5386fd7dcaa",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-12-26T04:19:33Z"
+  "checked_at": "2026-12-26T19:43:10Z",
+  "primary_pdf": "gnn-connector-paper-2026.12.26.pdf"
 }

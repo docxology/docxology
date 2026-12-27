@@ -1,6 +1,6 @@
 # Full Text: Testing structural fidelity and information loss in Generalized Notation Notation connectors
 
-> Extracted from `gnn-connector-paper.pdf`
+> Extracted from `gnn-connector-paper-2026.12.26.pdf`
 
 > 6 figures extracted to `images/`
 
@@ -14,7 +14,7 @@ connectors
 Daniel Ari Friedman
 Active Inference Institute
 ORCID: 0000-0001-6232-9096
-DOI: 10.5281/zenodo.25644622
+DOI: 10.5281/zenodo.25662377
 
 ![page1_img1.png](images/page1_img1.png)
 
@@ -92,7 +92,7 @@ Conclusion
 10 Availability
 8
 10.1 Authorship and AI assistance . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-9
+8
 5
 
 ## Page 7
@@ -139,15 +139,15 @@ limit.
 Structural agreement, recorded information loss, and refused output
 Both fixtures passed their declared structural comparison. The stage receipts identify where the two
 conversions differ.
+For the GraphML fixture, the authored variables and connections supported the connector’s declared
+structural comparison. The evidence records the input and exported graph by digest so a reader can
+repeat the comparison even though the exported serialization has its own identity.
 6
 
 ## Page 8
 
 Figure 5: The first import creates the reference graph for the fidelity comparison. Loss recorded on that
 arrow can coexist with equality between the reference and reimported projections.
-For the GraphML fixture, the authored variables and connections supported the connector’s declared
-structural comparison. The evidence records the input and exported graph by digest so a reader can
-repeat the comparison even though the exported serialization has its own identity.
 For DOT, the first import recorded LOSS-DOT-ATTRIBUTES for layout and style attributes including
 the bounding box, positions, and dimensions. The export and reimport still agreed with the structural
 projection of the graph after that first import. Inspecting only the difference list would hide the point
@@ -175,16 +175,16 @@ The SysML v2 Pilot 0.63.1 parsed six named states and eight transitions in the o
 parse of the Connector export recovered four top-level states and 28 transitions. The conversion expands
 transitions across the actions of the selected factor, so source and export have different state structures.
 Removing a closing brace caused the reference parser to reject the document.
+Neo4j Community 5.26.0 executed the GraphML-derived Cypher twice in the same database.
+The
+database returned the same graph identifier, three typed vertices and two directed relationships after
+the second execution. A separate query with an undefined variable failed.
 7
 
 ![page8_img1.png](images/page8_img1.png)
 
 ## Page 9
 
-Neo4j Community 5.26.0 executed the GraphML-derived Cypher twice in the same database.
-The
-database returned the same graph identifier, three typed vertices and two directed relationships after
-the second execution. A separate query with an undefined variable failed.
 8
 Reproducing and interpreting the claims
 From the repository root, run ./run.sh setup and ./run.sh paper-evidence. The second command
@@ -221,18 +221,14 @@ The source, both fixtures, the evidence receipts and the scripts that regenerate
 the public repository. Version 2026.12.16 of the software is archived on Zenodo [Active Inference Institute,
 2026]. The software is available under the Apache License 2.0. The text and original figures of this paper
 are available under the Creative Commons Attribution 4.0 International license.
-8
-
-## Page 10
-
 10.1
 Authorship and AI assistance
 Daniel Ari Friedman is the named author. AI tools assisted with numerical checks, literature search,
 figures and writing. This is a preprint. The computational checks do not constitute independent peer
 review.
-9
+8
 
-## Page 11
+## Page 10
 
 References
 Active Inference Institute. Gnn-connector: typed connectors for Generalized Notation Notation, version
@@ -253,7 +249,7 @@ Jakub Smékal and Daniel Ari Friedman. Generalized Notation Notation for Active 
 Active Inference Journal, 2023. doi: 10.5281/zenodo.7803328.
 Perdita Stevens. Bidirectional model transformations in QVT: semantic issues and open questions. Soft-
 ware and Systems Modeling, 9(1):7–20, 2010. doi: 10.1007/s10270-008-0109-9.
-10
+9
 
 
 ---

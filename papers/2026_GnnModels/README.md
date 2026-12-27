@@ -17,6 +17,8 @@
 > We also compare two ways to encounter the same action. At a prior of 1/17, observing a state-dependent choice reverses the ordering obtained by setting each action externally. The example gives exact probabilities and retains support for both choices in each state.
 >
 > The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-models (https://github.com/ActiveInferenceInstitute/gnn-models). This is a preprint. The computational checks do not constitute independent peer review.
+>
+> This edition corresponds to repository commit 4d3e2a49c69ecaabcaf1f7777554b4d5769350e8 (https://github.com/ActiveInferenceInstitute/gnn-models/tree/4d3e2a49c69ecaabcaf1f7777554b4d5769350e8).
 
 ## Keywords
 
@@ -35,9 +37,10 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - GitHub repository: [ActiveInferenceInstitute/gnn-models](https://github.com/ActiveInferenceInstitute/gnn-models)
 - GitHub release: [v2026.12.16](https://github.com/ActiveInferenceInstitute/gnn-models/releases/tag/v2026.12.16)
 - DOI: [10.5281/zenodo.25644651](https://doi.org/10.5281/zenodo.25644651)
-- Zenodo record: [https://zenodo.org/records/25644651](https://zenodo.org/records/25644651)
-- PDF: [gnn-models-paper.pdf](gnn-models-paper.pdf)
-- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/25644651)
+- Zenodo record: [https://zenodo.org/records/25662379](https://zenodo.org/records/25662379)
+- PDF: [gnn-models-paper-2026.12.26.pdf](gnn-models-paper-2026.12.26.pdf)
+- PDF: [gnn-models-paper.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_GnnModels/gnn-models-paper.pdf)
+- PDF SHA-256: ed85038da968749a606879ad0fd1f7135a7fb929e5dbe235d888083c2e6fd226
 
 ## Citation
 

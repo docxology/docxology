@@ -1,11 +1,11 @@
 {
   "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "doi": "10.5281/zenodo.19699233",
   "doi_url": "https://doi.org/10.5281/zenodo.19699233",
-  "zenodo_record": "https://zenodo.org/records/23607007",
-  "record_id": "23607007",
-  "publication_date": "2026-10-24",
+  "zenodo_record": "https://zenodo.org/records/25614386",
+  "record_id": "25614386",
+  "publication_date": "2026-12-01",
   "resource_type": {
     "title": "Publication",
     "type": "publication"
@@ -17,7 +17,7 @@
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "The selected FEP_Formal 2.1.0 manuscript describes 168 stable Lean topics across five areas, using Lean 4.35.0 and Mathlib 4.35.0. It reports a semantic audit with 149 directly formalized rows at narrowed scopes and separates compilation maturity from scientific adequacy. Native receipt-backed compilation and optional Hermes/OpenGauss execution remain different evidence contracts. The manuscript does not prove the empirical FEP, generic Markov blankets or equivalence of its motivating formalisms; this catalog refresh does not rerun Lean, numerical examples or provider workflows.",
+  "description": "<p>FEP_Formal 2.2.0 is qualified against the Generalized_Notation_Notation 6.0.0 source checkpoint. It retains the 168-topic Lean catalogue and explicit statement, assumption, semantic-maturity and evidence boundaries, using Lean 4.37.1 and Mathlib v4.37.1. The inventory distinguishes 32 formal relations, 118 theorem pairings and six conceptual relations.</p>\n<p>This version adds finite report and decision results in Lean: fixed-report-marginal contamination, asymmetric mismatch costs and their combination, with independent exhaustive or integer-grid checks and an offline six-experiment report lab. It also adds results on the decision value of finite reports, binary observation, recovery from hidden reporting channels and minimax preference correction. Bounded Lean laws and Q7 coefficient statements do not prove the GNN parser, general multidimensional filtering, authenticated execution or universal translation equivalence.</p>\n<p>Software source: 1a4f47f3deec6cbd653a2a8e6e03dd3bfefbc2fb; tree: ca1544dacdc7c86ccdf4fa9bee94bdc2c555bafe; tag: v2.2.0. The final 412-page manuscript and offline companion were rendered from the later commit b9148a529d7c8f26430a3ed2c4577424abbbcd8c, which sets this edition and its DOI. The PDF and companion attached to the v2.2.0 GitHub release are an earlier preview without a DOI. Hosted verification of the manuscript commit covers 12 wheel cells, 168 warning-strict native topics and 2420 audited declarations. Expected optional-profile skips remain exclusions.</p>\n<p>The final manuscript, offline companion, ordinary distributions, exact tagged source, citation, license, checksums and publication observation form an 11-file payload. Full provider execution, frozen H3 production capture, broader formal translation and other scientific extensions retain separate acceptance requirements. This scholarly version continues concept DOI 10.5281/zenodo.19699233. The 2.2.0 software archive is 10.5281/zenodo.25609060, under the separate software concept DOI 10.5281/zenodo.23196891.</p>",
   "keywords": [
     "free energy principle",
     "active inference",
@@ -40,91 +40,115 @@
       "name": "LICENSE",
       "size_bytes": 2215,
       "checksum": "md5:5a8b2c503ef835b86bfbb11d95d4bfdc",
-      "download_url": "https://zenodo.org/api/records/23607007/files/LICENSE/content"
-    },
-    {
-      "name": "FEP_Formal-2.1.0.pdf",
-      "size_bytes": 7885960,
-      "checksum": "md5:023f083f8f09ff7bef8b49ab5a41198c",
-      "download_url": "https://zenodo.org/api/records/23607007/files/FEP_Formal-2.1.0.pdf/content"
-    },
-    {
-      "name": "fep_lean-2.1.0-py3-none-any.whl",
-      "size_bytes": 1342677,
-      "checksum": "md5:722951cc369971dc093cf12c3f1349c1",
-      "download_url": "https://zenodo.org/api/records/23607007/files/fep_lean-2.1.0-py3-none-any.whl/content"
-    },
-    {
-      "name": "publication-observation.json",
-      "size_bytes": 744,
-      "checksum": "md5:74428f40989d9e7a78f3b6ba1e2320a0",
-      "download_url": "https://zenodo.org/api/records/23607007/files/publication-observation.json/content"
-    },
-    {
-      "name": "CITATION.cff",
-      "size_bytes": 2093,
-      "checksum": "md5:c4720e343752930df9c7f6a0c4f69ff6",
-      "download_url": "https://zenodo.org/api/records/23607007/files/CITATION.cff/content"
+      "download_url": "https://zenodo.org/api/records/25614386/files/LICENSE/content"
     },
     {
       "name": "SHA256SUMS",
-      "size_bytes": 720,
-      "checksum": "md5:5ebb4ac8b4330c3540576a4d984be5dc",
-      "download_url": "https://zenodo.org/api/records/23607007/files/SHA256SUMS/content"
+      "size_bytes": 910,
+      "checksum": "md5:870f6048742703f5a3ae6b395aaf207c",
+      "download_url": "https://zenodo.org/api/records/25614386/files/SHA256SUMS/content"
     },
     {
-      "name": "fep_lean-2.1.0.tar.gz",
-      "size_bytes": 1816878,
-      "checksum": "md5:14c6e428d465470cf18c1637fd419588",
-      "download_url": "https://zenodo.org/api/records/23607007/files/fep_lean-2.1.0.tar.gz/content"
+      "name": "publication-observation.json",
+      "size_bytes": 1111,
+      "checksum": "md5:80f585e3253ff346c428d4648b115986",
+      "download_url": "https://zenodo.org/api/records/25614386/files/publication-observation.json/content"
     },
     {
-      "name": "FEP_Formal-2.1.0-offline-companion.zip",
-      "size_bytes": 15191176,
-      "checksum": "md5:942ebd20b96a252ba648937139207d3a",
-      "download_url": "https://zenodo.org/api/records/23607007/files/FEP_Formal-2.1.0-offline-companion.zip/content"
+      "name": "fep_lean-2.2.0.tar.gz",
+      "size_bytes": 3249,
+      "checksum": "md5:f4794264e6564b09052db94e1f25f180",
+      "download_url": "https://zenodo.org/api/records/25614386/files/fep_lean-2.2.0.tar.gz/content"
     },
     {
-      "name": "FEP_Formal-2.1.0-source.zip",
-      "size_bytes": 30773932,
-      "checksum": "md5:bac53fefe5c91fda1911df00875adf2d",
-      "download_url": "https://zenodo.org/api/records/23607007/files/FEP_Formal-2.1.0-source.zip/content"
+      "name": "CITATION.cff",
+      "size_bytes": 2112,
+      "checksum": "md5:b36d0ad949fa4e2d5aa87d523a869c64",
+      "download_url": "https://zenodo.org/api/records/25614386/files/CITATION.cff/content"
+    },
+    {
+      "name": "fep_formal-2.2.0-py3-none-any.whl",
+      "size_bytes": 1512343,
+      "checksum": "md5:5f92af1d3a4e9890f517b4c6a65a72da",
+      "download_url": "https://zenodo.org/api/records/25614386/files/fep_formal-2.2.0-py3-none-any.whl/content"
+    },
+    {
+      "name": "fep_formal-2.2.0.tar.gz",
+      "size_bytes": 2055631,
+      "checksum": "md5:d85eb2489a530a6e42ba8cca6db15277",
+      "download_url": "https://zenodo.org/api/records/25614386/files/fep_formal-2.2.0.tar.gz/content"
+    },
+    {
+      "name": "fep_lean-2.2.0-py3-none-any.whl",
+      "size_bytes": 1447,
+      "checksum": "md5:0019c1d095f1ffe34a11aad41ba9be6f",
+      "download_url": "https://zenodo.org/api/records/25614386/files/fep_lean-2.2.0-py3-none-any.whl/content"
+    },
+    {
+      "name": "FEP_Formal-2.2.0-offline-companion.zip",
+      "size_bytes": 42501265,
+      "checksum": "md5:4fe8c2a715906177a62fc1d8bcc47a52",
+      "download_url": "https://zenodo.org/api/records/25614386/files/FEP_Formal-2.2.0-offline-companion.zip/content"
+    },
+    {
+      "name": "FEP_Formal-2.2.0.pdf",
+      "size_bytes": 9458266,
+      "checksum": "md5:7d217637c5d51f8cd7b8e52d190853ac",
+      "download_url": "https://zenodo.org/api/records/25614386/files/FEP_Formal-2.2.0.pdf/content"
+    },
+    {
+      "name": "FEP_Formal-2.2.0-source.zip",
+      "size_bytes": 36960362,
+      "checksum": "md5:134c839451901b66e15ac445196a0bd6",
+      "download_url": "https://zenodo.org/api/records/25614386/files/FEP_Formal-2.2.0-source.zip/content"
     }
   ],
   "related_resources": [
     {
       "type": "repository",
       "url": "https://github.com/ActiveInferenceInstitute/fep_formal"
+    },
+    {
+      "type": "source",
+      "label": "Reviewed repository revision",
+      "url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.2.0"
     }
   ],
   "github_repo": "ActiveInferenceInstitute/fep_formal",
-  "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.1.0",
-  "release_tag": "v2.1.0",
-  "release_name": "FEP_Formal 2.1.0: bounded compositions and numerical evidence",
-  "pdf_sha256": "ba7594ee91f1bc9adf3830ae32e915da9f956436965758381615129d90378953",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.2.0",
+  "release_tag": "v2.2.0",
+  "release_name": "FEP_Formal 2.2.0: Factorized GNN denotation and GNN 6.0.0 source qualification",
+  "pdf_sha256": "64dbad3f3cc9ac4712eb9daac8617f4194d853816e2e5bf2e9fdb54bf4589118",
   "pairing_confidence": "strong",
   "pairing_evidence": [
     "zenodo_related_identifier_mentions_release",
     "github_repo_self_linked"
   ],
-  "checked_at": "2026-11-06T19:09:15Z",
+  "checked_at": "2026-12-26T19:44:44Z",
   "domain": "Active Inference",
   "type": "Paper",
   "methods": [
     {
       "name": "Typed catalog with explicit assumptions and semantic dispositions",
       "description": "Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",
-      "evidence": "Its catalog contains 168 stable topics across 5 areas"
+      "evidence": "The catalog contains 168 topics across 5 areas."
     },
     {
-      "name": "Separate native and optional provider evidence contracts",
+      "name": "Separated optional provider workflows",
       "description": "Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",
-      "evidence": "Hermes/OpenGauss results are a separate, optional"
+      "evidence": "The optional Hermes path can explain or refine candidate Lean, but it supplies no correctness or authorship claim without subsequent compilation and a claim-ready full receipt."
+    },
+    {
+      "name": "Coverage graph and native-receipt compilation evidence",
+      "description": "Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.",
+      "evidence": "The coverage graph records 150 relations with Lean witnesses, including 32 derivations or identifications and 118 pairings"
     }
   ],
   "key_findings": [
-    "The manuscript reports 149 of 168 rows as directly formalized at deliberately narrowed scopes, independently of compilation maturity.",
-    "The manuscript expressly declines empirical FEP, generic-blanket and broad-equivalence conclusions."
+    "The pinned Lean 4.37.1/Mathlib v4.37.1 workspace reports a native compilation rate of 168/168.",
+    "The semantic review classifies 149 of 168 topics as directly formalized at their stated scopes.",
+    "The coverage graph records 150 relations with Lean witnesses, including 32 derivations or identifications and 118 pairings.",
+    "The finite report supplement proves both identities and the bounds in Lean, allowing zero entries in the report kernel."
   ],
   "related_papers": [
     "2018_WoodliceAndMen",
@@ -134,47 +158,49 @@
   "related_software": [
     "ActiveInferenceInstitute/fep_lean"
   ],
-  "artifact_doi": "10.5281/zenodo.23607007",
-  "artifact_doi_url": "https://doi.org/10.5281/zenodo.23607007",
+  "artifact_doi": "10.5281/zenodo.25614386",
+  "artifact_doi_url": "https://doi.org/10.5281/zenodo.25614386",
   "key_findings_evidence": [
-    "149 of 168 rows as directly formalized at their deliberately narrowed scopes",
-    "This work does not prove the empirical FEP"
+    "The pinned workspace uses Lean 4.37.1 (leanprover/lean4:v4.37.1) and Mathlib v4.37.1. The native compilation rate is 168/168",
+    "Review classifies 149 as directly formalized at their stated scopes.",
+    "The coverage graph records 150 relations with Lean witnesses, including 32 derivations or identifications and 118 pairings",
+    "The finite report supplement proves both identities and the bounds in Lean, allowing zero entries in the report kernel."
   ],
   "summary_provenance": {
     "source": "full_text.md",
-    "date": "2026-11-06",
-    "source_pdf_sha256": "ba7594ee91f1bc9adf3830ae32e915da9f956436965758381615129d90378953",
-    "source_text_sha256": "53be44c14999d5dffc5fa4e146c07b08b291612a4f492776eef0e5bdd1d0afe8",
-    "selected_record_id": "23607007",
+    "date": "2026-12-26",
+    "source_pdf_sha256": "64dbad3f3cc9ac4712eb9daac8617f4194d853816e2e5bf2e9fdb54bf4589118",
+    "source_text_sha256": "9a18d3c12f16cc8e555ed9c5197a202bb28def428c19f4292a93695aafd1c609",
+    "selected_record_id": "25614386",
     "work_kind": "software/methods",
     "method": "AI-assisted review of the selected deposited abstract, quoted passages and stated limitations. Every current method/finding quote is mechanically present in the selected extraction. This is source-text support, not new computational, mathematical, scientific or human verification.",
-    "reviewed_by": "Codex AI-assisted public-source curator",
-    "reviewed_at": "2026-11-06T19:09:15Z",
+    "reviewed_by": "OMP AI-assisted public-source curator",
+    "reviewed_at": "2026-12-26T19:44:44Z",
     "historical_summary": "Complete prior folder metadata and master prose are preserved in source_evidence.json beside the retained historical extraction."
   },
-  "pages": 390,
-  "abstract": "The selected FEP_Formal 2.1.0 manuscript describes 168 stable Lean topics across five areas, using Lean 4.35.0 and Mathlib 4.35.0. It reports a semantic audit with 149 directly formalized rows at narrowed scopes and separates compilation maturity from scientific adequacy. Native receipt-backed compilation and optional Hermes/OpenGauss execution remain different evidence contracts. The manuscript does not prove the empirical FEP, generic Markov blankets or equivalence of its motivating formalisms; this catalog refresh does not rerun Lean, numerical examples or provider workflows.",
+  "pages": 412,
+  "abstract": "The selected FEP_Formal 2.2.0 manuscript, qualified against Generalized Notation Notation 6.0.0, describes 168 stable Lean topics across five areas using Lean 4.37.1 and Mathlib v4.37.1. Its semantic review classifies 149 topics as directly formalized at their stated scopes, and it reports a native compilation rate of 168/168 from a validated receipt. The coverage graph records 150 relations with Lean witnesses (32 derivations or identifications and 118 pairings). The edition adds finite report and decision results in Lean, including fixed-report-marginal contamination and asymmetric mismatch costs. The manuscript states that applying results to a biological system still requires an observation model and evidence for its assumptions; this refresh does not rerun Lean, numerical experiments or provider workflows.",
   "abstract_provenance": {
     "source": "full_text.md",
-    "source_text_sha256": "53be44c14999d5dffc5fa4e146c07b08b291612a4f492776eef0e5bdd1d0afe8",
-    "source_pdf_sha256": "ba7594ee91f1bc9adf3830ae32e915da9f956436965758381615129d90378953",
-    "date": "2026-11-06",
+    "source_text_sha256": "9a18d3c12f16cc8e555ed9c5197a202bb28def428c19f4292a93695aafd1c609",
+    "source_pdf_sha256": "64dbad3f3cc9ac4712eb9daac8617f4194d853816e2e5bf2e9fdb54bf4589118",
+    "date": "2026-12-26",
     "kind": "curated_summary",
-    "reviewed_by": "Codex AI-assisted public-source curator",
+    "reviewed_by": "OMP AI-assisted public-source curator",
     "scope": "Cautious source summary of the selected abstract and stated limitations; no independent reproduction or complete author-abstract claim."
   },
-  "primary_pdf": "FEP_Formal-2.1.0.pdf",
+  "primary_pdf": "FEP_Formal-2.2.0.pdf",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "rights_note": "The selected registry record declares this license; no additional third-party rights or scientific approval are inferred.",
   "source_release_review": {
-    "reviewed_at": "2026-11-06T19:09:15Z",
-    "reviewed_by": "Codex AI-assisted public-source curator",
-    "selected_pdf_record": "23607007",
-    "selected_pdf_version": "2.1.0",
+    "reviewed_at": "2026-12-26T19:44:44Z",
+    "reviewed_by": "OMP AI-assisted public-source curator",
+    "selected_pdf_record": "25614386",
+    "selected_pdf_version": "2.2.0",
     "retained_release_role": "Existing GitHub release fields are retained source references; generic repository/title or concept-DOI links do not establish the selected PDF edition.",
     "scientific_or_runtime_reproduction": false,
-    "historical_text_file": "full_text_before_2026-11-06.md"
+    "historical_text_file": "full_text_before_2026-12-26.md"
   },
   "document_title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics"
 }

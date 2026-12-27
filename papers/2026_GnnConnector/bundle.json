@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T06:16:32Z",
+  "generated_at": "2026-12-26T21:04:46Z",
   "links": {
     "codebase": "https://github.com/ActiveInferenceInstitute/gnn-connector",
     "full_text": "https://danielarifriedman.com/papers/2026_GnnConnector/full_text.md",
     "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GnnConnector",
-    "pdf": "https://danielarifriedman.com/papers/2026_GnnConnector/gnn-connector-paper.pdf",
+    "pdf": "https://danielarifriedman.com/papers/2026_GnnConnector/gnn-connector-paper-2026.12.26.pdf",
     "pdf_source": "local",
     "software_page": "software/activeinferenceinstitute--gnn-connector.html",
     "work_page": "https://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html"

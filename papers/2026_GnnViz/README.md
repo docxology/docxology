@@ -15,6 +15,8 @@
 > An analytic extension compares two observation channels with identical delivery rates. Losing one quarter of the readings independently reverses the preferred control under uniform report preferences. Erasing the same fraction only from one identifiable reading preserves its information. We then bound all rules that decide whether to erase a reading using just its value and independent randomness. For this model, the first possible tie occurs at approximately 9.03 percent loss. At 25 percent loss the surviving information ranges from 0.143020 to 0.213621 nats.
 >
 > The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-viz (https://github.com/ActiveInferenceInstitute/gnn-viz). This is a preprint. The computational checks do not constitute independent peer review.
+>
+> This edition corresponds to repository commit 66ad86c10cda0f55d6d0021c05bf9480d9edf8b7 (https://github.com/ActiveInferenceInstitute/gnn-viz/tree/66ad86c10cda0f55d6d0021c05bf9480d9edf8b7).
 
 ## Keywords
 
@@ -33,9 +35,10 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - GitHub repository: [ActiveInferenceInstitute/gnn-viz](https://github.com/ActiveInferenceInstitute/gnn-viz)
 - GitHub release: [v2026.12.16](https://github.com/ActiveInferenceInstitute/gnn-viz/releases/tag/v2026.12.16)
 - DOI: [10.5281/zenodo.25644692](https://doi.org/10.5281/zenodo.25644692)
-- Zenodo record: [https://zenodo.org/records/25644692](https://zenodo.org/records/25644692)
-- PDF: [gnn-viz-paper.pdf](gnn-viz-paper.pdf)
-- PDF SHA-256: [See Zenodo record](https://zenodo.org/records/25644692)
+- Zenodo record: [https://zenodo.org/records/25662399](https://zenodo.org/records/25662399)
+- PDF: [gnn-viz-paper-2026.12.26.pdf](gnn-viz-paper-2026.12.26.pdf)
+- PDF: [gnn-viz-paper.pdf](https://raw.githubusercontent.com/docxology/docxology/main/papers/2026_GnnViz/gnn-viz-paper.pdf)
+- PDF SHA-256: e88a84b990a95fef75f2c2d8883e7ba9f6561f1fda76f88c4a0d3896fc75af6a
 
 ## Citation
 

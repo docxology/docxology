@@ -1,6 +1,6 @@
 # Full Text: Offline visual inspection of GNN routes, deliveries and belief trajectories
 
-> Extracted from `gnn-viz-paper.pdf`
+> Extracted from `gnn-viz-paper-2026.12.26.pdf`
 
 > 11 figures extracted to `images/`
 
@@ -13,7 +13,7 @@ deliveries and belief trajectories
 Daniel Ari Friedman
 Active Inference Institute
 ORCID: 0000-0001-6232-9096
-DOI: 10.5281/zenodo.25644693
+DOI: 10.5281/zenodo.25662399
 
 ![page1_img1.png](images/page1_img1.png)
 
@@ -85,7 +85,7 @@ Declared paths, recorded deliveries and changes in state probability
 8
 8.1
 The same observations after two different actions . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-9
+8
 8.2
 Why the same erasure rate can reverse the preferred action
 . . . . . . . . . . . . . . . . . . . . . . .
@@ -93,7 +93,7 @@ Why the same erasure rate can reverse the preferred action
 8.3
 When is the choice determined by the loss rate alone?
 . . . . . . . . . . . . . . . . . . . . . . . . . .
-12
+9
 8.3.1
 Deriving the two sharp bounds . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 12
@@ -103,9 +103,9 @@ Missing records, provenance and the limits of comparison
 10 Conclusion
 13
 11 Availability
-14
+13
 11.1 Authorship and AI assistance . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-14
+13
 5
 
 ## Page 7
@@ -155,12 +155,12 @@ logical tick) and count the IDs in each group. Columns use the ordered observed 
 common axis for examining relative order [Cleveland and McGill, 1984]. Printed numerals give exact counts. Calls
 and journal events occupy separate tables because several deliveries may contribute to one call. All contributors to
 a reduced delivery appear in its source list.
+The CLI emits a self-contained HTML page, an SVG, comma-separated tables and a manifest. The manifest records
+the SHA-256 of the original input bytes and each output artifact. HTML table headings, a textual figure description
 6
 
 ## Page 8
 
-The CLI emits a self-contained HTML page, an SVG, comma-separated tables and a manifest. The manifest records
-the SHA-256 of the original input bytes and each output artifact. HTML table headings, a textual figure description
 and data downloads provide parallel reading paths. Selecting a versioned export allows inspection without opening
 the coordinator database or invoking simulation code.
 The belief mode accepts a labeled probability series or a passed native execution receipt. Each version 2 coordinator
@@ -202,13 +202,13 @@ under both actions [Parr and Friston, 2019]. Write 𝐻for entropy and 𝐼for m
 is
 𝐺(𝑎) = 𝐷KL(𝑝𝑎(𝑅)‖𝑈4) + 𝐻𝑎(𝑅∣𝑆) = log 4 −𝐼𝑎(𝑆; 𝑅).
 (1)
+Expanding the divergence gives the second equality in eq. 1. It uses exact predictive probabilities and no action
+cost. The scoring alphabet includes the erasure symbol even for the reliable instrument. Giving each action a
+separately normalized preference over only its reachable symbols would change the comparison.
 7
 
 ## Page 9
 
-Expanding the divergence gives eq. 1. It uses exact predictive probabilities and no action cost. The scoring alphabet
-includes the erasure symbol even for the reliable instrument. Giving each action a separately normalized preference
-over only its reachable symbols would change the comparison.
 8
 Declared paths, recorded deliveries and changes in state probability
 The thermometer declaration has three participants and two edges. Both connect a sensor’s belief output to the
@@ -234,6 +234,13 @@ point, and the six-row table gives the source digest for every state probability
 The independent one-step PyMDP receipt records approximately 0.8 and 0.2 at state indices zero and one. It
 supplies no semantic state names or temporal history. The viewer reports a single sample with those exact numeric
 coordinates and preserves the full floating-point values in the CSV.
+8.1
+The same observations after two different actions
+Both retained PyMDP receipts condition on observation 0, apply one transition, and condition on observation 2.
+They agree on the initial posterior. State index 1 starts at probability 1/3. At the second observation its analytic
+probability is 28/39 under action 0 and 133/144 under action 1. Subtracting the first target from the second
+gives 133/144 −28/39 = 385/1872, or approximately 20.57 percentage points. The difference between the
+recorded floating-point values is 0.20566239316239332.
 8
 
 ![page9_img1.png](images/page9_img1.png)
@@ -242,13 +249,6 @@ coordinates and preserves the full floating-point values in the CSV.
 
 Figure 6: Committed deliveries in the two-model beacon fixture. Each printed one denotes one delivery to the
 indicated port and tick. Two distinct relay inputs occur at tick one.
-8.1
-The same observations after two different actions
-Both retained PyMDP receipts condition on observation 0, apply one transition, and condition on observation 2.
-They agree on the initial posterior. State index 1 starts at probability 1/3. At the second observation its analytic
-probability is 28/39 under action 0 and 133/144 under action 1. Subtracting the first target from the second
-gives 133/144 −28/39 = 385/1872, or approximately 20.57 percentage points. The difference between the
-recorded floating-point values is 0.20566239316239332.
 8.2
 Why the same erasure rate can reverse the preferred action
 With reliable delivery, actions zero and one convey 0.188123 and 0.213621 nats about the next state. Independent
@@ -264,6 +264,15 @@ At 25 percent loss the two channels have the same marginal probability of an era
 state one has probability 19/30 under independent loss and 133/144 under selective loss. Their respective gains
 are 0.160216 and 0.213621 nats. The lower expected free energy therefore belongs to action zero in the first case
 and action one in the second. This difference cannot be inferred from a count of successful deliveries.
+8.3
+When is the choice determined by the loss rate alone?
+Allow the instrument to erase any reading with a probability that depends on its value. Require that the instrument
+has no further access to the state, that every successful reading arrives unchanged and that every erasure produces
+the same visible symbol. Fix the marginal probability 𝑒of erasure after action one. Over 0 ≤𝑒≤0.48 the exact
+range of attainable information is
+𝐼1(𝑆; 𝑌) −𝑒𝐶≤𝐼1(𝑆; 𝑅) ≤𝐼1(𝑆; 𝑌),
+𝐶≃0.282407 nats.
+(3)
 9
 
 ![page10_img1.png](images/page10_img1.png)
@@ -292,15 +301,6 @@ preserves its identity throughout the feasible range.
 
 ## Page 13
 
-8.3
-When is the choice determined by the loss rate alone?
-Allow the instrument to erase any reading with a probability that depends on its value. Require that the instrument
-has no further access to the state, that every successful reading arrives unchanged and that every erasure produces
-the same visible symbol. Fix the marginal probability 𝑒of erasure after action one. Over 0 ≤𝑒≤0.48 the exact
-range of attainable information is
-𝐼1(𝑆; 𝑌) −𝑒𝐶≤𝐼1(𝑆; 𝑅) ≤𝐼1(𝑆; 𝑌),
-𝐶≃0.282407 nats.
-(3)
 The lower bound in eq. 3 first meets the gain from reliable action zero at (𝐼1(𝑆; 𝑌) −𝐼0(𝑆; 𝑌))/𝐶, about 9.03
 percent. Below it, action one wins for every allowed instrument. Above it, either action can win. For example, at
 ten percent an independent outage would still favor action one, while a device that conceals a particular mixture
@@ -323,12 +323,6 @@ report identifies its reading.
 Concavity makes the bracket in eq. 4 nonnegative. It vanishes when only reading two is erased. For the opposite
 extreme, let ℓbe the line joining the two endpoint values of ℎon [𝑝0, 𝑝2]. Concavity places each ℎ(𝑝𝑖) above or on
 this line. Thus the bracket is at most ℎ(𝑞) −ℓ(𝑞). The maximum 𝐶occurs at the unique 𝑞∗with
-12
-
-![page13_img1.png](images/page13_img1.png)
-
-## Page 14
-
 log 1 −𝑞∗
 𝑞∗
 = ℎ(𝑝2) −ℎ(𝑝0)
@@ -339,6 +333,12 @@ Solving eq. 5 gives 𝑞∗≃0.592304. Erase readings zero and two in proportio
 resulting mixture (𝑤, 0, 1 −𝑤) attains the bound. At 𝑒= 0.48, 𝑒𝑤≃0.22716 < 85/300 and 𝑒(1 −𝑤) ≃0.25284 <
 144/300. Both constraints therefore hold over the full interval. Mixing the two feasible rules continuously at fixed
 𝑒realizes every intermediate information value. At 𝑒= 0 the two bounds coincide directly.
+12
+
+![page13_img1.png](images/page13_img1.png)
+
+## Page 14
+
 9
 Missing records, provenance and the limits of comparison
 An empty cell means the supplied export has no recorded delivery to that port at that observed tick. It does not
@@ -373,10 +373,6 @@ erasure analysis shows what a count of deliveries leaves out. At the same loss r
 information or lose enough to fall behind action zero. Below about 9.03 percent loss the preferred action is the
 same for every reporting rule that sees only the reading. Above it, the choice depends on the rule. A report of
 missing deliveries should state what is known about why they are missing.
-13
-
-## Page 15
-
 11
 Availability
 The viewer, the retained exports, the manifests and the figure sources are in the public repository.
@@ -389,9 +385,9 @@ under the Apache License 2.0.
 Authorship and AI assistance
 Daniel Ari Friedman is the named author. AI tools assisted with numerical checks, literature search, figures and
 writing. This is a preprint. The computational checks do not constitute independent peer review.
-14
+13
 
-## Page 16
+## Page 15
 
 References
 Active Inference Institute. gnn-execute, version 2026.12.16, 2026a. URL https://doi.org/10.5281/zenodo.25308240.
@@ -413,7 +409,7 @@ Jakub Smékal and Daniel Ari Friedman.
 Generalized Notation Notation for Active Inference models.
 Active
 Inference Journal, 2023. doi: 10.5281/zenodo.7803328.
-15
+14
 
 
 ---

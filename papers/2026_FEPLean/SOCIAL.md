@@ -4,16 +4,16 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html) | [PDF](https://docxology.github.io/media/papers/2026_FEPLean/FEP_Formal-2.1.0.pdf) | [Code](https://github.com/ActiveInferenceInstitute/fep_formal) | [DOI](https://doi.org/10.5281/zenodo.19699233) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html) | [PDF](https://danielarifriedman.com/papers/2026_FEPLean/FEP_Formal-2.2.0.pdf) | [Code](https://github.com/ActiveInferenceInstitute/fep_formal) | [DOI](https://doi.org/10.5281/zenodo.19699233) |
 
 ## Post
 
 ```text
 Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics
 
-The selected FEP_Formal 2.1.0 manuscript describes 168 stable Lean topics across five areas, using Lean 4.35.0 and Mathlib 4.35.0. It reports a semantic audit with 149 directly formalized rows at narrowed scopes and separates compilation maturity from scientific adequacy. Native receipt-backed compilation and optional Hermes/OpenGauss execution remain different evidence contracts. The manuscript does not prove the empirical FEP, generic Markov blankets or equivalence of its motivating formalisms; this catalog refresh does not rerun Lean, numerical examples or provider workflows.
+The selected FEP_Formal 2.2.0 manuscript, qualified against Generalized Notation Notation 6.0.0, describes 168 stable Lean topics across five areas using Lean 4.37.1 and Mathlib v4.37.1. Its semantic review classifies 149 topics as directly formalized at their stated scopes, and it reports a native compilation rate of 168/168 from a validated receipt. The coverage graph records 150 relations with Lean witnesses (32 derivations or identifications and 118 pairings). The edition adds finite report and decision results in Lean, including fixed-report-marginal contamination and asymmetric mismatch costs.
 
-Implication: The manuscript reports 149 of 168 rows as directly formalized at deliberately narrowed scopes, independently of compilation maturity.
+Implication: The pinned Lean 4.37.1/Mathlib v4.37.1 workspace reports a native compilation rate of 168/168.
 
 Paper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html
 
@@ -32,26 +32,26 @@ https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.htm
 https://github.com/ActiveInferenceInstitute/fep_formal
 ~~~
 
-### Mastodon · 431 characters
+### Mastodon · 487 characters
 
 ~~~text
 Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics
 
-The selected FEP_Formal 2.1.0 manuscript describes 168 stable Lean topics across five areas, using Lean 4.35.0 and Mathlib 4.35.0.
+The selected FEP_Formal 2.2.0 manuscript, qualified against Generalized Notation Notation 6.0.0, describes 168 stable Lean topics across five areas using Lean 4.37.1 and Mathlib v4.37.1.
 
 Paper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html
 
 Code: https://github.com/ActiveInferenceInstitute/fep_formal
 ~~~
 
-### LinkedIn · 1113 characters
+### LinkedIn · 1095 characters
 
 ~~~text
 Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics
 
-The selected FEP_Formal 2.1.0 manuscript describes 168 stable Lean topics across five areas, using Lean 4.35.0 and Mathlib 4.35.0. It reports a semantic audit with 149 directly formalized rows at narrowed scopes and separates compilation maturity from scientific adequacy. Native receipt-backed compilation and optional Hermes/OpenGauss execution remain different evidence contracts. The manuscript does not prove the empirical FEP, generic Markov blankets or equivalence of its motivating formalisms; this catalog refresh does not rerun Lean, numerical examples or provider workflows.
+The selected FEP_Formal 2.2.0 manuscript, qualified against Generalized Notation Notation 6.0.0, describes 168 stable Lean topics across five areas using Lean 4.37.1 and Mathlib v4.37.1. Its semantic review classifies 149 topics as directly formalized at their stated scopes, and it reports a native compilation rate of 168/168 from a validated receipt. The coverage graph records 150 relations with Lean witnesses (32 derivations or identifications and 118 pairings). The edition adds finite report and decision results in Lean, including fixed-report-marginal contamination and asymmetric mismatch costs.
 
-Implication: The manuscript reports 149 of 168 rows as directly formalized at deliberately narrowed scopes, independently of compilation maturity.
+Implication: The pinned Lean 4.37.1/Mathlib v4.37.1 workspace reports a native compilation rate of 168/168.
 
 Paper: https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html
 
@@ -75,18 +75,18 @@ https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.htm
 ## Alt text
 
 - `papers/2026_FEPLean/images/cover.webp` — Cover page of Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics
-- `papers/2026_FEPLean/images/highlight-1.webp` — Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 32
-- `papers/2026_FEPLean/images/highlight-2.webp` — Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 37
-- `papers/2026_FEPLean/images/highlight-3.webp` — Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 47
-- `papers/2026_FEPLean/images/highlight-4.webp` — Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 48
+- `papers/2026_FEPLean/images/highlight-1.webp` — Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 1
+- `papers/2026_FEPLean/images/highlight-2.webp` — Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 2
+- `papers/2026_FEPLean/images/highlight-3.webp` — Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 3
+- `papers/2026_FEPLean/images/highlight-4.webp` — Figure from Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics, page 4
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/cover.webp) — cover.webp
-- [Highlight figure · page 32](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/highlight-1.webp) — highlight-1.webp
-- [Highlight figure · page 37](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/highlight-2.webp) — highlight-2.webp
-- [Highlight figure · page 47](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/highlight-3.webp) — highlight-3.webp
-- [Highlight figure · page 48](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/highlight-4.webp) — highlight-4.webp
+- [Highlight figure · page 1](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/highlight-1.webp) — highlight-1.webp
+- [Highlight figure · page 2](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/highlight-2.webp) — highlight-2.webp
+- [Highlight figure · page 3](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/highlight-3.webp) — highlight-3.webp
+- [Highlight figure · page 4](https://github.com/docxology/docxology/blob/main/papers/2026_FEPLean/images/highlight-4.webp) — highlight-4.webp
 
 ## Structured
 
@@ -95,6 +95,6 @@ https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.htm
 | Domain | Active Inference |
 | Type | Paper |
 | Keywords | free energy principle; active inference; bayesian mechanics; information geometry; non-equilibrium thermodynamics; Lean 4; Mathlib; interactive theorem proving; formal verification; theorem proving; measure theory; reproducible research; mathematical positioning; theorem statement analysis; semantic visualization |
-| Findings | The manuscript reports 149 of 168 rows as directly formalized at deliberately narrowed scopes, independently of compilation maturity.; The manuscript expressly declines empirical FEP, generic-blanket and broad-equivalence conclusions. |
-| Methods | Typed catalog with explicit assumptions and semantic dispositions — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.; Separate native and optional provider evidence contracts — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method. |
+| Findings | The pinned Lean 4.37.1/Mathlib v4.37.1 workspace reports a native compilation rate of 168/168.; The semantic review classifies 149 of 168 topics as directly formalized at their stated scopes.; The coverage graph records 150 relations with Lean witnesses, including 32 derivations or identifications and 118 pairings.; The finite report supplement proves both identities and the bounds in Lean, allowing zero entries in the report kernel. |
+| Methods | Typed catalog with explicit assumptions and semantic dispositions — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.; Separated optional provider workflows — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method.; Coverage graph and native-receipt compilation evidence — Described in the selected deposited manuscript; source-text review does not re-execute or independently validate this method. |
 | Related software | ActiveInferenceInstitute/fep_lean |

@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html) | [PDF](https://danielarifriedman.com/papers/2026_GnnExecute/gnn-execute-paper.pdf) | [Code](https://github.com/ActiveInferenceInstitute/gnn-execute) | [DOI](https://doi.org/10.5281/zenodo.25644635) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html) | [PDF](https://danielarifriedman.com/papers/2026_GnnExecute/gnn-execute-paper-2026.12.26.pdf) | [Code](https://github.com/ActiveInferenceInstitute/gnn-execute) | [DOI](https://doi.org/10.5281/zenodo.25644635) |
 
 ## Post
 
