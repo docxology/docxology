@@ -1,0 +1,19 @@
+{
+  "source_pdf": {
+    "name": "GEO-INFER-manuscript-2026-10-26.pdf",
+    "url": "https://github.com/ActiveInferenceInstitute/GEO_INFER/releases/download/v0.4.0/GEO-INFER-manuscript-2026-10-26.pdf",
+    "version": "0.4.0",
+    "bytes": 1014913,
+    "sha256": "3d719fbc193e6186358e47273b582c4f353993469bd90951cccb2a6143cd4840",
+    "pages": 34,
+    "review_scope": "Verified the exact publisher release PDF, title page, printed byline and page count."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "18947cf162a8e1266f9b29d3569f7fa0f7838c7e818f58e857ef2a97b5d1a90c",
+    "source_pdf_sha256": "3d719fbc193e6186358e47273b582c4f353993469bd90951cccb2a6143cd4840",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF)",
+    "method": "Extracted embedded text in page order."
+  },
+  "historical_sources": []
+}

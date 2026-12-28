@@ -36,6 +36,7 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - Verified local copy of the current edition: [witness_register_combined.pdf](https://docxology.github.io/media/papers/2026_WitnessRegister/witness_register_combined.pdf)
 - Current PDF (Zenodo, version 0.1.1): [witness_register_combined.pdf](https://zenodo.org/api/records/22833511/files/witness_register_combined.pdf/content)
 - Extracted text retains its own source provenance; a matching filename does not establish edition identity.
+- PDF download: [witness_register-0.6.1.pdf](https://github.com/docxology/witness_register/releases/download/v0.6.1/witness_register-0.6.1.pdf)
 - PDF SHA-256: 78d34b5db3f603e4c65d17ae8511a78fe1356363611cbb1a4581c1126f4d1c44
 
 ## Citation

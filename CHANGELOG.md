@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-28 — Software and publication catalog refresh
+
+- Refresh the public GitHub inventory to 324 repositories. Add the docxology public-repository template, Korobochka audit, and Quantum Cybernesis audit to the curated software catalog.
+- Add the GEO-INFER and Quadruplicate manuscripts from their publisher releases with exact PDF checksums and title-page credits.
+- Select the CogSecSkills v1.10.0 manuscript and preserve the earlier PDF, extracted text, and figures. Link newer publisher PDFs for existing works and preserve their archived citation editions.
+- Update software release and version-archive links, including FEP_Formal v2.6.0, Inference Cooperative v2026.12.22, and the GNN tools.
+- Review 44 release and archive pairings against exact editions and link the seven GNN companion software archives to their papers.
+
 ## 2026-12-26 — GNN 2026.12.26 editions, gnn-a16z-2027 v6.0.0, and FEP_Formal 2.2.0
 
 - Advance gnn-a16z-2027 (#302) to v6.0.0 and the seven GNN companion papers (gnn-categorical, gnn-connector, gnn-execute, gnn-models, gnn-orchestrate, gnn-router, gnn-viz; #303–#309) to their 2026.12.26 Zenodo editions, preserving prior local PDFs and extractions.

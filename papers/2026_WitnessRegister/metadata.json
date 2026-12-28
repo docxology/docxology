@@ -34,6 +34,13 @@
       "size_bytes": 674684,
       "checksum": "md5:e5ad1aaddafab1d23af861432f7c2a00",
       "download_url": "https://zenodo.org/api/records/22833511/files/witness_register_combined.pdf/content"
+    },
+    {
+      "name": "witness_register-0.6.1.pdf",
+      "size_bytes": 1058588,
+      "checksum": "sha256:70acf4135f71f94ad9f4563f4bb091bf9503261e15ed22c54c68759ff54086e6",
+      "download_url": "https://github.com/docxology/witness_register/releases/download/v0.6.1/witness_register-0.6.1.pdf",
+      "edition_label": "GitHub manuscript v0.6.1"
     }
   ],
   "related_resources": [],

@@ -38,6 +38,13 @@
     {
       "type": "repository",
       "url": "https://github.com/docxology/realizing_emptiness"
+    },
+    {
+      "type": "release",
+      "label": "GitHub manuscript v3.0.0",
+      "url": "https://github.com/docxology/realizing_emptiness/releases/download/v3.0.0/realizing_emptiness_combined.pdf",
+      "bytes": 14127218,
+      "sha256": "c68e43d2378e638778bedafd2775c13b58da249779eb2ec99525864559fe8d68"
     }
   ],
   "github_repo": "docxology/realizing_emptiness",

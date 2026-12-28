@@ -36,7 +36,15 @@
       "download_url": "https://zenodo.org/api/records/22833506/files/golden_line_combined.pdf/content"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    {
+      "type": "release",
+      "label": "Companion manuscript in GitHub release v0.5.0",
+      "url": "https://github.com/docxology/golden_line/releases/download/v0.5.0/golden_line_combined.pdf",
+      "bytes": 6632637,
+      "sha256": "cf9fa97d9c5af821b5732e5332d65a1941c9d9ea5a1a9c7ca7399d5d75c8d5cf"
+    }
+  ],
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-12-14T00:00:00Z",

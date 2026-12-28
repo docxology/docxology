@@ -19466,12 +19466,12 @@
       }
     },
     "Friedman2026CogSecSkillsMultiharnessAgenticSkills174": {
-      "generated_at": "2026-12-17T19:07:16Z",
+      "generated_at": "2026-12-28T04:10:24Z",
       "links": {
         "codebase": "https://github.com/docxology/CogSecSkills",
         "full_text": "https://danielarifriedman.com/papers/2026_CogSecSkills/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_CogSecSkills",
-        "pdf": "https://docxology.github.io/media/papers/2026_CogSecSkills/Friedman_2026_Cogsecskills_1a99a2e4.pdf",
+        "pdf": "https://danielarifriedman.com/papers/2026_CogSecSkills/CogSecSkills-v1.10.0.pdf",
         "pdf_source": "local",
         "software_page": "software/docxology--cogsecskills.html",
         "work_page": "https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html"
@@ -19531,7 +19531,7 @@
           "#AgenticAI",
           "#IntelligenceAnalysis"
         ],
-        "implications": "Implication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
+        "implications": "Implication: The current registry reports 156 implemented skills across seven taxonomy groups.",
         "intents": {
           "bluesky": "https://bsky.app/intent/compose?text=CogSecSkills%3A%20Multiharness%20Agentic%20Skills%20for%20Cognitive%20Security%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CogSecSkillsMultiharnessAgenticSkills174.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2FCogSecSkills%0A%0A%23CognitiveSecurity%20%23StructuredAnalyticTechniques%20%23AgenticAI%20%23IntelligenceAnalysis",
           "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026CogSecSkillsMultiharnessAgenticSkills174.html",
@@ -19539,20 +19539,20 @@
         },
         "platforms": {
           "bluesky": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nhttps://github.com/docxology/CogSecSkills\n\n#CognitiveSecurity #StructuredAnalyticTechniques #AgenticAI #IntelligenceAnalysis",
-          "linkedin": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills\n\n#CognitiveSecurity #StructuredAnalyticTechniques #AgenticAI #IntelligenceAnalysis",
+          "linkedin": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 156 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The current registry reports 156 implemented skills across seven taxonomy groups.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills\n\n#CognitiveSecurity #StructuredAnalyticTechniques #AgenticAI #IntelligenceAnalysis",
           "mastodon": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nhttps://github.com/docxology/CogSecSkills\n\n#CognitiveSecurity #StructuredAnalyticTechniques #AgenticAI #IntelligenceAnalysis",
           "x": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nhttps://github.com/docxology/CogSecSkills"
         },
-        "post": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
+        "post": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nA defensive, educational, harness-neutral library of 156 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.\n\nImplication: The current registry reports 156 implemented skills across seven taxonomy groups.\n\nPaper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nCode: https://github.com/docxology/CogSecSkills",
         "short_post": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security\n\nhttps://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html\n\nhttps://github.com/docxology/CogSecSkills\n\n#CognitiveSecurity #StructuredAnalyticTechniques #AgenticAI #IntelligenceAnalysis",
-        "summary": "A defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance."
+        "summary": "A defensive, educational, harness-neutral library of 156 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance."
       },
       "structured": {
         "domain_name": "Cognitive Security",
         "findings": [
-          "The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
-          "The author describes a local quality gate, explicitly 'not a safety proof', that can show all 100 skills include group-aware defensive boundaries and skill-specific governance entries in the current repository state.",
-          "The worked-example gate verifies exact 100-skill coverage; the examples are expected-answer shapes, not live model transcripts.",
+          "The current registry reports 156 implemented skills across seven taxonomy groups.",
+          "The local quality gate checks group-aware defensive boundaries and skill-specific governance entries for all 156 skills.",
+          "The worked-example gate verifies coverage of all 156 skills. The authored examples specify expected answers.",
           "The author states the evidence is local conformance only and does not establish operational effectiveness, adversary coverage, user outcomes, or superiority over other libraries.",
           "The deterministic gates do not show that a live runtime will select the same skill, use tools correctly, or answer well in the field."
         ],
@@ -19570,7 +19570,7 @@
           "Harness-neutral skill contract over a closed set of eight tool verbs — Each skill may use only neutral verbs (read, search, write, exec, reason, web, delegate, ask), bound per harness through adapters.",
           "Deterministic rendering into Claude, Codex, and Hermes adapters — Renders each canonical definition into a spec, skill description, workflow, and one adapter per configured harness.",
           "Automated anti-boilerplate per-skill quality audit — Requires a skill-specific quality bundle and rejects generic or reused negative controls, rubrics, evidence and privacy entries.",
-          "Evidence ladder: 28 scenario fixtures and per-skill worked examples — Checks curated safe and unsafe scenarios against the local router and verifies one reviewed worked example per skill."
+          "Evidence ladder: 157 scenario fixtures and per-skill worked examples — The tagged source candidate records 157 curated scenarios across 156 skills and one authored worked example per skill."
         ],
         "related_software": [
           "docxology/CogSecSkills"
@@ -22814,6 +22814,109 @@
         "year": 2026
       }
     },
+    "Friedman2026EvidenceBoundedCivicIntelligence311": {
+      "generated_at": "2026-12-28T04:10:24Z",
+      "links": {
+        "codebase": "https://github.com/docxology/crescent-city-intel",
+        "full_text": "https://danielarifriedman.com/papers/2026_QuadruplicatePlatform/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_QuadruplicatePlatform",
+        "pdf": "https://danielarifriedman.com/papers/2026_QuadruplicatePlatform/quadruplicate-v3.2.0.pdf",
+        "pdf_source": "local",
+        "software_page": "software/docxology--crescent-city-intel.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_QuadruplicatePlatform/images/cover.webp",
+          "papers/2026_QuadruplicatePlatform/images/highlight-1.webp",
+          "papers/2026_QuadruplicatePlatform/images/highlight-2.webp",
+          "papers/2026_QuadruplicatePlatform/images/highlight-3.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+          "caption": "Cover page",
+          "path": "papers/2026_QuadruplicatePlatform/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Page 2 of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+            "caption": "Page screenshot · page 2",
+            "path": "papers/2026_QuadruplicatePlatform/images/highlight-1.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Page 9 of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+            "caption": "Page screenshot · page 9",
+            "path": "papers/2026_QuadruplicatePlatform/images/highlight-2.webp",
+            "source_page": 9
+          },
+          {
+            "alt": "Page 18 of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+            "caption": "Page screenshot · page 18",
+            "path": "papers/2026_QuadruplicatePlatform/images/highlight-3.webp",
+            "source_page": 18
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_QuadruplicatePlatform/images/cover.webp": "Cover page of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+          "papers/2026_QuadruplicatePlatform/images/highlight-1.webp": "Page 2 of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+          "papers/2026_QuadruplicatePlatform/images/highlight-2.webp": "Page 9 of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+          "papers/2026_QuadruplicatePlatform/images/highlight-3.webp": "Page 18 of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform"
+        },
+        "hashtags": [
+          "#Computational",
+          "#CivicInformation",
+          "#Provenance",
+          "#MunicipalCode"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=Evidence-Bounded%20Civic%20Intelligence%3A%20The%20Quadruplicate%20Platform%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EvidenceBoundedCivicIntelligence311.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fcrescent-city-intel%0A%0A%23Computational%20%23CivicInformation%20%23Provenance%20%23MunicipalCode",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EvidenceBoundedCivicIntelligence311.html",
+          "x": "https://twitter.com/intent/tweet?text=Evidence-Bounded%20Civic%20Intelligence%3A%20The%20Quadruplicate%20Platform%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EvidenceBoundedCivicIntelligence311.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fcrescent-city-intel%0A%0A%23Computational%20%23CivicInformation%20%23Provenance%20%23MunicipalCode"
+        },
+        "platforms": {
+          "bluesky": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform\n\nhttps://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html\n\nhttps://github.com/docxology/crescent-city-intel\n\n#Computational #CivicInformation #Provenance #MunicipalCode",
+          "linkedin": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform\n\nDescribes a civic information system that retains source and retrieval context for municipal code, local information, alert assessments, and generated summaries. The report illustrates how the platform distinguishes unavailable observations from observed calm.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html\n\nCode: https://github.com/docxology/crescent-city-intel\n\n#Computational #CivicInformation #Provenance #MunicipalCode",
+          "mastodon": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform\n\nDescribes a civic information system that retains source and retrieval context for municipal code, local information, alert assessments, and generated summaries. The report illustrates how the platform distinguishes unavailable observations from observed calm.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html\n\nCode: https://github.com/docxology/crescent-city-intel",
+          "x": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform\n\nhttps://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html\n\nhttps://github.com/docxology/crescent-city-intel\n\n#Computational #CivicInformation #Provenance #MunicipalCode"
+        },
+        "post": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform\n\nDescribes a civic information system that retains source and retrieval context for municipal code, local information, alert assessments, and generated summaries. The report illustrates how the platform distinguishes unavailable observations from observed calm.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html\n\nCode: https://github.com/docxology/crescent-city-intel",
+        "short_post": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform\n\nhttps://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html\n\nhttps://github.com/docxology/crescent-city-intel\n\n#Computational #CivicInformation #Provenance #MunicipalCode",
+        "summary": "Describes a civic information system that retains source and retrieval context for municipal code, local information, alert assessments, and generated summaries. The report illustrates how the platform distinguishes unavailable observations from observed calm."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [],
+        "keywords": [
+          "civic information",
+          "provenance",
+          "municipal code"
+        ],
+        "methods": [],
+        "related_software": [
+          "docxology/crescent-city-intel"
+        ],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Crescent City Intelligence Project"
+        ],
+        "citation_key": "Friedman2026EvidenceBoundedCivicIntelligence311",
+        "doi": null,
+        "doi_url": null,
+        "domain_name": "Computational",
+        "num": 311,
+        "title": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+        "type": "Paper",
+        "venue": "GitHub Releases",
+        "year": 2026
+      }
+    },
     "Friedman2026ExploratoryDataAnalysisReproducible181": {
       "generated_at": "2026-12-17T19:07:16Z",
       "links": {
@@ -23966,6 +24069,109 @@
         "title": "Frontier Studio",
         "type": "Paper",
         "venue": "Zenodo (preprint)",
+        "year": 2026
+      }
+    },
+    "Friedman2026GEOINFERGeospatialInference310": {
+      "generated_at": "2026-12-28T04:10:24Z",
+      "links": {
+        "codebase": "https://github.com/ActiveInferenceInstitute/GEO_INFER",
+        "full_text": "https://danielarifriedman.com/papers/2026_GEOINFER/full_text.md",
+        "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_GEOINFER",
+        "pdf": "https://danielarifriedman.com/papers/2026_GEOINFER/GEO-INFER-manuscript-2026-10-26.pdf",
+        "pdf_source": "local",
+        "software_page": "software/activeinferenceinstitute--geo_infer.html",
+        "work_page": "https://danielarifriedman.com/works/Friedman2026GEOINFERGeospatialInference310.html"
+      },
+      "media": {
+        "attachments": [
+          "papers/2026_GEOINFER/images/cover.webp",
+          "papers/2026_GEOINFER/images/highlight-1.webp",
+          "papers/2026_GEOINFER/images/highlight-2.webp",
+          "papers/2026_GEOINFER/images/highlight-3.webp"
+        ],
+        "cover": {
+          "alt": "Cover page of GEO-INFER: Geospatial Inference Framework",
+          "caption": "Cover page",
+          "path": "papers/2026_GEOINFER/images/cover.webp"
+        },
+        "highlights": [
+          {
+            "alt": "Page 2 of GEO-INFER: Geospatial Inference Framework",
+            "caption": "Page screenshot · page 2",
+            "path": "papers/2026_GEOINFER/images/highlight-1.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Page 17 of GEO-INFER: Geospatial Inference Framework",
+            "caption": "Page screenshot · page 17",
+            "path": "papers/2026_GEOINFER/images/highlight-2.webp",
+            "source_page": 17
+          },
+          {
+            "alt": "Page 34 of GEO-INFER: Geospatial Inference Framework",
+            "caption": "Page screenshot · page 34",
+            "path": "papers/2026_GEOINFER/images/highlight-3.webp",
+            "source_page": 34
+          }
+        ]
+      },
+      "schema_version": "PaperBundle.v1",
+      "social": {
+        "alt_text": {
+          "papers/2026_GEOINFER/images/cover.webp": "Cover page of GEO-INFER: Geospatial Inference Framework",
+          "papers/2026_GEOINFER/images/highlight-1.webp": "Page 2 of GEO-INFER: Geospatial Inference Framework",
+          "papers/2026_GEOINFER/images/highlight-2.webp": "Page 17 of GEO-INFER: Geospatial Inference Framework",
+          "papers/2026_GEOINFER/images/highlight-3.webp": "Page 34 of GEO-INFER: Geospatial Inference Framework"
+        },
+        "hashtags": [
+          "#Computational",
+          "#GeospatialInference",
+          "#ActiveInference",
+          "#ReproducibleResearch"
+        ],
+        "implications": "The paper's stated implications are documented in the linked work.",
+        "intents": {
+          "bluesky": "https://bsky.app/intent/compose?text=GEO-INFER%3A%20Geospatial%20Inference%20Framework%0A%0ADescribes%20a%20modular%20framework%20for%20composing%20spatial%2C%20Bayesian%20and%20active-inference%20methods.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GEOINFERGeospatialInference310.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2FGEO_INFER",
+          "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GEOINFERGeospatialInference310.html",
+          "x": "https://twitter.com/intent/tweet?text=GEO-INFER%3A%20Geospatial%20Inference%20Framework%0A%0ADescribes%20a%20modular%20framework%20for%20composing%20spatial%2C%20Bayesian%20and%20active-inference%20methods.%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026GEOINFERGeospatialInference310.html%0A%0Ahttps%3A%2F%2Fgithub.com%2FActiveInferenceInstitute%2FGEO_INFER"
+        },
+        "platforms": {
+          "bluesky": "GEO-INFER: Geospatial Inference Framework\n\nDescribes a modular framework for composing spatial, Bayesian and active-inference methods.\n\nhttps://danielarifriedman.com/works/Friedman2026GEOINFERGeospatialInference310.html\n\nhttps://github.com/ActiveInferenceInstitute/GEO_INFER",
+          "linkedin": "GEO-INFER: Geospatial Inference Framework\n\nDescribes a modular framework for composing spatial, Bayesian and active-inference methods. The manuscript connects software interfaces and geospatial workflows to executable checks reported for the release checkout.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GEOINFERGeospatialInference310.html\n\nCode: https://github.com/ActiveInferenceInstitute/GEO_INFER\n\n#Computational #GeospatialInference #ActiveInference #ReproducibleResearch",
+          "mastodon": "GEO-INFER: Geospatial Inference Framework\n\nDescribes a modular framework for composing spatial, Bayesian and active-inference methods. The manuscript connects software interfaces and geospatial workflows to executable checks reported for the release checkout.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GEOINFERGeospatialInference310.html\n\nCode: https://github.com/ActiveInferenceInstitute/GEO_INFER\n\n#Computational #GeospatialInference #ActiveInference #ReproducibleResearch",
+          "x": "GEO-INFER: Geospatial Inference Framework\n\nDescribes a modular framework for composing spatial, Bayesian and active-inference methods.\n\nhttps://danielarifriedman.com/works/Friedman2026GEOINFERGeospatialInference310.html\n\nhttps://github.com/ActiveInferenceInstitute/GEO_INFER"
+        },
+        "post": "GEO-INFER: Geospatial Inference Framework\n\nDescribes a modular framework for composing spatial, Bayesian and active-inference methods. The manuscript connects software interfaces and geospatial workflows to executable checks reported for the release checkout.\n\nPaper: https://danielarifriedman.com/works/Friedman2026GEOINFERGeospatialInference310.html\n\nCode: https://github.com/ActiveInferenceInstitute/GEO_INFER",
+        "short_post": "GEO-INFER: Geospatial Inference Framework\n\nDescribes a modular framework for composing spatial, Bayesian and active-inference methods.\n\nhttps://danielarifriedman.com/works/Friedman2026GEOINFERGeospatialInference310.html\n\nhttps://github.com/ActiveInferenceInstitute/GEO_INFER",
+        "summary": "Describes a modular framework for composing spatial, Bayesian and active-inference methods. The manuscript connects software interfaces and geospatial workflows to executable checks reported for the release checkout."
+      },
+      "structured": {
+        "domain_name": "Computational",
+        "findings": [],
+        "keywords": [
+          "geospatial inference",
+          "Active Inference",
+          "reproducible research"
+        ],
+        "methods": [],
+        "related_software": [
+          "ActiveInferenceInstitute/GEO_INFER"
+        ],
+        "type": "Paper"
+      },
+      "work": {
+        "authors": [
+          "Friedman, Daniel Ari"
+        ],
+        "citation_key": "Friedman2026GEOINFERGeospatialInference310",
+        "doi": null,
+        "doi_url": null,
+        "domain_name": "Computational",
+        "num": 310,
+        "title": "GEO-INFER: Geospatial Inference Framework",
+        "type": "Paper",
+        "venue": "GitHub Releases",
         "year": 2026
       }
     },
@@ -35787,7 +35993,7 @@
       }
     }
   },
-  "count": 305,
-  "generated_at": "2026-12-26T21:04:46Z",
+  "count": 307,
+  "generated_at": "2026-12-28T04:10:24Z",
   "schema_version": "SocialBundles.v1"
 }

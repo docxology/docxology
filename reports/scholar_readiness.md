@@ -6,7 +6,7 @@ Per-work source/content/rights reviews are recorded separately from local placem
 Source: [Google Scholar inclusion guidance](https://scholar.google.com/intl/en/scholar/inclusion.html).
 See [the placement policy](../docs/seo/scholar-inclusion.md) and [machine-readable results](../data/scholar-readiness.json).
 
-Audited works: 305. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
+Audited works: 307. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 
 | Local blocker | Works |
 | --- | ---: |
@@ -15,7 +15,7 @@ Audited works: 305. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
 | no_selected_local_pdf | 92 |
-| pdf_directory_differs_from_abstract | 208 |
+| pdf_directory_differs_from_abstract | 210 |
 | pdf_exceeds_byte_limit | 44 |
 
 ## Work-level findings
@@ -194,7 +194,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [On-Policy Distillation as Active Inference in Finite Variational Models](../works/Friedman2026PolicyDistillationAsActive171.html) | individual work | 8102450 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [Template Madlib: Deterministic Token Injection for Conditional IMRAD Manuscripts](../works/Friedman2026TemplateMadlibDeterministicToken172.html) | individual work | 1001791 | pdf_directory_differs_from_abstract |
 | [California Public Records: A Technical and Legal Reference for the Post-AB 473 Era](../works/Friedman2026CaliforniaPublicRecordsTechnical173.html) | individual work | 2069628 | pdf_directory_differs_from_abstract |
-| [CogSecSkills: Multiharness Agentic Skills for Cognitive Security](../works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html) | individual work | 3379139 | pdf_directory_differs_from_abstract |
+| [CogSecSkills: Multiharness Agentic Skills for Cognitive Security](../works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html) | individual work | 3638965 | pdf_directory_differs_from_abstract |
 | [Realizing Emptiness: Operational Surrogates for No-Self-Evidence, QRF Opacification, and Bayesian Model Reduction](../works/Friedman2026RealizingEmptinessOperationalSurrogates175.html) | individual work | 15705414 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [A Living Meta-Analysis of the Modafinil Literature](../works/Friedman2026LivingMetaAnalysisModafinil176.html) | individual work | 7314033 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [Refinement of Gold: A Metallurgical Analogy for Scientific Manuscript Composition](../works/Friedman2026RefinementGoldMetallurgicalAnalogy177.html) | individual work | — | no_selected_local_pdf |
@@ -329,3 +329,5 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Durable orchestration of routed Generalized Notation Notation agents](../works/Friedman2026DurableOrchestrationRoutedGeneralized307.html) | individual work | 854676 | pdf_directory_differs_from_abstract |
 | [Routing evidence between Generalized Notation Notation model instances](../works/Friedman2026RoutingEvidenceBetweenGeneralized308.html) | individual work | 1254682 | pdf_directory_differs_from_abstract |
 | [Offline visual inspection of GNN routes, deliveries and belief trajectories](../works/Friedman2026OfflineVisualInspectionGNN309.html) | individual work | 2560984 | pdf_directory_differs_from_abstract |
+| [GEO-INFER: Geospatial Inference Framework](../works/Friedman2026GEOINFERGeospatialInference310.html) | individual work | 1014913 | pdf_directory_differs_from_abstract |
+| [Evidence-Bounded Civic Intelligence: The Quadruplicate Platform](../works/Friedman2026EvidenceBoundedCivicIntelligence311.html) | individual work | 117922 | pdf_directory_differs_from_abstract |

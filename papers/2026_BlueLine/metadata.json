@@ -33,7 +33,15 @@
       "download_url": "https://zenodo.org/api/records/22833490/files/blue_line_combined.pdf/content"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    {
+      "type": "release",
+      "label": "Companion manuscript in GitHub release v0.2.0",
+      "url": "https://github.com/docxology/blue_line/releases/download/v0.2.0/blue_line_combined.pdf",
+      "bytes": 238370,
+      "sha256": "7acf1ba408acbfc6b98d52cdf1e3d01ac7d0fb7db5780922a446bb31febaa747"
+    }
+  ],
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-09-24T19:35:38Z",

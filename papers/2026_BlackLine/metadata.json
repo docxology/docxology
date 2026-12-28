@@ -36,7 +36,15 @@
       "download_url": "https://zenodo.org/api/records/22833503/files/black_line_combined.pdf/content"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    {
+      "type": "release",
+      "label": "Companion manuscript in GitHub release v0.5.0",
+      "url": "https://github.com/docxology/black_line/releases/download/v0.5.0/black_line-0.5.0.pdf",
+      "bytes": 3588016,
+      "sha256": "41c21bb1c6e8e31076e22e2c3758509dc7047b0e1529463b19ee64b742273c4d"
+    }
+  ],
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-12-14T00:00:00Z",

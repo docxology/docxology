@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform"
+version: "3.2.0"
+date-released: 2026-10-01
+repository-code: "https://github.com/docxology/crescent-city-intel"
+authors:
+  - name: "Crescent City Intelligence Project"
+identifiers:
+  - type: url
+    value: "https://github.com/docxology/crescent-city-intel/releases/tag/v3.2.0"
+    description: "GitHub release"

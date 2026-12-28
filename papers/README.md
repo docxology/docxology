@@ -9,7 +9,7 @@ Index of bibliography entries with local documentation. Each folder includes the
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
 
-## Papers (304)
+## Papers (306)
 
 A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selected versioned archive. A dash (—) marks a folder with no PDF available through this index.
 
@@ -319,6 +319,8 @@ A checkmark (✅) marks a local archive PDF. A Zenodo PDF link opens the selecte
 | 302 | [2026_GnnOrchestrate](2026_GnnOrchestrate/) | ✅ | 2026 | GnnOrchestrate |
 | 303 | [2026_GnnRouter](2026_GnnRouter/) | ✅ | 2026 | GnnRouter |
 | 304 | [2026_GnnViz](2026_GnnViz/) | ✅ | 2026 | GnnViz |
+| 305 | [2026_GEOINFER](2026_GEOINFER/) | ✅ | 2026 | GEO-INFER |
+| 306 | [2026_QuadruplicatePlatform](2026_QuadruplicatePlatform/) | ✅ | 2026 | Quadruplicate Platform |
 
 ## Scripts
 

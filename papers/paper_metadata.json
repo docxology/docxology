@@ -9949,9 +9949,9 @@
     "year": "2026",
     "topic": "CogSecSkills",
     "name": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security",
-    "description": "A defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.",
+    "description": "A defensive, educational, harness-neutral library of 156 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.",
     "authors": "Daniel Ari Friedman",
-    "abstract": "A defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.",
+    "abstract": "A defensive, educational, harness-neutral library of 156 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.",
     "keywords": [
       "cognitive security",
       "structured analytic techniques",
@@ -9962,7 +9962,7 @@
       "multiharness skills"
     ],
     "doi": "10.5281/zenodo.21513316",
-    "github_release_url": "https://github.com/docxology/CogSecSkills/releases/tag/v1.8.0",
+    "github_release_url": "https://github.com/docxology/CogSecSkills/releases/tag/v1.10.0",
     "venue": "Zenodo",
     "methods": [
       {
@@ -9986,37 +9986,37 @@
         "evidence": "It also rejects repeated confidence-rubric, evidence-requirement, and privacy/legal entries, requires evidence requirements to label evidence and inference"
       },
       {
-        "name": "Evidence ladder: 28 scenario fixtures and per-skill worked examples",
-        "description": "Checks curated safe and unsafe scenarios against the local router and verifies one reviewed worked example per skill.",
-        "evidence": "scenarios/defensive_readiness.yaml contains 28 curated fixtures: two safe defensive requests and two unsafe refusal/redirect probes for each of the seven groups."
+        "name": "Evidence ladder: 157 scenario fixtures and per-skill worked examples",
+        "description": "The tagged source candidate records 157 curated scenarios across 156 skills and one authored worked example per skill.",
+        "evidence": "examples/skill-worked-examples.yaml adds one authored local worked example per skill."
       }
     ],
     "key_findings": [
-      "The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
-      "The author describes a local quality gate, explicitly 'not a safety proof', that can show all 100 skills include group-aware defensive boundaries and skill-specific governance entries in the current repository state.",
-      "The worked-example gate verifies exact 100-skill coverage; the examples are expected-answer shapes, not live model transcripts.",
+      "The current registry reports 156 implemented skills across seven taxonomy groups.",
+      "The local quality gate checks group-aware defensive boundaries and skill-specific governance entries for all 156 skills.",
+      "The worked-example gate verifies coverage of all 156 skills. The authored examples specify expected answers.",
       "The author states the evidence is local conformance only and does not establish operational effectiveness, adversary coverage, user outcomes, or superiority over other libraries.",
       "The deterministic gates do not show that a live runtime will select the same skill, use tools correctly, or answer well in the field."
     ],
     "domain": "Computational",
     "type": "Paper",
-    "pdf_sha256": "1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
+    "pdf_sha256": "dd5f1c86dc48bd67b850b480a9ee8a61e886a1cbc31ebe03844ac4a4dddcee26",
     "key_findings_evidence": [
-      "The live generated catalogue reports one hundred implemented skills across seven taxonomy groups",
-      "This is a local quality gate, not a safety proof. It can show that all 100 skills include group-aware defensive boundaries,",
+      "The current registry groups the 156 implemented skills into seven taxonomy groups.",
+      "This is a local quality gate, not a safety proof. It can show that all 156 skills include group-aware defensive boundaries,",
       "These examples are expected-answer shapes, not live model transcripts.",
       "It does not establish real-world operational effectiveness, adversary coverage, user outcomes, or comparative superiority over other skill libraries.",
       "The gates do not show that a live runtime will select the same skill, use tools correctly, or produce a high-quality answer in the field."
     ],
     "summary_provenance": {
       "source": "full_text.md",
-      "date": "2026-10-01",
+      "date": "2026-12-28",
       "work_kind": "software/methods",
-      "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-      "notes": "Software/skills-library manuscript; all reported results are repository-local conformance checks, explicitly not empirical validation. Large supplemental catalogue (S10-S11) not used.",
-      "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
+      "method": "Matched every method and finding quote against the v1.10.0 manuscript text after normalizing whitespace and ligatures.",
+      "notes": "The current-registry, worked-example and readiness sections on pages 10, 19 and 34 establish the 156-skill count. The introduction retains the earlier 100-skill count. The results describe repository-local conformance checks.",
+      "reviewed": "Reviewed the title page, current registry, worked examples, readiness scorecard, version declaration and cited passages."
     },
-    "pages": 72
+    "pages": 97
   },
   "2026_TemplateMadlib": {
     "year": "2026",
@@ -18858,5 +18858,43 @@
     "doi": "10.5281/zenodo.25644692",
     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-viz/releases/tag/v2026.12.16",
     "pdf_sha256": "e88a84b990a95fef75f2c2d8883e7ba9f6561f1fda76f88c4a0d3896fc75af6a"
+  },
+  "2026_GEOINFER": {
+    "year": "2026",
+    "topic": "GEOINFER",
+    "name": "GEO-INFER: Geospatial Inference Framework",
+    "description": "Describes a modular framework for composing spatial, Bayesian and active-inference methods. The manuscript connects software interfaces and geospatial workflows to executable checks reported for the release checkout.",
+    "authors": "Friedman, Daniel Ari",
+    "abstract": "Describes a modular framework for composing spatial, Bayesian and active-inference methods. The manuscript connects software interfaces and geospatial workflows to executable checks reported for the release checkout.",
+    "keywords": [
+      "geospatial inference",
+      "Active Inference",
+      "reproducible research"
+    ],
+    "github_release_url": "https://github.com/ActiveInferenceInstitute/GEO_INFER/releases/tag/v0.4.0",
+    "venue": "GitHub Releases",
+    "domain": "Computational",
+    "type": "Paper",
+    "pages": 34,
+    "pdf_sha256": "3d719fbc193e6186358e47273b582c4f353993469bd90951cccb2a6143cd4840"
+  },
+  "2026_QuadruplicatePlatform": {
+    "year": "2026",
+    "topic": "QuadruplicatePlatform",
+    "name": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+    "description": "Describes a civic information system that retains source and retrieval context for municipal code, local information, alert assessments, and generated summaries. The report illustrates how the platform distinguishes unavailable observations from observed calm.",
+    "authors": "Crescent City Intelligence Project",
+    "abstract": "Describes a civic information system that retains source and retrieval context for municipal code, local information, alert assessments, and generated summaries. The report illustrates how the platform distinguishes unavailable observations from observed calm.",
+    "keywords": [
+      "civic information",
+      "provenance",
+      "municipal code"
+    ],
+    "github_release_url": "https://github.com/docxology/crescent-city-intel/releases/tag/v3.2.0",
+    "venue": "GitHub Releases",
+    "domain": "Computational",
+    "type": "Paper",
+    "pages": 18,
+    "pdf_sha256": "fc5c533b4c78a5a2f90123e7088cb797cefc25fafc33b2ef64cc7205d83647b7"
   }
 }

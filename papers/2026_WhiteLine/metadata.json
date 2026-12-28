@@ -37,7 +37,15 @@
       "download_url": "https://zenodo.org/api/records/21754242/files/white_line_combined.pdf/content"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    {
+      "type": "release",
+      "label": "Companion manuscript in GitHub release v0.8.0",
+      "url": "https://github.com/docxology/white_line/releases/download/v0.8.0/white_line-0.8.0.pdf",
+      "bytes": 4179711,
+      "sha256": "c5544e9f16efb13fb0e92c2e89e2a036881e11f1a1c69d0c3434d5ed6e9044fc"
+    }
+  ],
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-08-02T15:12:11Z",

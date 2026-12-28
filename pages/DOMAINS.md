@@ -63,8 +63,8 @@ Ant colony behavior, physiology, transcriptomics, and computational models of co
 
 - [MetaInformAnt](https://github.com/docxology/MetaInformAnt) — Meta-framework integrating computational entomology, Active Inference, and information theory for modeling ant colony cognition and beyond
 - [Active_InferAnts](https://github.com/ActiveInferenceInstitute/Active_InferAnts) — Active Inference models for/of ants across 32+ programming languages — multi-language reference implementation of stigmergic Active Inference · GitHub release 1.2
-- [ant_stack](https://github.com/docxology/ant_stack) — The Ant Stack — layered computational model of collective ant-colony intelligence · GitHub release v2.0.0
-- [ant-pheromone](https://github.com/docxology/ant-pheromone) — Computational simulation of ant pheromone trail dynamics and stigmergic communication
+- [ant_stack](https://github.com/docxology/ant_stack) — The Ant Stack — layered computational model of collective ant-colony intelligence · Source tag v3.0.1 · GitHub release v2.0.0
+- [ant-pheromone](https://github.com/docxology/ant-pheromone) — Computational simulation of ant pheromone trail dynamics and stigmergic communication · GitHub release 3-26-2024
 - [ento_linguistics](https://github.com/docxology/ento_linguistics) — Ento-Linguistics corpus pipeline — term extraction, terminology networks, semantic entropy, CACE scoring · Citation DOI · Manuscript version 1.3.1 · GitHub release v1.3.1
 - [FORMINDEX](https://github.com/docxology/FORMINDEX) — Analysis and tooling around FORMIS, the world's largest ant-literature database; bibliometric mining and structured index generation · Repository version DOI · GitHub release 0.3
 
@@ -112,7 +112,7 @@ Free Energy Principle, generative models, belief sharing, formalization, and edu
 - [AgenticMesh](https://github.com/docxology/AgenticMesh) — Active Inference & Agentic Mesh — modular Python infrastructure for building agentic systems using free-energy-minimizing Active Inference principles
 - [Active_InferAnts](https://github.com/ActiveInferenceInstitute/Active_InferAnts) — Active Inference models for/of ants across 32+ programming languages — multi-language reference implementation of stigmergic Active Inference · GitHub release 1.2
 - [Generalized_Notation_Notation](https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation) — GNN — formal notation standard for specifying Active Inference generative models; JSON/YAML schema, validators, and transpilers to Python, Julia, and MATLAB (Apache-2.0 tooling / CC-BY-4.0 specification) · Citation DOI · Archived software version 2026.12.16 · GitHub release v2026.12.16 · Earlier software version 2026.12.12 · GitHub release v2026.12.12 · Earlier software version 6.0.0 · GitHub release v6.0.0 · Earlier software version 5.4.1 · Earlier software version 5.0.3 · Earlier software version 4.3.0 · Earlier software archive
-- [fep_formal](https://github.com/ActiveInferenceInstitute/fep_formal) — Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Release v2.3.0 · Software artifact v2.3.0 · Citation DOI · Zenodo software archive · Earlier release v2.2.0 · Earlier software artifact v2.2.0 · Earlier release v2.1.0 · Earlier software artifact v2.1.0
+- [fep_formal](https://github.com/ActiveInferenceInstitute/fep_formal) — Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Release v2.6.0 · Software artifact v2.6.0 · Earlier release v2.3.0 · Earlier software artifact v2.3.0 · Citation DOI · Zenodo software archive · Earlier release v2.2.0 · Earlier software artifact v2.2.0 · Earlier release v2.1.0 · Earlier software artifact v2.1.0
 - [OPH-FEP-Synergetics](https://github.com/docxology/OPH-FEP-Synergetics) — Executable correspondences across observer patch holography, finite Bayesian inference and Fuller’s Synergetics. · Code and paper v0.3.0 · Canonical paper citation DOI
 
 ## 🛡️ [Cognitive Security](../domain-cognitive-security.html)
@@ -207,7 +207,7 @@ Combined bibliography catalog for visual art, William Blake, and Synergetics.
 
 Research templates, markdown containers, discovery engines, reproducible workflows, and software infrastructure.
 
-- Works: 122
+- Works: 124
 - Selected repositories: 17
 - Collaborator context: Active Inference Institute contributors, Open-source repository contributors
 
@@ -231,11 +231,11 @@ Research templates, markdown containers, discovery engines, reproducible workflo
 
 **Recent bibliography additions**
 
+- 2026 — [Evidence-Bounded Civic Intelligence: The Quadruplicate Platform](https://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html)
+- 2026 — [GEO-INFER: Geospatial Inference Framework](https://danielarifriedman.com/works/Friedman2026GEOINFERGeospatialInference310.html)
 - 2026 — [Offline visual inspection of GNN routes, deliveries and belief trajectories](https://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html)
 - 2026 — [Routing evidence between Generalized Notation Notation model instances](https://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html)
 - 2026 — [Durable orchestration of routed Generalized Notation Notation agents](https://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html)
-- 2026 — [A source-bound reference corpus for Generalized Notation Notation models](https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html)
-- 2026 — [Verifying native categorical inference across Generalized Notation Notation model boundaries](https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html)
 
 **Selected repositories**
 
@@ -323,7 +323,7 @@ Active Inference Institute programs, infrastructure, textbook cohorts, and organ
 **Selected repositories**
 
 - [active_inference](https://github.com/docxology/active_inference) — Active Inference for, with, and by Generative AI — Python implementations of free-energy-minimizing agents integrated with modern AI tooling
-- [fep_formal](https://github.com/ActiveInferenceInstitute/fep_formal) — Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Release v2.3.0 · Software artifact v2.3.0 · Citation DOI · Zenodo software archive · Earlier release v2.2.0 · Earlier software artifact v2.2.0 · Earlier release v2.1.0 · Earlier software artifact v2.1.0
+- [fep_formal](https://github.com/ActiveInferenceInstitute/fep_formal) — Formal mathematics catalog for FEP and Active Inference — Lean 4 / Mathlib4 compilation, qualified semantic review, drafting tools, and manuscript pipeline · Release v2.6.0 · Software artifact v2.6.0 · Earlier release v2.3.0 · Earlier software artifact v2.3.0 · Citation DOI · Zenodo software archive · Earlier release v2.2.0 · Earlier software artifact v2.2.0 · Earlier release v2.1.0 · Earlier software artifact v2.1.0
 - [cognitive](https://github.com/ActiveInferenceInstitute/cognitive) — Cognitive modeling and simulation tools — multi-agent Active Inference environments, benchmarks, and visualization
 - [AgenticMesh](https://github.com/docxology/AgenticMesh) — Active Inference & Agentic Mesh — modular Python infrastructure for building agentic systems using free-energy-minimizing Active Inference principles
 

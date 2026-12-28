@@ -17,7 +17,7 @@
 
 ### 🔬 RESEARCHER
 - Extracts methods: Plan/Build/Teach architecture: registry, definitions, skills tree, Harness-neutral skill contract over a closed set of eight tool verbs, Deterministic rendering into Claude, Codex, and Hermes adapters
-- Identifies findings: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods., The author describes a local quality gate, explicitly 'not a safety proof', that can show all 100 skills include group-aware defensive boundaries and skill-specific governance entries in the current repository state., The worked-example gate verifies exact 100-skill coverage; the examples are expected-answer shapes, not live model transcripts.
+- Identifies findings: The current registry reports 156 implemented skills across seven taxonomy groups., The local quality gate checks group-aware defensive boundaries and skill-specific governance entries for all 156 skills., The worked-example gate verifies coverage of all 156 skills. The authored examples specify expected answers.
 - Maps contributions to Cognitive Security literature
 
 ### 🎓 EDUCATOR

@@ -1,0 +1,43 @@
+{
+  "title": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+  "version": "3.2.0",
+  "venue": "GitHub Releases",
+  "publication_date": "2026-10-01",
+  "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+  },
+  "creators": [
+    {
+      "name": "Crescent City Intelligence Project",
+      "type": "Organization"
+    }
+  ],
+  "description": "Describes a civic information system that retains source and retrieval context for municipal code, local information, alert assessments, and generated summaries. The report illustrates how the platform distinguishes unavailable observations from observed calm.",
+  "keywords": [
+    "civic information",
+    "provenance",
+    "municipal code"
+  ],
+  "files": [
+    {
+      "name": "quadruplicate-v3.2.0.pdf",
+      "size_bytes": 117922,
+      "checksum": "sha256:fc5c533b4c78a5a2f90123e7088cb797cefc25fafc33b2ef64cc7205d83647b7",
+      "download_url": "https://github.com/docxology/crescent-city-intel/releases/download/v3.2.0/quadruplicate-v3.2.0.pdf",
+      "edition_label": "Manuscript v3.2.0"
+    }
+  ],
+  "github_repo": "docxology/crescent-city-intel",
+  "github_release_url": "https://github.com/docxology/crescent-city-intel/releases/tag/v3.2.0",
+  "release_tag": "v3.2.0",
+  "primary_pdf": "quadruplicate-v3.2.0.pdf",
+  "pdf_sha256": "fc5c533b4c78a5a2f90123e7088cb797cefc25fafc33b2ef64cc7205d83647b7",
+  "pages": 18,
+  "domain": "Computational",
+  "type": "Paper",
+  "related_software": [
+    "docxology/crescent-city-intel"
+  ]
+}

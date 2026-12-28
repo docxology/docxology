@@ -1,0 +1,7 @@
+Evidence-Bounded Civic Intelligence: The Quadruplicate Platform
+
+Describes a civic information system that retains source and retrieval context for municipal code, local information, alert assessments, and generated summaries. The report illustrates how the platform distinguishes unavailable observations from observed calm.
+
+Paper: https://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html
+
+Code: https://github.com/docxology/crescent-city-intel
