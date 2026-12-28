@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-28T20:01:32Z",
+  "source_commit_at_generation": "b8938a46e6562033f4863abcd55b7336832c447d",
+  "artifact_file_count": 10946,
+  "artifact_bytes": 378893651,
+  "artifact_mib": 361.34,
+  "warning_bytes": 933232640,
+  "safety_ceiling_bytes": 975175680,
+  "hard_limit_bytes": 1073741824,
+  "omitted_paper_image_count": 10761,
+  "omitted_paper_pdf_count": 321,
+  "omitted_paper_pdf_bytes": 1159126874,
+  "omitted_visual_qa_screenshot_count": 26,
+  "omitted_visual_qa_screenshot_bytes": 48425957,
+  "omitted_superseded_report_count": 1115,
+  "omitted_superseded_report_bytes": 438190184
+}
