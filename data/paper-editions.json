@@ -1,9 +1,9 @@
 {
   "schema_version": "PaperEditions.v1",
-  "generated_at": "2026-12-26T21:43:52Z",
-  "total": 304,
+  "generated_at": "2026-12-28T04:05:12Z",
+  "total": 306,
   "counts": {
-    "current": 288,
+    "current": 290,
     "checksum_mismatch": 0,
     "missing_remote": 0,
     "no_source": 16
@@ -2195,15 +2195,15 @@
     },
     "2026_CogSecSkills": {
       "status": "current",
-      "local_pdf": "papers/2026_CogSecSkills/Friedman_2026_Cogsecskills_1a99a2e4.pdf",
-      "sha256": "1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
-      "bytes": 3379139,
-      "expected_sha256": "1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
-      "expected_checksum": "sha256:1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
-      "remote_url": null,
+      "local_pdf": "papers/2026_CogSecSkills/CogSecSkills-v1.10.0.pdf",
+      "sha256": "dd5f1c86dc48bd67b850b480a9ee8a61e886a1cbc31ebe03844ac4a4dddcee26",
+      "bytes": 3638965,
+      "expected_sha256": "dd5f1c86dc48bd67b850b480a9ee8a61e886a1cbc31ebe03844ac4a4dddcee26",
+      "expected_checksum": "sha256:dd5f1c86dc48bd67b850b480a9ee8a61e886a1cbc31ebe03844ac4a4dddcee26",
+      "remote_url": "https://github.com/docxology/CogSecSkills/releases/download/v1.10.0/CogSecSkills-v1.10.0.pdf",
       "doi": "10.5281/zenodo.21513316",
-      "version": "1.0.0",
-      "checked_at": "2026-10-12T18:48:29Z",
+      "version": "1.10.0",
+      "checked_at": "2026-12-28T03:24:00Z",
       "error": null
     },
     "2026_CognitiveCaseDiagrams": {
@@ -2698,6 +2698,19 @@
       "doi": "10.5281/zenodo.24690125",
       "version": "0.1.0",
       "checked_at": "2026-12-07T22:00:00Z",
+      "error": null
+    },
+    "2026_GEOINFER": {
+      "status": "current",
+      "local_pdf": "papers/2026_GEOINFER/GEO-INFER-manuscript-2026-10-26.pdf",
+      "sha256": "3d719fbc193e6186358e47273b582c4f353993469bd90951cccb2a6143cd4840",
+      "bytes": 1014913,
+      "expected_sha256": "3d719fbc193e6186358e47273b582c4f353993469bd90951cccb2a6143cd4840",
+      "expected_checksum": "sha256:3d719fbc193e6186358e47273b582c4f353993469bd90951cccb2a6143cd4840",
+      "remote_url": "https://github.com/ActiveInferenceInstitute/GEO_INFER/releases/download/v0.4.0/GEO-INFER-manuscript-2026-10-26.pdf",
+      "doi": null,
+      "version": "0.4.0",
+      "checked_at": null,
       "error": null
     },
     "2026_GNNBasedActive": {
@@ -3465,6 +3478,19 @@
       "doi": "10.5281/zenodo.24352379",
       "version": "0.9.3",
       "checked_at": "2026-12-07T22:00:00Z",
+      "error": null
+    },
+    "2026_QuadruplicatePlatform": {
+      "status": "current",
+      "local_pdf": "papers/2026_QuadruplicatePlatform/quadruplicate-v3.2.0.pdf",
+      "sha256": "fc5c533b4c78a5a2f90123e7088cb797cefc25fafc33b2ef64cc7205d83647b7",
+      "bytes": 117922,
+      "expected_sha256": "fc5c533b4c78a5a2f90123e7088cb797cefc25fafc33b2ef64cc7205d83647b7",
+      "expected_checksum": "sha256:fc5c533b4c78a5a2f90123e7088cb797cefc25fafc33b2ef64cc7205d83647b7",
+      "remote_url": "https://github.com/docxology/crescent-city-intel/releases/download/v3.2.0/quadruplicate-v3.2.0.pdf",
+      "doi": null,
+      "version": "3.2.0",
+      "checked_at": null,
       "error": null
     },
     "2026_REMAPSPLICE": {

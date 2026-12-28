@@ -12,7 +12,7 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 **Publications and Research Outputs in Active Inference, Entomology, Cognitive Security, Bayesian Modeling & Computational Neuroscience**
 
-**305 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
+**307 works** spanning peer-reviewed papers, books, presentations, courses, and policy comments (2015–2026)
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-856_citations-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6232--9096-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6232-9096)
@@ -34,9 +34,9 @@ keywords: "Daniel Ari Friedman, active inference, BIBLIOGRAPHY"
 
 🐜 Entomology · 🧠 Active Inference · 🛡️ Cognitive Security · 🎨 Art & Synergetics · 💻 Computational · 🌍 AII Ecosystem · 🎥 Presentations & Media · 🧬 Genetics & Biomedical · 🔍 Other
 
-**278** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **3** Reports
+**280** Papers · **8** Presentations · **8** Books · **4** Courses · **2** Playbooks · **2** Series · **3** Reports
 
-> **305** works in the table below **·** **304** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
+> **307** works in the table below **·** **306** indexed paper folders in [papers/](../papers/) **·** validated counts live in [current totals](../reports/current_counts.md) **·** the **Docs** column links every row to a folder; the concept/version pair in rows 33 and 162 shares one folder by design.
 
 ---
 
@@ -351,6 +351,9 @@ The contributor column lists authors unless otherwise specified: the contributor
 | 307 | 2026 | 💻 | Paper | Durable orchestration of routed Generalized Notation Notation agents | *Zenodo* | [10.5281/zenodo.25644665](https://doi.org/10.5281/zenodo.25644665) | [📁](../papers/2026_GnnOrchestrate/) | Friedman, Daniel Ari |
 | 308 | 2026 | 💻 | Paper | Routing evidence between Generalized Notation Notation model instances | *Zenodo* | [10.5281/zenodo.25644676](https://doi.org/10.5281/zenodo.25644676) | [📁](../papers/2026_GnnRouter/) | Friedman, Daniel Ari |
 | 309 | 2026 | 💻 | Paper | Offline visual inspection of GNN routes, deliveries and belief trajectories | *Zenodo* | [10.5281/zenodo.25644692](https://doi.org/10.5281/zenodo.25644692) | [📁](../papers/2026_GnnViz/) | Friedman, Daniel Ari |
+| 310 | 2026 | 💻 | Paper | GEO-INFER: Geospatial Inference Framework | *GitHub Releases* | [Public manuscript release](https://github.com/ActiveInferenceInstitute/GEO_INFER/releases/tag/v0.4.0) | [📁](../papers/2026_GEOINFER/) | Friedman, Daniel Ari |
+| 311 | 2026 | 💻 | Paper | Evidence-Bounded Civic Intelligence: The Quadruplicate Platform | *GitHub Releases* | [Public manuscript release](https://github.com/docxology/crescent-city-intel/releases/tag/v3.2.0) | [📁](../papers/2026_QuadruplicatePlatform/) | Crescent City Intelligence Project |
+
 ---
 
 ## Domain Index

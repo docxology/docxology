@@ -422,9 +422,24 @@ def _bibliography_roles(
         work.citation_key: reviewed_contributor_role(asdict(work), records)
         for work in works
     }
-    structured = {
-        w.citation_key: reviewed_literal_authors(asdict(w), records) for w in works
-    }
+    structured = {}
+    for work in works:
+        key = work.citation_key
+        authors = reviewed_literal_authors(asdict(work), records)
+        record = records.get(key, {})
+        if (
+            authors is None
+            and not work.doi
+            and work.authors
+            and record.get("status") == "document_verified"
+            and record.get("doi") is None
+            and record.get("num") == work.num
+            and record.get("title") == work.title
+        ):
+            literal_authors = [{"literal": name} for name in work.authors]
+            if record.get("authors") == literal_authors:
+                authors = literal_authors
+        structured[key] = authors
     return roles, structured
 
 

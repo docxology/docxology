@@ -6,7 +6,7 @@
     <atom:link href="https://danielarifriedman.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Bibliography, software, evidence, and site metadata updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:12:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:45:15 +0000</lastBuildDate>
     <item>
       <title>Verifying native categorical inference across Generalized Notation Notation model boundaries</title>
       <link>https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html</link>
@@ -162,13 +162,6 @@
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>Fisheries and changing ecosystems: when should a manager buy a better survey?</title>
-      <link>https://danielarifriedman.com/works/Friedman2026FisheriesChangingEcosystemsWhen285.html</link>
-      <guid isPermaLink="false">work-Friedman2026FisheriesChangingEcosystemsWhen285</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
-    </item>
-    <item>
       <title>Collaborative maps and spatial memory: which part of a map needs another observation?</title>
       <link>https://danielarifriedman.com/works/Friedman2026CollaborativeMapsSpatialMemory293.html</link>
       <guid isPermaLink="false">work-Friedman2026CollaborativeMapsSpatialMemory293</guid>
@@ -176,11 +169,18 @@
       <description>Paper · Zenodo · Computational · 2026</description>
     </item>
     <item>
-      <title>Ancient inscriptions and damaged texts: which missing mark would resolve an attribution?</title>
-      <link>https://danielarifriedman.com/works/Friedman2026AncientInscriptionsDamagedTexts286.html</link>
-      <guid isPermaLink="false">work-Friedman2026AncientInscriptionsDamagedTexts286</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Paper · Zenodo · Computational · 2026</description>
+      <title>GEO-INFER: Geospatial Inference Framework</title>
+      <link>https://danielarifriedman.com/works/Friedman2026GEOINFERGeospatialInference310.html</link>
+      <guid isPermaLink="false">work-Friedman2026GEOINFERGeospatialInference310</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Paper · GitHub Releases · Computational · 2026</description>
+    </item>
+    <item>
+      <title>Evidence-Bounded Civic Intelligence: The Quadruplicate Platform</title>
+      <link>https://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html</link>
+      <guid isPermaLink="false">work-Friedman2026EvidenceBoundedCivicIntelligence311</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Paper · GitHub Releases · Computational · 2026</description>
     </item>
     <item>
       <title>Repository inventory and evidence layer refreshed</title>

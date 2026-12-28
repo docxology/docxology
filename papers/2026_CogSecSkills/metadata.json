@@ -1,11 +1,11 @@
 {
   "title": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security",
-  "version": "1.8.0",
+  "version": "1.10.0",
   "doi": "10.5281/zenodo.21513316",
   "doi_url": "https://doi.org/10.5281/zenodo.21513316",
   "zenodo_record": "https://zenodo.org/records/21513316",
-  "record_id": "23090954",
-  "publication_date": "2026-10-01",
+  "record_id": "25669339",
+  "publication_date": "2026-12-26",
   "resource_type": {
     "title": "Software",
     "type": "software"
@@ -17,7 +17,7 @@
       "orcid": "0000-0001-6232-9096"
     }
   ],
-  "description": "A defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.",
+  "description": "A defensive, educational, harness-neutral library of 156 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.",
   "keywords": [
     "cognitive security",
     "structured analytic techniques",
@@ -29,10 +29,17 @@
   ],
   "files": [
     {
-      "name": "docxology/CogSecSkills-v1.8.0.zip",
-      "size_bytes": 12385090,
-      "checksum": "md5:e20c89ea4c91c13aaf0433a5cf10feb7",
-      "download_url": "https://zenodo.org/api/records/23090954/files/docxology/CogSecSkills-v1.8.0.zip/content"
+      "name": "docxology/CogSecSkills-v1.10.0.zip",
+      "size_bytes": 16656189,
+      "checksum": "md5:927a6b3afb7f228291364775c257f4ed",
+      "download_url": "https://zenodo.org/api/records/25669339/files/docxology/CogSecSkills-v1.10.0.zip/content"
+    },
+    {
+      "name": "CogSecSkills-v1.10.0.pdf",
+      "size_bytes": 3638965,
+      "checksum": "sha256:dd5f1c86dc48bd67b850b480a9ee8a61e886a1cbc31ebe03844ac4a4dddcee26",
+      "download_url": "https://github.com/docxology/CogSecSkills/releases/download/v1.10.0/CogSecSkills-v1.10.0.pdf",
+      "edition_label": "Manuscript v1.10.0"
     }
   ],
   "related_resources": [
@@ -42,16 +49,11 @@
     }
   ],
   "github_repo": "docxology/CogSecSkills",
-  "github_release_url": "https://github.com/docxology/CogSecSkills/releases/tag/v1.8.0",
-  "release_tag": "v1.8.0",
-  "release_name": "v1.8.0 — reliability, modular runtime, and coherent archives",
-  "pdf_sha256": "1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
-  "pairing_confidence": "strong",
-  "pairing_evidence": [
-    "github_release_mentions_doi",
-    "github_repo_self_linked"
-  ],
-  "checked_at": "2026-10-12T18:48:29Z",
+  "github_release_url": "https://github.com/docxology/CogSecSkills/releases/tag/v1.10.0",
+  "release_tag": "v1.10.0",
+  "release_name": "v1.10.0",
+  "pdf_sha256": "dd5f1c86dc48bd67b850b480a9ee8a61e886a1cbc31ebe03844ac4a4dddcee26",
+  "checked_at": "2026-12-28T03:24:00Z",
   "domain": "Computational",
   "type": "Paper",
   "methods": [
@@ -76,15 +78,15 @@
       "evidence": "It also rejects repeated confidence-rubric, evidence-requirement, and privacy/legal entries, requires evidence requirements to label evidence and inference"
     },
     {
-      "name": "Evidence ladder: 28 scenario fixtures and per-skill worked examples",
-      "description": "Checks curated safe and unsafe scenarios against the local router and verifies one reviewed worked example per skill.",
-      "evidence": "scenarios/defensive_readiness.yaml contains 28 curated fixtures: two safe defensive requests and two unsafe refusal/redirect probes for each of the seven groups."
+      "name": "Evidence ladder: 157 scenario fixtures and per-skill worked examples",
+      "description": "The tagged source candidate records 157 curated scenarios across 156 skills and one authored worked example per skill.",
+      "evidence": "examples/skill-worked-examples.yaml adds one authored local worked example per skill."
     }
   ],
   "key_findings": [
-    "The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.",
-    "The author describes a local quality gate, explicitly 'not a safety proof', that can show all 100 skills include group-aware defensive boundaries and skill-specific governance entries in the current repository state.",
-    "The worked-example gate verifies exact 100-skill coverage; the examples are expected-answer shapes, not live model transcripts.",
+    "The current registry reports 156 implemented skills across seven taxonomy groups.",
+    "The local quality gate checks group-aware defensive boundaries and skill-specific governance entries for all 156 skills.",
+    "The worked-example gate verifies coverage of all 156 skills. The authored examples specify expected answers.",
     "The author states the evidence is local conformance only and does not establish operational effectiveness, adversary coverage, user outcomes, or superiority over other libraries.",
     "The deterministic gates do not show that a live runtime will select the same skill, use tools correctly, or answer well in the field."
   ],
@@ -97,30 +99,30 @@
     "docxology/CogSecSkills"
   ],
   "key_findings_evidence": [
-    "The live generated catalogue reports one hundred implemented skills across seven taxonomy groups",
-    "This is a local quality gate, not a safety proof. It can show that all 100 skills include group-aware defensive boundaries,",
+    "The current registry groups the 156 implemented skills into seven taxonomy groups.",
+    "This is a local quality gate, not a safety proof. It can show that all 156 skills include group-aware defensive boundaries,",
     "These examples are expected-answer shapes, not live model transcripts.",
     "It does not establish real-world operational effectiveness, adversary coverage, user outcomes, or comparative superiority over other skill libraries.",
     "The gates do not show that a live runtime will select the same skill, use tools correctly, or produce a high-quality answer in the field."
   ],
   "summary_provenance": {
     "source": "full_text.md",
-    "date": "2026-10-01",
+    "date": "2026-12-28",
     "work_kind": "software/methods",
-    "method": "Evidence-grounded extraction from full_text.md: every method and finding carries a verbatim quote from the paper text, mechanically verified to occur in full_text.md (whitespace/ligature-normalized) before merge.",
-    "notes": "Software/skills-library manuscript; all reported results are repository-local conformance checks, explicitly not empirical validation. Large supplemental catalogue (S10-S11) not used.",
-    "reviewed": "2026-10-01 independent review of every item against its quote and context; corrections applied"
+    "method": "Matched every method and finding quote against the v1.10.0 manuscript text after normalizing whitespace and ligatures.",
+    "notes": "The current-registry, worked-example and readiness sections on pages 10, 19 and 34 establish the 156-skill count. The introduction retains the earlier 100-skill count. The results describe repository-local conformance checks.",
+    "reviewed": "Reviewed the title page, current registry, worked examples, readiness scorecard, version declaration and cited passages."
   },
-  "primary_pdf": "Friedman_2026_Cogsecskills_1a99a2e4.pdf",
+  "primary_pdf": "CogSecSkills-v1.10.0.pdf",
   "primary_pdf_observation": {
-    "file": "Friedman_2026_Cogsecskills_1a99a2e4.pdf",
-    "pages": 72,
-    "sha256": "1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
-    "printed_version": "1.0.0",
-    "printed_date": "2026-06-22",
-    "source": "https://github.com/docxology/CogSecSkills/releases/tag/v1.0.0",
-    "scope": "The selected manuscript is the June release. The October registry record describes the software ZIP."
+    "file": "CogSecSkills-v1.10.0.pdf",
+    "pages": 97,
+    "sha256": "dd5f1c86dc48bd67b850b480a9ee8a61e886a1cbc31ebe03844ac4a4dddcee26",
+    "printed_version": "1.10.0",
+    "printed_date": "2026-12-26",
+    "source": "https://github.com/docxology/CogSecSkills/releases/tag/v1.10.0",
+    "scope": "The versioned GitHub PDF is the selected manuscript. The exact Zenodo edition archives the software source ZIP."
   },
-  "pages": 72,
-  "edition_version": "1.0.0"
+  "pages": 97,
+  "edition_version": "1.10.0"
 }

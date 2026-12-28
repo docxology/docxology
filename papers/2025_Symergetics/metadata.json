@@ -29,7 +29,15 @@
       "download_url": "https://zenodo.org/api/records/17114390/files/Symergetics_v1_DAF_9-13-2025.pdf/content"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    {
+      "type": "release",
+      "label": "GitHub manuscript 1.4.0",
+      "url": "https://github.com/docxology/symergetics/releases/download/1.4.0/symergetics-1.4.0-manuscript.pdf",
+      "bytes": 5860937,
+      "sha256": "d2c80ea524a2c6d46b8e43d45a1b277b95ba9191f53935d8735f0664d3fe368d"
+    }
+  ],
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-06-30T23:25:58Z",

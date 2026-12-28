@@ -4170,3 +4170,25 @@ KW  - Computational
 KW  - Paper
 N1  - Catalog row 309; docs: papers/2026_GnnViz/
 ER  -
+
+TY  - JOUR
+AU  - Friedman, Daniel Ari
+PY  - 2026
+TI  - GEO-INFER: Geospatial Inference Framework
+T2  - GitHub Releases
+UR  - https://github.com/ActiveInferenceInstitute/GEO_INFER/releases/tag/v0.4.0
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 310; docs: papers/2026_GEOINFER/
+ER  -
+
+TY  - JOUR
+AU  - Crescent City Intelligence Project
+PY  - 2026
+TI  - Evidence-Bounded Civic Intelligence: The Quadruplicate Platform
+T2  - GitHub Releases
+UR  - https://github.com/docxology/crescent-city-intel/releases/tag/v3.2.0
+KW  - Computational
+KW  - Paper
+N1  - Catalog row 311; docs: papers/2026_QuadruplicatePlatform/
+ER  -

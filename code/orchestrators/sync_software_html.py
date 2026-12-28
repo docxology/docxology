@@ -242,14 +242,14 @@ def render_repo_card(row: SoftwareRow, *, show_updated: bool, work_url: str = ""
     description = description_html(row.description_raw, work_url=work_url)
     project = software_project_path(row.url)
     source = f'<a href="{html.escape(row.url, quote=True)}" aria-label="{html.escape(row.name, quote=True)} on GitHub">GitHub</a>' if project else ""
-    return f"""            <div class=\"repo-card\"{card_id}>
-                <div class=\"repo-header\">
-                    <a href=\"{html.escape(project or row.url, quote=True)}\" class=\"repo-title\">{html.escape(row.name)}</a>
-                    <span class=\"repo-stars\">⭐ {row.stars}</span>
-                </div>
-                <p class=\"repo-desc\">{description}</p>
-                <div class=\"repo-meta\"><span class=\"repo-lang\"><span class=\"lang-dot lang-{lang_class}\"></span>{html.escape(lang)}</span>{updated}{source}</div>
-            </div>"""
+    return f"""    <div class=\"repo-card\"{card_id}>
+        <div class=\"repo-header\">
+            <a href=\"{html.escape(project or row.url, quote=True)}\" class=\"repo-title\">{html.escape(row.name)}</a>
+            <span class=\"repo-stars\">⭐ {row.stars}</span>
+        </div>
+        <p class=\"repo-desc\">{description}</p>
+        <div class=\"repo-meta\"><span class=\"repo-lang\"><span class=\"lang-dot lang-{lang_class}\"></span>{html.escape(lang)}</span>{updated}{source}</div>
+    </div>"""
 
 
 def render_grid(

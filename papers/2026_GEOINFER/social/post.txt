@@ -1,0 +1,7 @@
+GEO-INFER: Geospatial Inference Framework
+
+Describes a modular framework for composing spatial, Bayesian and active-inference methods. The manuscript connects software interfaces and geospatial workflows to executable checks reported for the release checkout.
+
+Paper: https://danielarifriedman.com/works/Friedman2026GEOINFERGeospatialInference310.html
+
+Code: https://github.com/ActiveInferenceInstitute/GEO_INFER

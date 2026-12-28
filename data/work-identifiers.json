@@ -1241,6 +1241,14 @@
     "309": {
       "citation_key": "Friedman2026OfflineVisualInspectionGNN309",
       "status": "active"
+    },
+    "310": {
+      "citation_key": "Friedman2026GEOINFERGeospatialInference310",
+      "status": "active"
+    },
+    "311": {
+      "citation_key": "Friedman2026EvidenceBoundedCivicIntelligence311",
+      "status": "active"
     }
   }
 }

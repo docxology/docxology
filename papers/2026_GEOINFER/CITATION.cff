@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "GEO-INFER: Geospatial Inference Framework"
+version: "0.4.0"
+date-released: 2026-10-26
+repository-code: "https://github.com/ActiveInferenceInstitute/GEO_INFER"
+authors:
+  - family-names: "Friedman"
+    given-names: "Daniel Ari"
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+identifiers:
+  - type: url
+    value: "https://github.com/ActiveInferenceInstitute/GEO_INFER/releases/tag/v0.4.0"
+    description: "GitHub release"

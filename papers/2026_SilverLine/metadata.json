@@ -34,7 +34,15 @@
       "download_url": "https://zenodo.org/api/records/22833486/files/silver_line_combined.pdf/content"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    {
+      "type": "release",
+      "label": "Companion manuscript in GitHub release v0.2.0",
+      "url": "https://github.com/docxology/silver_line/releases/download/v0.2.0/silver_line_combined.pdf",
+      "bytes": 103617,
+      "sha256": "b4590d1ed4d5990d34aa9fa2ea3ae1f4b9fa560514c4b344a26898ad58196afb"
+    }
+  ],
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-09-24T19:35:43Z",

@@ -1,0 +1,43 @@
+{
+  "title": "GEO-INFER: Geospatial Inference Framework",
+  "version": "0.4.0",
+  "venue": "GitHub Releases",
+  "publication_date": "2026-10-26",
+  "resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+  },
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute"
+    }
+  ],
+  "description": "Describes a modular framework for composing spatial, Bayesian and active-inference methods. The manuscript connects software interfaces and geospatial workflows to executable checks reported for the release checkout.",
+  "keywords": [
+    "geospatial inference",
+    "Active Inference",
+    "reproducible research"
+  ],
+  "files": [
+    {
+      "name": "GEO-INFER-manuscript-2026-10-26.pdf",
+      "size_bytes": 1014913,
+      "checksum": "sha256:3d719fbc193e6186358e47273b582c4f353993469bd90951cccb2a6143cd4840",
+      "download_url": "https://github.com/ActiveInferenceInstitute/GEO_INFER/releases/download/v0.4.0/GEO-INFER-manuscript-2026-10-26.pdf",
+      "edition_label": "Manuscript v0.4.0"
+    }
+  ],
+  "github_repo": "ActiveInferenceInstitute/GEO_INFER",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/GEO_INFER/releases/tag/v0.4.0",
+  "release_tag": "v0.4.0",
+  "primary_pdf": "GEO-INFER-manuscript-2026-10-26.pdf",
+  "pdf_sha256": "3d719fbc193e6186358e47273b582c4f353993469bd90951cccb2a6143cd4840",
+  "pages": 34,
+  "domain": "Computational",
+  "type": "Paper",
+  "related_software": [
+    "ActiveInferenceInstitute/GEO_INFER"
+  ]
+}

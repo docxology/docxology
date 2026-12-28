@@ -4,8 +4,8 @@
  "source_review_queue": "reports/paired_publications_review_queue_2026-06-04.md",
  "decision_summary": {
   "decision": "mixed",
-  "groups": 691,
-  "raw_candidates": 1536,
+  "groups": 803,
+  "raw_candidates": 1648,
   "note": "Manual review decisions accept represented GitHub release + Zenodo record relations; software-only records remain software/version metadata unless a bibliography folder is explicitly curated. R20-R24 record CEREBRUM, SIA, and On-Policy Distillation supersession/version-history decisions so newer versions do not create duplicate bibliography rows. R26-R27 record CogSecSkills and Codomyrmex version-history decisions under already-cited DOIs. R71 records the untagged Codomyrmex v1.3.0 release as already represented, and R72 records Active Fedference v1.0.4 as a version-specific artifact under its existing concept DOI without a duplicate bibliography row. R73 records the re-fingerprinted untagged Codomyrmex v1.3.0 release from the 2026-09-04 report as superseded under R71 precedent, and R74 records GNN v3.2.0 as a version-specific release of its represented work. R75-R76 record the rotating Codomyrmex draft URLs as superseded under R71/R73 precedent, and R77-R78 record the ActiveInferAnts and CEREBRUM releases as version-specific artifacts under the represented Cognitive Integrity Framework DOI after the principal classified cognitive_integrity as curated. R79 records the Cognitive Diagrams v2.5.0 release (2026-09-10 scan) as version-history-only under the already-cited concept DOI 10.5281/zenodo.19695259. R80 records the six GitHub release pairs (v0.3.0-v1) under the canonical curated EvoJump concept 10.5281/zenodo.22664675 as software-catalog (SOFTWARE.md already lists EvoJump; the citable paper remains bibliography row #12, concept 10.5281/zenodo.17229924), and R81 records the GitHub-Zenodo automated integration archive concept 10.5281/zenodo.22664645 (docxology/EvoJump-v0.5.2.zip, zip-only) as a superseded duplicate deposit. R82-R83 (2026-09-17 scan) record the fep_lean v1.2.0 and GeneralizedNotationNotation v3.4.0 releases as version-history-only under their already-cited citation DOIs (10.5281/zenodo.19699233 row #113 and 10.5281/zenodo.7803313 row #168), both pairs lacking github_release_mentions_doi cross-link evidence, so neither creates a duplicate bibliography row. The 2026-10-23 completion records 11 rejected cross-project archive matches, three acknowledged/superseded version-history relations, and three accepted current/existing work relations. Every outcome retains its individual actor, timestamp and rationale. The 2026-11-05 intake individually reviews 49 new candidates: six accepted source/current-work relations, 36 superseded version/context relations and seven rejected cross-work matches; new PDF editions use explicit verified Zenodo downloads. Five additional exact current work/release candidates were independently acknowledged as already represented without a new source update or apply operation. R90 records the Active Computeference (Software) record 10.5281/zenodo.25071354 as version-specific artifact metadata under the already-declared artifact DOI without a duplicate bibliography row."
  },
  "groups": [
@@ -59499,6 +59499,1358 @@
    ],
    "decided_by": "Codex public-source curation (owner-authorized)",
    "decided_at": "2026-12-23T23:06:26Z"
+  },
+  {
+   "id": "P20261228E-001-25614386",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.19699233",
+   "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The exact Zenodo paper edition explicitly links GitHub v2.2.0. The curated PDF matches Zenodo bytes. The GitHub attachment is a separate build of the same manuscript edition.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.2.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v2.2.0",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25614386",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-002-25614386",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.19699233",
+   "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "version-history-only",
+   "rationale": "The v1.6.0 release contains an earlier manuscript PDF. The current exact v2.2.0 paper edition remains selected under the concept DOI.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.6.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v1.6.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25614386",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z",
+   "supersession": {
+    "supersedes_group_id": "E20261106-004-23607007",
+    "authenticated": true,
+    "approved_by": "Codex public-source curation (owner-authorized)",
+    "approved_at": "2026-12-28T19:10:33Z",
+    "rationale": "The reviewed record edition is 25614386. The v1.6.0 release contains an earlier manuscript PDF. The current exact v2.2.0 paper edition remains selected under the concept DOI.",
+    "superseded_candidate": {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.6.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v1.6.0"
+    }
+   }
+  },
+  {
+   "id": "P20261228E-003-25614386",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.19699233",
+   "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "version-history-only",
+   "rationale": "The v1.5.0 release contains an earlier manuscript PDF. The current exact v2.2.0 paper edition remains selected under the concept DOI.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.5.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v1.5.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25614386",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z",
+   "supersession": {
+    "supersedes_group_id": "E20261106-003-23607007",
+    "authenticated": true,
+    "approved_by": "Codex public-source curation (owner-authorized)",
+    "approved_at": "2026-12-28T19:10:33Z",
+    "rationale": "The reviewed record edition is 25614386. The v1.5.0 release contains an earlier manuscript PDF. The current exact v2.2.0 paper edition remains selected under the concept DOI.",
+    "superseded_candidate": {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.5.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v1.5.0"
+    }
+   }
+  },
+  {
+   "id": "P20261228E-004-25614386",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.19699233",
+   "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "version-history-only",
+   "rationale": "The v1.1.0 release contains an earlier manuscript PDF. The current exact v2.2.0 paper edition remains selected under the concept DOI.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.1.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v1.1.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25614386",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z",
+   "supersession": {
+    "supersedes_group_id": "E20261106-002-23607007",
+    "authenticated": true,
+    "approved_by": "Codex public-source curation (owner-authorized)",
+    "approved_at": "2026-12-28T19:10:33Z",
+    "rationale": "The reviewed record edition is 25614386. The v1.1.0 release contains an earlier manuscript PDF. The current exact v2.2.0 paper edition remains selected under the concept DOI.",
+    "superseded_candidate": {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.1.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v1.1.0"
+    }
+   }
+  },
+  {
+   "id": "P20261228E-005-24910334",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.24910333",
+   "title": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+   "candidate_github_repo": "docxology/SEMWEFT",
+   "folder": "2026_SEMWEFT",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The v0.21.0 release describes a documentation re-render and explicitly retains exact v0.20.0 archive 24910334. The selected paper edition and separate publisher link already represent this relationship.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.24910333",
+     "github_release_url": "https://github.com/docxology/SEMWEFT/releases/tag/v0.21.0",
+     "zenodo_record_url": "https://zenodo.org/records/24910333",
+     "github_repo": "docxology/SEMWEFT",
+     "title": "SEMWEFT: Semantic Embedding Maps With Explicit Fiber Terms",
+     "release_tag": "v0.21.0",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "24910334",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-006-25069693",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.25069692",
+   "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
+   "candidate_github_repo": "docxology/iron_line",
+   "folder": "2026_IronLine",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The v0.2.2 release notes retain the v0.2.1 paper at exact record 25069693 and describe a notes-only patch. The selected PDF matches that archived edition.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25069692",
+     "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.2",
+     "zenodo_record_url": "https://zenodo.org/records/25069692",
+     "github_repo": "docxology/iron_line",
+     "title": "The Iron Line: Comparing Recorded Recovery Exercises with Declared Targets",
+     "release_tag": "v0.2.2",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25069693",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-007-25069476",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.22833487",
+   "title": "Violet Line: Reviewing Records of Affected-Party Consent",
+   "candidate_github_repo": "docxology/violet_line",
+   "folder": "2026_VioletLine",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The selected v0.5.0 manuscript matches the exact Zenodo PDF checksum and the public GitHub release SHA-256.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.22833487",
+     "github_release_url": "https://github.com/docxology/violet_line/releases/tag/v0.5.0",
+     "zenodo_record_url": "https://zenodo.org/records/22833487",
+     "github_repo": "docxology/violet_line",
+     "title": "Violet Line: Reviewing Records of Affected-Party Consent",
+     "release_tag": "v0.5.0",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25069476",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-008-25615070",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.25615069",
+   "title": "MIRAGE: Map Inference and Recovery in Aliased Graph Environments",
+   "candidate_github_repo": "docxology/MIRAGE",
+   "folder": "2026_MIRAGE",
+   "representation": "already-represented-no-source-change",
+   "rationale": "GitHub v1.0.0 names exact record 25615070 among its two distinct manuscript deposits. The separately named selected PDF matches both the Zenodo checksum and GitHub SHA-256.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25615069",
+     "github_release_url": "https://github.com/docxology/MIRAGE/releases/tag/v1.0.0",
+     "zenodo_record_url": "https://zenodo.org/records/25615069",
+     "github_repo": "docxology/MIRAGE",
+     "title": "MIRAGE: Map Inference and Recovery in Aliased Graph Environments",
+     "release_tag": "v1.0.0",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25615070",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-009-25615073",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.25615072",
+   "title": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+   "candidate_github_repo": "docxology/MIRAGE",
+   "folder": "2026_REMAPSPLICE",
+   "representation": "already-represented-no-source-change",
+   "rationale": "GitHub v1.0.0 names exact record 25615073 among its two distinct manuscript deposits. The separately named selected PDF matches both the Zenodo checksum and GitHub SHA-256.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25615072",
+     "github_release_url": "https://github.com/docxology/MIRAGE/releases/tag/v1.0.0",
+     "zenodo_record_url": "https://zenodo.org/records/25615072",
+     "github_repo": "docxology/MIRAGE",
+     "title": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+     "release_tag": "v1.0.0",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25615073",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-010-25648136",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.25643073",
+   "title": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-a16z-2027",
+   "folder": "2026_GnnA16z2027",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The selected v6.0.0 PDF matches the checksum of exact record 25648136 and the GitHub v6.0.0 release SHA-256.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25643073",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027/releases/tag/v6.0.0",
+     "zenodo_record_url": "https://zenodo.org/records/25643073",
+     "github_repo": "ActiveInferenceInstitute/gnn-a16z-2027",
+     "title": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+     "release_tag": "v6.0.0",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25648136",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-011-25648136",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.25643073",
+   "title": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-a16z-2027",
+   "folder": "2026_GnnA16z2027",
+   "representation": "version-history-only",
+   "rationale": "The v5.0.0 release cites its own edition, exact record 25646329, and has a distinct manuscript PDF. Record 25648136 contains the selected v6.0.0 PDF.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25643073",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027/releases/tag/v5.0.0",
+     "zenodo_record_url": "https://zenodo.org/records/25643073",
+     "github_repo": "ActiveInferenceInstitute/gnn-a16z-2027",
+     "title": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+     "release_tag": "v5.0.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25648136",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-012-25648136",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.25643073",
+   "title": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-a16z-2027",
+   "folder": "2026_GnnA16z2027",
+   "representation": "version-history-only",
+   "rationale": "The v4.0.0 release cites its own edition, exact record 25645059, and has a distinct manuscript PDF. Record 25648136 contains the selected v6.0.0 PDF.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25643073",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027/releases/tag/v4.0.0",
+     "zenodo_record_url": "https://zenodo.org/records/25643073",
+     "github_repo": "ActiveInferenceInstitute/gnn-a16z-2027",
+     "title": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+     "release_tag": "v4.0.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25648136",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-013-25648136",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.25643073",
+   "title": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-a16z-2027",
+   "folder": "2026_GnnA16z2027",
+   "representation": "version-history-only",
+   "rationale": "The v3.2.0 release cites its own edition, exact record 25643074, and has a distinct manuscript PDF. Record 25648136 contains the selected v6.0.0 PDF.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25643073",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-a16z-2027/releases/tag/v3.2.0",
+     "zenodo_record_url": "https://zenodo.org/records/25643073",
+     "github_repo": "ActiveInferenceInstitute/gnn-a16z-2027",
+     "title": "gnn-a16z-2027: Forty-Six Big Ideas 2027 as Standalone and Interoperable Generalized Notation Notation Models",
+     "release_tag": "v3.2.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25648136",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-014-25669339",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.21513316",
+   "title": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security",
+   "candidate_github_repo": "docxology/CogSecSkills",
+   "folder": "2026_CogSecSkills",
+   "representation": "version-history-only",
+   "rationale": "The v1.8.0 tag has its own earlier source archive, exact record 23090954, and a different manuscript PDF. Record 25669339 archives v1.10.0.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.21513316",
+     "github_release_url": "https://github.com/docxology/CogSecSkills/releases/tag/v1.8.0",
+     "zenodo_record_url": "https://zenodo.org/records/21513316",
+     "github_repo": "docxology/CogSecSkills",
+     "title": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security",
+     "release_tag": "v1.8.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25669339",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z",
+   "supersession": {
+    "supersedes_group_id": "review-2026-10-16-5cdc9c8b18a3",
+    "authenticated": true,
+    "approved_by": "Codex public-source curation (owner-authorized)",
+    "approved_at": "2026-12-28T19:10:33Z",
+    "rationale": "The reviewed record edition is 25669339. The v1.8.0 tag has its own earlier source archive, exact record 23090954, and a different manuscript PDF. Record 25669339 archives v1.10.0.",
+    "superseded_candidate": {
+     "doi": "10.5281/zenodo.21513316",
+     "github_release_url": "https://github.com/docxology/CogSecSkills/releases/tag/v1.8.0",
+     "zenodo_record_url": "https://zenodo.org/records/21513316",
+     "github_repo": "docxology/CogSecSkills",
+     "title": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security",
+     "release_tag": "v1.8.0"
+    }
+   }
+  },
+  {
+   "id": "P20261228E-015-25703051",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.23196891",
+   "title": "fep_formal: Towards Lean 4 Formalization of the Free Energy Principle",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "version-history-only",
+   "rationale": "The v2.2.0 tag predates the v2.6.0 source ZIP in exact software record 25703051. It has a separate exact software record 25609060.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.23196891",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.2.0",
+     "zenodo_record_url": "https://zenodo.org/records/23196891",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "fep_formal: Towards Lean 4 Formalization of the Free Energy Principle",
+     "release_tag": "v2.2.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25703051",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-016-25703051",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.23196891",
+   "title": "fep_formal: Towards Lean 4 Formalization of the Free Energy Principle",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "version-history-only",
+   "rationale": "The v1.6.0 tag predates the v2.6.0 source ZIP in exact software record 25703051. It has a separate exact software record 23225872.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.23196891",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.6.0",
+     "zenodo_record_url": "https://zenodo.org/records/23196891",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "fep_formal: Towards Lean 4 Formalization of the Free Energy Principle",
+     "release_tag": "v1.6.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25703051",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-017-24124417",
+   "decision": "reject",
+   "doi": "10.5281/zenodo.24069423",
+   "title": "Golden Line: Toward What Matters",
+   "candidate_github_repo": "docxology/violet_line",
+   "folder": "2026_GoldenLine",
+   "representation": "cross-project-reference-only",
+   "rationale": "Exact record 24124417 archives the distinct Golden Line project as source only. The v0.5.0 notes cite related work. This is a cross-project reference.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.24069423",
+     "github_release_url": "https://github.com/docxology/violet_line/releases/tag/v0.5.0",
+     "zenodo_record_url": "https://zenodo.org/records/24069423",
+     "github_repo": "docxology/violet_line",
+     "title": "Golden Line: Toward What Matters",
+     "release_tag": "v0.5.0",
+     "review_decision": "reject",
+     "zenodo_version_record_id": "24124417",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-018-24124419",
+   "decision": "reject",
+   "doi": "10.5281/zenodo.24069456",
+   "title": "Green Line: a capacity-under-development instrument",
+   "candidate_github_repo": "docxology/violet_line",
+   "folder": "2026_GreenLine",
+   "representation": "cross-project-reference-only",
+   "rationale": "Exact record 24124419 archives the distinct Green Line project as source only. The v0.5.0 notes cite related work. This is a cross-project reference.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.24069456",
+     "github_release_url": "https://github.com/docxology/violet_line/releases/tag/v0.5.0",
+     "zenodo_record_url": "https://zenodo.org/records/24069456",
+     "github_repo": "docxology/violet_line",
+     "title": "Green Line: a capacity-under-development instrument",
+     "release_tag": "v0.5.0",
+     "review_decision": "reject",
+     "zenodo_version_record_id": "24124419",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-019-25614386",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.19699233",
+   "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The tagged v2.6.0 CITATION.cff identifies its own software release and cites paper v2.2.0 through exact record 25614386. Retain the paper edition separately.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.6.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v2.6.0",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25614386",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-020-25614386",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.19699233",
+   "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The tagged v2.5.0 CITATION.cff identifies its own software release and cites paper v2.2.0 through exact record 25614386. Retain the paper edition separately.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.5.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v2.5.0",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25614386",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-021-25614386",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.19699233",
+   "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The tagged v2.4.0 CITATION.cff identifies its own software release and cites paper v2.2.0 through exact record 25614386. Retain the paper edition separately.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.4.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v2.4.0",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25614386",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-022-25614386",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.19699233",
+   "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The tagged v2.3.0 CITATION.cff identifies its own software release and cites paper v2.2.0 through exact record 25614386. Retain the paper edition separately.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.3.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v2.3.0",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25614386",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-023-25614386",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.19699233",
+   "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "version-history-only",
+   "rationale": "The v2.1.0 release contains an earlier manuscript PDF. The current exact v2.2.0 paper edition remains selected under the concept DOI.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.1.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v2.1.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25614386",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z",
+   "supersession": {
+    "supersedes_group_id": "review-2026-11-04-existing-edb758428ade38a7",
+    "authenticated": true,
+    "approved_by": "Codex public-source curation (owner-authorized)",
+    "approved_at": "2026-12-28T19:10:33Z",
+    "rationale": "The reviewed record edition is 25614386. The v2.1.0 release contains an earlier manuscript PDF. The current exact v2.2.0 paper edition remains selected under the concept DOI.",
+    "superseded_candidate": {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.1.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v2.1.0"
+    }
+   }
+  },
+  {
+   "id": "P20261228E-024-25614386",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.19699233",
+   "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "version-history-only",
+   "rationale": "The v1.2.0 release contains an earlier manuscript PDF. The current exact v2.2.0 paper edition remains selected under the concept DOI.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.2.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v1.2.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25614386",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z",
+   "supersession": {
+    "supersedes_group_id": "E20261106-038-23607007",
+    "authenticated": true,
+    "approved_by": "Codex public-source curation (owner-authorized)",
+    "approved_at": "2026-12-28T19:10:33Z",
+    "rationale": "The reviewed record edition is 25614386. The v1.2.0 release contains an earlier manuscript PDF. The current exact v2.2.0 paper edition remains selected under the concept DOI.",
+    "superseded_candidate": {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.2.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v1.2.0"
+    }
+   }
+  },
+  {
+   "id": "P20261228E-025-25614386",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.19699233",
+   "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "version-history-only",
+   "rationale": "The v1.0.0 release contains an earlier manuscript PDF. The current exact v2.2.0 paper edition remains selected under the concept DOI.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.0.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v1.0.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25614386",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z",
+   "supersession": {
+    "supersedes_group_id": "E20261106-037-23607007",
+    "authenticated": true,
+    "approved_by": "Codex public-source curation (owner-authorized)",
+    "approved_at": "2026-12-28T19:10:33Z",
+    "rationale": "The reviewed record edition is 25614386. The v1.0.0 release contains an earlier manuscript PDF. The current exact v2.2.0 paper edition remains selected under the concept DOI.",
+    "superseded_candidate": {
+     "doi": "10.5281/zenodo.19699233",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.0.0",
+     "zenodo_record_url": "https://zenodo.org/records/19699233",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "Towards Lean 4 Formalization of the Free Energy Principle: AI-Driven Theorem Sketching and Verification for Active Inference and Bayesian Mechanics",
+     "release_tag": "v1.0.0"
+    }
+   }
+  },
+  {
+   "id": "P20261228E-026-25071244",
+   "decision": "reject",
+   "doi": "10.5281/zenodo.24069474",
+   "title": "The Line Set: The Collected Volume",
+   "candidate_github_repo": "docxology/iron_line",
+   "folder": "2026_LineSet",
+   "representation": "cross-project-reference-only",
+   "rationale": "Exact record 25071244 archives the distinct Line Set project as source only. The v0.2.2 notes cite related work. This is a cross-project reference.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.24069474",
+     "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.2",
+     "zenodo_record_url": "https://zenodo.org/records/24069474",
+     "github_repo": "docxology/iron_line",
+     "title": "The Line Set: The Collected Volume",
+     "release_tag": "v0.2.2",
+     "review_decision": "reject",
+     "zenodo_version_record_id": "25071244",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-027-25084249",
+   "decision": "reject",
+   "doi": "10.5281/zenodo.24069487",
+   "title": "The Witness Register: Co-Registration Without Aggregation",
+   "candidate_github_repo": "docxology/iron_line",
+   "folder": "2026_WitnessRegister",
+   "representation": "cross-project-reference-only",
+   "rationale": "Exact record 25084249 archives the distinct Witness Register project as source only. The v0.2.2 notes cite related work. This is a cross-project reference.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.24069487",
+     "github_release_url": "https://github.com/docxology/iron_line/releases/tag/v0.2.2",
+     "zenodo_record_url": "https://zenodo.org/records/24069487",
+     "github_repo": "docxology/iron_line",
+     "title": "The Witness Register: Co-Registration Without Aggregation",
+     "release_tag": "v0.2.2",
+     "review_decision": "reject",
+     "zenodo_version_record_id": "25084249",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-028-25662293",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.25644608",
+   "title": "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-categorical",
+   "folder": "2026_GnnCategorical",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The selected December 26 PDF matches exact paper record 25662293, which identifies software record 25308160 as its supplement. The software record explicitly links the v2026.12.16 tag.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644608",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.16",
+     "zenodo_record_url": "https://zenodo.org/records/25644608",
+     "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+     "title": "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge",
+     "release_tag": "v2026.12.16",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25662293",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-029-25662293",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.25644608",
+   "title": "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-categorical",
+   "folder": "2026_GnnCategorical",
+   "representation": "version-history-only",
+   "rationale": "The December 12 tag contains an earlier PDF. Its bytes differ from the selected December 26 preprint in exact record 25662293.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644608",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-categorical/releases/tag/v2026.12.12",
+     "zenodo_record_url": "https://zenodo.org/records/25644608",
+     "github_repo": "ActiveInferenceInstitute/gnn-categorical",
+     "title": "Generative Models as Models of Coherent Theories: Generalized Notation Notation, functorial schemas, and the FEP_Formal bridge",
+     "release_tag": "v2026.12.12",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25662293",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-030-25662377",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.25644621",
+   "title": "Testing structural fidelity and information loss in Generalized Notation Notation connectors",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-connector",
+   "folder": "2026_GnnConnector",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The selected December 26 PDF matches exact paper record 25662377, which identifies software record 25308176 as its supplement. The software record explicitly links the v2026.12.16 tag.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644621",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-connector/releases/tag/v2026.12.16",
+     "zenodo_record_url": "https://zenodo.org/records/25644621",
+     "github_repo": "ActiveInferenceInstitute/gnn-connector",
+     "title": "Testing structural fidelity and information loss in Generalized Notation Notation connectors",
+     "release_tag": "v2026.12.16",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25662377",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-031-25662377",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.25644621",
+   "title": "Testing structural fidelity and information loss in Generalized Notation Notation connectors",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-connector",
+   "folder": "2026_GnnConnector",
+   "representation": "version-history-only",
+   "rationale": "The December 12 tag contains an earlier PDF. Its bytes differ from the selected December 26 preprint in exact record 25662377.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644621",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-connector/releases/tag/v2026.12.12",
+     "zenodo_record_url": "https://zenodo.org/records/25644621",
+     "github_repo": "ActiveInferenceInstitute/gnn-connector",
+     "title": "Testing structural fidelity and information loss in Generalized Notation Notation connectors",
+     "release_tag": "v2026.12.12",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25662377",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-032-25662378",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.25644635",
+   "title": "Verifying native categorical inference across Generalized Notation Notation model boundaries",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-execute",
+   "folder": "2026_GnnExecute",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The selected December 26 PDF matches exact paper record 25662378, which identifies software record 25308240 as its supplement. The software record explicitly links the v2026.12.16 tag.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644635",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-execute/releases/tag/v2026.12.16",
+     "zenodo_record_url": "https://zenodo.org/records/25644635",
+     "github_repo": "ActiveInferenceInstitute/gnn-execute",
+     "title": "Verifying native categorical inference across Generalized Notation Notation model boundaries",
+     "release_tag": "v2026.12.16",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25662378",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-033-25662378",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.25644635",
+   "title": "Verifying native categorical inference across Generalized Notation Notation model boundaries",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-execute",
+   "folder": "2026_GnnExecute",
+   "representation": "version-history-only",
+   "rationale": "The December 12 tag contains an earlier PDF. Its bytes differ from the selected December 26 preprint in exact record 25662378.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644635",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-execute/releases/tag/v2026.12.12",
+     "zenodo_record_url": "https://zenodo.org/records/25644635",
+     "github_repo": "ActiveInferenceInstitute/gnn-execute",
+     "title": "Verifying native categorical inference across Generalized Notation Notation model boundaries",
+     "release_tag": "v2026.12.12",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25662378",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-034-25662379",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.25644651",
+   "title": "A source-bound reference corpus for Generalized Notation Notation models",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-models",
+   "folder": "2026_GnnModels",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The selected December 26 PDF matches exact paper record 25662379, which identifies software record 25308245 as its supplement. The software record explicitly links the v2026.12.16 tag.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644651",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-models/releases/tag/v2026.12.16",
+     "zenodo_record_url": "https://zenodo.org/records/25644651",
+     "github_repo": "ActiveInferenceInstitute/gnn-models",
+     "title": "A source-bound reference corpus for Generalized Notation Notation models",
+     "release_tag": "v2026.12.16",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25662379",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-035-25662379",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.25644651",
+   "title": "A source-bound reference corpus for Generalized Notation Notation models",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-models",
+   "folder": "2026_GnnModels",
+   "representation": "version-history-only",
+   "rationale": "The December 12 tag contains an earlier PDF. Its bytes differ from the selected December 26 preprint in exact record 25662379.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644651",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-models/releases/tag/v2026.12.12",
+     "zenodo_record_url": "https://zenodo.org/records/25644651",
+     "github_repo": "ActiveInferenceInstitute/gnn-models",
+     "title": "A source-bound reference corpus for Generalized Notation Notation models",
+     "release_tag": "v2026.12.12",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25662379",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-036-25662397",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.25644665",
+   "title": "Durable orchestration of routed Generalized Notation Notation agents",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-orchestrate",
+   "folder": "2026_GnnOrchestrate",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The selected December 26 PDF matches exact paper record 25662397, which identifies software record 25308249 as its supplement. The software record explicitly links the v2026.12.16 tag.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644665",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-orchestrate/releases/tag/v2026.12.16",
+     "zenodo_record_url": "https://zenodo.org/records/25644665",
+     "github_repo": "ActiveInferenceInstitute/gnn-orchestrate",
+     "title": "Durable orchestration of routed Generalized Notation Notation agents",
+     "release_tag": "v2026.12.16",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25662397",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-037-25662397",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.25644665",
+   "title": "Durable orchestration of routed Generalized Notation Notation agents",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-orchestrate",
+   "folder": "2026_GnnOrchestrate",
+   "representation": "version-history-only",
+   "rationale": "The December 12 tag contains an earlier PDF. Its bytes differ from the selected December 26 preprint in exact record 25662397.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644665",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-orchestrate/releases/tag/v2026.12.12",
+     "zenodo_record_url": "https://zenodo.org/records/25644665",
+     "github_repo": "ActiveInferenceInstitute/gnn-orchestrate",
+     "title": "Durable orchestration of routed Generalized Notation Notation agents",
+     "release_tag": "v2026.12.12",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25662397",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-038-25662398",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.25644676",
+   "title": "Routing evidence between Generalized Notation Notation model instances",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-router",
+   "folder": "2026_GnnRouter",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The selected December 26 PDF matches exact paper record 25662398, which identifies software record 25308264 as its supplement. The software record explicitly links the v2026.12.16 tag.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644676",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-router/releases/tag/v2026.12.16",
+     "zenodo_record_url": "https://zenodo.org/records/25644676",
+     "github_repo": "ActiveInferenceInstitute/gnn-router",
+     "title": "Routing evidence between Generalized Notation Notation model instances",
+     "release_tag": "v2026.12.16",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25662398",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-039-25662398",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.25644676",
+   "title": "Routing evidence between Generalized Notation Notation model instances",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-router",
+   "folder": "2026_GnnRouter",
+   "representation": "version-history-only",
+   "rationale": "The December 12 tag contains an earlier PDF. Its bytes differ from the selected December 26 preprint in exact record 25662398.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644676",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-router/releases/tag/v2026.12.12",
+     "zenodo_record_url": "https://zenodo.org/records/25644676",
+     "github_repo": "ActiveInferenceInstitute/gnn-router",
+     "title": "Routing evidence between Generalized Notation Notation model instances",
+     "release_tag": "v2026.12.12",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25662398",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-040-25662399",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.25644692",
+   "title": "Offline visual inspection of GNN routes, deliveries and belief trajectories",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-viz",
+   "folder": "2026_GnnViz",
+   "representation": "already-represented-no-source-change",
+   "rationale": "The selected December 26 PDF matches exact paper record 25662399, which identifies software record 25308268 as its supplement. The software record explicitly links the v2026.12.16 tag.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644692",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-viz/releases/tag/v2026.12.16",
+     "zenodo_record_url": "https://zenodo.org/records/25644692",
+     "github_repo": "ActiveInferenceInstitute/gnn-viz",
+     "title": "Offline visual inspection of GNN routes, deliveries and belief trajectories",
+     "release_tag": "v2026.12.16",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25662399",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-041-25662399",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.25644692",
+   "title": "Offline visual inspection of GNN routes, deliveries and belief trajectories",
+   "candidate_github_repo": "ActiveInferenceInstitute/gnn-viz",
+   "folder": "2026_GnnViz",
+   "representation": "version-history-only",
+   "rationale": "The December 12 tag contains an earlier PDF. Its bytes differ from the selected December 26 preprint in exact record 25662399.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.25644692",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-viz/releases/tag/v2026.12.12",
+     "zenodo_record_url": "https://zenodo.org/records/25644692",
+     "github_repo": "ActiveInferenceInstitute/gnn-viz",
+     "title": "Offline visual inspection of GNN routes, deliveries and belief trajectories",
+     "release_tag": "v2026.12.12",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25662399",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-042-25669339",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.21513316",
+   "title": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security",
+   "candidate_github_repo": "docxology/CogSecSkills",
+   "folder": "2026_CogSecSkills",
+   "representation": "already-represented-no-source-change",
+   "rationale": "Exact record 25669339 archives the v1.10.0 source ZIP and links its tag. The separately attached v1.10.0 GitHub manuscript PDF matches the selected local PDF SHA-256.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.21513316",
+     "github_release_url": "https://github.com/docxology/CogSecSkills/releases/tag/v1.10.0",
+     "zenodo_record_url": "https://zenodo.org/records/21513316",
+     "github_repo": "docxology/CogSecSkills",
+     "title": "CogSecSkills: Multiharness Agentic Skills for Cognitive Security",
+     "release_tag": "v1.10.0",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25669339",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-043-25703051",
+   "decision": "accept",
+   "doi": "10.5281/zenodo.23196891",
+   "title": "fep_formal: Towards Lean 4 Formalization of the Free Energy Principle",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "software-catalog",
+   "rationale": "The source ZIP deposit explicitly links v2.6.0 and is already the exact software artifact in the catalog. Its manuscript citation points to separate paper edition 25614386.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.23196891",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v2.6.0",
+     "zenodo_record_url": "https://zenodo.org/records/23196891",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "fep_formal: Towards Lean 4 Formalization of the Free Energy Principle",
+     "release_tag": "v2.6.0",
+     "review_decision": "accept",
+     "zenodo_version_record_id": "25703051",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z"
+  },
+  {
+   "id": "P20261228E-044-25703051",
+   "decision": "superseded",
+   "doi": "10.5281/zenodo.23196891",
+   "title": "fep_formal: Towards Lean 4 Formalization of the Free Energy Principle",
+   "candidate_github_repo": "ActiveInferenceInstitute/fep_formal",
+   "folder": "2026_FEPLean",
+   "representation": "version-history-only",
+   "rationale": "The v1.0.0 tag predates the v2.6.0 source ZIP in exact software record 25703051.",
+   "review_scope": "exact-public-release-and-record-edition",
+   "raw_candidate_count": 1,
+   "raw_candidates": [
+    {
+     "doi": "10.5281/zenodo.23196891",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.0.0",
+     "zenodo_record_url": "https://zenodo.org/records/23196891",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "fep_formal: Towards Lean 4 Formalization of the Free Energy Principle",
+     "release_tag": "v1.0.0",
+     "review_decision": "superseded",
+     "zenodo_version_record_id": "25703051",
+     "source_report": "reports/publication_intake_2026-12-28_pairing_review.json",
+     "source_report_sha256": "56c9c06a9f6a35e00680ff6c81aee02b9577269a555c5fc9c7e9a876b89e8227"
+    }
+   ],
+   "decided_by": "Codex public-source curation (owner-authorized)",
+   "decided_at": "2026-12-28T19:10:33Z",
+   "supersession": {
+    "supersedes_group_id": "E20261106-039-23631895",
+    "authenticated": true,
+    "approved_by": "Codex public-source curation (owner-authorized)",
+    "approved_at": "2026-12-28T19:10:33Z",
+    "rationale": "The reviewed record edition is 25703051. The v1.0.0 tag predates the v2.6.0 source ZIP in exact software record 25703051.",
+    "superseded_candidate": {
+     "doi": "10.5281/zenodo.23196891",
+     "github_release_url": "https://github.com/ActiveInferenceInstitute/fep_formal/releases/tag/v1.0.0",
+     "zenodo_record_url": "https://zenodo.org/records/23196891",
+     "github_repo": "ActiveInferenceInstitute/fep_formal",
+     "title": "fep_formal: Towards Lean 4 Formalization of the Free Energy Principle",
+     "release_tag": "v1.0.0"
+    }
+   }
   }
  ],
  "updated_at": "2026-12-23T23:06:26Z",

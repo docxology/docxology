@@ -304,6 +304,32 @@
           "preceding_edition_url": "https://zenodo.org/records/22985529"
         }
       ]
+    },
+    "Friedman2026CogSecSkillsMultiharnessAgenticSkills174": {
+      "identity": "10.5281/zenodo.21513316",
+      "initial": {
+        "date": "2026-06-22",
+        "source_url": "https://github.com/docxology/CogSecSkills/releases/tag/v1.0.0"
+      },
+      "updates": [
+        {
+          "date": "2026-12-26",
+          "source_url": "https://github.com/docxology/CogSecSkills/releases/tag/v1.10.0"
+        }
+      ]
+    },
+    "Friedman2026GEOINFERGeospatialInference310": {
+      "identity": "https://github.com/ActiveInferenceInstitute/GEO_INFER/releases/tag/v0.4.0",
+      "initial": {
+        "date": "2026-09-17",
+        "source_url": "https://github.com/ActiveInferenceInstitute/GEO_INFER/releases/tag/v0.3.0"
+      },
+      "updates": [
+        {
+          "date": "2026-10-26",
+          "source_url": "https://github.com/ActiveInferenceInstitute/GEO_INFER/releases/tag/v0.4.0"
+        }
+      ]
     }
   }
 }

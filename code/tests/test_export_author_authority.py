@@ -11,8 +11,10 @@ _DOCXOLOGY_SRC = Path(__file__).resolve().parents[1] / "src"
 if str(_DOCXOLOGY_SRC) not in sys.path:
     sys.path.append(str(_DOCXOLOGY_SRC))
 
+from docxology_tools import author_entities  # noqa: E402
 from docxology_tools.biblio_table import BiblioRow  # noqa: E402
 from export_bibliography import (  # noqa: E402
+    _bibliography_roles,
     author_names,
     bibtex_entry,
     csl_item,
@@ -66,6 +68,41 @@ def test_confirmed_people_and_collective_authors_keep_their_source_order():
         for line in ris_record(work).splitlines()
         if line.startswith("AU  - ")
     ] == authors
+
+
+@pytest.mark.parametrize(
+    "override",
+    [
+        {},
+        {"status": "no_doi"},
+        {"doi": "10.1234/example"},
+        {"num": 2},
+        {"title": "Different work"},
+        {"authors": [{"literal": "Different project"}]},
+    ],
+)
+def test_bibtex_protects_exact_document_verified_collective_name(monkeypatch, override):
+    name = "Example Research Project"
+    work = _work(name)
+    record = {
+        "status": "document_verified",
+        "doi": None,
+        "num": work.num,
+        "title": work.title,
+        "authors": [{"literal": name}],
+        **override,
+    }
+    monkeypatch.setattr(
+        author_entities, "load_author_records", lambda _root: {work.citation_key: record}
+    )
+    roles, structured = _bibliography_roles([work])
+    result = bibtex_entry(
+        work,
+        contributor_role=roles[work.citation_key],
+        structured_authors=structured[work.citation_key],
+    )
+    author = f"{{{name}}}" if not override else name
+    assert f"  author = {{{author}}}," in result
 
 
 def test_export_author_list_does_not_mutate_the_source_work():

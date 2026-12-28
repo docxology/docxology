@@ -140,18 +140,15 @@
     {
       "id": "public-source-observation:GitHub user docxology",
       "label": "GitHub user docxology",
-      "previous_sha256": "dd14cc1a35740c5212c052fbf95e4bedbf7b741fb3e2589f246c9957804b7907",
-      "current_sha256": "2108896d05dbc9c445ce3f732912826ae869f5f79afc333c270658adc6093018",
+      "previous_sha256": "2108896d05dbc9c445ce3f732912826ae869f5f79afc333c270658adc6093018",
+      "current_sha256": "5be55699bd5d173581286c848e115e417f1ca4cdc30568f0578d8c072ff38f59",
       "decision": "acknowledged",
-      "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
-      "decided_at": "2026-12-26T05:00:00+00:00",
-      "rationale": "The public repository count rose from 207 to 212 with the reviewed gnn wave publication repository and newly public docxology repositories. Public account identity and user type are unchanged; the claim text is refreshed to 212.",
+      "decided_by": "Docxology catalog maintenance",
+      "decided_at": "2026-12-28T19:26:43+00:00",
+      "rationale": "The live public profile and GitHub inventory agree on 220 docxology repositories. The inventory includes the newly public Quantum Cybernesis audit and the new IslamHouse-API fork. The substantive Python audit is curated at its exact v0.11.0 source commit. The upstream fork follows the standing inventory policy.",
       "curated_targets": [
         "data/github-repositories.json",
-        "data/repository-exclusions.json",
-        "data/repository-classification.json",
-        "pages/SOFTWARE.md",
-        "reports/public_source_review_2026-12-23.md"
+        "pages/SOFTWARE.md"
       ]
     },
     {
@@ -188,33 +185,31 @@
     {
       "id": "public-source-observation:Zenodo ORCID-linked records",
       "label": "Zenodo ORCID-linked records",
-      "previous_sha256": "ecad3d1a70d02e1b3356b66a06994e38f913546d13d36b8176440fcaa227522c",
-      "current_sha256": "452c09a75ee0d537522c8433dfa0c43890b8f3c008a79b52b7b80b385b54ffc8",
+      "previous_sha256": "452c09a75ee0d537522c8433dfa0c43890b8f3c008a79b52b7b80b385b54ffc8",
+      "current_sha256": "53a5fecf5b299e8948534475a8fc7c4951a5f2600b1253f99f3a2dc6c067691e",
       "decision": "acknowledged",
-      "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
-      "decided_at": "2026-12-26T05:00:00+00:00",
-      "rationale": "The Zenodo ORCID-linked search total rose to 280 and its first record is the new gnn-a16z-2027 release (version DOI 10.5281/zenodo.25646329). All eight works from the 2026-12-25 GNN wave are represented in the bibliography or software catalog; this acknowledgement establishes no biographical claim.",
+      "decided_by": "Docxology catalog maintenance",
+      "decided_at": "2026-12-28T04:05:06+00:00",
+      "rationale": "The ORCID search still returns 280 records and now starts with the FEP_Formal v2.6.0 software source archive. The software catalog links that archive and the paper keeps its selected v2.2.0 edition.",
       "curated_targets": [
-        "pages/BIBLIOGRAPHY.md",
         "pages/SOFTWARE.md",
-        "data/paired-publication-decisions.json",
-        "reports/paired_publications_2026-12-23.json"
+        "pages/BIBLIOGRAPHY.md",
+        "reports/zenodo_uncataloged_2026-12-28.json"
       ]
     },
     {
       "id": "public-source-observation:Zenodo exact-name creator records",
       "label": "Zenodo exact-name creator records",
-      "previous_sha256": "62e3c634416226b05a8e59ec80ca946ef6c5525609475da7a66d8337083c3d22",
-      "current_sha256": "29e420f252035def419789fc9567bb00e5eb516d738f0322fc89110079b711a7",
+      "previous_sha256": "29e420f252035def419789fc9567bb00e5eb516d738f0322fc89110079b711a7",
+      "current_sha256": "a29ceecd2c41c5a18a3d2dc8f573d7f30e7031653e2ba156277bb29841559a71",
       "decision": "acknowledged",
-      "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
-      "decided_at": "2026-12-26T05:00:00+00:00",
-      "rationale": "The exact-name creator search total rose to 190 and its first record is the new gnn-a16z-2027 release. All eight works from the 2026-12-25 GNN wave are represented by reviewed intake or paired-publication records; search totals do not count distinct works.",
+      "decided_by": "Docxology catalog maintenance",
+      "decided_at": "2026-12-28T04:05:06+00:00",
+      "rationale": "The exact creator-name search still returns 190 records and now starts with the FEP_Formal v2.6.0 software source archive. The current citation and software version are represented by their separate catalog records.",
       "curated_targets": [
-        "pages/BIBLIOGRAPHY.md",
         "pages/SOFTWARE.md",
-        "data/paired-publication-decisions.json",
-        "reports/publication_intake_2026-12-23.json"
+        "pages/BIBLIOGRAPHY.md",
+        "reports/zenodo_uncataloged_2026-12-28.json"
       ]
     }
   ],
@@ -673,6 +668,62 @@
             "pages/SOFTWARE.md",
             "data/paired-publication-decisions.json",
             "reports/publication_intake_2026-12-20_template_v5_3_0.json"
+          ]
+        }
+      ]
+    },
+    {
+      "reviewed_at": "2026-12-28T04:05:06+00:00",
+      "prior_ledger_url": "https://github.com/docxology/docxology/blob/e3112829312b51bcfe8cd2f457f1b827b0850318/data/public-source-observation-decisions.json",
+      "prior_ledger_sha256": "e5da0142fd01bb8d8eab84b4989ed24431cbe2dd5ac38d30e6a0d6256f2d7382",
+      "superseded_active_decisions": [
+        {
+          "id": "public-source-observation:GitHub user docxology",
+          "label": "GitHub user docxology",
+          "previous_sha256": "dd14cc1a35740c5212c052fbf95e4bedbf7b741fb3e2589f246c9957804b7907",
+          "current_sha256": "2108896d05dbc9c445ce3f732912826ae869f5f79afc333c270658adc6093018",
+          "decision": "acknowledged",
+          "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
+          "decided_at": "2026-12-26T05:00:00+00:00",
+          "rationale": "The public repository count rose from 207 to 212 with the reviewed gnn wave publication repository and newly public docxology repositories. Public account identity and user type are unchanged; the claim text is refreshed to 212.",
+          "curated_targets": [
+            "data/github-repositories.json",
+            "data/repository-exclusions.json",
+            "data/repository-classification.json",
+            "pages/SOFTWARE.md",
+            "reports/public_source_review_2026-12-23.md"
+          ]
+        },
+        {
+          "id": "public-source-observation:Zenodo ORCID-linked records",
+          "label": "Zenodo ORCID-linked records",
+          "previous_sha256": "ecad3d1a70d02e1b3356b66a06994e38f913546d13d36b8176440fcaa227522c",
+          "current_sha256": "452c09a75ee0d537522c8433dfa0c43890b8f3c008a79b52b7b80b385b54ffc8",
+          "decision": "acknowledged",
+          "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
+          "decided_at": "2026-12-26T05:00:00+00:00",
+          "rationale": "The Zenodo ORCID-linked search total rose to 280 and its first record is the new gnn-a16z-2027 release (version DOI 10.5281/zenodo.25646329). All eight works from the 2026-12-25 GNN wave are represented in the bibliography or software catalog; this acknowledgement establishes no biographical claim.",
+          "curated_targets": [
+            "pages/BIBLIOGRAPHY.md",
+            "pages/SOFTWARE.md",
+            "data/paired-publication-decisions.json",
+            "reports/paired_publications_2026-12-23.json"
+          ]
+        },
+        {
+          "id": "public-source-observation:Zenodo exact-name creator records",
+          "label": "Zenodo exact-name creator records",
+          "previous_sha256": "62e3c634416226b05a8e59ec80ca946ef6c5525609475da7a66d8337083c3d22",
+          "current_sha256": "29e420f252035def419789fc9567bb00e5eb516d738f0322fc89110079b711a7",
+          "decision": "acknowledged",
+          "decided_by": "Docxology Maintainer (owner-authorized evidence refresh)",
+          "decided_at": "2026-12-26T05:00:00+00:00",
+          "rationale": "The exact-name creator search total rose to 190 and its first record is the new gnn-a16z-2027 release. All eight works from the 2026-12-25 GNN wave are represented by reviewed intake or paired-publication records; search totals do not count distinct works.",
+          "curated_targets": [
+            "pages/BIBLIOGRAPHY.md",
+            "pages/SOFTWARE.md",
+            "data/paired-publication-decisions.json",
+            "reports/publication_intake_2026-12-23.json"
           ]
         }
       ]

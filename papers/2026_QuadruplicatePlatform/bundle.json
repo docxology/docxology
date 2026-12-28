@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-28T04:10:24Z",
+  "links": {
+    "codebase": "https://github.com/docxology/crescent-city-intel",
+    "full_text": "https://danielarifriedman.com/papers/2026_QuadruplicatePlatform/full_text.md",
+    "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2026_QuadruplicatePlatform",
+    "pdf": "https://danielarifriedman.com/papers/2026_QuadruplicatePlatform/quadruplicate-v3.2.0.pdf",
+    "pdf_source": "local",
+    "software_page": "software/docxology--crescent-city-intel.html",
+    "work_page": "https://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html"
+  },
+  "media": {
+    "attachments": [
+      "papers/2026_QuadruplicatePlatform/images/cover.webp",
+      "papers/2026_QuadruplicatePlatform/images/highlight-1.webp",
+      "papers/2026_QuadruplicatePlatform/images/highlight-2.webp",
+      "papers/2026_QuadruplicatePlatform/images/highlight-3.webp"
+    ],
+    "cover": {
+      "alt": "Cover page of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+      "caption": "Cover page",
+      "path": "papers/2026_QuadruplicatePlatform/images/cover.webp"
+    },
+    "highlights": [
+      {
+        "alt": "Page 2 of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+        "caption": "Page screenshot · page 2",
+        "path": "papers/2026_QuadruplicatePlatform/images/highlight-1.webp",
+        "source_page": 2
+      },
+      {
+        "alt": "Page 9 of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+        "caption": "Page screenshot · page 9",
+        "path": "papers/2026_QuadruplicatePlatform/images/highlight-2.webp",
+        "source_page": 9
+      },
+      {
+        "alt": "Page 18 of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+        "caption": "Page screenshot · page 18",
+        "path": "papers/2026_QuadruplicatePlatform/images/highlight-3.webp",
+        "source_page": 18
+      }
+    ]
+  },
+  "schema_version": "PaperBundle.v1",
+  "social": {
+    "alt_text": {
+      "papers/2026_QuadruplicatePlatform/images/cover.webp": "Cover page of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+      "papers/2026_QuadruplicatePlatform/images/highlight-1.webp": "Page 2 of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+      "papers/2026_QuadruplicatePlatform/images/highlight-2.webp": "Page 9 of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+      "papers/2026_QuadruplicatePlatform/images/highlight-3.webp": "Page 18 of Evidence-Bounded Civic Intelligence: The Quadruplicate Platform"
+    },
+    "hashtags": [
+      "#Computational",
+      "#CivicInformation",
+      "#Provenance",
+      "#MunicipalCode"
+    ],
+    "implications": "The paper's stated implications are documented in the linked work.",
+    "intents": {
+      "bluesky": "https://bsky.app/intent/compose?text=Evidence-Bounded%20Civic%20Intelligence%3A%20The%20Quadruplicate%20Platform%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EvidenceBoundedCivicIntelligence311.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fcrescent-city-intel%0A%0A%23Computational%20%23CivicInformation%20%23Provenance%20%23MunicipalCode",
+      "linkedin": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EvidenceBoundedCivicIntelligence311.html",
+      "x": "https://twitter.com/intent/tweet?text=Evidence-Bounded%20Civic%20Intelligence%3A%20The%20Quadruplicate%20Platform%0A%0Ahttps%3A%2F%2Fdanielarifriedman.com%2Fworks%2FFriedman2026EvidenceBoundedCivicIntelligence311.html%0A%0Ahttps%3A%2F%2Fgithub.com%2Fdocxology%2Fcrescent-city-intel%0A%0A%23Computational%20%23CivicInformation%20%23Provenance%20%23MunicipalCode"
+    },
+    "platforms": {
+      "bluesky": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform\n\nhttps://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html\n\nhttps://github.com/docxology/crescent-city-intel\n\n#Computational #CivicInformation #Provenance #MunicipalCode",
+      "linkedin": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform\n\nDescribes a civic information system that retains source and retrieval context for municipal code, local information, alert assessments, and generated summaries. The report illustrates how the platform distinguishes unavailable observations from observed calm.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html\n\nCode: https://github.com/docxology/crescent-city-intel\n\n#Computational #CivicInformation #Provenance #MunicipalCode",
+      "mastodon": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform\n\nDescribes a civic information system that retains source and retrieval context for municipal code, local information, alert assessments, and generated summaries. The report illustrates how the platform distinguishes unavailable observations from observed calm.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html\n\nCode: https://github.com/docxology/crescent-city-intel",
+      "x": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform\n\nhttps://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html\n\nhttps://github.com/docxology/crescent-city-intel\n\n#Computational #CivicInformation #Provenance #MunicipalCode"
+    },
+    "post": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform\n\nDescribes a civic information system that retains source and retrieval context for municipal code, local information, alert assessments, and generated summaries. The report illustrates how the platform distinguishes unavailable observations from observed calm.\n\nPaper: https://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html\n\nCode: https://github.com/docxology/crescent-city-intel",
+    "short_post": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform\n\nhttps://danielarifriedman.com/works/Friedman2026EvidenceBoundedCivicIntelligence311.html\n\nhttps://github.com/docxology/crescent-city-intel\n\n#Computational #CivicInformation #Provenance #MunicipalCode",
+    "summary": "Describes a civic information system that retains source and retrieval context for municipal code, local information, alert assessments, and generated summaries. The report illustrates how the platform distinguishes unavailable observations from observed calm."
+  },
+  "structured": {
+    "domain_name": "Computational",
+    "findings": [],
+    "keywords": [
+      "civic information",
+      "provenance",
+      "municipal code"
+    ],
+    "methods": [],
+    "related_software": [
+      "docxology/crescent-city-intel"
+    ],
+    "type": "Paper"
+  },
+  "work": {
+    "authors": [
+      "Crescent City Intelligence Project"
+    ],
+    "citation_key": "Friedman2026EvidenceBoundedCivicIntelligence311",
+    "doi": null,
+    "doi_url": null,
+    "domain_name": "Computational",
+    "num": 311,
+    "title": "Evidence-Bounded Civic Intelligence: The Quadruplicate Platform",
+    "type": "Paper",
+    "venue": "GitHub Releases",
+    "year": 2026
+  }
+}

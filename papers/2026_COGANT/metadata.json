@@ -38,6 +38,13 @@
       "size_bytes": 3654907,
       "checksum": "md5:dedaed9bedb1243962e9a462a38e47fc",
       "download_url": "https://zenodo.org/api/records/20705351/files/COGANT-0.6.0.pdf/content"
+    },
+    {
+      "name": "COGANT-0.8.0.pdf",
+      "size_bytes": 3111586,
+      "checksum": "sha256:bd65dfa4fb081b903f9edff8df63e1d5d12272dcb756c41766a60e17d072730f",
+      "download_url": "https://github.com/ActiveInferenceInstitute/COGANT/releases/download/v0.8.0/COGANT-0.8.0.pdf",
+      "edition_label": "GitHub manuscript v0.8.0"
     }
   ],
   "related_resources": [

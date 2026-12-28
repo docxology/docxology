@@ -1,0 +1,19 @@
+{
+  "source_pdf": {
+    "name": "quadruplicate-v3.2.0.pdf",
+    "url": "https://github.com/docxology/crescent-city-intel/releases/download/v3.2.0/quadruplicate-v3.2.0.pdf",
+    "version": "3.2.0",
+    "bytes": 117922,
+    "sha256": "fc5c533b4c78a5a2f90123e7088cb797cefc25fafc33b2ef64cc7205d83647b7",
+    "pages": 18,
+    "review_scope": "Verified the exact publisher release PDF, title page, printed byline and page count."
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "81185d8da2497152ebacad72b841d5726f199f6182900df87dde595be8734a31",
+    "source_pdf_sha256": "fc5c533b4c78a5a2f90123e7088cb797cefc25fafc33b2ef64cc7205d83647b7",
+    "tool": "code/orchestrators/extract_paper_texts.py (PyMuPDF)",
+    "method": "Extracted embedded text in page order."
+  },
+  "historical_sources": []
+}

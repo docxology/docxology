@@ -27,7 +27,15 @@
       "download_url": "https://zenodo.org/api/records/16887800/files/QuadMath_v1_DAF_08-16-2025.pdf/content"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    {
+      "type": "release",
+      "label": "GitHub manuscript 0.7.0",
+      "url": "https://github.com/docxology/QuadMath/releases/download/0.7.0/QuadMath-0.7.0-review.pdf",
+      "bytes": 7499323,
+      "sha256": "5f22e0fcb8e74af7893e323e021af838a42dfb8f1efbdd70abcad3f0dd18fc82"
+    }
+  ],
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-06-30T23:25:55Z",

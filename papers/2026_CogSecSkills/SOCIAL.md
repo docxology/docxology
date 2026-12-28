@@ -4,16 +4,16 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html) | [PDF](https://docxology.github.io/media/papers/2026_CogSecSkills/Friedman_2026_Cogsecskills_1a99a2e4.pdf) | [Code](https://github.com/docxology/CogSecSkills) | [DOI](https://doi.org/10.5281/zenodo.21513316) |
+| [Work page](https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html) | [PDF](https://danielarifriedman.com/papers/2026_CogSecSkills/CogSecSkills-v1.10.0.pdf) | [Code](https://github.com/docxology/CogSecSkills) | [DOI](https://doi.org/10.5281/zenodo.21513316) |
 
 ## Post
 
 ```text
 CogSecSkills: Multiharness Agentic Skills for Cognitive Security
 
-A defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.
+A defensive, educational, harness-neutral library of 156 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.
 
-Implication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.
+Implication: The current registry reports 156 implemented skills across seven taxonomy groups.
 
 Paper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html
 
@@ -46,14 +46,14 @@ https://github.com/docxology/CogSecSkills
 #CognitiveSecurity #StructuredAnalyticTechniques #AgenticAI #IntelligenceAnalysis
 ~~~
 
-### LinkedIn · 852 characters
+### LinkedIn · 772 characters
 
 ~~~text
 CogSecSkills: Multiharness Agentic Skills for Cognitive Security
 
-A defensive, educational, harness-neutral library of 100 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.
+A defensive, educational, harness-neutral library of 156 agentic tool-use skills for Cognitive Security and analytic tradecraft (Structured Analytic Techniques, source verification, deception detection, critical review), with configured structural adapters for Claude Code, Codex, and Hermes, with a registry, an AGEINT educational upstream, and machine-checkable conformance.
 
-Implication: The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.
+Implication: The current registry reports 156 implemented skills across seven taxonomy groups.
 
 Paper: https://danielarifriedman.com/works/Friedman2026CogSecSkillsMultiharnessAgenticSkills174.html
 
@@ -99,6 +99,6 @@ https://github.com/docxology/CogSecSkills
 | Domain | Cognitive Security |
 | Type | Paper |
 | Keywords | cognitive security; structured analytic techniques; agentic AI; intelligence analysis; OSINT; counterintelligence; multiharness skills |
-| Findings | The generated catalog reports one hundred implemented skills across seven taxonomy groups, from Structured Analytic Techniques to Research and Synthesis Methods.; The author describes a local quality gate, explicitly 'not a safety proof', that can show all 100 skills include group-aware defensive boundaries and skill-specific governance entries in the current repository state.; The worked-example gate verifies exact 100-skill coverage; the examples are expected-answer shapes, not live model transcripts.; The author states the evidence is local conformance only and does not establish operational effectiveness, adversary coverage, user outcomes, or superiority over other libraries.; The deterministic gates do not show that a live runtime will select the same skill, use tools correctly, or answer well in the field. |
-| Methods | Plan/Build/Teach architecture: registry, definitions, skills tree — Separates a catalog registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.; Harness-neutral skill contract over a closed set of eight tool verbs — Each skill may use only neutral verbs (read, search, write, exec, reason, web, delegate, ask), bound per harness through adapters.; Deterministic rendering into Claude, Codex, and Hermes adapters — Renders each canonical definition into a spec, skill description, workflow, and one adapter per configured harness.; Automated anti-boilerplate per-skill quality audit — Requires a skill-specific quality bundle and rejects generic or reused negative controls, rubrics, evidence and privacy entries.; Evidence ladder: 28 scenario fixtures and per-skill worked examples — Checks curated safe and unsafe scenarios against the local router and verifies one reviewed worked example per skill. |
+| Findings | The current registry reports 156 implemented skills across seven taxonomy groups.; The local quality gate checks group-aware defensive boundaries and skill-specific governance entries for all 156 skills.; The worked-example gate verifies coverage of all 156 skills. The authored examples specify expected answers.; The author states the evidence is local conformance only and does not establish operational effectiveness, adversary coverage, user outcomes, or superiority over other libraries.; The deterministic gates do not show that a live runtime will select the same skill, use tools correctly, or answer well in the field. |
+| Methods | Plan/Build/Teach architecture: registry, definitions, skills tree — Separates a catalog registry, canonical per-skill definitions, a harness-facing skills tree, and the AGEINT educational upstream.; Harness-neutral skill contract over a closed set of eight tool verbs — Each skill may use only neutral verbs (read, search, write, exec, reason, web, delegate, ask), bound per harness through adapters.; Deterministic rendering into Claude, Codex, and Hermes adapters — Renders each canonical definition into a spec, skill description, workflow, and one adapter per configured harness.; Automated anti-boilerplate per-skill quality audit — Requires a skill-specific quality bundle and rejects generic or reused negative controls, rubrics, evidence and privacy entries.; Evidence ladder: 157 scenario fixtures and per-skill worked examples — The tagged source candidate records 157 curated scenarios across 156 skills and one authored worked example per skill. |
 | Related software | docxology/CogSecSkills |

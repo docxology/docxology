@@ -43,7 +43,15 @@
       "download_url": "https://zenodo.org/api/records/21763245/files/thalia-0.1.0-artifacts.tar.gz/content"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    {
+      "type": "release",
+      "label": "GitHub manuscript v0.4.0",
+      "url": "https://github.com/docxology/thalia/releases/download/v0.4.0/thalia-0.4.0.pdf",
+      "bytes": 5654201,
+      "sha256": "460765300b79eec057f42686cd6c50850f63203cc32ec19163b6be4353ad5cdc"
+    }
+  ],
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-08-02T20:55:01Z",

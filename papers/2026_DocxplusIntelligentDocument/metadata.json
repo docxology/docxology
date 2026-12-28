@@ -50,6 +50,13 @@
     {
       "type": "repository",
       "url": "https://github.com/docxology/docxplus"
+    },
+    {
+      "type": "release",
+      "label": "GitHub manuscript v2.3.0",
+      "url": "https://github.com/docxology/docxplus/releases/download/v2.3.0/manuscript.pdf",
+      "bytes": 2976241,
+      "sha256": "8c017c05f2428f2dd593eb4d6ff2c7b1f3035479b7568117250f88307dd151e1"
     }
   ],
   "github_repo": "docxology/docxplus",

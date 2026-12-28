@@ -69,6 +69,13 @@
     {
       "type": "release",
       "url": "https://github.com/docxology/SEMWEFT/releases/tag/v0.20.0"
+    },
+    {
+      "type": "release",
+      "label": "GitHub manuscript v0.21.0 (documentation revision)",
+      "url": "https://github.com/docxology/SEMWEFT/releases/download/v0.21.0/SEMWEFT.pdf",
+      "bytes": 13409622,
+      "sha256": "36f1ee8e909f8dd0c5328e1e44fe3a983d233007ac3a985b862f1792a8cabc99"
     }
   ],
   "github_repo": "docxology/SEMWEFT",

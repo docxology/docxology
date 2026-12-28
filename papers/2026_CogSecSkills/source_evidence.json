@@ -1,0 +1,45 @@
+{
+  "source_pdf": {
+    "name": "CogSecSkills-v1.10.0.pdf",
+    "url": "https://github.com/docxology/CogSecSkills/releases/download/v1.10.0/CogSecSkills-v1.10.0.pdf",
+    "version": "1.10.0",
+    "bytes": 3638965,
+    "sha256": "dd5f1c86dc48bd67b850b480a9ee8a61e886a1cbc31ebe03844ac4a4dddcee26",
+    "pages": 97,
+    "title": "CogSecSkills: Multiharness Cognitive Security Skill Library",
+    "concept_doi": "10.5281/zenodo.21513316",
+    "storage": "Verified versioned GitHub release attachment, preserved as the selected local PDF.",
+    "review_scope": "Matched the download to the release asset digest and SHA256SUMS. Reviewed the printed title and date, version declaration and cited passages. The body retains an earlier 100-skill statement alongside the current 156-skill registry count."
+  },
+  "software_archive": {
+    "version": "1.10.0",
+    "record_id": "25669339",
+    "doi": "10.5281/zenodo.25669339",
+    "url": "https://zenodo.org/records/25669339"
+  },
+  "extraction": {
+    "file": "full_text.md",
+    "sha256": "73c52451647834e32311c86401d131542b0b84c61407b6356e986673567e2142",
+    "source_pdf_sha256": "dd5f1c86dc48bd67b850b480a9ee8a61e886a1cbc31ebe03844ac4a4dddcee26",
+    "tool": "code/orchestrators/extract_paper_texts.py",
+    "method": "PyMuPDF embedded text extraction in page order. Earlier-edition images are preserved separately. The literal Markdown example on handoffs is fenced as source text."
+  },
+  "historical_sources": [
+    {
+      "file": "full_text_before_2026-12-26.md",
+      "sha256": "872fee662a64118964e13689850d93fe4e5ad3878ea4a392f478628dc7281b50",
+      "edition": "1.0.0",
+      "source_pdf": "Friedman_2026_Cogsecskills_1a99a2e4.pdf",
+      "source_pdf_sha256": "1a99a2e474b07d21593094b7a3b4fd923197904056189a53b206126506b1040d",
+      "source_pdf_bytes": 3379139,
+      "record_id": "20804586",
+      "publication_date": "2026-06-22",
+      "artifact_doi": "10.5281/zenodo.20804586",
+      "source_provenance": {
+        "source": "https://github.com/docxology/CogSecSkills/releases/tag/v1.0.0",
+        "note": "The previously selected June manuscript and original extracted text are preserved byte-for-byte."
+      },
+      "images": "images/"
+    }
+  ]
+}
