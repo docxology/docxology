@@ -17,7 +17,7 @@
 
 ### 🔬 RESEARCHER
 - Extracts methods: Short-form peer commentary in Physics of Life Reviews, Title-level framing of the act of commenting, Brief argumentative response rather than an empirical study
-- Identifies findings: The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment., Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect., No abstract or full text is publicly exposed; the entry records the bibliographic contribution without asserting empirical results.
+- Identifies findings: The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment., Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect., The original author submission is available as a preprint.
 - Maps contributions to Genetics & Biomedical literature
 
 ### 🎓 EDUCATOR

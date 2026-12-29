@@ -1,12 +1,12 @@
 {
   "schema_version": "PaperEditions.v1",
-  "generated_at": "2026-12-28T04:05:12Z",
+  "generated_at": "2026-12-29T01:06:57Z",
   "total": 306,
   "counts": {
-    "current": 290,
+    "current": 292,
     "checksum_mismatch": 0,
     "missing_remote": 0,
-    "no_source": 16
+    "no_source": 14
   },
   "entries": {
     "2015_CryptoJews": {
@@ -1076,15 +1076,15 @@
       "error": null
     },
     "2023_ToComment": {
-      "status": "no_source",
-      "local_pdf": null,
-      "sha256": null,
-      "bytes": null,
-      "expected_sha256": null,
-      "expected_checksum": null,
+      "status": "current",
+      "local_pdf": "papers/2023_ToComment/to-comment-or-not-to-comment-preprint-2023-05-26.pdf",
+      "sha256": "7506a56817e6a715ba01cb0ffb8c748396c1d4decdffd2f3cd82d826c373cace",
+      "bytes": 147605,
+      "expected_sha256": "7506a56817e6a715ba01cb0ffb8c748396c1d4decdffd2f3cd82d826c373cace",
+      "expected_checksum": "sha256:7506a56817e6a715ba01cb0ffb8c748396c1d4decdffd2f3cd82d826c373cace",
       "remote_url": null,
       "doi": "10.1016/j.plrev.2023.06.002",
-      "version": null,
+      "version": "Author preprint (2023-05-26)",
       "checked_at": "2026-12-10T02:20:00Z",
       "error": null
     },
@@ -1284,15 +1284,15 @@
       "error": null
     },
     "2024_PaleolithicRockstars": {
-      "status": "no_source",
-      "local_pdf": null,
-      "sha256": null,
-      "bytes": null,
-      "expected_sha256": null,
-      "expected_checksum": null,
+      "status": "current",
+      "local_pdf": "papers/2024_PaleolithicRockstars/paleolithic-rockstars-preprint-2024-04-21.pdf",
+      "sha256": "2988b78313dc55f7328423f8032674712547ee981642924129e6eee5da6aeb7f",
+      "bytes": 88789,
+      "expected_sha256": "2988b78313dc55f7328423f8032674712547ee981642924129e6eee5da6aeb7f",
+      "expected_checksum": "sha256:2988b78313dc55f7328423f8032674712547ee981642924129e6eee5da6aeb7f",
       "remote_url": null,
       "doi": "10.1016/j.plrev.2024.04.010",
-      "version": null,
+      "version": "Author preprint (2024-04-21)",
       "checked_at": "2026-07-01T20:50:01Z",
       "error": null
     },

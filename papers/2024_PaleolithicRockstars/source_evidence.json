@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "preprint_archive": {
+    "review_scope": "Original author submission authorized for public preprint archiving.",
+    "published_version": "https://doi.org/10.1016/j.plrev.2024.04.010",
+    "source_attachment": {
+      "filename": "DT-DAF Comment on Snakes and Ladders 4-21-2024.docx",
+      "submission_date": "2024-04-21",
+      "file": "paleolithic-rockstars-preprint-2024-04-21.docx",
+      "bytes": 15630,
+      "sha256": "90541a6c7ba27e4ba5b4994f08133e1cd540a13f754d7ab5663bbff722b32d6c"
+    },
+    "source_pdf": {
+      "file": "paleolithic-rockstars-preprint-2024-04-21.pdf",
+      "bytes": 88789,
+      "sha256": "2988b78313dc55f7328423f8032674712547ee981642924129e6eee5da6aeb7f",
+      "version": "Author preprint (2024-04-21)",
+      "method": "LibreOffice Writer PDF export from the original Word submission"
+    },
+    "extraction": {
+      "file": "full_text.md",
+      "sha256": "14554048c73bea8fb0d1f24ffea4c3de45d84296fb0ef9270ab4ec4ac8fc5118",
+      "source_pdf_sha256": "2988b78313dc55f7328423f8032674712547ee981642924129e6eee5da6aeb7f",
+      "method": "pymupdf"
+    }
+  }
+}
