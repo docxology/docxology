@@ -53,7 +53,13 @@
   ],
   "related_resources": [
     {
+      "type": "archive",
+      "label": "Software, simulation results, and figures (ZIP, v1.1)",
+      "url": "https://zenodo.org/api/records/24804450/files/persistence_linkage_model_v1.1_code.zip/content"
+    },
+    {
       "type": "zenodo",
+      "label": "Zenodo software record (v1.1, CC BY 4.0)",
       "url": "https://zenodo.org/records/24804450"
     }
   ],
@@ -96,7 +102,7 @@
   "pdf_file": null,
   "pages": null,
   "pdf_sha256": null,
-  "pdf_access_note": "Not applicable: https://zenodo.org/records/24804450 is a Software deposit (CC BY 4.0) containing only persistence_linkage_model_v1.1_code.zip, with no paper or PDF in the record; the accompanying manuscript is still in preparation.",
+  "pdf_access_note": "Zenodo 24804450 is a CC BY 4.0 software deposit. Its version 1.1 ZIP contains code, simulation results, and two figure PDFs. The deposit describes the companion manuscript as in preparation.",
   "content_completion": {
     "status": "verified",
     "source": "external",

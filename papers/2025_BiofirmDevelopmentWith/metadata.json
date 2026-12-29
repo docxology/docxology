@@ -68,7 +68,18 @@
       "download_url": "https://zenodo.org/api/records/14861596/files/John%20H%20Clippinger%20%E2%80%9CWorkshop%20part%201_%20Introduction%20to%20Applying%20Active%20Inference%E2%80%9C.mp4/content"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    {
+      "type": "slides",
+      "label": "Andrew Pashea’s symposium slides (PPTX, CC BY 4.0)",
+      "url": "https://danielarifriedman.com/papers/2025_BiofirmDevelopmentWith/supplements/andrew-pashea-applied-active-inference-symposium-2024.pptx"
+    },
+    {
+      "type": "archive",
+      "label": "Zenodo archive with both decks and three recordings",
+      "url": "https://zenodo.org/records/14861596"
+    }
+  ],
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-05-30T18:56:01Z",
@@ -134,5 +145,6 @@
     ],
     "completed_at": "2026-12-14"
   },
-  "artifact_format": "PPTX, MP4"
+  "artifact_format": "PPTX, MP4",
+  "license": "CC-BY-4.0"
 }

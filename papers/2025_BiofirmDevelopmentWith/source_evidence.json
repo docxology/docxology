@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "source_archive": {
+    "record_id": "14861596",
+    "artifact_doi": "10.5281/zenodo.14861596",
+    "record_url": "https://zenodo.org/records/14861596",
+    "attribution": "Andrew B. Pashea, Applied Active Inference Symposium, November 14, 2024",
+    "name": "Andrew Pashea - Active Inference Symposium 2024 (1).pptx",
+    "url": "https://zenodo.org/api/records/14861596/files/Andrew%20Pashea%20-%20Active%20Inference%20Symposium%202024%20%281%29.pptx/content",
+    "file": "supplements/andrew-pashea-applied-active-inference-symposium-2024.pptx",
+    "bytes": 4354599,
+    "md5": "2984988f9f109126dcbe41d0563b7d03",
+    "sha256": "6654da911985ecad7a4ce897a5de86705b44040744e84131a17c7e30ba2ea54c",
+    "review_scope": "Byte-for-byte copy of the Open Access presentation deck in the Zenodo deposit."
+  },
+  "rights_observation": {
+    "status": "open_license_verified",
+    "license": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://zenodo.org/records/14861596"
+  }
+}
