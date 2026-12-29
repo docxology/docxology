@@ -21,6 +21,7 @@ DOMAIN_COUNTS = {
     "AII Ecosystem": "\U0001f30d",
     "Presentations & Media": "\U0001f3a5",
     "Genetics & Biomedical": "\U0001f9ec",
+    "Other": "\U0001f50d",
 }
 
 TYPE_LABELS = {
@@ -427,7 +428,10 @@ def collect_count_drift() -> list[str]:
     software = counts.get("software", {}) or {}
     generated_exports = counts.get("generated_exports", {}) or {}
     type_payload = counts.get("types", {}) or {}
-    domain_payload = counts.get("domains", {}) or {}
+    domain_payload = counts.get("domains")
+    if not isinstance(domain_payload, dict):
+        errors.append("data/current-counts.json: missing or invalid domains block")
+        domain_payload = {}
     generated_counts = canonical_bibliography_snapshot()
 
     _append_if_mismatch(
@@ -502,12 +506,16 @@ def collect_count_drift() -> list[str]:
 
     for label, emoji in DOMAIN_COUNTS.items():
         expected = generated_counts["domain_counts"].get(emoji, 0)
-        _append_if_mismatch(
-            errors,
-            f"data/current-counts.json domain count {label}",
-            domain_payload.get(label),
-            expected,
-        )
+        actual = domain_payload.get(label)
+        if type(actual) is not int or actual != expected:
+            errors.append(
+                f"data/current-counts.json domain count {label}: {actual} (expected {expected})"
+            )
+    for label in sorted(domain_payload.keys() - DOMAIN_COUNTS.keys()):
+        errors.append(f"data/current-counts.json: unexpected domain {label!r}")
+    uncounted = set(generated_counts["domain_counts"]) - set(DOMAIN_COUNTS.values())
+    for symbol in sorted(uncounted):
+        errors.append(f"pages/BIBLIOGRAPHY.md: uncounted domain {symbol!r}")
 
     _current_counts_report(
         errors, works, paper_folders, docs_links, software_docx, software_aii

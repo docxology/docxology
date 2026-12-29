@@ -1,6 +1,6 @@
 # Current Counts Report
 
-Generated: `2026-12-29T01:12:39+00:00`
+Generated: `2026-12-29T20:23:47+00:00`
 
 This generated report is the repo-local plaintext target for volatile totals. Hand-authored docs should link here, to the canonical source tables, or to generated JSON rather than repeating these values.
 
@@ -57,6 +57,7 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 - AII Ecosystem: `7`
 - Presentations & Media: `15`
 - Genetics & Biomedical: `13`
+- Other: `1`
 
 ### Software
 
@@ -122,4 +123,4 @@ uv run python3 code/orchestrators/build_current_counts.py --check
 ## Validation
 
 - `uv run python3 code/orchestrators/validate_repo.py`
-- `PYTHONDONTWRITEBYTECODE=1 uv run python3 -m pytest code/tests -q`
+- `PYTHONDONTWRITEBYTECODE=1 uv run python3 -m pytest -q`

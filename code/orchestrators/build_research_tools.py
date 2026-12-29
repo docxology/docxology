@@ -72,7 +72,10 @@ def page(
     head = head.replace(
         "</head>", '<link rel="stylesheet" href="/css/research-tools.css?v=1">\n</head>'
     )
-    script_version = RESEARCH_MAP_VERSION if script == "research-map.js" else "1"
+    script_version = {
+        "research-map.js": RESEARCH_MAP_VERSION,
+        "collections.js": "backup-20261229",
+    }.get(script, "1")
     tools_nav = " · ".join(
         f'<a href="/{key}.html"'
         + (' aria-current="page"' if key == slug else "")

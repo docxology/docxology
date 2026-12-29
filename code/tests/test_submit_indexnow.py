@@ -12,9 +12,8 @@ _DOCXOLOGY_SRC = Path(__file__).resolve().parents[1] / "src"
 if str(_DOCXOLOGY_SRC) not in sys.path:
     sys.path.append(str(_DOCXOLOGY_SRC))
 
-
-from submit_indexnow import indexnow_urls, key_location, submit_bulk  # noqa: E402
 from docxology_tools.sitemap_policy import SITE_ORIGIN, gsc_priority_urls  # noqa: E402
+from submit_indexnow import indexnow_urls, key_location, submit_bulk  # noqa: E402
 
 
 class _Resp:

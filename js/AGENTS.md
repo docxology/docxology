@@ -9,8 +9,11 @@ The site's front-end JavaScript modules: the shared interactive layer
   Behavior belongs in these modules, wired through `data-*` attributes.
 - These files are loaded by generated pages, so a breaking change reaches many pages at
   once; check the page that loads a module before changing its contract.
-- No test executes the browser behavior here — the Playwright suites record against
-  the built site, and nothing in CI runs a browser, so JavaScript regressions are found
-  by reading or by a recorded run, not by the gate.
+- The [browser workflow](../.github/workflows/browser-qa.yml) runs Playwright
+  interaction tests in Chromium, including [publication filters and reading
+  lists](../code/tests/test_research_tools_browser.py). Follow the
+  [browser validation instructions](../docs/operations/site-runtime.md#declared-browser-and-lighthouse-checks)
+  to reproduce them. Record [manual visual review](../docs/operations/accessibility-qa.md)
+  separately from automated checks and screenshots.
 
 Repository rules: [root guide](../AGENTS.md).

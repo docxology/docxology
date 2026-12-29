@@ -38,7 +38,7 @@ lint = [
 ]
 
 [tool.pytest.ini_options]
-testpaths = ["code/tests"]
+testpaths = ["code/tests", "tests"]
 addopts = "--strict-markers --strict-config -ra"
 junit_family = "xunit1"  # Preserve Lighthouse's per-page record_property diagnostics.
 markers = [

@@ -23,7 +23,7 @@ import docxology_tools  # noqa: E402, F401  (canonical bootstrap: code/src + cod
 import settle  # noqa: E402
 
 _STEP_NAMES = {step[0] for step in settle._FAST_STEPS}
-_PYTEST_NAME = "pytest (code/tests)"
+_PYTEST_NAME = "pytest (full suite)"
 _VALIDATE_NAME = "validate_repo (standard)"
 
 
@@ -125,6 +125,7 @@ def test_routine_battery_requires_the_dirty_path_set() -> None:
 def test_full_battery_includes_pytest_and_validation_unconditionally() -> None:
     names = _names("full")
     assert _PYTEST_NAME in names
+    assert _commands("full")[_PYTEST_NAME][-3:] == ("-m", "pytest", "-q")
     assert _VALIDATE_NAME in names
     assert _PYTEST_NAME not in _names("fast")
 

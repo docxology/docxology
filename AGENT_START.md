@@ -96,7 +96,7 @@ see the do-not-skip list in
 
 ```bash
 uv run --no-sync python3 code/orchestrators/validate_repo.py
-PYTHONDONTWRITEBYTECODE=1 uv run --no-sync python3 -m pytest code/tests -q -m "not browser and not manuscript_render" -n auto --dist loadfile
+PYTHONDONTWRITEBYTECODE=1 uv run --no-sync python3 -m pytest -q -m "not browser and not manuscript_render" -n auto --dist loadfile
 uv run --no-sync --group lint ruff check code
 uv run --no-sync python3 code/src/artifact_budget.py
 ```

@@ -217,7 +217,7 @@ declared projections, inspect the diff, then validate the generated layer:
 
 ```bash
 uv run python3 code/orchestrators/regenerate_all.py --validate
-uv run python3 -m pytest code/tests -q -m "not browser and not manuscript_render" -n auto --dist loadfile
+uv run python3 -m pytest -q -m "not browser and not manuscript_render" -n auto --dist loadfile
 uv run --group lint ruff check code
 node --test netlify-stripe-webhook/tests/*.test.js
 ```
@@ -233,7 +233,8 @@ after staging. Check for new report files if the UTC date changes during a
 maintenance session. For a large route addition, check the projected byte count
 before the full gate using `build_pages_artifact.py --check-size-only`.
 
-The pytest command above explicitly selects the core suite. Deselected browser and
+The pytest command selects the core suite from both `code/tests/` and
+`tests/` using the configured test paths. Deselected browser and
 native-render tests are outside that command's evidence. Default pytest
 selection includes **every test** and requires all declared runtimes. Skips
 during collection, fixture setup, or execution fail the run, including reports
@@ -248,12 +249,12 @@ run with parallel independent tests and uncontended performance measurements:
 uv sync --locked --all-extras --group lint
 uv run --no-sync playwright install chromium
 # Set DOCXOLOGY_TEMPLATE_ROOT and DOCXOLOGY_TEMPLATE_PYTHON as documented.
-uv run --no-sync python3 -m pytest code/tests -q -m "not lighthouse" -n 4 --dist loadfile
-uv run --no-sync python3 -m pytest code/tests -q -m lighthouse
+uv run --no-sync python3 -m pytest -q -m "not lighthouse" -n 4 --dist loadfile
+uv run --no-sync python3 -m pytest -q -m lighthouse
 ```
 
 These two marker selections are disjoint and cover the complete collection.
-Alternatively, `uv run --all-extras python3 -m pytest code/tests -q` selects
+Alternatively, `uv run --all-extras python3 -m pytest -q` selects
 everything serially. Browser tests retain fresh contexts and mutable site
 copies. The [Pages deployment workflow](github-pages-artifact.md) runs core
 checks in parallel and calls browser acceptance. That job uses two interaction

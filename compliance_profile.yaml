@@ -55,8 +55,9 @@ versioning:
 
 api_docs:
   directory: docs/api
+  # The inherited index path identifies a hand-maintained pipeline reference.
   generated_index: docs/api/index.md
-  command: "python scripts/build_api_docs.py --check"
+  command: "python -m pytest -q tests/test_repository_standard.py::test_api_index"
 
 severity_levels:
   - critical

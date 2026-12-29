@@ -747,7 +747,7 @@ GITHUB_TOKEN="$(gh auth token)" uv run python3 code/orchestrators/verify_live_si
 
 # 2. Core checks. See development.md for browser and full-suite prerequisites.
 uv run --no-sync python3 code/orchestrators/validate_repo.py
-uv run --no-sync python3 -m pytest code/tests -q -m "not browser and not manuscript_render" -n auto --dist loadfile
+uv run --no-sync python3 -m pytest -q -m "not browser and not manuscript_render" -n auto --dist loadfile
 ```
 
 Land the intake with the settle driver (see [settle.md](settle.md)) — a

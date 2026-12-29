@@ -1,11 +1,13 @@
 # Versioning and releases
 
-`docxology` uses Semantic Versioning (or CalVer `YYYY.MM.DD[.N]`). The version
-must agree in `pyproject.toml`, the package `__version__` when present,
-`CITATION.cff`, and the newest released `CHANGELOG.md` heading.
+Use the CalVer edition `YYYY.MM.DD.N` from the
+[current release record](../releases/README.md#version-scheme).
+Match it against `project.version` in [pyproject.toml](../../pyproject.toml),
+the version fields in [CITATION.cff](../../CITATION.cff) and
+[codemeta.json](../../codemeta.json), and the newest versioned release heading
+in the [changelog](../../CHANGELOG.md). Dated maintenance entries and the
+Unreleased section can precede that heading.
 
-Current version: `0.5.6`.
-
-Before release: regenerate derived docs, run tests, add release notes under
-`docs/releases/`, and tag only with maintainer authorization. Never move or
-delete tags or minted DOIs.
+Before release, regenerate derived documentation, run tests, and add release
+notes under `docs/releases/`. Preserve older release records. Tag only with
+maintainer authorization. Never move or delete tags or minted DOIs.

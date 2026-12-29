@@ -6,7 +6,8 @@ deploy), `browser-qa.yml`, `freshness.yml`, `live-verify.yml`, and
 `indexnow-on-push.yml`.
 
 - `validate.yml` is the gate to reproduce locally: `uv run python3
-  code/orchestrators/validate_repo.py`, `uv run python3 -m pytest code/tests -q`, and
+  code/orchestrators/validate_repo.py`, `uv run --extra pdf-extraction python3 -m
+  pytest -q -m "not browser and not manuscript_render"`, and
   `uv run --group lint ruff check code`. The workflow file itself is the authority on
   what it runs; this guide is not updated with it.
 - The network-dependent workflows (freshness, live verification, IndexNow promotion)
