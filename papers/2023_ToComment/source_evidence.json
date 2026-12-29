@@ -23,12 +23,37 @@
   "rights_observation": {
     "status": "publisher_copyright",
     "decision": "Link the DOI and PubMed record; do not redistribute the commentary text.",
-    "observed": "2026-12-10"
+    "observed": "2026-12-10",
+    "scope": "Publisher version and sources reviewed on the observation date"
   },
   "summary_review": {
     "status": "owner_authorized_curated_summary",
     "source": "Original catalog summary of Crossref and PubMed citation metadata; no source sentences copied.",
     "reviewed_by": "omp AI-assisted public-source curator",
     "reviewed_at": "2026-12-10T02:20:00Z"
+  },
+  "preprint_archive": {
+    "review_scope": "Original author submission authorized for public preprint archiving.",
+    "published_version": "https://doi.org/10.1016/j.plrev.2023.06.002",
+    "source_attachment": {
+      "filename": "DT_DAF_Comment on To Copy or Not to Copy v1 5_26_2023.pdf",
+      "submission_date": "2023-05-26",
+      "file": "to-comment-or-not-to-comment-preprint-2023-05-26.pdf",
+      "bytes": 147605,
+      "sha256": "7506a56817e6a715ba01cb0ffb8c748396c1d4decdffd2f3cd82d826c373cace"
+    },
+    "source_pdf": {
+      "file": "to-comment-or-not-to-comment-preprint-2023-05-26.pdf",
+      "bytes": 147605,
+      "sha256": "7506a56817e6a715ba01cb0ffb8c748396c1d4decdffd2f3cd82d826c373cace",
+      "version": "Author preprint (2023-05-26)",
+      "method": "Byte-for-byte copy of the original submitted PDF"
+    },
+    "extraction": {
+      "file": "full_text.md",
+      "sha256": "b8fa36a9dfbfd4180ccc7dade38b69c8763e532937a4b37ae4f79f099873de8b",
+      "source_pdf_sha256": "7506a56817e6a715ba01cb0ffb8c748396c1d4decdffd2f3cd82d826c373cace",
+      "method": "pymupdf"
+    }
   }
 }

@@ -26,12 +26,13 @@
 
 - The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.
 - Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect.
-- No abstract or full text is publicly exposed; the entry records the bibliographic contribution without asserting empirical results.
+- The original author submission is available as a preprint.
 
 ## Artifacts
 
 - DOI: [10.1016/j.plrev.2023.06.002](https://doi.org/10.1016/j.plrev.2023.06.002)
-- PDF SHA-256: Not recorded
+- PDF: [to-comment-or-not-to-comment-preprint-2023-05-26.pdf](to-comment-or-not-to-comment-preprint-2023-05-26.pdf)
+- PDF SHA-256: 7506a56817e6a715ba01cb0ffb8c748396c1d4decdffd2f3cd82d826c373cace
 
 ## Citation
 

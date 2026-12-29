@@ -4,7 +4,7 @@
 
 | Paper | PDF | Code | DOI |
 | --- | --- | --- | --- |
-| [Work page](https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html) | — | — | [DOI](https://doi.org/10.1016/j.plrev.2023.06.002) |
+| [Work page](https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html) | [PDF](https://danielarifriedman.com/papers/2023_ToComment/to-comment-or-not-to-comment-preprint-2023-05-26.pdf) | — | [DOI](https://doi.org/10.1016/j.plrev.2023.06.002) |
 
 ## Post
 
@@ -73,10 +73,16 @@ https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html
 ## Alt text
 
 - `papers/2023_ToComment/images/cover.webp` — Cover page of To comment or not to comment, that is the question!
+- `papers/2023_ToComment/images/highlight-1.webp` — Page 2 of To comment or not to comment, that is the question!
+- `papers/2023_ToComment/images/highlight-2.webp` — Page 3 of To comment or not to comment, that is the question!
+- `papers/2023_ToComment/images/highlight-3.webp` — Page 6 of To comment or not to comment, that is the question!
 
 ## Images
 
 - [Cover page](https://github.com/docxology/docxology/blob/main/papers/2023_ToComment/images/cover.webp) — cover.webp
+- [Page screenshot · page 2](https://github.com/docxology/docxology/blob/main/papers/2023_ToComment/images/highlight-1.webp) — highlight-1.webp
+- [Page screenshot · page 3](https://github.com/docxology/docxology/blob/main/papers/2023_ToComment/images/highlight-2.webp) — highlight-2.webp
+- [Page screenshot · page 6](https://github.com/docxology/docxology/blob/main/papers/2023_ToComment/images/highlight-3.webp) — highlight-3.webp
 
 ## Structured
 
@@ -85,6 +91,6 @@ https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html
 | Domain | Genetics & Biomedical |
 | Type | Paper |
 | Keywords | commentary; copying; peer commentary; Physics of Life Reviews; bibliographic record |
-| Findings | The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.; Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect.; No abstract or full text is publicly exposed; the entry records the bibliographic contribution without asserting empirical results. |
+| Findings | The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.; Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect.; The original author submission is available as a preprint. |
 | Methods | Short-form peer commentary in Physics of Life Reviews — A three-page comment (vol. 46, pp. 85-87, September 2023) on Héctor M. Manrique and Michael J. Walker's article 'To copy or not to copy?...'.; Title-level framing of the act of commenting — The title restages the decision to write a comment as the question itself—'To comment or not to comment, that is the question!'—rather than announcing a summary of the target article.; Brief argumentative response rather than an empirical study — The piece is a short peer commentary; it addresses the target article's claims in argumentative form and reports no new dataset. |
 | Related software | — |

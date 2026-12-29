@@ -30,7 +30,7 @@ Core contributions and results:
 
 - The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.
 - Its title frames the puzzle of why exceptionally skilled “Paleolithic Rockstars” are enigmatic and sporadic in the archaeological record.
-- No public abstract or full text is available; the entry records the bibliographic contribution and does not assert empirical results.
+- The original author submission is available as a preprint.
 
 ## Related Works
 
@@ -43,7 +43,7 @@ Core contributions and results:
 Verification points for this work:
 
 - Canonical DOI: 10.1016/j.plrev.2024.04.010
-- PDF SHA-256: Not recorded
+- PDF SHA-256: 2988b78313dc55f7328423f8032674712547ee981642924129e6eee5da6aeb7f
 - Pairing confidence: unknown
 - Last checked: 2026-07-01T20:50:01Z
 

@@ -7762,31 +7762,56 @@
       }
     },
     "Friedman2023CommentOrNotComment063": {
-      "generated_at": "2026-12-17T19:07:16Z",
+      "generated_at": "2026-12-29T01:13:07Z",
       "links": {
         "codebase": null,
-        "full_text": null,
+        "full_text": "https://danielarifriedman.com/papers/2023_ToComment/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2023_ToComment",
-        "pdf": null,
-        "pdf_source": null,
+        "pdf": "https://danielarifriedman.com/papers/2023_ToComment/to-comment-or-not-to-comment-preprint-2023-05-26.pdf",
+        "pdf_source": "local",
         "software_page": null,
         "work_page": "https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html"
       },
       "media": {
         "attachments": [
-          "papers/2023_ToComment/images/cover.webp"
+          "papers/2023_ToComment/images/cover.webp",
+          "papers/2023_ToComment/images/highlight-1.webp",
+          "papers/2023_ToComment/images/highlight-2.webp",
+          "papers/2023_ToComment/images/highlight-3.webp"
         ],
         "cover": {
           "alt": "Cover page of To comment or not to comment, that is the question!",
           "caption": "Cover page",
           "path": "papers/2023_ToComment/images/cover.webp"
         },
-        "highlights": []
+        "highlights": [
+          {
+            "alt": "Page 2 of To comment or not to comment, that is the question!",
+            "caption": "Page screenshot · page 2",
+            "path": "papers/2023_ToComment/images/highlight-1.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Page 3 of To comment or not to comment, that is the question!",
+            "caption": "Page screenshot · page 3",
+            "path": "papers/2023_ToComment/images/highlight-2.webp",
+            "source_page": 3
+          },
+          {
+            "alt": "Page 6 of To comment or not to comment, that is the question!",
+            "caption": "Page screenshot · page 6",
+            "path": "papers/2023_ToComment/images/highlight-3.webp",
+            "source_page": 6
+          }
+        ]
       },
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2023_ToComment/images/cover.webp": "Cover page of To comment or not to comment, that is the question!"
+          "papers/2023_ToComment/images/cover.webp": "Cover page of To comment or not to comment, that is the question!",
+          "papers/2023_ToComment/images/highlight-1.webp": "Page 2 of To comment or not to comment, that is the question!",
+          "papers/2023_ToComment/images/highlight-2.webp": "Page 3 of To comment or not to comment, that is the question!",
+          "papers/2023_ToComment/images/highlight-3.webp": "Page 6 of To comment or not to comment, that is the question!"
         },
         "hashtags": [
           "#GeneticsBiomedical",
@@ -7815,7 +7840,7 @@
         "findings": [
           "The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.",
           "Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect.",
-          "No abstract or full text is publicly exposed; the entry records the bibliographic contribution without asserting empirical results."
+          "The original author submission is available as a preprint."
         ],
         "keywords": [
           "commentary",
@@ -11991,31 +12016,48 @@
       }
     },
     "Friedman2024WhyPaleolithicRockstarsWere043": {
-      "generated_at": "2026-12-17T19:07:16Z",
+      "generated_at": "2026-12-29T01:13:07Z",
       "links": {
         "codebase": null,
-        "full_text": null,
+        "full_text": "https://danielarifriedman.com/papers/2024_PaleolithicRockstars/full_text.md",
         "paper_folder": "https://github.com/docxology/docxology/tree/main/papers/2024_PaleolithicRockstars",
-        "pdf": null,
-        "pdf_source": null,
+        "pdf": "https://danielarifriedman.com/papers/2024_PaleolithicRockstars/paleolithic-rockstars-preprint-2024-04-21.pdf",
+        "pdf_source": "local",
         "software_page": null,
         "work_page": "https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html"
       },
       "media": {
         "attachments": [
-          "papers/2024_PaleolithicRockstars/images/cover.webp"
+          "papers/2024_PaleolithicRockstars/images/cover.webp",
+          "papers/2024_PaleolithicRockstars/images/highlight-1.webp",
+          "papers/2024_PaleolithicRockstars/images/highlight-2.webp"
         ],
         "cover": {
           "alt": "Cover page of Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
           "caption": "Cover page",
           "path": "papers/2024_PaleolithicRockstars/images/cover.webp"
         },
-        "highlights": []
+        "highlights": [
+          {
+            "alt": "Page 2 of Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
+            "caption": "Page screenshot · page 2",
+            "path": "papers/2024_PaleolithicRockstars/images/highlight-1.webp",
+            "source_page": 2
+          },
+          {
+            "alt": "Page 3 of Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
+            "caption": "Page screenshot · page 3",
+            "path": "papers/2024_PaleolithicRockstars/images/highlight-2.webp",
+            "source_page": 3
+          }
+        ]
       },
       "schema_version": "PaperBundle.v1",
       "social": {
         "alt_text": {
-          "papers/2024_PaleolithicRockstars/images/cover.webp": "Cover page of Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago"
+          "papers/2024_PaleolithicRockstars/images/cover.webp": "Cover page of Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
+          "papers/2024_PaleolithicRockstars/images/highlight-1.webp": "Page 2 of Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago",
+          "papers/2024_PaleolithicRockstars/images/highlight-2.webp": "Page 3 of Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago"
         },
         "hashtags": [
           "#GeneticsBiomedical",
@@ -12031,20 +12073,20 @@
         },
         "platforms": {
           "bluesky": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nhttps://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html",
-          "linkedin": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nImplication: The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.\n\nPaper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html\n\n#GeneticsBiomedical #Paleoanthropology #PaleolithicArchaeology #CognitiveSurprise",
-          "mastodon": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nhttps://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html\n\n#GeneticsBiomedical #Paleoanthropology #PaleolithicArchaeology #CognitiveSurprise",
+          "linkedin": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nDean Tickles and Daniel Ari Friedman respond to a review of cognitive surprise and Paleolithic skill in Physics of Life Reviews.\n\nImplication: The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.\n\nPaper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html\n\n#GeneticsBiomedical #Paleoanthropology #PaleolithicArchaeology #CognitiveSurprise",
+          "mastodon": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nDean Tickles and Daniel Ari Friedman respond to a review of cognitive surprise and Paleolithic skill in Physics of Life Reviews.\n\nPaper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html\n\n#GeneticsBiomedical #Paleoanthropology #PaleolithicArchaeology #CognitiveSurprise",
           "x": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nhttps://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html"
         },
-        "post": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nImplication: The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.\n\nPaper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html",
+        "post": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nDean Tickles and Daniel Ari Friedman respond to a review of cognitive surprise and Paleolithic skill in Physics of Life Reviews.\n\nImplication: The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.\n\nPaper: https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html",
         "short_post": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago\n\nhttps://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html",
-        "summary": "Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago is a Paper in the Genetics & Biomedical domain."
+        "summary": "Dean Tickles and Daniel Ari Friedman respond to a review of cognitive surprise and Paleolithic skill in Physics of Life Reviews."
       },
       "structured": {
         "domain_name": "Genetics & Biomedical",
         "findings": [
           "The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.",
           "Its title frames the puzzle of why exceptionally skilled “Paleolithic Rockstars” are enigmatic and sporadic in the archaeological record.",
-          "No public abstract or full text is available; the entry records the bibliographic contribution and does not assert empirical results."
+          "The original author submission is available as a preprint."
         ],
         "keywords": [
           "paleoanthropology",
@@ -35994,6 +36036,6 @@
     }
   },
   "count": 307,
-  "generated_at": "2026-12-28T04:10:24Z",
+  "generated_at": "2026-12-29T01:13:07Z",
   "schema_version": "SocialBundles.v1"
 }

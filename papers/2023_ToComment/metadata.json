@@ -30,7 +30,7 @@
   "key_findings": [
     "The commentary is a short peer response in Physics of Life Reviews to a target article on the decision to comment.",
     "Its title makes the decision to comment the explicit question, using the Hamlet formulation for rhetorical effect.",
-    "No abstract or full text is publicly exposed; the entry records the bibliographic contribution without asserting empirical results."
+    "The original author submission is available as a preprint."
   ],
   "content_completion": {
     "status": "limited",
@@ -53,7 +53,7 @@
     "type": "article"
   },
   "description": "A three-page 2023 commentary by Dean Tickles and Daniel Friedman in Physics of Life Reviews, published as a comment on Héctor M. Manrique and Michael J. Walker's article \"To copy or not to copy?...\".",
-  "abstract": "PubMed and Crossref record this commentary in Physics of Life Reviews, volume 46, pages 85-87 (September 2023), authored by Dean Tickles and Daniel Friedman of the Active Inference Institute and published as a comment on Héctor M. Manrique and Michael J. Walker's article \"To copy or not to copy?...\". PubMed indexes the citation and comment relationship but exposes no abstract, and the publisher full text is closed. The catalog records the bibliographic relationship and links the DOI and PubMed entry without paraphrasing the commentary's argument.",
+  "abstract": "PubMed and Crossref record this commentary in Physics of Life Reviews, volume 46, pages 85-87 (September 2023), authored by Dean Tickles and Daniel Friedman of the Active Inference Institute and published as a comment on Héctor M. Manrique and Michael J. Walker's article \"To copy or not to copy?...\". PubMed indexes the citation and comment relationship but exposes no abstract, and the publisher full text is closed. The original author submission is available as a preprint.",
   "keywords": [
     "commentary",
     "copying",
@@ -63,8 +63,13 @@
   ],
   "related_resources": [
     {
+      "type": "preprint",
+      "label": "Author preprint (PDF)",
+      "url": "https://danielarifriedman.com/papers/2023_ToComment/to-comment-or-not-to-comment-preprint-2023-05-26.pdf"
+    },
+    {
       "type": "publisher",
-      "label": "Physics of Life Reviews DOI",
+      "label": "Published version (DOI)",
       "url": "https://doi.org/10.1016/j.plrev.2023.06.002"
     },
     {
@@ -90,10 +95,12 @@
     "pages": "85-87",
     "issn": "1571-0645"
   },
-  "pdf_status": "no_open_pdf",
-  "pdf_file": null,
-  "pages": null,
-  "pdf_sha256": null,
-  "pdf_access_note": "No legally open copy found. Checked https://doi.org/10.1016/j.plrev.2023.06.002, Unpaywall (is_oa false, oa_status closed), OpenAlex (no OA location), Semantic Scholar (openAccessPdf status CLOSED), Europe PMC (PMID 37331216, subscription required), PubMed (no free full text), Crossref license fields (Elsevier TDM licenses only, no CC license), the author works page https://danielarifriedman.com/works/Friedman2023CommentOrNotComment063.html (no PDF), the Active Inference Institute research page https://activeinference.org/pages/research.html (no PDF), and OSF, arXiv and Zenodo title searches (no record). Elsevier subscription article; nothing committed.",
-  "key_findings_evidence": []
+  "pdf_status": "author_preprint",
+  "pdf_file": "to-comment-or-not-to-comment-preprint-2023-05-26.pdf",
+  "pages": 6,
+  "pdf_sha256": "7506a56817e6a715ba01cb0ffb8c748396c1d4decdffd2f3cd82d826c373cace",
+  "pdf_access_note": "The archived PDF is the original author submission. The DOI links to the published journal version.",
+  "key_findings_evidence": [],
+  "primary_pdf": "to-comment-or-not-to-comment-preprint-2023-05-26.pdf",
+  "edition_version": "Author preprint (2023-05-26)"
 }

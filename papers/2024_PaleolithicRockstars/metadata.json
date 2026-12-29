@@ -10,7 +10,7 @@
       "name": "Daniel Ari Friedman"
     }
   ],
-  "description": "",
+  "description": "Dean Tickles and Daniel Ari Friedman respond to a review of cognitive surprise and Paleolithic skill in Physics of Life Reviews.",
   "abstract": "",
   "keywords": [
     "paleoanthropology",
@@ -40,7 +40,7 @@
   "key_findings": [
     "The commentary responds to Manrique, Friston, and Walker’s target article on Paleolithic skill and cognitive surprise.",
     "Its title frames the puzzle of why exceptionally skilled “Paleolithic Rockstars” are enigmatic and sporadic in the archaeological record.",
-    "No public abstract or full text is available; the entry records the bibliographic contribution and does not assert empirical results."
+    "The original author submission is available as a preprint."
   ],
   "content_completion": {
     "status": "limited",
@@ -80,17 +80,34 @@
     "pages": "4-6",
     "issn": "1571-0645"
   },
-  "pdf_status": "no_open_pdf",
-  "pdf_file": null,
-  "pages": null,
-  "pdf_sha256": null,
-  "pdf_access_note": "No legally open copy found. Checked https://doi.org/10.1016/j.plrev.2024.04.010, Unpaywall (is_oa false, oa_status closed), OpenAlex (no OA location), Semantic Scholar (openAccessPdf status CLOSED), Europe PMC (PMID 38735269, no free full text), PubMed, Crossref license fields (Elsevier TDM licenses only, no CC license), the author works page https://danielarifriedman.com/works/Friedman2024WhyPaleolithicRockstarsWere043.html (no PDF), the Active Inference Institute research page https://activeinference.org/pages/research.html (no PDF), and OSF, arXiv and Zenodo title searches (no record). Elsevier subscription article; nothing committed.",
+  "pdf_status": "author_preprint",
+  "pdf_file": "paleolithic-rockstars-preprint-2024-04-21.pdf",
+  "pages": 3,
+  "pdf_sha256": "2988b78313dc55f7328423f8032674712547ee981642924129e6eee5da6aeb7f",
+  "pdf_access_note": "The archived PDF is a rendering of the original author submission. The original Word file is also available. The DOI links to the published journal version.",
   "key_findings_evidence": [],
   "related_resources": [
+    {
+      "type": "preprint",
+      "label": "Author preprint (PDF)",
+      "url": "https://danielarifriedman.com/papers/2024_PaleolithicRockstars/paleolithic-rockstars-preprint-2024-04-21.pdf"
+    },
+    {
+      "type": "publisher",
+      "label": "Published version (DOI)",
+      "url": "https://doi.org/10.1016/j.plrev.2024.04.010"
+    },
+    {
+      "type": "preprint",
+      "label": "Original author submission (Word)",
+      "url": "https://danielarifriedman.com/papers/2024_PaleolithicRockstars/paleolithic-rockstars-preprint-2024-04-21.docx"
+    },
     {
       "type": "index",
       "label": "PubMed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/38735269/"
     }
-  ]
+  ],
+  "primary_pdf": "paleolithic-rockstars-preprint-2024-04-21.pdf",
+  "edition_version": "Author preprint (2024-04-21)"
 }

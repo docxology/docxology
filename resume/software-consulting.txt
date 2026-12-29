@@ -14,7 +14,7 @@ Art portfolio: https://www.flickr.com/photos/daniel_friedman/
 Voice/Text: Ask via email
 
 Variant: software-consulting
-Generated: 2026-12-28T19:53:20Z
+Generated: 2026-12-29T01:12:40Z
 
 Current public metrics: 307 curated works; 299 cataloged software repositories (199 owned + 100 AII); 856 Google Scholar citations, h-index 14, i10-index 18 as of 2026-12-16; GitHub inventory 220 docxology + 104 AII public repositories (304 primary, 20 forks).
 

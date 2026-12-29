@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:05:46Z",
+  "generated_at": "2026-12-29T01:26:20Z",
   "artifacts": [
     {
       "name": "Research exploration tools",
@@ -200,8 +200,8 @@
       "name": "Source coverage exceptions",
       "outputs": [
         "data/coverage-exceptions.json",
-        "reports/source_coverage_2026-12-28.json",
-        "reports/source_coverage_2026-12-28.md"
+        "reports/source_coverage_2026-12-29.json",
+        "reports/source_coverage_2026-12-29.md"
       ],
       "sources": [
         "data/works.json",
@@ -730,7 +730,7 @@
       "name": "Paper edition audit",
       "outputs": [
         "data/paper-editions.json",
-        "reports/paper_editions_2026-12-28.json"
+        "reports/paper_editions_2026-12-29.json"
       ],
       "sources": [
         "papers/*/metadata.json",
@@ -1016,7 +1016,7 @@
     {
       "name": "Asset size audit",
       "outputs": [
-        "reports/asset_size_2026-12-28.json"
+        "reports/asset_size_2026-12-29.json"
       ],
       "sources": [
         "root HTML pages",
@@ -1032,7 +1032,7 @@
     {
       "name": "Static accessibility report",
       "outputs": [
-        "reports/accessibility_static_2026-12-28.json"
+        "reports/accessibility_static_2026-12-29.json"
       ],
       "sources": [
         "root HTML pages",

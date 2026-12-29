@@ -14,8 +14,8 @@ Audited works: 307. PDF limit: 5,000,000 bytes (conservative decimal 5 MB).
 | missing_citation_author | 5 |
 | missing_citation_publication_date | 3 |
 | missing_citation_title | 3 |
-| no_selected_local_pdf | 92 |
-| pdf_directory_differs_from_abstract | 210 |
+| no_selected_local_pdf | 90 |
+| pdf_directory_differs_from_abstract | 212 |
 | pdf_exceeds_byte_limit | 44 |
 
 ## Work-level findings
@@ -65,7 +65,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Shared Protentions in Multi-Agent Active Inference](../works/Friedman2024SharedProtentionsMultiAgent040.html) | individual work | 325880 | Separate content and indexing review required |
 | [The Active Inference Institute & Active Inference Ecosystem](../works/Friedman2024ActiveInferenceInstituteActive041.html) | individual work | 7276750 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [Way Finding in the Infinite Imaginarium: Juxtaposing Epistemic Tempos and Modes](../works/Friedman2024WayFindingInfiniteImaginarium042.html) | individual work | 97657 | pdf_directory_differs_from_abstract |
-| [Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago](../works/Friedman2024WhyPaleolithicRockstarsWere043.html) | individual work | — | no_selected_local_pdf |
+| [Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago](../works/Friedman2024WhyPaleolithicRockstarsWere043.html) | individual work | 88789 | pdf_directory_differs_from_abstract |
 | [Writing on Curio Cards for the "On NFTs" book](../works/Friedman2024WritingCurioCardsNFT044.html) | individual work | 1851294 | pdf_directory_differs_from_abstract |
 | [A guided tour through the spaces of particular “minds”: A Comment on “Path integrals, particular kinds, and strange things”](../works/Friedman2023GuidedTourThroughSpaces045.html) | individual work | 301601 | pdf_directory_differs_from_abstract |
 | [A single-pheromone model accounts for empirical patterns of ant colony foraging previously modeled using two pheromones](../works/Friedman2023SinglePheromoneModelAccounts046.html) | individual work | 3934724 | pdf_directory_differs_from_abstract |
@@ -84,7 +84,7 @@ The citation scope identifies courses, series and edited books. Missing-tag coun
 | [Postdoc review (2020-2023) ~ September 25, 2023](../works/Friedman2023PostdocReview20202023060.html) | individual work | 21941202 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [The Active Inference Institute and Active Inference Ecosystem](../works/Friedman2023ActiveInferenceInstituteActive061.html) | individual work | 939049 | pdf_directory_differs_from_abstract |
 | [The Properties, Processes, and Perspectives Inter-Framework (P3IF): Multiplexing interdisciplinary requirements frameworks to manage information risk and foster cognitive security](../works/Friedman2023P3IFPropertiesProcessesPerspectives062.html) | individual work | 3426653 | pdf_directory_differs_from_abstract |
-| [To comment or not to comment, that is the question!](../works/Friedman2023CommentOrNotComment063.html) | individual work | — | no_selected_local_pdf |
+| [To comment or not to comment, that is the question!](../works/Friedman2023CommentOrNotComment063.html) | individual work | 147605 | pdf_directory_differs_from_abstract |
 | [Transcript of Chris Fields, "Physics as Information Processing" course in 2023](../works/Friedman2023TranscriptChrisFieldsPhysics064.html) | course | — | no_selected_local_pdf |
 | [William Blake & Buckminster Fuller: Lives in Juxtaposition (A study in Comprehensivity)](../works/Friedman2023WilliamBlakeBuckminsterFuller065.html) | individual work | 16838192 | pdf_directory_differs_from_abstract, pdf_exceeds_byte_limit |
 | [An Active Inference Ontology for Decentralized Science: from Situated Sensemaking to the Epistemic Commons](../works/Friedman2022ActiveInferenceOntologyDecentralized066.html) | individual work | 1034196 | pdf_directory_differs_from_abstract |

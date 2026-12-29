@@ -30,12 +30,12 @@ from that computation.
 | --- | --- | --- | --- |
 | Persistent identifier | 288 / 307 | 94% | Resolve a DOI instead of trusting a live URL. |
 | Public archive | 246 / 307 | 80% | Fetch a deposited copy from a third-party archive. |
-| Open full text | 292 / 307 | 95% | Read the full text without a paywall or request. |
+| Open full text | 294 / 307 | 96% | Read the full text without a paywall or request. |
 | Source documents | 307 / 307 | 100% | Inspect the working folder behind the entry. |
 | Executable code | 170 / 307 | 55% | Run the software that produced or accompanies it. |
 | Agent-readable guidance | 307 / 307 | 100% | Parse structured guidance without scraping prose. |
 
-Mean score 5.244 of 6.
+Mean score 5.251 of 6.
 
 ## Bands
 
@@ -62,9 +62,9 @@ evidence of anything.
 | [Osteopathy and the Variable Variability of Health](../works/Friedman2017OsteopathyVariableVariabilityHealth163.html) | 2017 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
 | [Cells, Mechanobiology, and Osteopathy](../works/Friedman2016CellsMechanobiologyOsteopathy164.html) | 2016 | 2 / 6 | Persistent identifier, Public archive, Open full text, Executable code |
 | [Towards a Science of Consciousness and Social Complexity... For Ants](../works/Friedman2025TowardsScienceConsciousnessSocial028.html) | 2025 | 3 / 6 | Persistent identifier, Public archive, Executable code |
-| [Why Paleolithic Rockstars were both enigmatic and sporadic: A comment on: ‘Snakes and Ladders’ in paleoanthropology: From cognitive surprise to skillfulness a million years ago](../works/Friedman2024WhyPaleolithicRockstarsWere043.html) | 2024 | 3 / 6 | Public archive, Open full text, Executable code |
 | [Writing on Curio Cards for the "On NFTs" book](../works/Friedman2024WritingCurioCardsNFT044.html) | 2024 | 3 / 6 | Persistent identifier, Public archive, Executable code |
-| [To comment or not to comment, that is the question!](../works/Friedman2023CommentOrNotComment063.html) | 2023 | 3 / 6 | Public archive, Open full text, Executable code |
+| [Structuring the Information Commons: Open Standards and Cognitive Security](../works/Friedman2022StructuringInformationCommonsOpen071.html) | 2022 | 3 / 6 | Persistent identifier, Public archive, Executable code |
+| [Innovator's Digital Playbook](../works/Friedman2021InnovatorSDigitalPlaybook078.html) | 2021 | 3 / 6 | Persistent identifier, Public archive, Executable code |
 
 ## Maintenance
 
