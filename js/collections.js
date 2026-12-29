@@ -4,6 +4,8 @@
     const STORAGE_KEY = 'docxology.reading-lists.v1';
     const KEY = /^[A-Za-z][A-Za-z0-9_-]{0,180}$/;
     const MAX_KEYS = 500;
+    const MAX_STORE_BYTES = 1_000_000;
+    const SIZE_ERROR = 'Backup exceeds the 1 MB safety limit.';
     function title(value) {
         if (typeof value !== 'string' || !value.trim() || value.length > 100 || /[\r\n\u0000-\u001f]/.test(value)) throw new Error('List titles must contain 1–100 printable characters.');
         return value.trim();
@@ -21,9 +23,17 @@
         if (new Set(lists.map(list => list.id)).size !== lists.length || !lists.some(list => list.id === value.active)) throw new Error('Duplicate or missing active list identifier.');
         return {version: 1, active: value.active, lists};
     }
+    function checkedStoreText(raw) {
+        // Reject obviously oversized input before allocating the encoded bytes.
+        if (typeof raw !== 'string' || raw.length > MAX_STORE_BYTES ||
+            new TextEncoder().encode(raw).byteLength > MAX_STORE_BYTES) throw new RangeError(SIZE_ERROR);
+        return raw;
+    }
+    function serializeStore(value) {
+        return checkedStoreText(JSON.stringify(validateStore(value)));
+    }
     function parseStore(raw) {
-        if (typeof raw !== 'string' || raw.length > 1000000) throw new Error('Backup exceeds the 1 MB safety limit.');
-        return validateStore(JSON.parse(raw));
+        return validateStore(JSON.parse(checkedStoreText(raw)));
     }
     function parseShare(hash) {
         if (!hash || hash === '#') return null;
@@ -48,7 +58,7 @@
         if (format === 'md') return '# ' + markdown(title(list.title)) + '\n\n' + records.map((w, i) => `${i + 1}. [${markdown(w.title)}](${new URL(w.url, 'https://danielarifriedman.com').href}) (${w.year})`).join('\n') + '\n';
         throw new Error('Unknown export format.');
     }
-    if (typeof module !== 'undefined') module.exports = {STORAGE_KEY, keys, validateStore, parseStore, parseShare, shareURL, exportList};
+    if (typeof module !== 'undefined') module.exports = {STORAGE_KEY, keys, validateStore, serializeStore, parseStore, parseShare, shareURL, exportList};
     if (typeof document === 'undefined' || !document.getElementById('collection-app')) return;
 
     const $ = id => document.getElementById(id);
@@ -71,15 +81,32 @@
         document.body.appendChild(anchor); anchor.click(); anchor.remove();
         setTimeout(() => URL.revokeObjectURL(url), 5000);
     }
+    function restoreSaved(raw) {
+        try {
+            return parseStore(raw);
+        } catch (error) {
+            // Older saves used a UTF-16 length cap. Let the owner shorten a
+            // valid legacy library without relaxing the file or write limits.
+            if (!(error instanceof RangeError) || raw.length > MAX_STORE_BYTES) throw error;
+            const saved = validateStore(JSON.parse(raw));
+            rawBackup = raw;
+            storageWarning = 'Saved lists exceed 1 MB in UTF-8. Shorten them to save changes or download a new backup. The original data is available below.';
+            return saved;
+        }
+    }
     function persist() {
         if (preview || !persistent) return;
         try {
             if (localStorage.getItem(STORAGE_KEY) !== lastRaw) throw new Error('Saved lists changed in another tab. Export this draft and reload before editing saved lists.');
-            const raw = JSON.stringify(validateStore(state));
-            if (raw.length > 1000000) throw new Error('Lists exceed the 1 MB safety limit. Export a backup and shorten the lists.');
+            const raw = serializeStore(state);
             localStorage.setItem(STORAGE_KEY, raw);
             lastRaw = raw;
+            storageWarning = '';
         } catch (error) {
+            if (error instanceof RangeError) {
+                storageWarning = 'Changes exceed 1 MB and remain in this tab. Shorten the lists to save or download a backup.';
+                return;
+            }
             persistent = false;
             storageWarning = `${error.message} Changes remain available in this tab; download a backup to retain them.`;
         }
@@ -173,14 +200,14 @@
         }));
         $('collection-backup').addEventListener('click', guard(() => {
             const backup = preview ? {version: 1, active: 'list-preview', lists: [{id: 'list-preview', title: preview.title, keys: preview.keys}]} : state;
-            download(JSON.stringify(validateStore(backup), null, 2) + '\n', 'reading-lists.json', 'application/json');
+            download(serializeStore(backup), 'reading-lists.json', 'application/json');
         }));
         $('collection-original').hidden = rawBackup === null;
         $('collection-original').addEventListener('click', () => { if (rawBackup !== null) download(rawBackup, 'original-reading-lists.json', 'application/json'); });
         $('collection-import').addEventListener('change', async () => {
             try {
                 const file = $('collection-import').files[0]; if (!file) return;
-                if (file.size > 1000000) throw new Error('Backup exceeds the 1 MB safety limit.');
+                if (file.size > MAX_STORE_BYTES) throw new RangeError(SIZE_ERROR);
                 imported = parseStore(await file.text()); $('collection-import-choice').replaceChildren();
                 for (const list of imported.lists) $('collection-import-choice').appendChild(make('option', list.title, {value: list.id}));
                 report('Backup validated. Choose a list to preview before saving.');
@@ -203,7 +230,7 @@
             if (data.schema_version !== 1 || !Array.isArray(data.works) || data.works.some(w => !w || !KEY.test(w.key) || typeof w.title !== 'string' || !Array.isArray(w.authors) || !w.authors.every(a => typeof a === 'string') || typeof w.bib !== 'string' || typeof w.ris !== 'string' || !w.csl || w.url !== '/works/' + w.key + '.html') || new Set(data.works.map(w => w.key)).size !== data.works.length) throw new Error('Invalid citation catalog.');
             catalog = new Map(data.works.map(w => [w.key, w]));
             state = {version: 1, active: 'list-initial', lists: [{id: 'list-initial', title: 'Reading list', keys: []}]};
-            try { lastRaw = localStorage.getItem(STORAGE_KEY); if (lastRaw !== null) state = parseStore(lastRaw); }
+            try { lastRaw = localStorage.getItem(STORAGE_KEY); if (lastRaw !== null) state = restoreSaved(lastRaw); }
             catch (error) { persistent = false; rawBackup = lastRaw; storageWarning = 'Saved storage is unavailable or unreadable; it has not been overwritten. This tab remains usable. Download a backup before leaving. ' + error.message; }
             try { preview = parseShare(location.hash); } catch (error) { storageWarning += ' ' + error.message; }
             bind(); renderChoices(); render();

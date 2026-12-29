@@ -170,7 +170,7 @@ def collect_counts() -> dict:
         },
         "validation": [
             "uv run python3 code/orchestrators/validate_repo.py",
-            "PYTHONDONTWRITEBYTECODE=1 uv run python3 -m pytest code/tests -q",
+            "PYTHONDONTWRITEBYTECODE=1 uv run python3 -m pytest -q",
         ],
     }
 

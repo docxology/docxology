@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-29 — Publication discovery and repository checks
+
+- Preserve the search term `all` in shared publication links and use the same compact UTF-8 format and size limit for saved reading lists and JSON backups.
+- Count works categorized as Other and link them to the Cognitive Security hub even when there are no ranked related works.
+- Use a calendar date for the updates page’s structured metadata while keeping full changelog headings visible.
+- Include repository-standard tests in local and CI checks. Verify the API index against the available commands and document current release and browser checks.
+
 ## 2026-12-28 — Software and publication catalog refresh
 
 - Refresh the public GitHub inventory to 324 repositories. Add the docxology public-repository template, Korobochka audit, and Quantum Cybernesis audit to the curated software catalog.

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -10,7 +11,7 @@ if str(_DOCXOLOGY_SRC) not in sys.path:
     sys.path.append(str(_DOCXOLOGY_SRC))
 import docxology_tools  # noqa: E402, F401  (canonical bootstrap: code/src + code/orchestrators onto sys.path)
 
-from build_updates_page import inline_md, parse_changelog, plain_md  # noqa: E402
+from build_updates_page import inline_md, json_ld, parse_changelog, plain_md  # noqa: E402
 
 WRAPPED = """# Changelog
 
@@ -29,6 +30,27 @@ Intro paragraph that is not a bullet.
 
 - Older item.
 """
+
+
+def test_modified_date_is_independent_of_display_titles() -> None:
+    title = "2026-12-28 — Catalog refresh"
+    sections = parse_changelog(f"## {title}\n\n- Entry.\n")
+    data = json.loads(json_ld(sections))
+    assert data["dateModified"] == "2026-12-28"
+    assert data["mainEntity"]["itemListElement"][0]["name"] == title
+
+
+def test_modified_date_skips_undated_and_invalid_headings() -> None:
+    sections = parse_changelog(
+        "## [Unreleased]\n- Pending.\n"
+        "## 2026-02-29 — Invalid day\n- No leap day.\n"
+        "## 2026-12-012\n- Invalid suffix.\n"
+        "## Notes on 2026-12-25\n- A date in prose.\n"
+    )
+    assert "dateModified" not in json.loads(json_ld([]))
+    assert "dateModified" not in json.loads(json_ld(sections))
+    sections += parse_changelog("## [2026.12.09.6] - 2026-12-26\n- Released.\n")
+    assert json.loads(json_ld(sections))["dateModified"] == "2026-12-26"
 
 
 def test_wrapped_bullets_keep_their_continuation_lines() -> None:

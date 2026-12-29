@@ -922,9 +922,20 @@ def breadcrumb_trail(work: dict) -> list[tuple[str, str]]:
 
 
 def related_works_html(work: dict) -> str:
+    domain = work.get("domain", "")
+    domain_href = domain_page_href(domain, depth=1)
+    hub_link = ""
+    if domain_href:
+        # The Other category shares a hub, but retains its own catalog label.
+        label = (
+            "Explore the Cognitive Security hub"
+            if domain == "🔍"
+            else f"View all {h(work['domain_name'])} works, software &amp; media"
+        )
+        hub_link = f'<p><a class="related-hub-link" href="{domain_href}">{label} →</a></p>'
     related = work.get("related", [])
     if not related:
-        return ""
+        return hub_link
     seen = {canonical_work_key(work["citation_key"])}
     rows = []
     for item in related:
@@ -938,13 +949,6 @@ def related_works_html(work: dict) -> str:
             f"<p>{h(' · '.join(item.get('reasons', ['Same catalog domain'])))}</p></li>"
         )
     items = "".join(rows)
-    domain_href = domain_page_href(work.get("domain", ""), depth=1)
-    domain_name = h(work["domain_name"])
-    hub_link = (
-        f'<p><a class="related-hub-link" href="{domain_href}">View all {domain_name} works, software &amp; media →</a></p>'
-        if domain_href
-        else ""
-    )
     return f"""
         <section class="section">
             <div class="section-header"><h2>Related works</h2><p>Ranked by recorded methods, topics, contributors and associated software, with contributor roles and domain-only matches labeled. Metadata overlap is not a citation or a scientific equivalence.</p><div class="section-divider"></div></div>

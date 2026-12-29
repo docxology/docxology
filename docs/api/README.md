@@ -3,16 +3,19 @@
 This directory documents the executable generation and verification interfaces
 of the public research index. The site content is generated from structured
 inputs under `data/` and `pages/` by orchestrators in `code/orchestrators/`,
-using shared modules in `code/src/`. This reference is maintained by hand for
-the pipeline stage map; it is validated for local links and release metadata by
-`code/orchestrators/validate_repo.py`.
+using shared modules in `code/src/`. Maintain the [pipeline stage map](index.md)
+by hand. The [compliance profile](../../compliance_profile.yaml) runs the
+[API index test](../../tests/test_repository_standard.py) to check the listed
+orchestrator paths and the input and output roles of the catalog and public-source
+review commands. The repository validator checks local links.
 
 ## Environment and gates
 
 ```bash
 uv sync --locked
+uv run --no-sync python3 -m pytest -q tests/test_repository_standard.py::test_api_index
 uv run --no-sync python3 code/orchestrators/validate_repo.py
-uv run --no-sync python3 -m pytest code/tests -q -m "not browser and not manuscript_render" -n auto --dist loadfile
+uv run --no-sync python3 -m pytest -q -m "not browser and not manuscript_render" -n auto --dist loadfile
 uv run --group lint ruff check code
 ```
 

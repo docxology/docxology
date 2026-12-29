@@ -8,6 +8,7 @@ import html
 import json
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
@@ -116,8 +117,22 @@ def parse_thinking_log() -> list[dict]:
     ]
 
 
+def changelog_date(sections: list[dict]) -> str | None:
+    """Use the first dated entry, preserving the complete titles for display."""
+    for section in sections:
+        match = re.match(
+            r"^(?:\[[0-9][^\]]*\]\s+[-–—]\s+)?(\d{4}-\d{2}-\d{2})(?=\s|$)",
+            section["date"],
+        )
+        if match:
+            try:
+                return date.fromisoformat(match[1]).isoformat()
+            except ValueError:
+                continue
+    return None
+
+
 def json_ld(sections: list[dict]) -> str:
-    date_modified = sections[0]["date"] if sections else ""
     data = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
@@ -125,7 +140,6 @@ def json_ld(sections: list[dict]) -> str:
         "url": "https://danielarifriedman.com/updates.html",
         "name": "Updates — Daniel Ari Friedman",
         "description": "On-my-mind thinking updates and human-readable changelog for the docxology public research and software index.",
-        "dateModified": date_modified,
         "isPartOf": {"@id": "https://danielarifriedman.com/#website"},
         "about": {"@id": "https://danielarifriedman.com/#person"},
         "mainEntity": {
@@ -141,6 +155,8 @@ def json_ld(sections: list[dict]) -> str:
             ],
         },
     }
+    if modified := changelog_date(sections):
+        data["dateModified"] = modified
     return json.dumps(data, indent=4, ensure_ascii=False)
 
 

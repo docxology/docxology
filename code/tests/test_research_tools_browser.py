@@ -137,6 +137,28 @@ def test_publication_filters_roundtrip_and_browser_history(page, site):
     assert page.locator("#pub-share-url").input_value() == page.url
 
 
+def test_literal_all_search_round_trips_through_the_share_link(page, site):
+    from playwright.sync_api import expect
+
+    page.goto(site[0] + "/publications.html")
+    search = page.locator("#pub-search")
+    search.fill("all")
+    page.wait_for_function(
+        "() => document.querySelector('#pub-search-status')?.hidden === true"
+        " && document.querySelector('#result-count').textContent.includes('filtered from')"
+    )
+    filtered = page.locator("#result-count").inner_text()
+    page.locator("#pub-share").click()
+    share = page.locator("#pub-share-url").input_value()
+    assert parse_qs(urlparse(share).query) == {"q": ["all"]}
+    page.goto(share)
+    expect(search).to_have_value("all")
+    expect(page.locator("#result-count")).to_have_text(filtered)
+    search.clear()
+    page.locator("#pub-share").click()
+    assert not urlparse(page.locator("#pub-share-url").input_value()).query
+
+
 def test_collect_filtered_set_includes_the_entire_catalog_not_only_first_page(
     page, site
 ):
@@ -286,6 +308,45 @@ def test_valid_import_is_a_preview_and_list_deletion_can_be_undone(
         SECOND["title"],
         FIRST["title"],
     ]
+
+
+def test_large_saved_library_downloads_as_an_importable_backup(page, site):
+    ready_collection(page, site[0])
+    # A legacy save just over 1 MB in UTF-8 still fits the old UTF-16 limit.
+    page.evaluate("""() => {
+        const keys = Array.from({length: 500}, (_, i) => 'W' + String(i).padStart(101, '0'));
+        const lists = Array.from({length: 20}, (_, n) => ({
+            id: 'list-' + n, title: '猫'.repeat(30), keys: n ? keys : []
+        }));
+        localStorage.setItem('docxology.reading-lists.v1',
+            JSON.stringify({version: 1, active: 'list-0', lists}));
+    }""")
+    page.reload()
+    page.locator("#collection-app:not([disabled])").wait_for(state="visible")
+    original = page.evaluate("localStorage.getItem('docxology.reading-lists.v1')")
+    assert len(original) < 1_000_000 < len(original.encode())
+    assert page.locator("#collection-title").input_value() == "猫" * 30
+    assert "exceed 1 MB" in page.locator("#collection-status").inner_text()
+    page.locator("#collection-title").fill("Études 🐜")
+    page.locator("#collection-title").press("Tab")
+    saved = page.evaluate("localStorage.getItem('docxology.reading-lists.v1')")
+    assert json.loads(saved)["lists"][0]["title"] == "Études 🐜"
+    assert len(saved.encode()) < 1_000_000
+    assert len(json.dumps(json.loads(saved), indent=2).encode()) > 1_000_000
+    page.get_by_text("Import or back up lists", exact=True).click()
+    with page.expect_download() as info:
+        page.locator("#collection-original").click()
+    assert Path(info.value.path()).read_bytes() == original.encode()
+    with page.expect_download() as info:
+        page.locator("#collection-backup").click()
+    backup = Path(info.value.path())
+    assert backup.read_bytes() == saved.encode()
+    page.locator("#collection-import").set_input_files(backup)
+    page.locator("#collection-import-choice option").last.wait_for(state="attached")
+    assert page.locator("#collection-import-choice option").count() == 20
+    page.locator("#collection-preview-import").click()
+    assert page.locator("#collection-title").input_value() == "Études 🐜"
+    assert page.evaluate("localStorage.getItem('docxology.reading-lists.v1')") == saved
 
 
 def test_cross_tab_change_does_not_overwrite_a_saved_library(page, site):

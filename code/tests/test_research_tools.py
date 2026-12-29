@@ -225,6 +225,31 @@ assert.throws(()=>c.exportList(list,catalog,'invented'));
 """)
 
 
+def test_reading_list_storage_and_backup_share_the_utf8_byte_limit():
+    node(r"""
+const assert = require('node:assert/strict');
+const {parseStore, serializeStore} = require('./js/collections.js');
+const store = {version: 1, active: 'list-0', lists: Array.from({length: 20}, (_, n) => ({
+    id: 'list-' + n, title: '猫'.repeat(100),
+    keys: Array.from({length: 500}, (_, i) => 'W' + String(i).padStart(95, '0'))
+}))};
+// Add one ASCII byte per key until the compact form hits the exact limit.
+const remaining = 1_000_000 - Buffer.byteLength(JSON.stringify(store));
+assert.ok(remaining > 0 && remaining < 10_000);
+for (let i = 0; i < remaining; i++) store.lists[Math.floor(i / 500)].keys[i % 500] += 'x';
+const raw = serializeStore(store);
+assert.equal(Buffer.byteLength(raw), 1_000_000);
+assert.ok(Buffer.byteLength(JSON.stringify(store, null, 2)) > 1_000_000);
+assert.deepEqual(parseStore(raw), store);
+store.lists[0].keys[0] += 'x';
+const over = JSON.stringify(store);
+assert.ok(over.length < 1_000_000);
+assert.equal(Buffer.byteLength(over), 1_000_001);
+assert.throws(() => serializeStore(store), /1 MB/);
+assert.throws(() => parseStore(over), /1 MB/);
+""")
+
+
 def test_binary_update_against_closed_form_and_impossible_evidence():
     node(r"""
 const assert=require('node:assert/strict');

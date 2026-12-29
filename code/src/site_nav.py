@@ -109,6 +109,7 @@ DOMAIN_EMOJI_TO_SLUG = {
     "🧠": "active-inference",
     "🛡️": "cognitive-security",
     "🛡": "cognitive-security",
+    "🔍": "cognitive-security",
     "🎨": "art-synergetics",
     "💻": "computational",
     "🧬": "biomedicine",

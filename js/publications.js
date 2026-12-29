@@ -96,7 +96,9 @@ function restorePublicationURL() {
 function writePublicationURL() {
     const url = new URL(location.href);
     for (const key of ['q', 'type', 'domain', 'year', 'venue', 'doi', 'docs', 'sort', 'dir']) url.searchParams.delete(key);
-    const values = {q: document.getElementById('pub-search').value.slice(0, 500), type: currentTypeFilter, domain: currentDomainFilter, year: currentYearFilter, venue: currentVenueFilter, sort: currentSort.col};
+    const query = document.getElementById('pub-search').value.slice(0, 500);
+    if (query) url.searchParams.set('q', query);
+    const values = {type: currentTypeFilter, domain: currentDomainFilter, year: currentYearFilter, venue: currentVenueFilter, sort: currentSort.col};
     for (const [key, value] of Object.entries(values)) if (value && value !== 'all' && !(key === 'sort' && value === 'num')) url.searchParams.set(key, value);
     if (currentSort.dir === -1) url.searchParams.set('dir', 'desc');
     for (const key of ['doi', 'docs']) if (document.getElementById(key + '-filter').checked) url.searchParams.set(key, '1');

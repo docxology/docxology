@@ -25,6 +25,34 @@ from docxology_tools.count_consistency import (  # noqa: E402
 )
 
 
+def test_domain_breakdown_covers_every_catalog_category():
+    from build_current_counts import collect_counts, render_markdown
+    from docxology_tools.count_consistency import DOMAIN_COUNTS
+    from docxology_tools.domain_inference import DOMAIN_TO_EMOJI
+
+    assert DOMAIN_COUNTS == DOMAIN_TO_EMOJI
+    payload = collect_counts()
+    counts = payload["counts"]
+    expected = canonical_bibliography_snapshot()["domain_counts"]["🔍"]
+    assert counts["domains"]["Other"] == expected
+    assert sum(counts["domains"].values()) == counts["bibliography_works"]
+    assert f"- Other: `{expected}`" in render_markdown(payload)
+
+
+@pytest.mark.parametrize("missing", [True, False])
+def test_count_drift_rejects_a_missing_or_wrong_other_count(monkeypatch, missing):
+    import docxology_tools.count_consistency as cc
+
+    payload = cc._load_current_counts_payload()
+    domains = payload["counts"]["domains"]
+    if missing:
+        domains.pop("Other", None)
+    else:
+        domains["Other"] = canonical_bibliography_snapshot()["domain_counts"]["🔍"] + 1
+    monkeypatch.setattr(cc, "_load_current_counts_payload", lambda: payload)
+    assert any("domain count Other" in error for error in cc.collect_count_drift())
+
+
 def test_parse_bibliography_work_count():
     count = parse_bibliography_work_count()
     assert count >= 117

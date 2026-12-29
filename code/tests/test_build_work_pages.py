@@ -17,8 +17,10 @@ from docxology_tools.generated_outputs import UnsafeGeneratedOutputPathError  # 
 from docxology_tools.site_nav import (  # noqa: E402
     BREADCRUMB_CSS,
     breadcrumb_jsonld_script,
+    domain_page_href,
     render_breadcrumb,
 )
+from build_domain_pages import DOMAINS  # noqa: E402
 import build_work_pages as bwp  # noqa: E402
 
 
@@ -33,6 +35,26 @@ def _work(**overrides: object) -> dict:
     }
     work.update(overrides)
     return work
+
+
+def test_every_configured_domain_symbol_links_to_its_hub():
+    for config in DOMAINS:
+        for symbol in config.domains:
+            for depth in (0, 1, 2):
+                assert domain_page_href(symbol, depth=depth) == (
+                    "../" * depth + f"domain-{config.slug}.html"
+                )
+    assert domain_page_href("unknown") == ""
+
+
+def test_work_without_ranked_neighbors_still_links_to_its_hub():
+    work = _work(domain="🔍", domain_name="Other", related=[])
+    html = bwp.related_works_html(work)
+    assert 'class="related-hub-link" href="../domain-cognitive-security.html"' in html
+    assert "Cognitive Security" in html
+    assert "related-list" not in html
+    assert work["domain_name"] == "Other"
+    assert bwp.related_works_html(_work(related=[])) == ""
 
 
 def test_related_resources_html_renders_only_safe_public_links():

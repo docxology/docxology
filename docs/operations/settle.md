@@ -26,12 +26,12 @@ run stops at the first failure.
 | --- | --- | --- |
 | `fast` | `build_sitemap.py --check`; `code/src/artifact_budget.py`; `ruff check code` | sitemap `--check` ~0.8s; budget gate is a single JSON read (near-instant); whole tier a few seconds |
 | `routine` | fast battery + `validate_repo.py` (standard) — control-only landings and clean-tree checks only; any payload-dirty path auto-raises the tier to `full` | seconds for control-only/clean trees — no pytest ever; payload work never reaches this battery (fail-closed) |
-| `full` | fast battery + `pytest code/tests -q` + `validate_repo.py` (standard, no `--release`) | minutes — standard validation runs the full local generation-check battery |
+| `full` | fast battery + `pytest -q` + `validate_repo.py` (standard, no `--release`) | minutes — standard validation runs the full local generation-check battery |
 | `release` | full battery + `validate_repo.py --release --strict-reports` | minutes (adds release-evidence checks; see below) |
 
 The full tier runs the four check families used by the
 `validate` job of [`.github/workflows/validate.yml`](../../.github/workflows/validate.yml)
-— `validate_repo.py`, `pytest code/tests -q`, `ruff check code`, and the
+— `validate_repo.py`, `pytest -q`, `ruff check code`, and the
 `code/src/artifact_budget.py` budget gate (settle orders the cheap floor
 first; CI lists `validate_repo` first). Its default pytest selection now includes
 all tests: core, browser, Lighthouse, and native manuscript rendering. Install

@@ -94,8 +94,8 @@ _FAST_STEPS: tuple[tuple[str, tuple[str, ...]], ...] = (
     ),
 )
 _PYTEST_STEP = (
-    "pytest (code/tests)",
-    ("uv", "run", "--no-sync", "python3", "-m", "pytest", "code/tests", "-q"),
+    "pytest (full suite)",
+    ("uv", "run", "--no-sync", "python3", "-m", "pytest", "-q"),
 )
 _VALIDATE_STANDARD_STEP = (
     "validate_repo (standard)",

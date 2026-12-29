@@ -10,6 +10,22 @@ import tomllib
 
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
+CORE_TESTS = (
+    'uv run --extra pdf-extraction python3 -m pytest -q -m '
+    '"not browser and not manuscript_render" -n auto --dist loadfile'
+)
+
+
+def test_core_workflows_use_both_configured_pytest_directories():
+    project = tomllib.loads((REPO_ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+    testpaths = project["tool"]["pytest"]["ini_options"]["testpaths"]
+    assert {"code/tests", "tests"} <= set(testpaths)
+    for filename in ("validate.yml", "pages.yml"):
+        workflow = yaml.safe_load(
+            (REPO_ROOT / ".github/workflows" / filename).read_text(encoding="utf-8")
+        )
+        steps = workflow["jobs"]["validate"]["steps"]
+        assert CORE_TESTS in [step.get("run") for step in steps], filename
 
 
 def test_pages_deploy_waits_for_the_authoritative_validation_job():
@@ -24,10 +40,7 @@ def test_pages_deploy_waits_for_the_authoritative_validation_job():
     assert "uv run python3 code/orchestrators/validate_repo.py" in validate_job
     # -n auto parallelises across cores; --dist loadfile keeps every test in a
     # file on one worker, so module-level caches and fixtures behave as written.
-    assert (
-        'uv run --extra pdf-extraction python3 -m pytest code/tests -q -m "not browser and not manuscript_render" -n auto --dist loadfile'
-        in validate_job
-    )
+    assert CORE_TESTS in validate_job
     # The lint gate is configured in pyproject.toml ([tool.ruff.lint]) rather
     # than pinned to one rule on the command line, so CI and a local
     # `ruff check code` enforce exactly the same set.
@@ -199,6 +212,11 @@ def test_indexnow_submits_the_deployed_candidate_from_main():
     assert "ref: ${{ github.event.workflow_run.head_sha || github.sha }}" in workflow
     assert "github.event.workflow_run.head_branch == 'main'" in workflow
     assert "github.ref == 'refs/heads/main'" in workflow
+    # Sitemap imports reach the cover renderer, which needs the locked Pillow wheel.
+    steps = yaml.safe_load(workflow)["jobs"]["submit"]["steps"]
+    commands = [step.get("run", "") for step in steps]
+    submit = commands.index("uv run python3 code/orchestrators/submit_indexnow.py")
+    assert any(cmd.startswith("python -m pip install uv==") for cmd in commands[:submit])
 
 
 def test_pages_workflow_name_matches_every_follower_trigger():
