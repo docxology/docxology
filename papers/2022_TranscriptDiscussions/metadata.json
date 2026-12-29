@@ -47,7 +47,18 @@
       "download_url": "https://zenodo.org/api/records/7401875/files/ActInf%20Livestream%20048%20~%20'Communication%20as%20Socially%20Extended%20Active%20Inference'.odt/content"
     }
   ],
-  "related_resources": [],
+  "related_resources": [
+    {
+      "type": "video",
+      "label": "Institute livestream 48.2 session",
+      "url": "https://activeinference.institute/video/livestream-048-2/"
+    },
+    {
+      "type": "transcript",
+      "label": "Institute session 48 transcript (automated, plain text)",
+      "url": "https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal/blob/b77b1deaa98b8dbdd2dcea524f83feb9231d1120/data/video/activeinferenceinstitute/Livestream/LiveStream_048/transcript.txt"
+    }
+  ],
   "github_repo": "",
   "source": "zenodo-only",
   "checked_at": "2026-05-30T18:56:27Z",
