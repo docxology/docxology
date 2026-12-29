@@ -11,7 +11,19 @@
     "sha256": "7de2b9818e58c6c672fb6e9da541d113ba11d2bd1525cf4aa4011ec5b9ee10ad",
     "md5": "947dd4371f83755b63de8a587d25c0ea",
     "storage": "remote primary; source ZIP archive hosted at Zenodo, not duplicated in Git",
-    "review_scope": "Streamed exact ZIP bytes from versioned Zenodo API endpoint; verified byte count, MD5, and SHA-256 against the registry manifest."
+    "review_scope": "Matches the byte count and MD5 published by Zenodo for record 24804450. SHA-256 was computed independently from the downloaded ZIP.",
+    "figure_pdfs": [
+      {
+        "path": "code/figs/Figure1_agent.pdf",
+        "bytes": 38639,
+        "sha256": "cb4114c99a925701c2af08500f987ff681e64b80cfcb2a7fe528cd60f39c6012"
+      },
+      {
+        "path": "code/figs/Figure2_lifetime_by_strength.pdf",
+        "bytes": 26652,
+        "sha256": "a97480a3964d1cfd912a9ce1bacc114e9cf49d221cf14a72e6f7c74e3ec61c84"
+      }
+    ]
   },
   "registry_observation": {
     "record_id": "24804450",
