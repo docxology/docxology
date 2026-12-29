@@ -59,5 +59,17 @@
     "source": "metadata",
     "date": "2026-12-14",
     "method": "Curated from the series metadata and local catalog; transcript coverage is partial."
-  }
+  },
+  "related_resources": [
+    {
+      "type": "catalog",
+      "label": "Active Inference Journal video and transcript catalog",
+      "url": "https://activeinferenceinstitute.github.io/ActiveInferenceJournal/"
+    },
+    {
+      "type": "transcript",
+      "label": "Raw transcripts v1 release",
+      "url": "https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal/releases/tag/raw-transcripts-v1"
+    }
+  ]
 }

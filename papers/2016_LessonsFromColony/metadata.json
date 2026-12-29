@@ -42,6 +42,11 @@
       "type": "web",
       "label": "Science digital issue, 20 May 2016",
       "url": "https://www.sciencemagazinedigital.org/sciencemagazine/20_may_2016?pg=24"
+    },
+    {
+      "type": "index",
+      "label": "AAAS article record on JSTOR (page 888)",
+      "url": "https://www.jstor.org/stable/24744581"
     }
   ],
   "license_spdx": null,

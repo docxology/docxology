@@ -34,6 +34,11 @@
       "type": "registry",
       "label": "Crossref record",
       "url": "https://api.crossref.org/works/10.1126/science.aag1520"
+    },
+    {
+      "type": "index",
+      "label": "AAAS feature opening page on JSTOR (page 886)",
+      "url": "https://www.jstor.org/stable/24749397"
     }
   ],
   "key_findings": [
