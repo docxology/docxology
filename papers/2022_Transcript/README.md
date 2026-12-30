@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2022TranscriptMarkSolmsConsciousness142.html)
+
 ## Abstract
 
 > This document is an enhanced transcript of the live presentations and group discussions with Mark Solms in 2022 at the Active Inference Institute. The focus is the 2018 paper "How and Why Consciousness Arises: Some Considerations from Physics and Physiology" by Mark Solms and Karl Friston.
@@ -53,4 +55,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

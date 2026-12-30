@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026WitnessRegisterCoRegistration200.html) · [2026 Review · 03:05:57](https://www.youtube.com/watch?v=az3BW3_ymPo&t=11157s)
+
 ## Abstract
 
 > The selected Witness Register edition describes a co-registration layer that retains line-report envelopes and authored cross-line relations without ranking or aggregating native statuses. It specifies digest-sealed chained states and a requested non-compensatory posture. The text distinguishes intake shape checks from truth checks, notes that the chain tip needs an external anchor, and denies that its posture supplies a decision or permission. These are manuscript-reported design boundaries, not newly executed software guarantees.
@@ -52,4 +54,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

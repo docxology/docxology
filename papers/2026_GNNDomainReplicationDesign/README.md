@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026GNNDomainReplicationDesign275.html) · [2026 Review · 04:37:59](https://www.youtube.com/watch?v=az3BW3_ymPo&t=16679s)
+
 ## Abstract
 
 > A registry can expose overlap between samples and show which sites have yet to report. We tested whether paying for an overlap audit before selecting a replication source, or treating an absent report as evidence, changes funding and deployment decisions in two paired synthetic studies. Each primary comparison used 512 fresh paired worlds under mechanism and stress settings, with an independent 512-label validation, a 512-label prospective replication, exact finite-model checks and Lean proofs; the original Gaussian controls supplied matched covariance, budget-frontier and variance-floor comparisons.
@@ -64,4 +66,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

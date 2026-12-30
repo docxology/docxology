@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026HearableStateSpaceMusic279.html) · [2026 Review · 02:36:47](https://www.youtube.com/watch?v=az3BW3_ymPo&t=9407s)
+
 ## Abstract
 
 > Hearable State-Space Music Inference in RxInfer.jl reports a six-study continuation of the GNN-MIDI program in which Generalized Notation Notation (GNN) models are compiled into exact categorical chains and executed in Julia 1.13.4 with RxInfer 6.2.0. Every posterior is checked against an independent Python forward–backward recursion, and recovered timing is written back to editable Standard MIDI and synchronized audio.
@@ -59,4 +61,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

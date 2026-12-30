@@ -5,9 +5,11 @@ Index of bibliography entries with local documentation. Each folder includes the
 - **AGENTS.md** — Agent roles and extraction log
 - **SKILL.md** — Repository-local publication guide with skill frontmatter
 - **full_text.md** — Full text extracted from the PDF or ODT/DOCX source (when available), with page-level structure and inline image references
-- **images/** — Figures and images extracted from the PDF or document source (when available)
+- **images/** — Generated previews and any images retained from document extraction
 
 For new GitHub + Zenodo releases, Zenodo-only records, and GitHub-only software triage, use the canonical publication intake runbook: [docs/operations/publication-sync.md](../docs/operations/publication-sync.md).
+
+Each paper overview links to its publication page. For works in the [2026 Review](https://danielarifriedman.com/works/years/2026.html), use the clock beside that link to start the video at that work. Image guides identify the generated previews and source manifest.
 
 ## Papers (306)
 

@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026GNNDomainBees270.html) · [2026 Review · 01:58:15](https://www.youtube.com/watch?v=az3BW3_ymPo&t=7095s)
+
 ## Abstract
 
 > Honeybee colonies must combine social reports with noisy personal experience, and the same report can carry new information or merely repeat an older measurement. We ask two separate questions in paired synthetic worlds: does counting each founding inspection once improve timely physical quorum at a superior nest site when routes are unequal, and does discounting older nectar returns improve allocation after the rewarding patch changes? The first study compares a provenance-aware rule with a packet-averaging rule under correlated scout assessments, uneven route durations and physical quorum thresholds. The second compares discounted sentinel returns (retention 0.73) with cumulative returns while a hidden reward reversal changes which patch is rich. In a preregistered replication of 512 fresh paired worlds per study, counting distinct inspections under stress increased the fraction of swarms with timely quorum at the superior site by 0.02563 (paired SE 0.00703; 65 wins, 419 ties, 28 losses), and faster departures restored this gain to 0.03271 (SE 0.008698; restoration minus stress 0.00708, SE 0.002885). Discounting older returns under stress saved 0.4573 nectar units foregone per interval (paired SE 0.01499; 455 wins, 10 ties, 47 losses), and more frequent sampling increased the saving to 0.4869 (SE 0.01401; restoration minus stress 0.02953, SE 0.01182). An independent validation sample of 512 fresh worlds per study, reused across settings, reproduced positive stress gains in both studies, whereas most quorum comparisons tied and an earlier held-out closed-loop comparison was near zero (+0.00781, paired SE 0.01752). These simulations isolate two information problems—dependence among copied reports and obsolescence of past returns—rather than field performance. Provenance tags are observable in only one arm, lineage is fixed, and sentinel sampling omits depletion and communication feedback. Field experiments that mark founding visitors and independently time route changes or reward reversals are needed to test whether real colonies approximate either rule.
@@ -60,4 +62,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

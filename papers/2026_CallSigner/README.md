@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026PortableRecordReferencesCallSigner248.html) · [2026 Review · 00:40:03](https://www.youtube.com/watch?v=az3BW3_ymPo&t=2403s)
+
 ## Abstract
 
 > CallSigner is a Python package and command-line tool that derives scoped record codes from UUIDv7 identities and resolves them offline against pinned project snapshots. A code carries the scoped value and a public transcription checksum; decoding establishes canonical syntax and the public checksum only. A registry checked against an expected SHA-256 digest maps the value back to a UUID and callsign, and a matching project graph adds the typed record and its outgoing links. A portfolio compares one ordered envelope set across several selected file pairs at a single instant and writes a byte-verifiable JSON and PNG export; standalone example projects and their replays ship with the package and its supplements.
@@ -58,4 +60,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

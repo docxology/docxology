@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026GenerativeModelsAsModels303.html) · [2026 Review · 01:28:14](https://www.youtube.com/watch?v=az3BW3_ymPo&t=5294s)
+
 ## Abstract
 
 > A generative model in Active Inference is usually given as a handful of probability tensors. This paper presents such a model as a model of a formal theory, in the sense of categorical logic. The approach follows Pugh, Grundy, Cirstea and Harris, who present a neural network architecture as a coherent category whose set-valued models are the networks of that architecture. Here the same method is applied to discrete generative models written in Generalized Notation Notation (GNN).
@@ -55,4 +57,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

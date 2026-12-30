@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2018ForagingBehaviorLocomotionInvasive096.html)
+
 ## Abstract
 
 > The collective behavior of ant colonies, and locomotion of individuals within a colony, both respond to changing conditions. The invasive Argentine ant (Linepithema humile) thrives in Mediterranean climates with hot, dry summers and colder, wet winters. However, its foraging behavior and locomotion has rarely been studied in the winter. We examined how the foraging behavior of three distinct L. humile colonies was related to environmental conditions and the locomotion of workers during winter in northern California. We found that colonies foraged most between 10 and 15˚C, regardless of the maximum daily temperature. Worker walking speed was positively associated with temperature (range 6–24˚C) and negatively associated with humidity (range 25–93%RH). All colonies foraged during all day and night hours in a predictable daily cycle, with a correlation between the rate of incoming and outgoing foragers. Foraging activity was unrelated to the activity of a competing native ant species, Prenolepis imparis, which was present in low abundance, and ceased only during heavy rain when ants left foraging trails and aggregated in small sheltered areas on trees.
@@ -53,4 +55,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

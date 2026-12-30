@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026RikishiReproducibleOperationAnalysis236.html) · [2026 Review · 03:53:29](https://www.youtube.com/watch?v=az3BW3_ymPo&t=14009s)
+
 ## Abstract
 
 > The Suggested Upper Merged Ontology (SUMO) supplies general categories, relations and axioms for knowledge representation. Its source language, Standard Upper Ontology Knowledge Interchange Format (SUO-KIF), and its reasoning environment, Sigma Knowledge Engineering Environment (KEE), have different roles. Rikishi is a source-bound workbench for inspecting those commitments, submitting selected reasoning problems, and retaining their inputs and evidence. This paper asks how that infrastructure can make a scientific modeling connection inspectable. Prior Active Inference–SUMO alignment provides a direct precedent (Douglass et al., 2024; doi:10.5281/zenodo.11463326). One shared finite witness connects selected ontology expressions to probability models, numerical evaluation, pinned FEP_Formal Lean statements and synthetic observation histories. The ontology lane investigates declared model, representation, calculation and result roles. The mathematical lane supplies finite normalization, conditioning and information identities under stated hypotheses. The computational lane checks numerical outputs and generates trajectories from an explicit persistent-state model. Stable identifiers and common inputs join these lanes without treating their claims as interchangeable. Worked source formulas, direction-sensitive queries, numerical references and formal controls make the connections testable. Exact conditioning is separated from simulated frequencies, and variational inference from action selection and empirical model assessment. The resulting interface supports reproducible inspection of particular examples; it does not establish full-SUMO consistency, a general SUMO-to-Lean interpretation, verification of all Python execution, or biological validity of the Free Energy Principle (FEP).
@@ -54,4 +56,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

@@ -6,6 +6,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2020HowUseKeybaseRemote087.html)
+
 ## Abstract
 
 > The archived course page describes a five-lecture introduction to Keybase for remote teams, using simultaneous mobile and desktop video walkthroughs. It covers encrypted chat, file sharing, cryptocurrency transactions, and other platform features, and invites students to submit real-world use cases for future versions. The catalog links the archived public course page; the current Udemy page is bot-protected and the videos are not redistributed.
@@ -44,4 +46,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026AgenticEnergyInformationLedger259.html) · [2026 Review · 04:22:01](https://www.youtube.com/watch?v=az3BW3_ymPo&t=15721s)
+
 ## Abstract
 
 > A methods manuscript for recording tokens, joules and changes in measured uncertainty per step of an agentic project. The worked example records the creation of the ledger itself.
@@ -55,4 +57,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

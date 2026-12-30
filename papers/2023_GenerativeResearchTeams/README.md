@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2023GenerativeResearchTeamsActive057.html)
+
 ## Abstract
 
 > The Generative Research Team (GRT) is a synthesis of human, computational, and informational entities that employs Active Inference, systems engineering, and cognitive security to explore research topics. Roles within the GRT are modular and composable, allowing for flexible resource and attention allocation. The GRT can be designed to address various areas of concern such as Research, Peer Review, Funding, Communication, Cryptography, and more, using implementations that blend human and computational capacities. Tools like Active Blockference and cadCAD, along with Cognitive Security concepts like Narrative Information Management (NIM) and Verifiable Information Ecosystem (VIE), ensure situational awareness and reliability in research trajectories. Here we provide both a worked and a sketched example of a GRT with specific roles and functions. Through collaborative environments, innovation, resilient architectures, and meta-prompting, the GRT adapts to unexpected changes. Effective communication strategies facilitate wide dissemination of research findings. The primary novel contributions here include the exploration of augmented architectures, the integration of Active Inference as a cognitive kernel into GRTs with shared intelligence, and the application of cognitive models for enhanced research processes. Additionally lists of related work and tools are provided, reflecting some of the contemporary work in this space. In the future, advanced GRT will be able to navigate uncertain landscapes and produce impactful outcomes. Today we are using GRT to study Active Inference; tomorrow we will use Active Inference to study GRT.
@@ -55,4 +57,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

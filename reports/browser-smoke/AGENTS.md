@@ -7,7 +7,9 @@ its SHA-256 per check) against commit `a7ef3df9` with a dirty worktree. The suit
 `code/orchestrators/browser_smoke.py`.
 
 - Selector checks are shallow by design: a passing run says the core elements appeared,
-  not that a page is correct. Nothing re-runs in CI, so the record ages without failing.
+  not that a page is correct.
 - Refresh by running the suite; it writes a new dated folder instead of updating this
   one. Do not edit manifests or screenshots by hand.
 - Report policy: [`../AGENTS.md`](../AGENTS.md).
+
+Use the [smoke manifest](2026-10-05/manifest.json) to match screenshots to pages and expected selectors. Compare the commit and working-tree state before drawing conclusions.

@@ -20,7 +20,9 @@ import regenerate_docs as rd  # noqa: E402
 CANONICAL_DOI = "10.5281/zenodo.10000001"
 ARTIFACT_DOI = "10.5281/zenodo.10000002"
 GENERATED_SOURCE_LINE = (
-    "_Generated from `metadata.json`; edit the metadata source, then run "
+    "_Edit paper details in `metadata.json`, publication identity in the "
+    "[bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), "
+    "or video starts in the [Review timeline](../../data/review-2026.tsv). Then run "
     "`regenerate_docs.py --apply`._"
 )
 

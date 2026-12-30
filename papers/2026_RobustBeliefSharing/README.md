@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026RobustBeliefSharingFederated210.html) · [2026 Review · 01:09:04](https://www.youtube.com/watch?v=az3BW3_ymPo&t=4144s)
+
 ## Abstract
 
 > The selected Active Fedference 1.1.0 manuscript presents a discrete-categorical connection between active-inference belief sharing and a generalized-Bayes family. It separately assigns claims to source-conditional client updates, a recovery-only heuristic server rule and an objective-backed variational server rule; no robustness guarantee transfers between those axes. The manuscript reports recovery, contamination, sensitivity and socket-backed studies from deterministic artifacts. This catalog refresh does not reproduce those studies or establish general robustness or real-world deployment efficacy.
@@ -51,4 +53,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

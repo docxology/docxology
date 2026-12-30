@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026CityAsCoupledInfrastructure282.html) · [2026 Review · 04:49:29](https://www.youtube.com/watch?v=az3BW3_ymPo&t=17369s)
+
 ## Abstract
 
 > Context. Urban services increasingly couple across sectors: electric buses need charging power from a district grid, while grid operators need to know when charging demand will arrive. If each subsystem plans independently, service and peak demand may be worse than necessary; if they share information through delayed or absent links, coordination may redistribute benefits across routes and costs. A controlled co-simulation can test when joint planning helps and what it trades away.
@@ -64,4 +66,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026PersistenceLinkageModel253.html) · [2026 Review · 04:39:48](https://www.youtube.com/watch?v=az3BW3_ymPo&t=16788s)
+
 ## Abstract
 
 > Code and results for a minimal discrete Active Inference model comparing specified, learned, and persistence-linked preferences. Accompanies a manuscript in preparation by S. L. Macrine and D. A. Friedman. The README explains each file and how to rerun every result. Version 1.1 corrects and extends version 1.0 after an independent audit of the code. Integrity zero is now absorbing in the agent's learned model. The block test counts only agents alive at the block, and ties in choosing the blocked site are settled reproducibly. All senses are uninformative at integrity zero. Matched control experiments have been added for the block and relink tests. Expected free energy is checked against pymdp 1.0.5, and the package includes 12 regression tests. Version 1.0 is kept for reference.
@@ -50,4 +52,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

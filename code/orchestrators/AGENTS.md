@@ -15,3 +15,5 @@ Runnable generators, source-intake tools, and validators for the public
 
 Run focused checks for changed scripts, then `uv run python3 -m pytest code/tests -q`
 and `uv run python3 code/orchestrators/validate_repo.py` for substantive changes.
+
+Register new inputs in [the generation plan](../src/generation_plan.py) and [ownership map](build_generated_manifest.py). For changes to publication navigation, run [the release regression](../tests/test_review_2026.py).

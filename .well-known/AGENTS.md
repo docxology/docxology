@@ -10,3 +10,5 @@ generator behind it: edit it directly.
   well-known metadata, and there is no CI check for this file.
 
 Repository rules: [root guide](../AGENTS.md).
+
+Check the expiry, contact and canonical field against [the security guide](../docs/security/README.md). Verify both the well-known URL and the [root copy](../security.txt) after deployment.

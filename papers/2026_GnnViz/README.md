@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026OfflineVisualInspectionGNN309.html) · [2026 Review · 04:10:11](https://www.youtube.com/watch?v=az3BW3_ymPo&t=15011s)
+
 ## Abstract
 
 > A declared message route identifies a possible relationship. A recorded delivery describes a particular event. We implement offline views that link routes, recorded deliveries and explicitly disclosed belief samples to corresponding tables. In a two-model beacon experiment the coordinator records four deliveries over three ticks, three completed calls and thirteen journal events. In a separate run, a verified export from two selected ports retains ringing-state probabilities of 0.8, 8/9 and 8/9 and the two categorical observations used by the selected publishers. Separate panels retain the identity and state coordinates of each source. Two native PyMDP controlled-filter receipts report final probabilities of approximately 0.718 and 0.924 for the second state after different actions under the same observation sequence. Exact input and output digests make it possible to reproduce the reports and check the plotted values.
@@ -53,4 +55,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

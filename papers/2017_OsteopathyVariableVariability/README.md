@@ -6,6 +6,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2017OsteopathyVariableVariabilityHealth163.html)
+
 ## Abstract
 
 > The Museum of Osteopathic Medicine catalogs The Cranial Letter Volume 70, Number 4 (November 2017, 23 pages) and lists Daniel A. Friedman among the issue's people and this article title among its search terms. The record is issue-level and does not expose an article PDF, byline order, page range, or full text. The catalog therefore records the article's placement without paraphrasing its argument or asserting an unverified article byline.
@@ -42,4 +44,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

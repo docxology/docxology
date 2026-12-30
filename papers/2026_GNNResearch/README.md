@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026GNNResearch266.html) · [2026 Review · 04:25:34](https://www.youtube.com/watch?v=az3BW3_ymPo&t=15934s)
+
 ## Abstract
 
 > Context and question. Reproducible computation is often read as evidence that two checks are independent, yet agreement can survive a shared hidden input, a reused expected value or a tie in the recorded score. We ask what a reproducible experiment can establish about independent evidence when custody, expectations and scoring are modelled explicitly.
@@ -66,4 +68,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

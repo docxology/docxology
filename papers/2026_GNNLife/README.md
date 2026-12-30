@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026GNNLifeGeneralizedNotation278.html) · [2026 Review · 03:59:31](https://www.youtube.com/watch?v=az3BW3_ymPo&t=14371s)
+
 ## Abstract
 
 > Generalized Notation Notation (GNN) is a machine-parsable Markdown language for probabilistic state-space models. This release reports a GNN architecture for healthcare-record standards and phenotype ontologies across nine cumulative releases (Post21--Post29) on participant-disjoint NHANES waves.
@@ -53,4 +55,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

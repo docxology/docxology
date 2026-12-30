@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026CaliforniaPublicRecordsTechnical173.html) · [2026 Review · 00:47:14](https://www.youtube.com/watch?v=az3BW3_ymPo&t=2834s)
+
 ## Abstract
 
 > California maintains a highly codified public-records ecosystem anchored by the California Public Records Act (CPRA), recodified by Assembly Bill 473 effective January 2023 to Government Code §§ 7920.000 et seq., and extended in practice through state and local open-data portals, request platforms, API frameworks, metadata schemas, intergovernmental data-sharing surfaces, and exemption rules that determine what must be disclosed and in what form. This reference compiles that ecosystem as a machine-readable and reproducible artifact: 22 registered CPRA statute sections across 5 structural categories; 17 open-data and request portals across 7 hosting platforms and 10 subject-matter domains; 7 exemption clusters, including 1 balancing-test and 6 categorical clusters; a 8-dataset OpenJustice taxonomy; standard-library clients for programmatic API surfaces; and a Federal FOIA comparator that clarifies where California state and local access law differs from federal executive-branch disclosure, reporting, appeal, and FOIA.gov API infrastructure. Every registry-derived number in the prose is generated from the source registries, every non-token factual claim is tied to the claim ledger or a cited primary source, every figure caption is emitted from the caption registry, and the defensive security layer maps source poisoning, citation laundering, dependency compromise, build provenance, artifact tampering, live-source volatility, and secret-handling risk to explicit local controls and target posture. The result is both a technical reference for requesters, researchers, journalists, civic technologists, and public agencies, and a reproducibility contract: the same version-controlled inputs regenerate the inventories, validation reports, analytical figures, dashboard, manuscript variables, title-page cover art, and paper outputs while preserving explicit caveats around legal authority, portal completeness, live-source volatility, security posture, and remaining verification residuals.
@@ -55,4 +57,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

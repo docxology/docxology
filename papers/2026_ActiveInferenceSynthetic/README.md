@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026ActiveInferenceSyntheticOverview225.html) · [2026 Review · 00:53:46](https://www.youtube.com/watch?v=az3BW3_ymPo&t=3226s)
+
 ## Abstract
 
 > Public distribution 0.6.1 of Active Inference -- A Synthetic Overview. This successor archives the revised 28-page paper, complete twenty-minute Daniel lecture, linked slides, English captions, current repository source archive, frozen lecture replay inputs and verification metadata. Scientific package/manuscript version remains 0.5.0; the paper and lecture preserve the verified edition_v15 teaching-release bytes. Documentation is updated throughout the public repository. No numerical model, scientific result or Lean proposition is changed. The source ZIP is bound to the exact commit in RELEASE_IDENTITY.json; the replay ZIP retains the original media inputs and runtime. GitHub release: https://github.com/docxology/ActiveInferenceSynthetic/releases/tag/synthetic-public-v0.6.1 . Earlier edition: https://zenodo.org/records/23321281 . Computational, formal, media and physical-interpretation scopes remain distinct.
@@ -53,4 +55,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

@@ -10,3 +10,5 @@ repository's accessibility audit.
   library.
 
 Repository rules: [root guide](../../../AGENTS.md).
+
+After a reviewed upgrade run [the visual browser checks](../../tests/test_work_visuals_browser.py) offline and inspect any changes in reported violations.

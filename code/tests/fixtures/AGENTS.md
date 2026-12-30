@@ -11,3 +11,5 @@ existing work is ever re-slugged.
   fixture.
 
 Repository rules: [root guide](../../../AGENTS.md).
+
+Keep the [key baseline](frozen-work-keys.json) independent of archive order. A release index uses these identities even when its film sequence differs.

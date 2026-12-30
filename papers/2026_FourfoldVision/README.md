@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026FourfoldVisionWilliamBlake196.html) · [2026 Review · 02:22:07](https://www.youtube.com/watch?v=az3BW3_ymPo&t=8527s)
+
 ## Abstract
 
 > Published by Synergetics University on 14 July 2026, The Fuller Conjecture asks whether "there exists a line of reasoning that presents Fuller's synergetic vision as a philosophical system." This paper tests one qualified route through that problem. It places William Blake's fourfold vision beside Buckminster Fuller's Synergetics without claiming shared vocabulary, historical influence, or Blakean anticipation of Quadray: Blake supplies a historically situated problem of plural seeing, while Quadray and tetrahedral geometry supply a reproducible model of relational aspects, partial views, and reconstruction. The formal result is exact: for any non-degenerate convex tetrahedron observed by a strictly exterior camera, one frame exposes 1, 2, or 3 faces, never 4; an atlas can preserve all 4 across successive views. The project combines an argument graph, exact rational geometry, deterministic visualizations, a rights-aware corpus ledger, and a dependency-free viewer. "Synchronous omni-rational form" names this operational integration—a relational whole retained across partial views, sequences, source boundaries, and explicit limits—not a historical Blakean or Fullerian doctrine.
@@ -54,4 +56,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

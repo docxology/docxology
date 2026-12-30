@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026LeanScriptureFiveLayer262.html) · [2026 Review · 04:17:30](https://www.youtube.com/watch?v=az3BW3_ymPo&t=15450s)
+
 ## Abstract
 
 > We describe Lean_Scripture, a Lean 4 library that formalizes load-bearing structures of scriptural and philosophical-logical traditions: Biblical (Hebrew, Greek and Latin), Talmudic and Mishnaic, Islamic (Qurʾānic recitation, ḥadīth transmission, fiqh and Qurʾānic inheritance), Vedic (Pāṇinian grammar, Mīmāṃsā and the Upaniṣads), Navya-Nyāya, Buddhist (Pāli, Madhyamaka and Dignāga's logic), Jain, Chinese (Mohist, Yijing and the Confucian classics), Stoic logic as inherited by Patristic authors, Sikh (the Japji Sahib) and Latter-day Saint (the Book of Mormon) scripture, together with one oral-combinatorial corpus (Ifá). The library is organized as a strict five-layer dependency graph:
@@ -115,4 +117,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

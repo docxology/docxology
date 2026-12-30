@@ -12,3 +12,5 @@
 Each page carries schema.org `CollectionPage` markup with an `ItemList` of the artworks
 it shows — those are `../artworks/<id>-<slug>.html` pages — and a breadcrumb back through
 `../art.html`. The root `../collections.html` is the index that links them.
+
+Follow an item from a collection such as [Active Inference](active-inference.html) to the [artwork pages](../artworks/README.md) for individual credits.

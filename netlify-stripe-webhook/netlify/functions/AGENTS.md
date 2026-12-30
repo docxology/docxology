@@ -3,9 +3,6 @@
 The webhook handler (`stripe-webhook.js`): the code that receives Stripe events for the
 service.
 
-- Treat it as production code for a service outside the repository's CI: verify signing
-  behavior and error handling locally before deploying, and never log or commit
-  secrets — the signing material belongs in Netlify's environment configuration.
-- No test in this repository executes this function.
+Verify signing and error handling before deploying. Keep signing material in Netlify configuration and out of source and logs. Follow [repository rules](../../../AGENTS.md).
 
-Repository rules: [root guide](../../../AGENTS.md).
+Run `node --test netlify-stripe-webhook/tests/stripe-webhook.test.js` from the repository root. Review [the test cases](../../tests/stripe-webhook.test.js) for handling of invalid requests.

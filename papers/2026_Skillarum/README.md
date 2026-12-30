@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026SkillarumConditionallyReproducibleWebsite216.html) · [2026 Review · 03:44:42](https://www.youtube.com/watch?v=az3BW3_ymPo&t=13482s)
+
 ## Abstract
 
 > The selected Skillarum manuscript describes a five-stage pipeline that compiles selected server-rendered website pages into portable SKILL.md artifacts with provenance, resumability and explicit provider/fallback histories. Its current report summarizes 538 persisted observations from three source profiles and 535 target bundles. A reported 100% package-valid rate applies only to completed runs and is not an end-to-end success probability or population estimate. Human-review agreement is pending, and this catalog refresh does not rerun or independently validate those observations.
@@ -53,4 +55,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

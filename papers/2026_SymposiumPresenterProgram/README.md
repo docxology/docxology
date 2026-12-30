@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman20262026ActiveInferenceSymposium237.html) · [2026 Review · 02:45:43](https://www.youtube.com/watch?v=az3BW3_ymPo&t=9943s)
+
 ## Abstract
 
 > Presenter program and book of abstracts for the 6th Applied Active Inference Symposium, November 12–13, 2026 (UTC), prepared by the Active Inference Institute. The approved November 1, 2026 public program contains 57 contributions, 54 supplied abstracts and three explicitly pending abstracts. Presenter affiliations, ORCIDs and backgrounds are included only where supplied in the approved 2026 public sources; missing values and composite presenter credits are preserved without inferred identities. Participant information is limited to the designated public 2026 view, rechecked on November 5, 2026. Creator entries preserve the published presenter and group display credits, with Active Inference Institute first; they are not a verified count of individual people. Cover and page-two artwork are generated conceptual illustrations. Source, rendering methods and versioned release: ActiveInferenceInstitute/Symposium .
@@ -55,4 +57,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

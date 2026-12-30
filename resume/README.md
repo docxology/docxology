@@ -54,3 +54,5 @@ uv run python3 code/orchestrators/build_resume.py --check
 uv run python3 code/orchestrators/validate_repo.py
 uv run python3 -m pytest code/tests -q
 ```
+
+[source.json](source.json) feeds [the résumé builder](../code/orchestrators/build_resume.py). Compare the [HTML](resume.html), [PDF](resume.pdf) and [text](full.txt) when checking a correction.

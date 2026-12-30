@@ -61,3 +61,5 @@ curl -i -X POST https://<site-name>.netlify.app/.netlify/functions/stripe-webhoo
 Then trigger a real test event from the Stripe dashboard
 (Developers → Webhooks → fascinating-voyage → "Send test webhook") and
 confirm a 200 with `{"received": true}`.
+
+Run `node --test netlify-stripe-webhook/tests/stripe-webhook.test.js` from the repository root. The [validation workflow](../.github/workflows/validate.yml) runs the handler tests separately from the static site checks.

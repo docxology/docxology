@@ -9,3 +9,5 @@ importable as one package so callers stop editing `sys.path`.
   is also importable flat. Changing what it exports can break orchestrators that still
   import the flat form.
 - Repository rules are in [`../../AGENTS.md`](../../AGENTS.md).
+
+Register shared modules such as [review_2026](../review_2026.py) in [MODULES](__init__.py). Check that flat and qualified imports resolve to one module instance.

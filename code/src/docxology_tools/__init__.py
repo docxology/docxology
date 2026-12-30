@@ -116,6 +116,7 @@ MODULES: tuple[str, ...] = (
     "report_paths",
     "research_connections",
     "research_questions",
+    "review_2026",
     "scholar_pdf_projection",
     "scholar_readiness",
     "report_references",

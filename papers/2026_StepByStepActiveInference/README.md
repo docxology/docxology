@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026StepByStepActiveInference243.html) · [2026 Review · 01:16:40](https://www.youtube.com/watch?v=az3BW3_ymPo&t=4600s)
+
 ## Abstract
 
 > Step-by-Step Active Inference is a runnable course that follows Smith, Friston, and Whyte's 2022 tutorial on active inference (Journal of Mathematical Psychology 107, 102632). It starts with two hidden causes and one observation, then works through explore–exploit decisions, learning, hierarchical auditory inference, and behavioral model fitting. Every model is written in Generalized Notation Notation (GNN), and the manuscript links each calculation to its model inputs and inference traces.
@@ -60,4 +62,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

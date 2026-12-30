@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026TowardsLean4Formalization113.html) · [2026 Review · 01:12:48](https://www.youtube.com/watch?v=az3BW3_ymPo&t=4368s)
+
 ## Abstract
 
 > The selected FEP_Formal 2.2.0 manuscript, qualified against Generalized Notation Notation 6.0.0, describes 168 stable Lean topics across five areas using Lean 4.37.1 and Mathlib v4.37.1. Its semantic review classifies 149 topics as directly formalized at their stated scopes, and it reports a native compilation rate of 168/168 from a validated receipt. The coverage graph records 150 relations with Lean witnesses (32 derivations or identifications and 118 pairings). The edition adds finite report and decision results in Lean, including fixed-report-marginal contamination and asymmetric mismatch costs. The manuscript states that applying results to a biological system still requires an observation model and evidence for its assumptions; this refresh does not rerun Lean, numerical experiments or provider workflows.
@@ -56,4 +58,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

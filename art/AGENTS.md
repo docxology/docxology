@@ -15,3 +15,5 @@ in-repository copies and their metadata.
   here.
 
 Repository rules: [root guide](../AGENTS.md).
+
+Compare the source identifier, attribution and image in [the gallery](../art.html) with the individual page before changing a record.

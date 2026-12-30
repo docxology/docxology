@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026ActiveComputeference257.html) · [2026 Review · 04:20:06](https://www.youtube.com/watch?v=az3BW3_ymPo&t=15606s)
+
 ## Abstract
 
 > A completion reported by a CPU, storage device or network service answers a question about a particular interface. To use that event in Bayesian inference, the observation contract must specify which operation completed, which trials were eligible and how the returned evidence was coded. Active Computeference links those contracts to executable Generalized Notation Notation (GNN) models in 30 bundles spanning hardware, operating systems, runtimes and services.
@@ -61,4 +63,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

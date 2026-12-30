@@ -20,3 +20,5 @@ Local component-preview library for danielarifriedman.com — the **local** side
   wholesale replace. Never hand-edit the remote project — edit here and push.
 - See [`README.md`](README.md) for the card inventory and
   [`../design-system.md`](../design-system.md) for the canonical token table.
+
+For a repeated card action, keep its accessible name specific to the item. Check keyboard focus and wrapping against the [button preview](components-buttons.html).

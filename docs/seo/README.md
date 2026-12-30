@@ -8,3 +8,5 @@
   source review, and deployment evidence.
 
 See [AGENTS.md](AGENTS.md) for maintenance.
+
+A publication uses its [stable citation key](../../data/work-identifiers.json) for the canonical path. [Review timestamps](../../works/years/README.md) are outbound links from that page and its year archive.

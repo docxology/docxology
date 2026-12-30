@@ -17,3 +17,5 @@
   the page it names: the id alone resolves nothing.
 - The collection index is `../collections.html`; the gallery index is `../art.html`.
   Repository rules are in [`../AGENTS.md`](../AGENTS.md).
+
+Check the collection index and the linked object pages after updating [collection membership](../pages/ART_COLLECTIONS.md). Preserve the per-work credits.

@@ -19,7 +19,7 @@ historical edition 0.1.0 while preserving its GitHub links.
   filename page indices run from 1 to 44 across 17 of the PDF's pages, so 2 of the 19
   share a page with another figure. Treat the directory listing as the current truth:
   this guide is not a manifest and will not be updated when extraction adds or removes
-  files. The generated `README.md` beside it and this guide are documentation, not
+  files. The `README.md` beside it and this guide are documentation, not
   figure assets.
 
 - Extracted paper-image binaries are deliberately omitted from the deployed Pages
@@ -34,3 +34,11 @@ historical edition 0.1.0 while preserving its GitHub links.
 
 The paper-folder contract is in [`../../README.md`](../../README.md) and
 [`../../AGENTS.md`](../../AGENTS.md).
+
+## Preview files
+
+The [preview manifest](../social/images/manifest.json) identifies the WebPs owned by the media builder. Preserve other files separately. Check the selected source before regenerating previews. From the repository root, run
+
+```sh
+uv run python3 code/orchestrators/build_paper_media.py --check --folder 2026_MappingWilliamBlake
+```

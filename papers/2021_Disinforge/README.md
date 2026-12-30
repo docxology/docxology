@@ -6,6 +6,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2021Disinforge157.html)
+
 ## Abstract
 
 > The catalog row 'Disinforge' links to the Science feature 'Defining events: 2020 in hindsight' (DOI 10.1126/science.abg0904). The publisher page and Crossref record identify the containing feature, its authors, and its 1 January 2021 publication date. Neither source exposes a standalone article, separate byline, abstract, or full text for 'Disinforge.' This folder records the containing-work relationship and the citation boundary; it does not claim a separate DOI or paraphrase unavailable text.
@@ -42,4 +44,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

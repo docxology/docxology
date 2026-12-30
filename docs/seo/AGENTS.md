@@ -22,3 +22,5 @@ policy; enforcement lives in `code/src/seo_invariants.py`, which
 The docs-tree contract and the ordered regeneration pipeline are in
 [`../AGENTS.md`](../AGENTS.md); repository-wide operating rules are in the
 [root instructions](../../AGENTS.md).
+
+Check that the [work page builder](../../code/orchestrators/build_work_pages.py) preserves canonical paths and citation anchors when adding new navigation or changing labels.

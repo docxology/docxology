@@ -29,6 +29,7 @@ from docxology_tools.generated_outputs import (  # noqa: E402
     write_output_texts,
 )
 from docxology_tools.build_stamp import footer_build_stamp_html, reuse_on_disk_stamp  # noqa: E402
+from docxology_tools.review_2026 import review_link  # noqa: E402
 from docxology_tools.site_nav import (  # noqa: E402
     BREADCRUMB_CSS,
     CITE_EXPORT_SCRIPT_TAG,
@@ -1523,6 +1524,10 @@ def render_work_page(work: dict) -> str:
         actions.append(
             f'<a class="btn btn-outline" href="{h(primary)}">Publication source</a>'
         )
+    if link := review_link(
+        work["citation_key"], work["title"], button=True, repo_root=REPO_ROOT
+    ):
+        actions.append(link)
     if work.get("_social"):
         actions.append('<a class="btn btn-outline" href="#share">Social media kit</a>')
     if leanpub := work.get("_leanpub_url"):

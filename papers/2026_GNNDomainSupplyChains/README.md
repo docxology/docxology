@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026GNNDomainSupplyChains276.html) · [2026 Review · 04:42:21](https://www.youtube.com/watch?v=az3BW3_ymPo&t=16941s)
+
 ## Abstract
 
 > Context. Demand reports and flexible substitutes are two levers for controlling inventory when supply is slow and stock is scarce, but a report can help only if it arrives before an order can act, and a substitute can help only if suitable stock remains. We ask whether buying a demand report at the latest actionable snapshot reduces replenishment cost, and whether substitution-aware stocking reduces lost sales without increasing expiry costs.
@@ -66,4 +68,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

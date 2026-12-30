@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026RoutingEvidenceBetweenGeneralized308.html) · [2026 Review · 04:08:28](https://www.youtube.com/watch?v=az3BW3_ymPo&t=14908s)
+
 ## Abstract
 
 > A message between two probabilistic models can be a valid numeric array while encoding the wrong order of outcomes. We present a deterministic router for separately authored Generalized Notation Notation models and typed participants. A receiving port declares its semantics, transformations and reduction. On a two-sensor fixture, explicit reordering followed by a 3:1 mixture yields a cold-state probability of 0.75. Interpreting the same aligned values as conditionally independent likelihoods under a uniform prior gives 6/7. If the two readings may share noise, any posterior from 2/3 to 1 is compatible with the same numbers. Negative controls reject an unaligned alphabet, repeated Bayesian evidence and an action assigned to another agent. These examples examine the semantics of message exchange and provide an executable account of each reported result.
@@ -51,4 +53,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

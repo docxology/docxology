@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2021FacilitatorSCatechismPlaybook081.html)
+
 ## Abstract
 
 > The Facilitator's Catechism (FC) is a compact operations-order format for remote and emergent teams. It translates the structure of military five-paragraph orders and DARPA's Heilmeier Catechism into a question-and-answer project brief covering situation, mission, approaches, milestones, implications, and administration, logistics, and communications. The playbook explains why teams need a shared, renderable single source of truth, then walks through preparing an FC, customizing its rendering, and iterating as a project changes. It is designed to be lightweight enough to complete in minutes and to sit alongside, rather than replace, fuller project documentation. Examples, templates, and supplemental resources support first-time adoption. The catalog links the unmodified Zenodo PDF and records that the document itself states CC BY-NC-ND 4.0 even though the Zenodo record metadata declares CC BY 4.0; no local PDF or extracted text is redistributed.
@@ -50,4 +52,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

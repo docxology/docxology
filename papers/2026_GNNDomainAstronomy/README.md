@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026GNNDomainAstronomy269.html) · [2026 Review · 04:31:01](https://www.youtube.com/watch?v=az3BW3_ymPo&t=16261s)
+
 ## Abstract
 
 > Selective observation couples what a transient survey chooses to follow with what it can infer afterwards. We ask two paired-simulation questions under a shared evidence discipline: when contingent telescope schedules diverge from rolling schedules under exposure caps and release deadlines, and whether calibrated spectroscopic follow-up propensities recover the rapid-transient population fraction. The preregistered replication uses 512 fresh synthetic labels per study across mechanism, stress and single-factor restored settings, with one paired difference per world and an independent generator, evaluator and exact finite enumeration providing separate checks. In the scheduling study, contingent and rolling policies tie on every prospective stress queue (paired gain 0, SE 0; 512/512 ties) and on the earlier 128 held-out worlds (0, SE 0; 128/128 ties); the prospective mechanism contrast is −0.0117 (SE 0.0123; 76 wins, 335 ties, 101 losses), while the independent validation gives +0.0259 (SE 0.0137) under its mechanism law. In the survey study, inverse-inclusion weighting lowers squared prevalence error under stress by 0.00641 (SE 0.00092; 433 wins, 4 ties, 75 losses; n=512) and under mechanism by 0.00638 (SE 0.00032; 431 wins, 0 ties, 81 losses), rising to 0.01227 (SE 0.00040) when faint-source coverage is restored; independent validation reproduces the direction. Formal results establish the shared-weather retry law, eligibility monotonicity, cell-mass recovery under positive inclusion and squared-error ranking boundaries. Both studies remain simulations: the scheduling tie is structural only within the tested action trees and weather laws, and the weighting gain depends on calibrated selection propensities. A prospective empirical replay with frozen catalog versions and randomized faint-source audit spectroscopy would test both mechanisms.
@@ -60,4 +62,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

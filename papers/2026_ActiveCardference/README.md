@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026ActiveInferenceAtCard250.html) · [2026 Review · 01:41:00](https://www.youtube.com/watch?v=az3BW3_ymPo&t=6060s)
+
 ## Abstract
 
 > A move in a card game can change what a player earns, learns, and reveals. Cardference records replayable transitions and supplies the acting seat with the observations and actions permitted by the rules. Executable models in Generalized Notation Notation connect those observations to belief updates and legal choices. A worked Kuhn poker hand distinguishes the shipped ordinal forecast from a Bayesian reference for interpreting an opponent's bet. Rule checks and a separate arithmetic audit establish what the implementation computes. Matched-deal comparisons of fixed GNN, rule-based policies, uniform play, and neural reinforcement learning show why payoff and matchup conclusions depend on the game and tested peers. Joint likelihood and transition learning yields mixed held-out mean contrasts, with most pointwise intervals including zero. Executable declarations, a tensor inspector, and archived outcomes let readers trace the calculations and reproduce the comparisons.
@@ -54,4 +56,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

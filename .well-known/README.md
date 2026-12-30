@@ -1,3 +1,5 @@
-# .well-known
+# Site disclosure metadata
 
-Well-known metadata served at the site root. See `AGENTS.md` here.
+[security.txt](security.txt) publishes the disclosure contact, policy and expiry. Compare the served copy with the repository text when changing contact details.
+
+[Maintenance instructions](AGENTS.md)

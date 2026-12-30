@@ -14,3 +14,5 @@ procedure.
 - `validate_repo.py` checks local link targets in Markdown and HTML. Verify changed procedures against their command help, implementation, or CI workflow.
 
 Docs-tree guide: [`../AGENTS.md`](../AGENTS.md).
+
+When a route changes, update the [layout map](README.md#repository-layout) and test the deployed address as well as its source. Follow [settle](settle.md) for generated controls.

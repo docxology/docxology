@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026FourCastRecoveringFromUncertain265.html) · [2026 Review · 02:42:16](https://www.youtube.com/watch?v=az3BW3_ymPo&t=9736s)
+
 ## Abstract
 
 > A producer can see “Slides” on the switcher even when viewers see the wrong paper. In 22 scripted trials with a simulated switcher, a cut that failed and a cut that succeeded produced the same error. Retrying reversed a successful cut. The author also examined nine public schedules and found that 108 of 126 paper starts kept the preceding scene role. The expanded edition models missing Preview readings, compares two explanations of sequential judgments and calculates how long a caption and its picture remain available together. Studies with human participants are proposed.
@@ -57,4 +59,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

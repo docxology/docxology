@@ -15,3 +15,5 @@ the root and `code/AGENTS.md` rules and the declared Python runtime.
   owning generator rather than editing a golden output to hide a failure.
 - Preserve concurrent edits. Commit authorized changes on a work branch;
   never commit on local `main`.
+
+For a changed Review start, compare the release record with the precise work key. Check the displayed clock and the numeric YouTube query in [both generated views](test_review_2026.py).

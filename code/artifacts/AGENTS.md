@@ -10,3 +10,5 @@ A holding folder for generated artifacts that are not part of the site root; as 
 - Do not edit artifacts here by hand; regenerate them.
 
 Repository rules: [root guide](../../AGENTS.md).
+
+Confirm the [viewer](publications-explorer/publications-explorer.html) can load [works.json](../../data/works.json) from the origin root. Check [generated ownership](../../GENERATED.md) before choosing an update route.

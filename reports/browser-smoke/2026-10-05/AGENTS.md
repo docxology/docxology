@@ -18,6 +18,7 @@ page list rather than trusting this summary.
   recorded commit does not by itself identify the whole tree rendered.
 - `code/orchestrators/prune_old_reports.py` may prune a superseded dated screenshot
   set to bound the working tree; it requires a reviewed provenance record in
-  `data/report-retention.json`, and git history retains anything pruned. Nothing in
-  the repository reads an older set.
+  `data/report-retention.json`, and git history retains anything pruned. Preserve the original review state.
 - Repository rules are in [`../../AGENTS.md`](../../AGENTS.md).
+
+Use [the recorded manifest](manifest.json) for this date. For a fresh capture, consult [browser_smoke.py](../../../code/orchestrators/browser_smoke.py) and the [series rules](../AGENTS.md).

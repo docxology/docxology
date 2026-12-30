@@ -35,3 +35,11 @@ Retained figure archive for [Cognitive Diagrams: Reviewing Categorical Accounts 
 
 The paper-folder contract is in [../../README.md](../../README.md) and
 [../../AGENTS.md](../../AGENTS.md).
+
+## Preview files
+
+The [preview manifest](../social/images/manifest.json) identifies the WebPs owned by the media builder. Preserve other files separately. Check the selected source before regenerating previews. From the repository root, run
+
+```sh
+uv run python3 code/orchestrators/build_paper_media.py --check --folder 2026_CognitiveCaseDiagrams
+```

@@ -10,3 +10,5 @@ root repository instructions and source/iframe policies.
   explicit. A failed refresh must preserve the prior cache.
 - Review and commit authorized generated changes on a work branch, following
   the repository's validation and payload/control-tail publication sequence.
+
+Check video page drift with `uv run python3 code/orchestrators/build_video_pages.py --check`. Maintain work start times in [the release timeline](../data/review-2026.tsv) independently.

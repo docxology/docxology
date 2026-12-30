@@ -14,3 +14,5 @@ datasets (`youtube_institute.json`, `youtube_personal.json`) that
   generator that reads it.
 
 Repository rules: [root guide](../../AGENTS.md).
+
+Use [the video generator](../orchestrators/build_video_pages.py) to verify snapshot changes. A channel refresh must preserve the independent [release timeline](../../works/years/README.md).

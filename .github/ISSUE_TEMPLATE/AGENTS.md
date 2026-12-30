@@ -10,3 +10,5 @@ public intake for corrections to a bibliography, a catalog entry, or a page.
   an issue, and no CI job parses them.
 
 Repository rules: [root guide](../../AGENTS.md).
+
+Use a stable publication URL or citation key in examples. Preview the changed form in GitHub and confirm that a reader can supply the original source and proposed correction.

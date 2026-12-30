@@ -68,3 +68,5 @@ generated-layer rebuild ordering, canonical/reports). This README is the human m
 - Keep `TODO.md` limited to unfinished work. Do not copy completed maintenance-log entries into it.
 
 - [Backend profiling](operations/backend-profiling.md): bounded Python 3.15 timing/tracing, stable source/runtime bindings and measured optimization scope.
+
+For publication navigation see the [repository layout](operations/README.md#repository-layout), [archive and Review contract](../works/years/README.md) and [work page owners](../works/AGENTS.md).

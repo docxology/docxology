@@ -9,9 +9,7 @@ from the public Flickr URLs in `data/artworks.json` by
 or prune them by hand, and keep every artwork's license/attribution in its
 record and generated page.
 
-- A referenced asset is load-bearing. Removing or renaming one breaks the page that
-  names it, and because no test renders pages, the break reaches the live site
-  unnoticed.
+- Before moving an asset, check inbound references and [browser coverage](../code/tests/test_work_visuals_browser.py).
 - Generated thumbnail directories are manifest-owned: re-run their writer/check
   instead of pruning files directly.
 - Keep provenance (source and license) where the using page or runbook records it; this
@@ -19,3 +17,5 @@ record and generated page.
 - Listing first: this guide is not a manifest.
 
 Repository rules: [root guide](../AGENTS.md).
+
+For a Review thumbnail change, inspect the intrinsic dimensions and check both the [profile source](../README.md) and [archive renderer](../code/orchestrators/build_work_years.py). Preserve the linked video.

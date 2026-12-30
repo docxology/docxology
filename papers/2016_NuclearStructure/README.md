@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2016InfluenceNuclearStructureFormation105.html)
+
 ## Abstract
 
 > Purpose The rejoining of fragmented nuclear DNA caused by ionizing radiation may lead to lethal chromosome rearrangements, such as rings or dicentrics. The clinically useful linear quadratic relationship between dose and cell survival has been interpreted as the generation of lethal lesions secondary to damage occurring in two separate chromosomes simultaneously (a component), or as potentially repairable separate events (b component). Here, the generation of such lesions is discussed, synthesizing existing knowledge with new insights gleaned from spatial proximity data made possible by high-throughput sequencing of chromosome conformation capture experiments. Over a range of several Mbp, the linear DNA strand is organized as a fractal globule generating multiple sites of contact that may facilitate deletions or inversions if the points of contact are damaged. On a larger scale, transcriptionally active euchromatin occupies a physically identifiable space separate from inactive areas and is preferentially susceptible to free radical attack after irradiation. Specific transcriptional programs link genomic locations within that space, potentially enhancing their interaction if subject to simultaneous fragmentation by a single radiation event. Conclusions High throughput spatial analysis of the factors that control chromosome proximity has the potential to better describe the formation of the lethal chromosome aberrations that kill irradiated cells.
@@ -51,4 +53,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

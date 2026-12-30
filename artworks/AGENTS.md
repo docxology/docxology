@@ -13,3 +13,5 @@ directory as output, not as source.
 - Each page links to `../art.html`, `../collections.html` and `../data/artworks.json`;
   keep those targets when changing the template.
 - Repository rules are in [`../AGENTS.md`](../AGENTS.md).
+
+After rebuilding with [the artwork page generator](../code/orchestrators/build_artwork_pages.py), check the canonical URL, thumbnail and upstream source on an affected page.

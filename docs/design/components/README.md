@@ -29,3 +29,5 @@ never a wholesale replace.
 | Components | `components-pills.html` | Domain pills + type badges |
 | Components | `components-publication-table.html` | `.pub-table` specimen with first publication and latest update |
 | Components | `tts.md` | TTS controls integration guide |
+
+Compare the [button examples](components-buttons.html) and [card examples](components-cards.html) with [publication actions](https://danielarifriedman.com/works/years/2026.html) at phone and desktop widths.

@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026SEMWEFTSemanticEmbeddingMaps251.html) · [2026 Review · 05:20:33](https://www.youtube.com/watch?v=az3BW3_ymPo&t=19233s)
+
 ## Abstract
 
 > For the ambiguous word bank, a 2-coordinate chart of Qwen3-0.6B states at the word identified the authored sense of 16 of 16 held-out uses, while the decoder at a later answer cue chose the designated topic word for 9 of them. SEMWEFT (Semantic Embedding Maps With Explicit Fiber Terms) measures such discrepancies. It maps contextual states on calibration-fitted axes. The fiber over a point of the chart holds every hidden state with those displayed coordinates; changing the part of a state outside the chart moves it within its fiber. A peak rule asks whether held-out states form a separate prominent density maximum for each sense along a chart axis. For a final normalized state and a specified token pair, the contribution of the off-chart part to the log-odds is exact. For an earlier raw state, a donor edit replaces that part with another prompt’s and runs the remaining decoder.
@@ -56,4 +58,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

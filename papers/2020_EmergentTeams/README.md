@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2020EmergentTeamsComplexThreats085.html)
+
 ## Abstract
 
 > While the underlying, fundamental principles of warfare have long remained unchanged, recent social and technological developments have necessitated new approaches to conflict management. Specifically, the introduction of nuclear weapons and the maintenance of large military budgets during peacetime in the latter half of the 20th century have changed the risk calculus of conflict among state and non-state actors. Consequently, the operating environment has changed. Extant, centralized actors have experienced new adversities such as ideological warfare and sustained low intensity and gray zone conflict while new, decentralized participants have emerged and evolved. Nation states, as a part of normal operations, now have to contend with the potential for novel, emergent hazards from a myriad of Complex Threat Surfaces in littoral and other environments. We highlight how Complexity Science has been of use in the analysis of Complex Threat Surfaces in the military and within civilian organizations, particularly High Reliability Organisations or HROs. This paper discusses the intersection of Complexity Science and Military Science by focusing on analysis of counterinsurgency and counterterrorism operations. We highlight rapid reorganization, pooling collective expertise, and the assembly of novel organizational components as a potential basis for developing spontaneous expertise, actionable intelligence, and solutions to the aforementioned novel, emergent hazards.
@@ -54,4 +56,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._
