@@ -39,6 +39,19 @@
     <meta name="theme-color" content="#0c0c0e">
     <style>
 .breadcrumb{position:fixed;top:74px;left:0;right:0;z-index:150;background:var(--bg-primary);border-bottom:1px solid var(--paper-line);box-shadow:none;height:auto;min-height:0;padding:0 2rem;display:block;align-items:flex-start;justify-content:flex-start;max-width:1180px;margin:0 auto}.breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0;font-size:.8rem;color:var(--text-muted)}.breadcrumb li+li::before{content:'\203A';margin-right:.4rem;color:var(--text-muted)}.breadcrumb a{color:var(--silver-bright);text-decoration:none}.breadcrumb a:hover{text-decoration:underline}.breadcrumb [aria-current=page]{color:var(--text-secondary)}
+        .page-hero::after {display:none}
+        .main > .section {padding-top:1.5rem}
+        .year-review {display:grid;grid-template-columns:46% 1fr;align-items:center;max-width:60rem;
+            margin:0 auto 1.75rem;border:1px solid var(--border);background:var(--bg-card);
+            color:var(--text-primary);text-decoration:none;border-radius:12px;overflow:hidden}
+        .year-review:is(:hover,:focus-visible) {color:var(--text-primary);border-color:var(--red)}
+        .year-review img {display:block;width:100%;height:auto}
+        .year-review div {padding:1rem clamp(1rem,3vw,2rem)}
+        .year-review h2 {font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.2;margin:0}
+        .year-review p {color:var(--text-secondary);margin:.6rem 0;line-height:1.5}
+        .year-review small {display:block;color:var(--text-secondary);margin-bottom:.8rem}
+        .year-review strong {display:inline-block;background:#c62128;color:white;border-radius:6px;padding:.5rem 1rem}
+        @media(max-width:44rem) {.year-review {grid-template-columns:1fr}}
         .work-year-list {display:grid;gap:.75rem;list-style:none;margin:0 auto;max-width:60rem;padding:0}
         .work-year-list li {padding:.75rem 1rem}
         .work-year-list p {margin:.25rem 0 0}
@@ -132,6 +145,16 @@
     </header>
     <main id="main" class="main">
         <section class="section" aria-label="Works published in 2026">
+            <a class="year-review" href="https://www.youtube.com/watch?v=az3BW3_ymPo">
+                <img src="../../assets/2026-research-review.jpg" width="3840" height="2160"
+                     alt="175 works and 11,989 pages" fetchpriority="high">
+                <div>
+                    <h2>2026 Research Review</h2>
+                    <p>From honeybee nest choice to visual search, follow the figures and equations alongside the original papers.</p>
+                    <small>5 h 25 min · 4K · English captions</small>
+                    <strong><span aria-hidden="true">▶ </span>Watch on YouTube</strong>
+                </div>
+            </a>
             <ul class="work-year-list">
             <li class="mini-card" id="work-Friedman2026GNNDomainAnts268"><a class="work-year-thumb" href="../Friedman2026GNNDomainAnts268.html" tabindex="-1" aria-hidden="true"><img src="../../assets/work-covers/Friedman2026GNNDomainAnts268.webp" alt="Cover" width="144" height="76" loading="lazy" decoding="async"></a><div class="year-entry"><a href="../Friedman2026GNNDomainAnts268.html">Contact reliability and adaptive allocation in simulated ant colonies</a><p class="text-muted"><time datetime="2026-12-16">2026-12-16</time> · Paper · Zenodo (preprint)</p><div class="year-links"><a href="../Friedman2026GNNDomainAnts268.html#citation" aria-label="Citation for work 268">Citation</a><a href="../Friedman2026GNNDomainAnts268.html#share" aria-label="Social media kit for work 268">Social media kit</a></div></div></li>
             <li class="mini-card" id="work-Friedman2026GNNDomainCausalDiscovery272"><a class="work-year-thumb" href="../Friedman2026GNNDomainCausalDiscovery272.html" tabindex="-1" aria-hidden="true"><img src="../../assets/work-covers/Friedman2026GNNDomainCausalDiscovery272.webp" alt="Cover" width="144" height="76" loading="lazy" decoding="async"></a><div class="year-entry"><a href="../Friedman2026GNNDomainCausalDiscovery272.html">Experimental identification under incomplete compliance and confounding</a><p class="text-muted"><time datetime="2026-12-16">2026-12-16</time> · Paper · Zenodo (preprint)</p><div class="year-links"><a href="../Friedman2026GNNDomainCausalDiscovery272.html#citation" aria-label="Citation for work 272">Citation</a><a href="../Friedman2026GNNDomainCausalDiscovery272.html#share" aria-label="Social media kit for work 272">Social media kit</a></div></div></li>
@@ -319,7 +342,7 @@
     <footer>
         <div class="footer-rule" aria-hidden="true"></div>
         <p><a href="../../publications.html">Full bibliography</a> · <a href="../../cite-verify.html">Cite &amp; Verify</a></p>
-        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/b8938a46e">build b8938a46e 2026-12-26 · generated 2026-12-28T03:54:46Z</a></p>
+        <p class="build-stamp"><a href="https://github.com/docxology/docxology/commit/9d51a57ba">build 9d51a57ba 2026-12-29 · generated 2026-12-30T17:16:45Z</a></p>
     </footer>
 <script src="/js/search-utils.js?v=site-20261103a"></script>
 <script src="/js/tts-controls.js?v=20260813" defer></script>

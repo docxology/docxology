@@ -38,6 +38,33 @@ _ARCHIVE_TRAIL = [
     (ARCHIVE_HEADING, YEAR_ARCHIVE_INDEX),
 ]
 
+_REVIEW_2026_CSS = """
+        .page-hero::after {display:none}
+        .main > .section {padding-top:1.5rem}
+        .year-review {display:grid;grid-template-columns:46% 1fr;align-items:center;max-width:60rem;
+            margin:0 auto 1.75rem;border:1px solid var(--border);background:var(--bg-card);
+            color:var(--text-primary);text-decoration:none;border-radius:12px;overflow:hidden}
+        .year-review:is(:hover,:focus-visible) {color:var(--text-primary);border-color:var(--red)}
+        .year-review img {display:block;width:100%;height:auto}
+        .year-review div {padding:1rem clamp(1rem,3vw,2rem)}
+        .year-review h2 {font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.2;margin:0}
+        .year-review p {color:var(--text-secondary);margin:.6rem 0;line-height:1.5}
+        .year-review small {display:block;color:var(--text-secondary);margin-bottom:.8rem}
+        .year-review strong {display:inline-block;background:#c62128;color:white;border-radius:6px;padding:.5rem 1rem}
+        @media(max-width:44rem) {.year-review {grid-template-columns:1fr}}"""
+
+_REVIEW_2026 = """            <a class="year-review" href="https://www.youtube.com/watch?v=az3BW3_ymPo">
+                <img src="../../assets/2026-research-review.jpg" width="3840" height="2160"
+                     alt="175 works and 11,989 pages" fetchpriority="high">
+                <div>
+                    <h2>2026 Research Review</h2>
+                    <p>From honeybee nest choice to visual search, follow the figures and equations alongside the original papers.</p>
+                    <small>5 h 25 min · 4K · English captions</small>
+                    <strong><span aria-hidden="true">▶ </span>Watch on YouTube</strong>
+                </div>
+            </a>
+"""
+
 
 def _publication_date(work: dict) -> str | None:
     """Use the initial date at recorded precision, or the bibliography year."""
@@ -117,6 +144,8 @@ def _page(
     trail: list[tuple[str, str]],
     main: str,
     items: list[tuple[str, str]],
+    *,
+    extra_css: str = "",
 ) -> str:
     title = f"{heading} — Daniel Ari Friedman"
     canonical = SITE_ORIGIN + trail[-1][1]
@@ -164,7 +193,7 @@ def _page(
 {social_meta_tags(title, description, image, image_alt=title)}
     <meta name="theme-color" content="#0c0c0e">
     <style>
-{BREADCRUMB_CSS}
+{BREADCRUMB_CSS}{extra_css}
         .work-year-list {{display:grid;gap:.75rem;list-style:none;margin:0 auto;max-width:60rem;padding:0}}
         .work-year-list li {{padding:.75rem 1rem}}
         .work-year-list p {{margin:.25rem 0 0}}
@@ -337,8 +366,9 @@ def _render_year(
     rows_html = f'            <ul class="work-year-list">\n{chr(10).join(rows)}\n            </ul>' if rows else ""
     label = f"Works published in {year}" if rows else f"Works cited as {year}"
     when = "from" if rows else "cited as"
+    review = _REVIEW_2026 if year == "2026" else ""
     main = f"""        <section class="section" aria-label="{label}">
-{rows_html}
+{review}{rows_html}
 {crossrefs}
             <div role="navigation" class="work-year-navigation" aria-label="Publication archive">
 {year_links}
@@ -352,6 +382,7 @@ def _render_year(
         [*_ARCHIVE_TRAIL, (year, _year_path(year))],
         main,
         items,
+        extra_css=_REVIEW_2026_CSS if review else "",
     )
 
 

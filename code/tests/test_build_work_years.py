@@ -23,6 +23,27 @@ def test_archive_year_uses_initial_date_then_valid_bibliography_year():
     assert archive_year_for({"year": "", "latest_update_date": "2026-05-17"}) is None
 
 
+def test_2026_review_precedes_catalog_and_links_to_profile_film(tmp_path, monkeypatch):
+    monkeypatch.setenv("BUILD_SHA", "a1b85f2c9")
+    monkeypatch.setenv("BUILD_DATE", "2026-12-03")
+    works = [
+        {"citation_key": f"Work{year}", "year": year, "title": str(year)}
+        for year in (2025, 2026)
+    ]
+    pages = render_outputs(works, repo_root=tmp_path)
+    archive = tmp_path / "works" / "years" / "2026.html"
+    video = "https://www.youtube.com/watch?v=az3BW3_ymPo"
+    poster = "assets/2026-research-review.jpg"
+    html = pages[archive]
+    card = html.index(f'<a class="year-review" href="{video}">')
+    assert card < html.index('class="work-year-list"')
+    assert f'src="../../{poster}"' in html[card:html.index("</a>", card)]
+    assert all(video not in page for path, page in pages.items() if path != archive)
+    root = Path(__file__).resolve().parents[2]
+    assert (root / poster).is_file()
+    assert f"]({poster})]({video})" in (root / "README.md").read_text(encoding="utf-8")
+
+
 def test_archives_are_crawlable_and_list_canonical_works_in_initial_date_order(tmp_path, monkeypatch):
     monkeypatch.setenv("BUILD_SHA", "a1b85f2c9")
     monkeypatch.setenv("BUILD_DATE", "2026-12-03")
