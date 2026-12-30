@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T22:19:25Z",
-  "source_commit_at_generation": "57536cdcfd6bcb471127c7e42103e559dc4a3e86",
+  "generated_at": "2026-12-30T22:24:47Z",
+  "source_commit_at_generation": "8f120bad6a539e830aa3e0bffe9addf3e0bc1a6b",
   "artifact_file_count": 11287,
   "artifact_bytes": 385101077,
   "artifact_mib": 367.26,
