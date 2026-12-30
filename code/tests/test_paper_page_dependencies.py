@@ -18,6 +18,8 @@ from docxology_tools.generation_plan import (  # noqa: E402
 )
 
 
+REVIEW_INPUTS = ("data/review-2026.tsv", "code/src/review_2026.py")
+
 COMMON_INPUTS = (
     ".gitignore",
     ".python-version",
@@ -59,6 +61,9 @@ COMMON_INPUTS = (
 def _seed_page_inputs(tmp_path, step):
     for relative in (
         *COMMON_INPUTS,
+        *REVIEW_INPUTS,
+        "code/src/build_stamp.py",
+        "papers/generated-documents.json",
         "data/publishing-status.json",
         "data/published-editions.json",
         "data/blake-index.json",
@@ -157,4 +162,13 @@ def test_blake_index_changes_invalidate_work_page_generation(tmp_path):
     )
     state = _seed_page_inputs(tmp_path, step)
     (tmp_path / "data/blake-index.json").write_text("changed\n", encoding="utf-8")
+    assert step_skip_reason(step, state, tmp_path) is None
+
+
+@pytest.mark.parametrize("identifier", ["work-pages", "work-year-pages", "paper-documents"])
+@pytest.mark.parametrize("changed_path", REVIEW_INPUTS)
+def test_review_changes_invalidate_all_recorded_work_links(tmp_path, identifier, changed_path):
+    step = next(item for item in LOCAL_GENERATION_STEPS if item.identifier == identifier)
+    state = _seed_page_inputs(tmp_path, step)
+    (tmp_path / changed_path).write_text("updated review input\n", encoding="utf-8")
     assert step_skip_reason(step, state, tmp_path) is None

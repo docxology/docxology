@@ -74,6 +74,7 @@ GZIP_CONTENT_TYPES = frozenset(
         "text/html",
         "text/css",
         "text/plain",
+        "text/tab-separated-values",
         "text/xml",
         "text/javascript",
         "application/javascript",

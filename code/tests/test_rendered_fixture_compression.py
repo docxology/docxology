@@ -31,6 +31,7 @@ REPEATED = (
 )
 
 TEXT_FILES = {
+    "review.tsv": "citation_key\tstart\tchapter\n" + "Work\t00:00:57\tOpening\n" * 200,
     "page.html": REPEATED,
     "style.css": "body { margin: 0; padding: 0; color: #111; }\n" * 200,
     "app.js": "const value = 1; console.log(value);\n" * 200,
@@ -201,6 +202,7 @@ def test_allow_list_covers_both_javascript_and_icon_types_but_no_raster_images()
         "text/html",
         "text/css",
         "text/plain",
+        "text/tab-separated-values",
         "text/xml",
         "application/xml",
         "application/json",
