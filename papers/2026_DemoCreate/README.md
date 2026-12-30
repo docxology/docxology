@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026DemoCreateDeclarativeAudioVisual166.html) · [2026 Review · 02:40:33](https://www.youtube.com/watch?v=az3BW3_ymPo&t=9633s)
+
 ## Abstract
 
 > DemoCreate generates audio-visual demos of software — codebase tours, website walkthroughs, and terminal/CLI demos — from a single declarative, deterministic spine. A Demo is an ordered action stream plus narration chunks, merging CodeVideo's event-sourced virtual-IDE model with VSpeak's chunk/trigger model. Every heavy backend (TTS via Kokoro/Chatterbox, transcription via Whisper, capture via mss/Playwright, animation via Manim, assembly via MoviePy/ffmpeg) sits behind an abstract interface with a pure-Python deterministic default, so the package produces a real demo with only light dependencies and upgrades when extras are installed. On-screen actions are anchored to spoken trigger words via TTS→STT synchronization: narration audio is generated, transcribed back to word-level timestamps, and used to align the action stream with the narration.
@@ -56,4 +58,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

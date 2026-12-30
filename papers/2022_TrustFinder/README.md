@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2022TrustFinderRecommendationsCommunityBased074.html)
+
 ## Abstract
 
 > There is a broadly recognized need for better situational awareness within the information environment. Each year, millions of articles, books, documents, and datasets are published. Amidst this flood of information, even those with significant experience and expertise in the knowledge economy are struggling to evaluate and vet claims. This document builds on the feedback of dozens of experts across myriad fields submitted to the University of Washington Applied Physics Lab’s Verified Information Exchange Environments Program, to present recommendations for a sociotechnical system, “TrustFinder”, for collaborative management of the information supply chain. TrustFinder implements controls and standards, web and document annotation affordances, argument representation frameworks, and crowdsourcing design principles in order to harness the work of global research communities. The ultimate goal of TrustFinder is to structure the information environment to such an extent that it enables users to find trusted sources of information and rapidly assess concepts and claims.
@@ -53,4 +55,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

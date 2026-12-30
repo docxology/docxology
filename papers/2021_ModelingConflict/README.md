@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2021ActiveInferenceModelingConflict076.html)
+
 ## Abstract
 
 > In this paper, we integrate conflict studies with Active Inference, a developing framework which provides an integrative and systems-level perspective on cognition and behavior. This formalization, the Active Inference Conflict (AIC) model, situates conflict in terms of a multiscale process of communication, trust, and relationship management enacted by interacting entities. The AIC model helps capture and extend the insights of previous models applied to aspects of conflict and war, such as OODA loops (observe-orient-decide-act), the generations of warfare model, and the Rumsfeld Matrix. The AIC model aids in the analysis of pertinent aspects of modern conflict, such as cyber, psychological, biological, informational, financial, and ideological conflict, that are not amenable to coherent or consistent analysis using traditional models of human conflict. AIC is demonstrated to be of use in both monitoring and studying conflict, as well as in designing systems intended to facilitate controlled or managed conflict in scenarios characterized by business, operations, legal, technical, and social (BOLTS) components. Insights and implications from qualitative use are used as a foundation for offering recommendations for future research and social systems design.
@@ -54,4 +56,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

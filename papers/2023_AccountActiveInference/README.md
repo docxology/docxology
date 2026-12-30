@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2023AccountActiveInferenceModeling050.html)
+
 ## Abstract
 
 > In Active Inference, we develop (ensembles of) generative models of ecosystems of shared intelligence by accounting for cognitive system and phenomena. The work of developing generative models is more like doing accounting than doing calculation, memorization, or inference itself – the generative model does the inference for us. One of our functional roles or capacities as an engaged generative modeler, is to take an analytical stance towards accounting for cognitive properties, processes, and perspectives. In this setting, we are the Active AccountAnts. The generative model we create is an Active InferAnt.
@@ -51,4 +53,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

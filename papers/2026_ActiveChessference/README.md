@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026ChessAsGenerativeModels249.html) · [2026 Review · 01:39:15](https://www.youtube.com/watch?v=az3BW3_ymPo&t=5955s)
+
 ## Abstract
 
 > Orthodox chess is a deterministic, perfect-information game. A fixed Markov opponent policy yields a single-agent decision process. A hidden opponent type, a noisy board reading, and an unseen piece in Kriegspiel introduce distinct inference problems. This work specifies a family of generative models in Generalized Notation Notation, from Hexapawn and tablebase endgames to full-board search and noisy observations. A pinned parser and family checks connect the declarations to executable agents. The measurements compare move choice, computational effort, posterior forecasts, and internal ratings within the recorded synthetic opponents and schedules.
@@ -54,4 +56,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

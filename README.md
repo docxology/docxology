@@ -10,7 +10,7 @@ I study how systems make sense of the world, from [harvester ant colonies](domai
 
 [![Watch the 2026 Research Review on YouTube — 175 works and 11,989 pages](assets/2026-research-review.jpg)](https://www.youtube.com/watch?v=az3BW3_ymPo)
 
-[**Watch on YouTube**](https://www.youtube.com/watch?v=az3BW3_ymPo) · 5 h 25 min · 4K · English captions · [Browse the 2026 publications](works/years/2026.html)
+[**Watch on YouTube**](https://www.youtube.com/watch?v=az3BW3_ymPo) · 5 h 25 min · 4K · English captions · [Jump to any of the 175 works by timestamp](https://danielarifriedman.com/works/years/2026.html)
 
 ## Start exploring
 
@@ -107,6 +107,8 @@ The [Synergetics collection](synergetics.html) traces Buckminster Fuller’s geo
 | **About and contact** | [Full biography](pages/PROFILE.md) · [Collaborators](pages/COLLABORATORS.md) · [Contact and links](pages/LINKS.md) |
 | **Research profiles** | [ORCID](https://orcid.org/0000-0001-6232-9096) · [Google Scholar](https://scholar.google.com/citations?user=DXjPFtYAAAAJ&hl=en) · [Wikidata](https://www.wikidata.org/wiki/Q138781444) |
 | **Maintaining this repository** | [Agent start guide](AGENT_START.md) · [Project skill](SKILL.md) · [Documentation index](docs/README.md) · [Development and setup](docs/operations/development.md) · [Generated outputs](GENERATED.md) · [Changelog](CHANGELOG.md) |
+
+[2026 Research Review](works/years/README.md) connects the release timeline to public work pages. The [repository layout](docs/operations/README.md#repository-layout) explains which root paths must stay public.
 
 ## Repository standard
 

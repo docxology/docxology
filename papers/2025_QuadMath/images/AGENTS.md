@@ -16,10 +16,13 @@ figures exist.
 - Extracted paper-image binaries are deliberately omitted from the deployed Pages
   projection; the site links to them in the repository, and the paper's own PDF remains
   the authoritative figure source.
-- There is no test, CI job, or runnable gate for this folder. The
-  repository-wide check that would notice a broken link is
-  `uv run python3 code/orchestrators/validate_repo.py`; it does not inspect
-  image content or figure fidelity.
-
 The paper-folder contract is in [`../../README.md`](../../README.md) and
 [`../../AGENTS.md`](../../AGENTS.md).
+
+## Preview files
+
+The [preview manifest](../social/images/manifest.json) identifies the WebPs owned by the media builder. Preserve other files separately. Check the selected source before regenerating previews. From the repository root, run
+
+```sh
+uv run python3 code/orchestrators/build_paper_media.py --check --folder 2025_QuadMath
+```

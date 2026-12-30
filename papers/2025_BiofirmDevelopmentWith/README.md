@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2025BiofirmDevelopmentFirstPrinciples128.html)
+
 ## Abstract
 
 > Slide deck from the 4th Applied Active Inference Symposium (November 2024) outlining Active Inference 'biofirm' homeostatic agents for bioregional and regenerative finance. The slides contrast extractive economic primitives against biomimetic firms aligned with Elinor Ostrom's commons governance design principles, social-ecological systems, and cooperative Free Energy Principle and Shapley Value incentive allocation.
@@ -51,4 +53,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

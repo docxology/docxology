@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026ArchitectureFalseGodsWilliam115.html) · [2026 Review · 02:16:41](https://www.youtube.com/watch?v=az3BW3_ymPo&t=8201s)
+
 ## Abstract
 
 > This rapid-publication essay synthesizes three intellectual frameworks examining cognitive closure. The author analyzes Professor Jiang Xueqin's commentary on artificial intelligence through William Blake's late-18th-century perceptual analysis and Active Inference terminology. The core convergence identified is closure of the perceiving system around its own top-down expectations, which Blake termed Newton's Sleep, Jiang calls consciousness capture, and Active Inference designates as pathological prior dominance. The work maps Jiang's concepts, including persuasion machinery, data sanitization, edge-case suppression, and engagement directives, onto Blake's cosmological schema and Active Inference's generative models.
@@ -53,4 +55,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

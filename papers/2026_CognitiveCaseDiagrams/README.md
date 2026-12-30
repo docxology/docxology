@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026CognitiveDiagramsReviewingCategorical112.html) · [2026 Review · 01:10:59](https://www.youtube.com/watch?v=az3BW3_ymPo&t=4259s)
+
 ## Abstract
 
 > The deposited 2.7.0 manuscript reviews categorical approaches to linguistic case using deliberately small executable examples. It distinguishes generated derivations, finite score distributions, presentation statistics and model-unit prediction errors from stronger mathematical or physiological claims. It reports 1883 tests across 94 files and 33 source-generated figures, while all numerical illustrations use synthetic inputs. No corpus study, participant experiment, EEG fit, quantum-hardware run or deployed-agent security evaluation is reported; this catalog refresh does not reproduce the reported software results.
@@ -59,4 +61,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026LineSetHoldingInstruments201.html) · [2026 Review · 03:07:39](https://www.youtube.com/watch?v=az3BW3_ymPo&t=11259s)
+
 ## Abstract
 
 > The selected 248-page manuscript collects nine works. Its opening study checks whether eight instruments use overlapping names after accounting for declared exemptions. A clear result applies only to those names. The instruments may still overlap in purpose. The manuscript comes from the September 2026 deposit. The December 2026 Zenodo record archives the project source.
@@ -51,4 +53,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

@@ -17,3 +17,5 @@ The site's front-end JavaScript modules: the shared interactive layer
   separately from automated checks and screenshots.
 
 Repository rules: [root guide](../AGENTS.md).
+
+Verify year navigation and publication actions with scripts disabled before testing enhancements. Keep [the shared navigation](nav-toggle.js) keyboard accessible.

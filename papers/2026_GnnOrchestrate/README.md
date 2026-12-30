@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026DurableOrchestrationRoutedGeneralized307.html) · [2026 Review · 04:06:48](https://www.youtube.com/watch?v=az3BW3_ymPo&t=14808s)
+
 ## Abstract
 
 > A message between independently specified models can arrive several computational steps after its evidence was produced. An operator may also need to interrupt a run for review or recover from an ambiguous external request. We describe a single-host coordinator that composes participant calls over an explicit logical clock, records their inputs and evidence, and checks the result after restart. The tested system routed four deliveries between separately authored finite-discrete Generalized Notation Notation (GNN) models. The inferred probability of a ringing beacon progressed from 0.8 to 8/9 and remained 8/9 on the feedback step. In a second experiment, a model, a loopback language-model protocol fixture, a scripted reviewer and an authenticated worker completed four calls with a single provider request. At 8,192 retained emissions, an indexed lookup selected the same pending input in a median 0.128 ms, compared with 45.223 ms for a full-ledger read. These measurements characterize typed routing, local recovery and one database access pattern. They provide reproducible boundaries for extending model families, participant adapters and deployment settings.
@@ -51,4 +53,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026ObserversAreAllYou235.html) · [2026 Review · 01:22:41](https://www.youtube.com/watch?v=az3BW3_ymPo&t=4961s)
+
 ## Abstract
 
 > Observer Patch Holography models finite observer patches that retain records, compare overlap readbacks and repair disagreement. The deposited r2054 manuscript reports conditional thermodynamic, finite quantum, gauge-response and field constructions under stated repair-law, clock-and-energy calibration, quantum-algebra and matter premises. Its fine-structure comparisons are diagnostics; one executed interval excludes the measured value. The opening text explicitly states that the finite constructions do not establish physical realization or select a unique universe. This catalog summary does not independently verify the mathematics, software or physical claims.
@@ -53,4 +55,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

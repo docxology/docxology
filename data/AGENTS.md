@@ -15,3 +15,5 @@ Follow the root `AGENTS.md` and `AGENT_START.md` source-of-truth rules.
 
 Validate dependent outputs with `uv run python3 code/orchestrators/validate_repo.py`
 and run `uv run python3 -m pytest code/tests -q` after substantive changes.
+
+Treat [review-2026.tsv](review-2026.tsv) as a release source. Check key, start and chapter against the published cut. Preserve film order when the bibliography gains records.

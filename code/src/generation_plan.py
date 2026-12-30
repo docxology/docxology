@@ -425,6 +425,9 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Manifest-owned paper documentation",
         (
+            "data/review-2026.tsv",
+            "code/src/review_2026.py",
+            "code/src/site_nav.py",
             *PAPER_ROUTING_INPUTS,
             "pages/BIBLIOGRAPHY.md",
             "data/work-authors.json",
@@ -505,6 +508,8 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Publication year archives",
         (
+            "data/review-2026.tsv",
+            "code/src/review_2026.py",
             "data/works.json",
             "data/work-covers-manifest.json",
             "code/src/work_visuals.py",
@@ -535,6 +540,8 @@ LOCAL_GENERATION_STEPS: tuple[GenerationStep, ...] = (
         ("--check",),
         "Per-work landing pages",
         (
+            "data/review-2026.tsv",
+            "code/src/review_2026.py",
             "code/src/research_questions.py",
             "data/works.json",
             "pages/SOFTWARE.md",

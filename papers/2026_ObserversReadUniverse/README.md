@@ -6,6 +6,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026ObserversWhoReadTheir230.html) · [2026 Review · 01:20:52](https://www.youtube.com/watch?v=az3BW3_ymPo&t=4852s)
+
 ## Abstract
 
 > The authors propose Observer Patch Holography as a self-referential account in which observers recover and realize their world's rules. Finite comparisons and repairs establish shared records within the model. The abstract reports a finite consensus theorem, a three-direction slow response for a specified twelve-port carrier, and conditional links to gauge structure, quantum measurements, interacting finite energy levels, field theory and gravitational response. These results depend on stated mathematical structures and premises. Identifying the construction with the physical universe still requires a common interacting chiral 3+1-dimensional limit, the observed particle spectrum, responsive geometry and independent empirical agreement. The Introduction also distinguishes mathematical consistency from physical existence. This is a curated summary of the r2061 abstract and Introduction, not an independent verification of the paper's mathematics or physics.
@@ -46,4 +48,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

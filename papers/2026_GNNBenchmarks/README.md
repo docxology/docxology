@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026GNNBenchmarks267.html) · [2026 Review · 04:27:25](https://www.youtube.com/watch?v=az3BW3_ymPo&t=16045s)
+
 ## Abstract
 
 > Numerical receipts can be checked for arithmetic, but an evaluator that sees only recorded outcomes may accept a score computed from an impossible action. We ask what independent recalculation, paired replay and explicit observation models can establish about copied evidence and passive filtering across twenty synthetic GNN studies. In ten frozen controls, an independent implementation matched all 37 declared metrics within an absolute tolerance of 10−1210^{-12} (maximum deviation 4.257×10−134.257\times10^{-13}) and rejected nine deliberately altered receipts. Across twenty prospective studies (512 labels per phase; 20,480 mechanism-and-stress pairs), an independent audit reconstructed gains, tie counts and posterior summaries and identified 7,918 score ties, including 2,340 ties whose recorded outputs still differed; six of forty settings tied on every label, leaving the probability of winning conditional on a decisive outcome unmeasured. On 1,001-point copy-probability grids for three frozen decision cases, the entropy and log-loss calculations agreed to 2.78×10−162.78\times10^{-16} nats, and copy-blind choices disagreed with the true optimum on 401, 928 and 0 grid points. At frozen settings, the choice and belief penalties reached 0.006644 and 0.128521 nats in swarm choice and 0.076238 and 0.043951 nats in replication. A copy flag added 0.031315, 0.022410 and 0.010791 nats per repeat, changing the preferred action on 13, 5 and 0 of 101 copy probabilities; a 10% flag error preserved repeat in swarm choice while a 25% error favored fresh. In a held-out transport test with 128 worlds, the reader calibrated to the source flag incurred 0.04717 nats per decision more loss than the flag-blind reader (SE 0.01829; better in 66 worlds, worse in 62), reversing a small exact source advantage. Across seven passive filters, information about the earlier state was no larger than information about the current state (largest gap 0.176181 nats in transit). All results concern synthetic finite models and shared simulator assumptions; they do not establish field validity, producer execution or peer review. Each check isolates a failure mode that can be tested next in an adjudicated archive.
@@ -60,4 +62,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

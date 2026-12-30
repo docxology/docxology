@@ -6,6 +6,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026GEOINFERGeospatialInference310.html) · [2026 Review · 04:59:55](https://www.youtube.com/watch?v=az3BW3_ymPo&t=17995s)
+
 ## Abstract
 
 > Describes a modular framework for composing spatial, Bayesian and active-inference methods. The manuscript connects software interfaces and geospatial workflows to executable checks reported for the release checkout.
@@ -42,4 +44,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

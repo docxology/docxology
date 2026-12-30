@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026TestingStructuralFidelityInformation304.html) · [2026 Review · 04:01:21](https://www.youtube.com/watch?v=az3BW3_ymPo&t=14481s)
+
 ## Abstract
 
 > A converter can preserve a model's graph while discarding how the source displayed it. We test how a connector for Generalized Notation Notation (GNN) lets a reader distinguish these outcomes. Two native documents enter a canonical intermediate representation, are exported, and are read again. A GraphML fixture retained its declared structural projection with 0 recorded loss items. A Graphviz DOT fixture retained its projection while the first import recorded discarded layout and style attributes. A third case exposed the same model to a resource-constrained export. The exporter refused the request before producing an artifact. Stage-by-stage reports separate information lost when a source first enters the model from differences introduced by later transformations. The claims apply to the named fixtures, projections, and resource policy.
@@ -51,4 +53,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026ReadingDeclaredResourceUse255.html) · [2026 Review · 03:23:09](https://www.youtube.com/watch?v=az3BW3_ymPo&t=12189s)
+
 ## Abstract
 
 > Copper Line helps maintainers and reviewers read one dated declaration of finite resources. The caller provides each pool's capacity, unit and inclusive period, then lists recorded use, remaining commitments and proposals with quantities or explicit unknowns. A deterministic Python evaluator matches entries to their exact pools, sums nonnegative integer bounds and computes signed headroom wherever total exposure is complete. It returns per-pool capacity findings, intake diagnostics and entry-level burden records with attribution, withholding and contestation. The CLI also writes replayable archives and the common Line envelope. In the synthetic finite-time fixture, two person-hours used and five remaining produce exposure [7, 7] and headroom [1, 1] against eight person-hours. Executable variations test the capacity boundary, unroutable rows, and unknown proposals and commitments. The arithmetic applies to declared values. Fairness, consent, authority, liability, permission, the truth of the inputs and the usefulness of the tool in practice remain outside its evidence.
@@ -54,4 +56,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

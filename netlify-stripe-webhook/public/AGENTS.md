@@ -7,3 +7,5 @@ webhook service's own hostname. It is not part of the main site.
 - Nothing tests it and it is not in the main site's validation scope.
 
 Repository rules: [root guide](../../AGENTS.md).
+
+Open the public entry point after deployment and inspect its content. Keep all credentials in the service environment.

@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2023NaturalAIBasedScience135.html)
+
 ## Abstract
 
 > Multi-signatory open policy letter (Active Inference Institute, Neuropsychiatry and Society Program, and Boston Global Forum, v1 released December 12, 2023) contrasting 'corpus-bound' black-box LLMs with biologically grounded intelligences studied in computational physics, biology, and neuroscience. The signatories call for distributed, mobile-capable scientific AI architectures and interdisciplinary public workshops with legislators, regulators, and stakeholders.
@@ -52,4 +54,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

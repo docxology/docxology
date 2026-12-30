@@ -11,3 +11,5 @@ webhook service) and which controls hold it there.
 - No test reads these documents.
 
 Docs-tree guide: [`../AGENTS.md`](../AGENTS.md).
+
+For an outbound media link, inspect the rendered destination, accessible text and query escaping. Verify the page still works without third-party scripts.

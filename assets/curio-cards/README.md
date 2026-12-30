@@ -24,3 +24,5 @@ CC BY for holders and CC BY-NC for non-holders, as of 2022; it does not specify 
 Creative Commons version. The site's general software license does not replace
 these artwork terms. This asset bundle supports display and is not a claim of
 permission to create or sell derivatives.
+
+Compare the three images with their [homepage placement](../../index.html) and [asset guidelines](../AGENTS.md) before replacing a file.

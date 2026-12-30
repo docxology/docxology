@@ -11,3 +11,5 @@ identifier registry. Follow the root repository instructions.
   the payload/control-tail sequence in `docs/operations/settle.md`.
 - Validate generated pages, metadata, local links, and sitemap coverage with
   `code/orchestrators/validate_repo.py` before publishing.
+
+[build_work_years.py](../code/orchestrators/build_work_years.py) owns [year archives](years/README.md). The year and work generators share [review_2026.py](../code/src/review_2026.py). Verify a matching clock, work-specific label and YouTube query on both surfaces.

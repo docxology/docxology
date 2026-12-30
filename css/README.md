@@ -11,3 +11,5 @@ Site stylesheets that the repository's own pages do not all link directly.
   builds, and the file is listed in the asset budget
   (`../code/orchestrators/audit_assets.py`, 50,000 bytes) and in
   `../code/orchestrators/verify_deployed_artifact.py`.
+
+Use [home.css](home.css) for the homepage and [research-tools.css](research-tools.css) for tool layouts. Site-wide rules live in [style.css](../style.css).

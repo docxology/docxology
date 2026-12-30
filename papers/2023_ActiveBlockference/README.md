@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2022ActiveBlockferenceCadCADActive159.html)
+
 ## Abstract
 
 > Active Blockference applies cadCAD to multiagent Active Inference simulations for complex cyber-physical systems. The chapter reviews Active Inference in cognitive modeling, including the Active Entity Ontology for Science (AEOS) for decentralized science communities, then introduces Active Blockference and initial simulations of agents in grid environments (Active Gridference). It closes with preferences and expectations for composable, tractable cognitive modeling frameworks. The catalog links the publisher DOI and records the closed-access status; no PDF or full text is redistributed.
@@ -47,4 +49,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

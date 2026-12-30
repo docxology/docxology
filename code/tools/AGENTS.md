@@ -13,3 +13,5 @@ third-party libraries.
   are the checks.
 
 Repository rules: [root guide](../../AGENTS.md).
+
+Use a disposable destination for [rendered fixtures](rendered_site_fixture.py) and verify the generated paths are the ones served to the browser.

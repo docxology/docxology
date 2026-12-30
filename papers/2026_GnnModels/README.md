@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026SourceBoundReferenceCorpus306.html) · [2026 Review · 04:04:59](https://www.youtube.com/watch?v=az3BW3_ymPo&t=14699s)
+
 ## Abstract
 
 > Can a downstream tool select a model by name and independently check what its results mean? A filename alone cannot distinguish a changed example from a changed reader, or a numerical reference from a structural example. We present a small reference corpus for Generalized Notation Notation (GNN) that binds unchanged source bytes, a machine-readable model record, and an explicit expectation to a versioned identifier. At one pinned source revision, we selected 3 of 40 candidate files. Two cases exercise exact single-observation inference and one tests preservation of a factorized representation. All 3 prespecified negative controls returned explicit refusals. The released artifacts permit an offline check and a separate reproduction from the public reader. The evidence qualifies these cases for interoperability studies and identifies the model classes that still lack reference experiments.
@@ -55,4 +57,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

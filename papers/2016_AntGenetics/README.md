@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2016AntGeneticsReproductivePhysiology103.html)
+
 ## Abstract
 
 > Many exciting studies have begun to elucidate the genetics of the morphological and physiological diversity of ants, but as yet few studies have investigated the genetics of ant behavior directly. Ant genomes are marked by extreme rates of gene turnover, especially in gene families related to olfactory communication, such as the synthesis of cuticular hydrocarbons and the perception of environmental semiochemicals. Transcriptomic and epigenetic differences are apparent between reproductive and sterile females, males and females, and workers that differ in body size. Quantitative genetic approaches suggest heritability of task performance, and population genetic studies indicate a genetic association with reproductive status in some species. Gene expression is associated with behavior including foraging, response to queens attempting to join a colony, circadian patterns of task performance, and age-related changes of task. Ant behavioral genetics needs further investigation of the feedback between individual-level physiological changes and socially mediated responses to environmental conditions.
@@ -51,4 +53,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

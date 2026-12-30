@@ -24,3 +24,5 @@ A master profile repository indexing bibliography, software, generated GitHub in
 Evidence boundary: Treat generated inventories and profile pages as index artifacts; distinguish current generated state from external publication readiness.
 
 Run `uv run python3 code/orchestrators/validate_manuscript.py` from the repository root after edits. This read-only gate checks source structure and configuration, not complete BibTeX syntax, rendering, source extraction accuracy, licensing, or scientific/editorial approval. `config.yaml` paths are relative to this repository root. Archived paper bytes and metadata are outside this directory's editing scope.
+
+Keep figure references relative to the configured source root and use [the figures guide](figures/AGENTS.md) when distinguishing source assets from a render.

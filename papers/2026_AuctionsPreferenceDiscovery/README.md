@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026AuctionsPreferenceDiscoveryHow281.html) · [2026 Review · 04:47:42](https://www.youtube.com/watch?v=az3BW3_ymPo&t=17262s)
+
 ## Abstract
 
 > Context. Combinatorial auctions allocate indivisible goods when bidders value bundles non-additively. Eliciting every bundle valuation is costly, so a market needs to choose which bundle valuations to ask for and how many queries are enough. Small instances with an exact oracle make it possible to measure the welfare cost of partial information without confusing optimizer error with ill-posed scoring.
@@ -63,4 +65,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

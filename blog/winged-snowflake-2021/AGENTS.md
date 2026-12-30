@@ -9,3 +9,5 @@ blog index. Nothing here is generated.
 - No test renders it: a broken link or missing asset is visible only on the page.
 
 Repository rules: [root guide](../../AGENTS.md).
+
+When editing [the post](index.html), compare its heading and date with the [index entry](../index.html). Check linked media relative to this directory.

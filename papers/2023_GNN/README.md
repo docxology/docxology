@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2023GeneralizedNotationNotationActive056.html)
+
 ## Abstract
 
 > This paper introduces Generalized Notation Notation (GNN), a novel approach to generative model representation that facilitates communication, understanding, and application of Active Inference across various domains. GNN complements the Active Inference Ontology as a flexible and expressive language for education and modeling, by providing a standardized method for describing cognitive models. In this paper we introduce GNN, and provide a Step-by-Step example of what GNN looks like in practice. We then explore "the Triple Play", a pragmatic approach to expressing GNN in linguistic, visual, and executable cognitive models. By situating GNN within the broader context of cognitive modeling and Active Inference, this work aims to bridge and respect the gaps among different modeling settings. The goal of this work is to facilitate interdisciplinary research and application, ultimately promoting the advancement of the field. …
@@ -52,4 +54,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

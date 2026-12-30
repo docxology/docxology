@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026ForensicAuditMillenniumLeanClay215.html) · [2026 Review · 00:43:35](https://www.youtube.com/watch?v=az3BW3_ymPo&t=2615s)
+
 ## Abstract
 
 > This deposited report audits the MillenniumLean package's claims about six Clay Millennium Problems. It reports a pinned-toolchain examination of eleven files and fourteen itemized findings, distinguishing kernel acceptance from whether a theorem states and resolves the intended mathematical problem. The author's reported verdict is that none of the six problems is resolved by that package. This catalog refresh checks the deposited text and provenance; it does not independently rerun Lean or recertify either the package or the audit.
@@ -53,4 +55,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026GNNDomainMusic273.html) · [2026 Review · 02:35:05](https://www.youtube.com/watch?v=az3BW3_ymPo&t=9305s)
+
 ## Abstract
 
 > Musical ensembles must infer a shared beat and tonal center from observations that arrive late, drop out, or become obsolete after an abrupt change. We asked whether dating a cue by its emission beat rather than its arrival beat improves next-beat tempo forecasts under delay, cue loss, and tempo shock, and whether discounting older pitch-class evidence improves tonal-center inference after an unannounced modulation. An earlier closed-loop control asked when role cues improve leadership estimates without improving timing forecasts.
@@ -64,4 +66,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

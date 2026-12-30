@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2015CouldEhrlichialInfectionCause107.html)
+
 ## Abstract
 
 > We hypothesize that a large group of medical conditions of unknown etiology including leukemia, multiple myeloma, myelodysplastic and autoimmune disorders, may be associated with or caused by an obscure group of intracellular obligate parasitic bacteria named Ehrlichia/Anaplasma (EA). Ensconced in the stem cells of the bone marrow, EA may disrupt the normal development and function of many of the cells of immunity, manifesting itself as different syndromes. Recent studies of the activity of EA suggest direct effects on the immune system consistent with the manifestations of leukemia. We reference here three leukemia patients with direct or indirect evidence of EA infection. Moreover, EA have been shown to be most sensitive to rifamycins. Two moribund leukemia patients with levels of platelets and white cells incompatible with life were treated with therapeutic doses of Rifampin. Though they did not survive, their condition improved dramatically for a time, suggesting Rifampin provided some therapeutic benefit. We assert that these results warrant more extensive study.
@@ -52,4 +54,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

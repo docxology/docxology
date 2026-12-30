@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026LocalFirstVisualArchive254.html) · [2026 Review · 02:27:17](https://www.youtube.com/watch?v=az3BW3_ymPo&t=8837s)
+
 ## Abstract
 
 > docxology-art is a public, local-first archive of 943 pen-and-ink artworks by Daniel Ari Friedman (2009-2026). It combines enriched Flickr metadata, six curated collections, 2,090 tags, high-resolution image renditions, local thumbnails, and a dependency-free HTML/CSS/JavaScript gallery, embedding map, and analysis dashboard. The accompanying data descriptor documents the archive and an optional on-device visual-analysis layer built from Apple Vision FeaturePrint revision 2 vectors: 768-dimensional unit embeddings, PCA and t-SNE projections, 12 k-means clusters, cosine nearest neighbours, and image metrics. This Zenodo record provides the data descriptor and a reproducible release bundle; the public GitHub repository carries the full image payload, code, and documentation. Images remain CC BY-NC (942 works CC BY-NC 2.0 and one work CC BY-NC 4.0) with the exact per-work license recorded in the metadata; repository code, metadata, and documentation are CC BY-NC 4.0. Concept DOI: 10.5281/zenodo.25024929. Version DOI for this v1.0.0 deposit: 10.5281/zenodo.25024930.
@@ -52,4 +54,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

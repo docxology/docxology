@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import docxology_tools  # noqa: E402,F401
 from docxology_tools.build_stamp import footer_build_stamp_html  # noqa: E402
 from docxology_tools.generated_outputs import stale_output_paths, write_output_texts  # noqa: E402
+from docxology_tools.review_2026 import VIDEO_URL, review_link  # noqa: E402
 from docxology_tools.site_nav import (  # noqa: E402
     BREADCRUMB_CSS,
     HEAD_EXTRAS,
@@ -51,14 +52,16 @@ _REVIEW_2026_CSS = """
         .year-review p {color:var(--text-secondary);margin:.6rem 0;line-height:1.5}
         .year-review small {display:block;color:var(--text-secondary);margin-bottom:.8rem}
         .year-review strong {display:inline-block;background:#c62128;color:white;border-radius:6px;padding:.5rem 1rem}
+        .year-links .review-link {font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+        .year-links .review-link span {color:var(--red)}
         @media(max-width:44rem) {.year-review {grid-template-columns:1fr}}"""
 
-_REVIEW_2026 = """            <a class="year-review" href="https://www.youtube.com/watch?v=az3BW3_ymPo">
+_REVIEW_2026 = f"""            <a class="year-review" href="{VIDEO_URL}">
                 <img src="../../assets/2026-research-review.jpg" width="3840" height="2160"
                      alt="175 works and 11,989 pages" fetchpriority="high">
                 <div>
                     <h2>2026 Research Review</h2>
-                    <p>From honeybee nest choice to visual search, follow the figures and equations alongside the original papers.</p>
+                    <p>From honeybee nest choice to visual search, follow the figures and equations alongside the original papers. Choose a timestamp below to watch a specific work.</p>
                     <small>5 h 25 min · 4K · English captions</small>
                     <strong><span aria-hidden="true">▶ </span>Watch on YouTube</strong>
                 </div>
@@ -276,12 +279,13 @@ def _render_index(
     )
 
 
-def _record_links(work: dict) -> str:
+def _record_links(work: dict, repo_root: Path) -> str:
     key = work["citation_key"]
     label = escape(str(work.get("num") or work["title"]))
     return (
         f'<div class="year-links"><a href="../{escape(work_href(key, "citation"))}" aria-label="Citation for work {label}">Citation</a>'
-        f'<a href="../{escape(work_href(key, "share"))}" aria-label="Social media kit for work {label}">Social media kit</a></div>'
+        f'<a href="../{escape(work_href(key, "share"))}" aria-label="Social media kit for work {label}">Social media kit</a>'
+        f'{review_link(key, work["title"], repo_root=repo_root)}</div>'
     )
 
 
@@ -316,7 +320,7 @@ def _render_year(
             rows.append(
                 f'            <li class="mini-card" id="{escape(year_anchor(work))}">'
                 f'<div class="year-entry year-version"><a href="../{escape(filename)}">{escape(label)}</a>'
-                f'<p class="text-muted">{metadata}</p>{_record_links(work)}</div></li>'
+                f'<p class="text-muted">{metadata}</p>{_record_links(work, repo_root)}</div></li>'
             )
             items.append((label, f"works/{filename}"))
             continue
@@ -334,12 +338,12 @@ def _render_year(
             version_links.append(
                 f'<div class="year-version" id="{escape(year_anchor(version))}">'
                 f'<a href="../{href}">Version record · {label}</a>'
-                f'{_record_links(version)}</div>'
+                f'{_record_links(version, repo_root)}</div>'
             )
         rows.append(
             f'            <li class="mini-card" id="{escape(year_anchor(work))}">'
             f'{thumb_html}<div class="year-entry"><a href="../{escape(filename)}">{escape(title)}</a>'
-            f'<p class="text-muted">{metadata}</p>{_record_links(work)}'
+            f'<p class="text-muted">{metadata}</p>{_record_links(work, repo_root)}'
             f'{"".join(version_links)}</div></li>'
         )
         items.append((title, f"works/{filename}"))

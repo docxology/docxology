@@ -20,6 +20,7 @@ page list rather than trusting this summary.
   approved, and do not edit the manifest to record a review.
 - `code/orchestrators/prune_old_reports.py` may prune a superseded dated screenshot
   set to bound the working tree; it requires a reviewed provenance record in
-  `data/report-retention.json`, and git history retains anything pruned. Nothing in
-  the repository reads an older set.
+  `data/report-retention.json`, and git history retains anything pruned. Preserve the original review state.
 - Repository rules are in [`../../AGENTS.md`](../../AGENTS.md).
+
+Use [the recorded manifest](manifest.json) for this date. For a fresh capture, consult [visual_qa.py](../../../code/orchestrators/visual_qa.py) and the [series rules](../AGENTS.md).

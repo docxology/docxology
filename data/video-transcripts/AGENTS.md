@@ -10,3 +10,5 @@ refreshed by `code/orchestrators/fetch_video_transcripts.py`.
 - Listing first: the transcripts present are whatever the last fetch produced.
 
 Repository rules: [root guide](../../AGENTS.md).
+
+Check IDs against the [channel snapshots](../../code/data/README.md) when refreshing through [the transcript fetcher](../../code/orchestrators/fetch_video_transcripts.py). Publication start times belong to the separate [Review index](../review-2026.tsv).

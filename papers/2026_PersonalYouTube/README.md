@@ -6,6 +6,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026PersonalYouTube200Livestreams006.html) · [2026 Review · 02:47:31](https://www.youtube.com/watch?v=az3BW3_ymPo&t=10051s)
+
 ## Abstract
 
 > Personal public research and creative video archive covering pen-and-ink art livestreams, Synergetics and geometric explorations, independent researcher guides, myrmecology footage, and software demonstrations. The local catalog indexes the archived video records and bundled transcripts in this repository; counts are generated in reports/current_counts.md and data/current-counts.json.
@@ -44,4 +46,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

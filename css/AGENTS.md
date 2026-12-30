@@ -13,3 +13,5 @@ Two stylesheets with different consumers; the difference decides how a change is
 - Design tokens and the editorial system are documented in
   [`../docs/design/design-system.md`](../docs/design/design-system.md).
 - Repository rules are in [`../AGENTS.md`](../AGENTS.md).
+
+Check which stylesheet the page loads. The [archive generator](../code/orchestrators/build_work_years.py) scopes the Review card and timestamp styles to the 2026 page.

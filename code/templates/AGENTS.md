@@ -13,3 +13,5 @@ HTML templates used by the site generators — `publications.html.tmpl` and
   or in validation, not in a template-specific failure.
 
 Repository rules: [root guide](../../AGENTS.md).
+
+Check each placeholder against its generator and inspect the rendered HTML for unresolved tokens. Keep per-paper actions in [build_work_pages.py](../orchestrators/build_work_pages.py).

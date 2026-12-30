@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2024EnhancingPopulationBasedSearch034.html)
+
 ## Corrected source review
 
 The maintained research fork validates the exact retained graphs, methods, run membership and paired denominators, with a separate versioned seeded protocol. The scalar-belief cancellation and elitist comparator confound are explicit. Historical Table 1 graph/run membership remains unrecovered; the retained small comparison and new protocol do not reconstruct it.
@@ -62,4 +64,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

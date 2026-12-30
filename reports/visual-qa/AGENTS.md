@@ -9,6 +9,8 @@ reviewed it and when.
 - Snapshots guard against obvious layout regressions; they are not an approval. The
   manifest's review status is the only place a review is recorded — do not write one
   yourself.
-- Refresh by re-running the suite (`code/orchestrators/browser_smoke.py` writes the
+- Refresh by re-running the suite (`code/orchestrators/visual_qa.py` writes the
   screenshots used here); a new run writes a new dated folder.
 - Report policy: [`../AGENTS.md`](../AGENTS.md).
+
+Check both viewports and read the [manifest review block](2026-10-05/manifest.json) before describing a capture as approved.

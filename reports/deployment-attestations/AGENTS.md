@@ -14,3 +14,5 @@ Post-deploy attestations, one hash-named JSON per deployed SHA: each records
   these files.
 
 Report policy: [`../AGENTS.md`](../AGENTS.md).
+
+Compare artifact hashes with the [Pages manifest](../../data/pages-artifact-manifest.json) for that revision. Preserve prior receipts when creating a new attestation.

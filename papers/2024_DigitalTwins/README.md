@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2024CommentsNationalDigitalTwins033.html)
+
 ## Abstract
 
 > Digital Twins are useful enough to be dangerous. US Government Agency interest in funding and facilitating research, development, engineering, and implementation of Digital Twins (alongside factors related to their safe implementation) is therefore both reassuring and urgently necessary. Factors such as trustworthiness, reliability, interoperability, stability, sustainability, and responsible use must be addressed now, as there may not be another opportunity to do so before mass proliferation. If these factors can be adequately addressed, Digital Twins hold the potential to integrate physical and digital space – sparking a renaissance of capability exploration that will expand the horizons of research and commerce. If they are not, Digital Twins will inadvertently – but inevitably – become an evergreen source of threats and frustrations that will continue to challenge future generations. Here we argue that (i) conceptually, Digital Twins are not new – and thus we can learn from the common vulnerabilities, exploits, and remedies developed by prior approaches to closely-related problems in control theory and cybernetics, (ii) stable reference and data management capabilities and provisioning considerations are the underlying (but often-overlooked) prerequisites to building reliable Digital Twins, and (iii) the functional surface of a Digital Twin is roughly identical to its threat surface. We conclude with summary recommendations.
@@ -54,4 +56,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

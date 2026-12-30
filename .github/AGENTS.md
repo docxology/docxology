@@ -14,3 +14,5 @@ regenerate, never this copy.
   repository; this guide cannot tell you what they are.
 
 Repository rules: [root guide](../AGENTS.md).
+
+Verify the generated profile with `uv run python3 code/orchestrators/build_github_readme.py --check`. Its [archive target](../works/years/2026.html) must resolve to the live site after link rewriting.

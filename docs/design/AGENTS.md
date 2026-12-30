@@ -11,3 +11,5 @@ the design system whose executable half is `style.css`.
 - Listing first: this guide is not an index of the components.
 
 See the [docs guide](../AGENTS.md) and [repository instructions](../../AGENTS.md).
+
+Check typography and focus treatment in both themes. Use [the publication browser tests](../../code/tests/test_work_visuals_browser.py) for layouts shared by the archive and individual pages.

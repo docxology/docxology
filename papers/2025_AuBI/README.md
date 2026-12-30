@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2025AdaptiveBasicIncomeAuBI009.html)
+
 ## Abstract
 
 > Universal Basic Income (UBI) is defined as a transformative economic policy designed to provide all citizens with a regular, unconditional sum of money, regardless of their circumstances. Here we argue that the overlay of several modern technologies on UBI can help enhance its relevance, effectiveness, and impact. We review applications of artificial intelligence (AI) and decentralized infrastructure in UBI application, and describe prospects for a cognitive ecosystems approach towards modeling. Here we describe a version 0.1 specification for an Adaptive (Universal) Basic Income system called AuBI, describing a systems engineering-grade toolkit/sandbox/design suite for specifying, modeling, and designing economic systems. Keywords for AuBI include decentralized infrastructure, active inference modules, informed adaptive income, Bayesian community income floors, LLM, AI, data storage, data sovereignty, micro UBI, adaptive economic agents, collective predictive processing and more.
@@ -54,4 +56,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

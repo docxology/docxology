@@ -23,3 +23,5 @@ Run its supported maintenance commands from the checkout, starting with
 `uv run python3 code/orchestrators/agent.py status --json`. The
 [development guide](../../docs/operations/development.md) defines environment,
 generation, verification and landing contracts.
+
+[review_2026.py](review_2026.py) validates the publication timeline and supplies a single URL builder for the archive, work actions and paper guides.

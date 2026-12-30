@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026GNNDomainCausalDiscovery272.html) · [2026 Review · 04:34:24](https://www.youtube.com/watch?v=az3BW3_ymPo&t=16464s)
+
 ## Abstract
 
 > Context. Experiments and causal-discovery campaigns often observe only a partial or noisy record of whether an intervention was delivered, while an observational contrast can be distorted by an unmeasured common cause. Two linked synthetic studies ask when conditioning on an imperfect compliance audit improves graph recovery, and when randomized encouragement estimates a homogeneous effect more accurately than treatment association.
@@ -66,4 +68,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

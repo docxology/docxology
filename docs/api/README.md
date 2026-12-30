@@ -36,3 +36,5 @@ uv run --group lint ruff check code
 See the [documentation index](../README.md) for runbooks and the
 [development guide](../operations/development.md) for source authority and
 boundaries.
+
+[Publication navigation](../../works/years/README.md) documents the review index columns, generated routes and checks for the publication pages.

@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2016FullSpeedAheadCity156.html)
+
 ## Abstract
 
 > Science published this item as a Letter in its Ingenuity: NextGen's Vision collection on 20 May 2016. The publisher page and Crossref record identify the title, date, volume 352, issue 6288, and pages 886-889, but expose no author list or abstract; the full text is access-controlled. The public first page shows responses grouped under pollution and waste management and other challenges, without a single-work byline. The catalog records the DOI and publisher source, does not attribute individual responses, and does not redistribute the article.
@@ -46,4 +48,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

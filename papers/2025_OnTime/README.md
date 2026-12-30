@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2025Time017.html)
+
 ## Abstract
 
 > This work explores the interplay between knowledge and wisdom as dynamic processes within the passage of time. Knowledge is framed as learning in time—sequentially accumulating observations—and learning from time, discerning causal patterns and tendencies. Wisdom, conversely, is presented as learning from time—metacognitive reflection on sequences of sequences—and learning in time, embracing the immediacy of perspective and timing. Together, these dualities form a tetralemma: a unified framework where knowledge and wisdom intersect across temporal dimensions. This relational synthesis invites a perspective shift between unity and plurality, situating human experience both within and beyond time. Ultimately, the inquiry seeks to honor the role of Eldership as a temporal guide, fostering recognition and empowerment for collective growth across generations.
@@ -50,4 +52,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

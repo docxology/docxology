@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2019AntColonyAsTest094.html)
+
 ## Agent Roles
 
 ### 📖 ARCHIVIST
@@ -54,4 +56,4 @@
 - Folder rules: [papers/AGENTS.md](../AGENTS.md)
 - Posting bundle: [bundle.json](bundle.json) · [SOCIAL.md](SOCIAL.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

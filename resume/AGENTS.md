@@ -13,3 +13,5 @@ sources supply dependent data. Follow the root repository privacy rules.
   snapshot-bound receipt required by the root instructions.
 - Review and commit authorized public source/export changes on a work branch;
   use the repository validation and CV privacy checks before publication.
+
+Check [the verification page](verify.html) and public PDF after a regeneration. Preserve the profile’s stable download path.

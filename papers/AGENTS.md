@@ -139,3 +139,6 @@ Counts follow the **Domain** column in [`pages/BIBLIOGRAPHY.md`](../pages/BIBLIO
 | 2026-05-26 | ARCHIVIST | Added `2026_BiologyTextbook` (DOI 10.5281/zenodo.20286478); Computational 7→8; Books 3→4; bibliography 116→117 (row 117); paper folders and metadata 109→110; README/AGENTS/SKILL/CITATION.cff/metadata.json; publications + works.json resynced | ✅ |
 | 2026-12-13 | INTEGRATOR | Added folders for the two Series rows; generated cover/highlight media and PaperBundle/SocialBundles for all catalogued works ([counts](../reports/current_counts.md)); added paper edition audit and dry-run-first paper-social skill | ✅ |
 
+The [documentation generator](../code/orchestrators/regenerate_docs.py) derives publication links from the registry and [review index](../data/review-2026.tsv). Check the paper’s `images/AGENTS.md` before updating generated previews or archived figures.
+
+For a new media folder, add `images/README.md` and `images/AGENTS.md` alongside the generated previews. Link its cover on GitHub and its `../social/images/manifest.json`, identify any retained editions and include the folder-specific `build_paper_media.py --check --folder NAME` command. The media builder owns the preview bytes and manifest. Maintain the two guides separately.

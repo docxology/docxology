@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026FieldShifterDirectedResearchTransfer252.html) · [2026 Review · 05:22:16](https://www.youtube.com/watch?v=az3BW3_ymPo&t=19336s)
+
 ## Abstract
 
 > Can a research method from one field be formulated as a testable proposal in another? FieldShifter examines how a language model develops such proposals for every ordered pair of 31 fields, including self-pairs. The OpenRouter workflow produces an initial field shift, a doctoral outline, a ten-chapter dissertation draft and a generic grant proposal draft for each pair. It verifies artifacts against recorded content digests, word counts and stage prerequisites.
@@ -55,4 +57,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

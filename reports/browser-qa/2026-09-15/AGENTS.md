@@ -12,8 +12,9 @@ than trusting this summary.
   recorded commit does not by itself identify the whole tree rendered.
 
 - The seven checks are the same seven the other runs in this series record.
-- The manifest records the run only. Nothing re-runs it in CI and no gate fails if the
-  site regresses later. Do not hand-edit results; re-run the suite to produce a new
+- The manifest records the run only. Do not hand-edit results; re-run the suite to produce a new
   dated folder.
 - The series contract is in [`../AGENTS.md`](../AGENTS.md); repository rules are in
   [`../../AGENTS.md`](../../AGENTS.md).
+
+Use [the recorded manifest](manifest.json) for this date. For a fresh capture, consult [browser_qa.py](../../../code/orchestrators/browser_qa.py) and the [series rules](../AGENTS.md).

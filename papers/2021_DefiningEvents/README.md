@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2021DefiningEvents2020Hindsight158.html)
+
 ## Abstract
 
 > 'Defining events: 2020 in hindsight' is a multi-author Science feature that collects short, newly coined terms for experiences that became distinctive during the first year of the COVID-19 pandemic. The UNSW accepted manuscript preserves one contribution: Samuel Nathan Kirshner's 'tourbivalence,' defined as uncertain or contradictory feelings about the pandemic's effect on tourism, illustrated by debates in Venice between residents earning reduced wages and those enjoying quieter streets. The catalog records the publisher DOI and the green open-access accepted version, which is a partial contribution rather than the complete article, and does not redistribute the PDF locally.
@@ -48,4 +50,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

@@ -127,3 +127,5 @@ live routes, and expected deployed objects separately.
 ## Backend performance
 
 Use the [Python 3.15 profiling guide](../docs/operations/backend-profiling.md) for fixed read-only timing/tracing workloads, external JSON diagnostics and comparison boundaries.
+
+The [Review timeline](../data/review-2026.tsv) flows through [review_2026.py](src/review_2026.py) into the year archive, work pages and paper guides. [Release checks](tests/test_review_2026.py) cover all 175 starts.

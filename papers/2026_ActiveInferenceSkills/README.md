@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026ActiveInferenceSkills263.html) · [2026 Review · 01:18:28](https://www.youtube.com/watch?v=az3BW3_ymPo&t=4708s)
+
 ## Abstract
 
 > How can someone tell whether a model was parsed correctly, whether two inference engines agree, or whether a result can be reproduced? The paper organizes these questions into reusable skills with declared prerequisites. It shows how a reader can select a task, recover its inputs, run a comparison, and trace a claim to its supporting observation. Version 0.4.0 includes 43 skills, 56 reference modules, and 113 task profiles. The author reports that all 38 retained checks met their stated criteria. Those checks cover 31 skills and describe behavior under particular conditions. Evaluating whether the library improves learning or task completion would require separate studies.
@@ -54,4 +56,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

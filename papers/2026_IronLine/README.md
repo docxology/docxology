@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026IronLineComparingRecorded256.html) · [2026 Review · 03:24:44](https://www.youtube.com/watch?v=az3BW3_ymPo&t=12284s)
+
 ## Abstract
 
 > A reviewer of a recovery exercise needs to see which recorded outcomes meet the targets for a named disruption. Iron takes a scenario, the exercise records, and an explicit review date. Its Python command compares the declared procedure and environment, measured restoration time, recovery-point gap and required outcomes for each episode. It produces a JSON report that preserves every episode and the reasons for findings, including misses, incomplete material, and expired or mismatched records. The same comparison supplies a replayable archive and an envelope for downstream review. The synthetic teaching declaration retains a restoration miss alongside a later within-target episode and shows how incomplete records stay separate. These cases establish the calculation on the supplied inputs. Questions about actual recovery, operating performance and the usefulness of separate packaging require independent evidence.
@@ -54,4 +56,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

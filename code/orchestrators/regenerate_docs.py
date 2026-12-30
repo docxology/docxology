@@ -35,6 +35,8 @@ import docxology_tools  # noqa: E402,F401  (canonical bootstrap: code/src + code
 REPO_ROOT = Path(__file__).resolve().parents[2]
 PAPERS_DIR = REPO_ROOT / "papers"
 
+from docxology_tools.review_2026 import segment_for  # noqa: E402
+from docxology_tools.site_nav import SITE_ORIGIN, canonical_work_key  # noqa: E402
 from docxology_tools.biblio_table import iter_bibliography_rows  # noqa: E402
 from docxology_tools.paper_artifacts import RemotePrimaryPDF, paper_media_url  # noqa: E402
 from docxology_tools.publication_revisions import revision_notice_markdown  # noqa: E402
@@ -630,9 +632,10 @@ def parse_bibliography(
             ),
         }
         if identifiers is not None:
+            bib[folder]["citation_key"] = key_for_num(row.num, identifiers)
             structured = reviewed_literal_authors(
                 {
-                    "citation_key": key_for_num(row.num, identifiers),
+                    "citation_key": bib[folder]["citation_key"],
                     "num": row.num,
                     "title": row.title,
                     "authors": list(row.authors),
@@ -860,7 +863,9 @@ NO_ABSTRACT_NOTE = (
 )
 NO_KEYWORDS_NOTE = "_No keywords recorded for this work._"
 GENERATED_SOURCE_NOTE = (
-    "_Generated from `metadata.json`; edit the metadata source, then run "
+    "_Edit paper details in `metadata.json`, publication identity in the "
+    "[bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), "
+    "or video starts in the [Review timeline](../../data/review-2026.tsv). Then run "
     "`regenerate_docs.py --apply`._"
 )
 GROUNDED_NOTE = (
@@ -1078,6 +1083,18 @@ def build_doi_audit(
 # ─── Generators ───────────────────────────────────────────────────────────────
 
 
+def publication_links(bib_entry: dict | None, paths: DocumentPaths) -> list[str]:
+    """Keep the website and the paper folder on the same bibliography identity."""
+    key = (bib_entry or {}).get("citation_key")
+    if not key:
+        return []
+    page = f"{SITE_ORIGIN}works/{canonical_work_key(key)}.html"
+    links = [f"[Publication page]({page})"]
+    if segment := segment_for(key, repo_root=paths.papers_dir.parent):
+        links.append(f"[2026 Review · {segment.start}]({segment.url})")
+    return [" · ".join(links), ""]
+
+
 def generate_readme(
     folder: str,
     meta: dict,
@@ -1129,6 +1146,7 @@ def generate_readme(
         [
             "---",
             "",
+            *publication_links(bib_entry, paths),
             *filter(None, (revision_notice_markdown(meta),)),
             "## Abstract",
             "",
@@ -1292,7 +1310,13 @@ def generate_readme(
     return "\n".join(lines)
 
 
-def generate_agents(folder: str, meta: dict, bib_entry: dict | None = None) -> str:
+def generate_agents(
+    folder: str,
+    meta: dict,
+    bib_entry: dict | None = None,
+    *,
+    paths: DocumentPaths = DEFAULT_DOCUMENT_PATHS,
+) -> str:
     """Generate AGENTS.md content with enhanced structure."""
     year, topic = parse_folder_id(folder)
     title = work_title(folder, meta, bib_entry)
@@ -1311,6 +1335,7 @@ def generate_agents(folder: str, meta: dict, bib_entry: dict | None = None) -> s
         "",
         "---",
         "",
+        *publication_links(bib_entry, paths),
         "## Agent Roles",
         "",
         "### 📖 ARCHIVIST",
@@ -1584,7 +1609,7 @@ def render_document(
     if filename == "README.md":
         content = generate_readme(folder, meta, bib_entry, paths=paths)
     elif filename == "AGENTS.md":
-        content = generate_agents(folder, meta, bib_entry)
+        content = generate_agents(folder, meta, bib_entry, paths=paths)
     elif filename == "SKILL.md":
         content = generate_skill(folder, meta, all_folders, bib_entry)
     else:

@@ -6,6 +6,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2016LessonsFromColony155.html)
+
 ## Abstract
 
 > 'Lessons from the colony' is a short Science essay arguing that ant colonies offer practical design lessons for human cities. It points to passive thermal gradients that circulate air without powered HVAC, group escape from high-density spaces through a liquid-to-glass transition rather than jamming, hygiene practices that limit disease spread, and communal brood care as a model for shared rearing. The catalog links the May 20, 2016 Science digital issue page and records the article text observed there; no local PDF is redistributed.
@@ -43,4 +45,4 @@
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

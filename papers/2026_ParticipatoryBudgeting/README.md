@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026ParticipatoryBudgetingWhosePriorities299.html) · [2026 Review · 04:58:07](https://www.youtube.com/watch?v=az3BW3_ymPo&t=17887s)
+
 ## Abstract
 
 > Context. Participatory budgeting lets residents allocate a public budget by approving project bundles. When ballots are incomplete or only partially observed, a planner must decide which voter cells to query and whether the resulting allocation still represents small or rare preference groups. Real ballot records with a fixed allocation rule can be used to test elicitation policies under controlled missingness, while keeping the limits of one city and synthetic dropout explicit.
@@ -63,4 +65,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026MotorLearningToolUse295.html) · [2026 Review · 05:15:12](https://www.youtube.com/watch?v=az3BW3_ymPo&t=18912s)
+
 ## Abstract
 
 > Context. Motor learning and tool use: did the tool change, or did the movement drift? This study addresses Did the tool change, or did the movement drift? within the Active Inference Institute GNN program, field: Embodiment.
@@ -63,4 +65,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

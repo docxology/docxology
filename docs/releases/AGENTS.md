@@ -10,3 +10,5 @@ Archived point-in-time release snapshots, one dated Markdown file each
   them.
 
 Docs-tree guide: [`../AGENTS.md`](../AGENTS.md).
+
+Keep dated snapshots intact. Link new release records to the exact source and verification evidence, and keep current procedures in [operations](../operations/README.md).

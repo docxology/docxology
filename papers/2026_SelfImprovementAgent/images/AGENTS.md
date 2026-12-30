@@ -17,16 +17,20 @@ on GitHub" button to this folder, and the paper's own `../index.html` links it a
   filename page indices run from 5 to 7 across 3 of the PDF's pages, so 1 of the 4 share
   a page with another figure. Treat the directory listing as the current truth: this
   guide is not a manifest and will not be updated when extraction adds or removes files.
-  The generated `README.md` beside it and this guide are documentation, not figure
+  The `README.md` beside it and this guide are documentation, not figure
   assets.
 
 - Extracted paper-image binaries are deliberately omitted from the deployed Pages
   projection; the site links to them in the repository, and the paper's own PDF remains
   the authoritative figure source.
 
-- There is no test, CI job, or runnable gate for this folder. The repository-wide check
-  is `uv run python3 code/orchestrators/validate_repo.py`; it reports a broken link but
-  does not inspect image content or figure fidelity.
-
 The paper-folder contract is in [`../../README.md`](../../README.md) and
 [`../../AGENTS.md`](../../AGENTS.md).
+
+## Preview files
+
+The [preview manifest](../social/images/manifest.json) identifies the WebPs owned by the media builder. Preserve other files separately. Check the selected source before regenerating previews. From the repository root, run
+
+```sh
+uv run python3 code/orchestrators/build_paper_media.py --check --folder 2026_SelfImprovementAgent
+```

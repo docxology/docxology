@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2023CognitiveSovereigntyActiveInference051.html)
+
 ## Abstract
 
 > This paper provides an analysis of Giorgio Agamben's book Homo Sacer in the tradition of Active Inference. Homo Sacer articulates the relationship between bare life and political existence in Western politics and metaphysics. Agamben argues that politics is founded on the inclusive exclusion of bare life, where natural biological life – the physiology and cognition of the body – is politicized only through its exclusion as an exception. Drawing on Aristotle's definition of man as a political animal, Agamben traces the historical development of this structure and its continuation in modern biopolitics. Here we develop the above concepts in the setting of cognitive sovereignty and connect Agamben's framing of the political state of exception with Thomas Kuhn's theory of revolutionary science. We assert that realized epistemic agency is grounded in the enacted policy selection of the cognitive sovereign. A given paradigmatic framework, whether in the normal political or normal scientific setting, establishes what counts as valid knowledge and action. Such normative establishments periodically enter crises, which are exited by cognitive and material restructuring downstream of the sovereign's cognitive agency (an agent's cognitive sovereignty). The paper explores how Active Inference, a theoretical framework for scientific inference, can enhance our understanding of sovereignty, agency, and the state of exception. As an introductory offering into this space, several concordances are drawn between Active Inference and Homo Sacer . Specifically: the state of exception is discussed in terms of affordances, bare life is discussed in terms of variational free energy, and sovereign agency is discussed in terms of expected free energy. Pseudocode of an "Active Stateference" entity is provided. Overall, this paper offers an initial accounting of Homo Sacer from the Active Inference perspective, and sketches some salient directions for understanding the dynamics of power, knowledge, and sovereignty in politics and science.
@@ -54,4 +56,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

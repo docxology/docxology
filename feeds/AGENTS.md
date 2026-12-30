@@ -12,3 +12,5 @@ by the domain-page generator rather than edited by hand.
   surrounding pages, so a malformed feed can survive the gate.
 
 Repository rules: [root guide](../AGENTS.md).
+
+Check stable article URLs and item identities across the site feed and affected domain feeds. Confirm that ampersands in URL queries survive XML parsing.

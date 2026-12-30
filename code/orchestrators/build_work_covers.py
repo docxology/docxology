@@ -83,9 +83,9 @@ def _source_fingerprint(repo_root: Path = REPO_ROOT) -> str:
         if rel.startswith("papers/") and (
             "/images/" in rel or rel.lower().endswith(".pdf")
         ):
-            if is_generated_work_media(Path(rel)):
-                continue
             path = root / rel
+            if path.name in {"AGENTS.md", "README.md"} or is_generated_work_media(path):
+                continue
             if path.is_file():
                 stat = path.stat()
                 digest.update(f"{rel}:{stat.st_size}".encode("utf-8"))

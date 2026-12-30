@@ -129,6 +129,9 @@ ARTIFACTS = [
             "papers/*/SKILL.md",
         ],
         "sources": [
+            "data/review-2026.tsv",
+            "code/src/review_2026.py",
+            "code/src/site_nav.py",
             "papers/paper_metadata.json",
             "pages/BIBLIOGRAPHY.md",
             "data/work-authors.json",
@@ -614,6 +617,8 @@ ARTIFACTS = [
         "name": "Work pages",
         "outputs": ["works/*.html", "data/work-enrichment.json"],
         "sources": [
+            "data/review-2026.tsv",
+            "code/src/review_2026.py",
             "data/scholar-pdf-projections.json",
             "data/work-identifiers.json",
             "pages/BIBLIOGRAPHY.md",
@@ -669,6 +674,8 @@ ARTIFACTS = [
         "name": "Publication year archives",
         "outputs": ["works/years/*.html"],
         "sources": [
+            "data/review-2026.tsv",
+            "code/src/review_2026.py",
             "data/works.json",
             "code/src/site_nav.py",
             "code/src/build_stamp.py",

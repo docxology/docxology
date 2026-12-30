@@ -2,6 +2,8 @@
 
 # Social bundles
 
+Open a bundle for the publication link, prepared text and supporting files. The [2026 archive](https://danielarifriedman.com/works/years/2026.html) includes video starts for the recorded works.
+
 | Work | Year | Domain | Paper | Code | Bundle |
 | --- | --- | --- | --- | --- | --- |
 | [A template/ approach to Reproducible Generative Research: Architecture and Ergonomics from Configuration through Publication](https://danielarifriedman.com/works/Friedman2026TemplateApproachReproducibleGenerative001.html) | 2026 | Computational | [PDF](https://docxology.github.io/media/papers/2026_ReproducibleResearch/template_daf_v1_03202026.pdf) | [Code](https://github.com/docxology/template) | [Posts](../papers/2026_ReproducibleResearch/SOCIAL.md) · [JSON](../papers/2026_ReproducibleResearch/bundle.json) |

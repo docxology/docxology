@@ -15,3 +15,5 @@ Per-work metadata lives in [`../art/`](../art/) (1018 files, mostly
 `<id>_…_metadata.json`); 941 of the 944 ids here appear there. What the
 gallery serves, and why the former JPG mirror was removed, is in
 [`../art/README.md`](../art/README.md).
+
+Use the [gallery](../art.html) to find a title and the [catalog](../data/artworks.json) to trace its identity and attribution.

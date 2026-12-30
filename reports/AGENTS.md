@@ -15,3 +15,5 @@ the root `AGENTS.md` and the report's owning orchestrator or runbook.
 
 Use the report's check mode where available and
 `uv run python3 code/orchestrators/validate_repo.py` for repository integrity.
+
+When citing a dated check, record its source revision, working-tree state where available, scope and result. Compare with the [current validation workflow](../.github/workflows/validate.yml).

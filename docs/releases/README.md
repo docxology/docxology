@@ -15,3 +15,5 @@ The earlier `0.5.6` package release record is preserved in
 edition record is [`v2026.12.09.6.md`](v2026.12.09.6.md).
 
 Preserve dated snapshots as records of their releases. See [AGENTS.md](AGENTS.md).
+
+For the film release, see [the Edition VII index and verification procedure](../../works/years/README.md). For site deployment, see [the integration runbook](../operations/settle.md).

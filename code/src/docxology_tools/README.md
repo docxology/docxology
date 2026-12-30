@@ -9,3 +9,5 @@ setup.
 
 `__init__.py` is the whole package. Importers include the orchestrators in
 `../../orchestrators/` and the tests.
+
+For example, `from docxology_tools.review_2026 import segment_for` resolves to [the shared timeline module](../review_2026.py).

@@ -7,7 +7,8 @@ server-side execution there — so this service exists separately, with its own
 
 - Its secrets (the Stripe signing material) live in Netlify's configuration, never in
   the repository; nothing here should need a credential to be read.
-- Its tests and runbook live with the service or in `docs/operations/`, not here; this
-  guide cannot tell you what is currently deployed.
+- The service [runbook](README.md) covers deployment and local checks.
 
 Repository rules: [root guide](../AGENTS.md).
+
+Reproduce the [handler tests](tests/stripe-webhook.test.js) locally. Distinguish a passing test from evidence of a Netlify deployment.

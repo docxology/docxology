@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026RecoveringClassicalEvolutionaryEcology242.html) · [2026 Review · 01:59:56](https://www.youtube.com/watch?v=az3BW3_ymPo&t=7196s)
+
 ## Abstract
 
 > Background. Organisms adjust their behavior within a lifetime. Populations change across generations through who reproduces, what is transmitted, and which environments descendants meet. Active inference describes the first process as inference and action under a generative model. Classical evolutionary theory describes the second with laws for selection, drift, inheritance and growth. We ask when the descriptions agree, what each must specify before they can be compared, and which predictions survive when a model is read at a coarser scale.
@@ -62,4 +64,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

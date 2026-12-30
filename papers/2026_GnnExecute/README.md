@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026VerifyingNativeCategoricalInference305.html) · [2026 Review · 04:03:08](https://www.youtube.com/watch?v=az3BW3_ymPo&t=14588s)
+
 ## Abstract
 
 > A single categorical observation is enough to test whether an execution adapter preserves a model's likelihood orientation and prior. We describe a Linux runner that accepts a Generalized Notation Notation model record, checks its link to the source and dispatches the admitted numeric problem to a native inference library. An independent rational calculation supplies the expected posterior. The experiments use a noisy two-state model and a fully observable four-state model drawn from a versioned catalog. A rectangular, asymmetric model tests orientation and handling of a nonuniform prior. Both native engines matched all three reference posteriors within the declared absolute tolerance of 1e-8. The two-factor model was refused at admission. Each receipt ties the operation, inputs, worker implementation and reported environment to an inspectable numerical result. A second experiment fixes two readings and varies the intervening action. The resulting probabilities of state zero are 11/39 and 11/144. Both engines recover both histories. These experiments test filtering with a supplied action. They leave policy selection and large-model performance open.
@@ -51,4 +53,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

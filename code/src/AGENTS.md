@@ -15,3 +15,5 @@ import bootstrap and generated-output ownership boundaries.
 Run focused tests, then `uv run python3 -m pytest code/tests -q` and
 `uv run python3 code/orchestrators/validate_repo.py` for substantive changes.
 Regenerate affected outputs using `GENERATED.md` and the ordered pipeline.
+
+Keep timing independent of display order. Test the first and last starts, out-of-range times and unrecorded keys with [test_review_2026.py](../tests/test_review_2026.py).

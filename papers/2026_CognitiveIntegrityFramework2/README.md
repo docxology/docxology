@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026CognitiveIntegrityFrameworkPractical214.html) · [2026 Review · 02:56:53](https://www.youtube.com/watch?v=az3BW3_ymPo&t=10613s)
+
 ## Abstract
 
 > This unified paper (originally Parts 3 and 4 of the Cognitive Security for Multiagent Operators series) combines the practitioner deployment guide with a rigorous cross-domain application of the Cognitive Integrity Framework (CIF). **Practitioner Guidance (§1–§8).** Translates the formal results of Parts 1 and 2 into accessible engineering guidance: operator posture assessment, human oversight checklists, agent security invariants, deployment configuration, risk assessment, attack scenarios, subagent hardening, incident-response playbooks, monitoring strategies, cost–benefit analysis, common pitfalls, case studies, and operator risk frameworks. **Cross-Domain Applications (§9–§10).** The CIF-AD-OODA integration model is applied to analyze Goal Hijacking across ten critical domains. Cross-domain synthesis reveals three universal attack patterns and four novel defense extensions. …
@@ -53,4 +55,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026ActiveInferenceAsMeta227.html) · [2026 Review · 00:55:32](https://www.youtube.com/watch?v=az3BW3_ymPo&t=3332s)
+
 ## Abstract
 
 > Active inference makes beliefs and policies conditional on a generative model, leaving open how its categories, evidence and purposes become warranted. We develop active inference as a meta-pragmatic framework for making these conditions of inquiry themselves available to inquiry. Four overlapping roles organize the proposal: inferring states and evaluating actions, contextualizing evidence, monitoring uncertainty and resources, and evaluating or revising model commitments. These roles distinguish responsibilities within inquiry rather than successive stages or separate cognitive faculties. In dialogue with American Pragmatism, situated cognition and Bayesian model criticism, the framework treats knowledge as answerable to consequences while keeping predictive success, explanatory understanding and the justification of ends distinct. Mathematical coherence cannot establish the adequacy of a representation, and optimization under declared preferences cannot justify those preferences. Public criticism consequently concerns both the grounds of a decision and whose experience can challenge the purposes it serves.
@@ -55,4 +57,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

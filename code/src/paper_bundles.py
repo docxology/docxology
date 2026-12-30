@@ -1388,6 +1388,9 @@ def render_social_index(bundles: dict[str, dict], paths: dict[str, tuple[Path, P
         "",
         "# Social bundles",
         "",
+        "Open a bundle for the publication link, prepared text and supporting files. "
+        f"The [2026 archive]({WORK_PAGE_BASE}years/2026.html) includes video starts for the recorded works.",
+        "",
         "| Work | Year | Domain | Paper | Code | Bundle |",
         "| --- | --- | --- | --- | --- | --- |",
     ]

@@ -10,3 +10,5 @@ tests, or copied into a minimal fixture checkout. The package's canonical
 bootstrap then puts both `code/src` and `code/orchestrators` on `sys.path`
 (idempotent); sibling-orchestrator imports stay flat. See
 [`../README.md`](../README.md) → "Import contract (DOC-014)".
+
+[Year archives](build_work_years.py), [landing pages](build_work_pages.py) and [paper documentation](regenerate_docs.py) share the [Review lookup](../src/review_2026.py). Each supports a read-only `--check`.

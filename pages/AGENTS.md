@@ -16,3 +16,5 @@ reports. Follow the root `AGENTS.md` and `AGENT_START.md` source-of-truth rules.
 
 Run `uv run python3 code/orchestrators/validate_repo.py` and, after substantive
 changes, `uv run python3 -m pytest code/tests -q`.
+
+The [bibliography](BIBLIOGRAPHY.md) owns publication records. Match the [Review timeline](../data/review-2026.tsv) by citation key and keep clocks out of the source titles.

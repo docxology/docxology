@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026InferenceCooperativeOpenRouterPrice264.html) · [2026 Review · 04:23:44](https://www.youtube.com/watch?v=az3BW3_ymPo&t=15824s)
+
 ## Abstract
 
 > The author ran 2,002 calls across 22 routes on December 14, 2026. Of those calls, 1,999 succeeded. OpenRouter had a lower overall cost per call in all 11 direct comparisons with cooperative routes. It kept that advantage in every round in ten comparisons. In ten comparisons, neither route consistently led on mean task score. The study measured the prices users paid. It did not measure power use, emissions, or the security guarantees of hardware enclaves.
@@ -58,4 +60,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

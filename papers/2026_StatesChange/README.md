@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026StatesChangeBlakeanFederalism234.html) · [2026 Review · 02:20:16](https://www.youtube.com/watch?v=az3BW3_ymPo&t=8416s)
+
 ## Abstract
 
 > How can a federation sustain several nations without claiming the whole persons it governs? This article develops *composition without capture* through Blake's distinction between enduring persons and changing states, his accounts of national life, and the coercion that can accompany creative system-making. Close readings of *Milton*, *Jerusalem* and the Last Judgment prose ask who can create, interpret, contest and revise a common form. The institutional construction distinguishes affiliation, poetic interpretation and competence: shared histories and state readings do not themselves authorize an institution to impose a particular decision. A formal countermodel makes that gap explicit. Five hypothetical Xeno-California conflicts then test ten alternatives against fifteen stipulated safeguards. Their 40,960 intervention selections yield 31 distinct within-case records, exposing the difference between selecting a repair and changing a decision. Person-specific comparisons distinguish nested requirements from incomparable tradeoffs. An atlas of 21,454 timing configurations separates feasible filing, uncovered waiting and two consequence duties; eight pressure cases retain material support, reprisal, reviewer control and disputed jurisdiction beyond those interval calculations. These are constructed analyses, not observations of functioning institutions or a political program attributed to Blake. A separate corpus inquiry compares specified word forms across 199 primary extracts and 33 recorded source families, keeping copy repetition, weighting and source deletion visible. The resulting account ties shared rule to continuing provision and effective powers of challenge. A common world remains contestable when people can dispute both an act and its account of who they are while retaining the means to live and participate.
@@ -53,4 +55,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

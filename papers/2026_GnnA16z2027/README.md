@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2026GnnA16z2027Forty302.html) · [2026 Review · 04:11:56](https://www.youtube.com/watch?v=az3BW3_ymPo&t=15116s)
+
 ## Abstract
 
 > gnn-a16z-2027 (version 6.0.0) is a reproducible formal-methods corpus that turns all 46 contributions in Andreessen Horowitz's Big Ideas 2027 Parts 1 and 2 into standalone, interoperable Generalized Notation Notation (GNN) models, structured model cards with a required scholarship rationale block, recorded PyMDP evidence, worked examples, analyses, full-page graphical abstracts, and an IMRAD manuscript. Version 6.0.0 converts every model from the earlier shared 3×3×3 template into a custom factored categorical POMDP with exactly two named state factors (2–4 levels each), two to four named observation modalities (2–4 levels each), two to four actions, factorized likelihood/transition/preference/prior blocks, and 4–8 bespoke custom_elements per situation; the section schema is version 2.0 (model_class: factored_categorical_pomdp) and every GNN file uses GNNSection=ActInfFactored. Joint state and observation spaces are bounded at twelve per model for tractable simulation, robustness, state-contingency, and interoperability runs; all validation, evidence, worked-example, robustness, sensitivity, state-contingency, interoperability, figure, graphical-abstract, catalog, and manuscript machinery was generalized to arbitrary joint cardinalities.
@@ -55,4 +57,4 @@ _No paper-specific findings have been summarized yet; see the abstract and the f
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._

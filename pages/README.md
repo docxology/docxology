@@ -18,6 +18,8 @@ keywords: "Daniel Ari Friedman, documentation hub, academic portfolio, pages ind
 
 ## Quick Navigation
 
+[Find a 2026 publication in the Review](https://danielarifriedman.com/works/years/2026.html). Each recorded work links to its start in the video. The [archive guide](../works/years/README.md) explains the mapping.
+
 | Page | Description |
 |------|-------------|
 | 📚 [**BIBLIOGRAPHY**](BIBLIOGRAPHY.md) | Unified sortable table with DOI links, domain tags, and deep-links to paper folders |

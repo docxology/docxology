@@ -8,6 +8,8 @@
 
 ---
 
+[Publication page](https://danielarifriedman.com/works/Friedman2023TranscriptChrisFieldsPhysics064.html)
+
 ## Abstract
 
 > Transcript compilation (Version 1.0, 2023-05-18; 167 pages) of Chris Fields's 2023 course "Physics as Information Processing" hosted by the Active Inference Institute (https://activeinference.institute/), with course materials indexed in the Active Inference Journal repository (https://github.com/ActiveInferenceInstitute/ActiveInferenceJournal). Comprises 6 lectures alternating with 6 discussions across 12 sessions (Historical Perspective, Why Quantum Physics?, Quantum Reference Frames, Communicating Observers, Spacetime, and Biology), plus Acknowledgments and an Appendix of Terminology.
@@ -52,4 +54,4 @@ _Methods and findings are summarized from the full text; each item is backed by 
 - [Paper bundle](bundle.json) · [Social post](SOCIAL.md)
 - [Folder rules](../AGENTS.md)
 
-_Generated from `metadata.json`; edit the metadata source, then run `regenerate_docs.py --apply`._
+_Edit paper details in `metadata.json`, publication identity in the [bibliography](../../pages/BIBLIOGRAPHY.md) and [registry](../../data/work-identifiers.json), or video starts in the [Review timeline](../../data/review-2026.tsv). Then run `regenerate_docs.py --apply`._
