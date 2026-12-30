@@ -8,6 +8,12 @@ I study how systems make sense of the world, from [harvester ant colonies](https
 
 [Research domains](#research-domains) · [Featured projects](#featured-projects) · [Interactive tools](#interactive-tools) · [Reading trails](#reading-trails) · [Teaching and media](#teaching-and-media) · [Art](#art) · [William Blake](#william-blake) · [Synergetics](#synergetics) · [Sources and reuse](#sources-and-reuse)
 
+## 2026 Research Review
+
+[![Watch the 2026 Research Review on YouTube — 175 works and 11,989 pages](https://danielarifriedman.com/assets/2026-research-review.jpg)](https://www.youtube.com/watch?v=az3BW3_ymPo)
+
+[**Watch on YouTube**](https://www.youtube.com/watch?v=az3BW3_ymPo) · 5 h 25 min · 4K · English captions · [Browse the 2026 publications](https://danielarifriedman.com/works/years/2026.html)
+
 ## Start exploring
 
 - [Start here](https://danielarifriedman.com/start-here.html) offers guided routes into the research, writing, and tools.
