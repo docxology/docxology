@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import io
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -192,8 +193,20 @@ def test_software_gallery_html_emits_figure_and_spdx_links():
     assert 'href="../assets/software-projects/licenses/py-cipro.txt">GPL-3.0-only copy</a>' in html_out
 
 
+def test_cover_inputs_ignore_guides_but_track_figure_inventory(tmp_path):
+    subprocess.run(["git", "init", "-q", str(tmp_path)], check=True)
+    images = tmp_path / "papers" / "2026_Example" / "images"
+    images.mkdir(parents=True)
+    initial = bwc._source_fingerprint(tmp_path)
+    for guide in ("README.md", "AGENTS.md"):
+        (images / guide).write_text("# Preview files", encoding="utf-8")
+    assert bwc._source_fingerprint(tmp_path) == initial
+    Image.new("RGB", (80, 60), "red").save(images / "page1_img1.png")
+    assert bwc._source_fingerprint(tmp_path) != initial
+
+
 def test_repo_work_covers_manifest_and_pages_are_complete_and_clean():
-    bwc.check_covers(REPO_ROOT)
+    assert bwc.check_covers(REPO_ROOT) == []
     manifest = json.loads((REPO_ROOT / "data" / "work-covers-manifest.json").read_text("utf-8"))
     covers = manifest["covers"]
     works = json.loads((REPO_ROOT / "data" / "works.json").read_text("utf-8"))["works"]
