@@ -95,11 +95,11 @@ jobs:
           DOCXOLOGY_LIGHTHOUSE_REPORT_DIR: /tmp/lighthouse-reports
         run: uv run --extra browser-qa python3 -m pytest code/tests -q -m lighthouse
 
-      - name: Retain Lighthouse diagnostics
-        if: always()
+      - name: Retain Lighthouse diagnostics on failure
+        if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # actions/upload-artifact@v7.0.2
         with:
           name: lighthouse-${{ github.sha }}
           path: /tmp/lighthouse-reports
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 7

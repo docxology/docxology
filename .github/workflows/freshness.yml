@@ -16,6 +16,7 @@ concurrency:
 jobs:
   freshness:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     env:
       FLICKR_SYNC_ENABLED: ${{ secrets.FLICKR_API_KEY != '' }}
     steps:
